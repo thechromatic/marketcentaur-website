@@ -99,13 +99,19 @@
     "type": "card"
   },
   "card-2026-12-02-signal": {
-    "hash": "09ae1a3551f72e66",
+    "hash": "48b5965bfd90a369",
     "template": "a9489520571b164a",
     "slides": 1,
     "type": "card"
   },
   "card-2026-12-06-practical": {
     "hash": "3fc67dc5fd3d043e",
+    "template": "a9489520571b164a",
+    "slides": 1,
+    "type": "card"
+  },
+  "card-2026-12-14-quote": {
+    "hash": "ba3e7165400c4bc3",
     "template": "a9489520571b164a",
     "slides": 1,
     "type": "card"
@@ -135,6 +141,11 @@
     "template": "a9489520571b164a",
     "slides": 6
   },
+  "crm-five-fields-for-trustworthy-pipeline": {
+    "hash": "af8d9136bfb6a181",
+    "template": "a9489520571b164a",
+    "slides": 6
+  },
   "dpdp-what-to-finish-before-may-2027": {
     "hash": "038c8afdd529f317",
     "template": "a9489520571b164a",
@@ -159,6 +170,11 @@
     "hash": "54dc91ae37f04eaf",
     "template": "a9489520571b164a",
     "slides": 6
+  },
+  "smart-glasses-business-2030": {
+    "hash": "01d01ce236c610d1",
+    "template": "a9489520571b164a",
+    "slides": 5
   },
   "what-could-2027-bring-ai-technology-shifts": {
     "hash": "b7791433ada68130",

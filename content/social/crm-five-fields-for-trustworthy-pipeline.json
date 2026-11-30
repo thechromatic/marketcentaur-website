@@ -1,0 +1,16 @@
+{
+  "eyebrow": "Sales & RevOps",
+  "title": "5 CRM fields that make pipeline reports trustworthy",
+  "subtitle": "A one-hour tidy-up before your next forecast",
+  "slides": [
+    { "eyebrow": "Why reports go wrong", "title": "Blank fields break the forecast",
+      "items": ["Reports can only count what was entered", "Free-text fields can't be filtered or totalled", "Two people, two meanings for one stage"] },
+    { "eyebrow": "Fix these first", "title": "Five fields to make mandatory", "style": "numbered",
+      "items": ["Lead source", "Deal stage, with a written definition", "Expected close date", "Next step and its date", "Owner"] },
+    { "eyebrow": "One-hour routine", "title": "How to tidy up", "style": "numbered",
+      "items": ["Export open deals", "Sort by blank fields and fill the gaps", "Close deals with no activity in 90 days", "Make the five fields required on new deals"] },
+    { "eyebrow": "Avoid", "title": "Common traps", "style": "cross",
+      "items": ["Twenty stages nobody can tell apart", "Required fields that invite 'N/A'", "A clean-up with no owner"] }
+  ],
+  "cta": { "eyebrow": "Want a second pair of eyes?", "title": "Our CRM Health Check" }
+}

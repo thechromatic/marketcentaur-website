@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Future watch",
+  "title": "Smart glasses: what IDC forecasts to 2030",
+  "subtitle": "And what a small business can do now",
+  "slides": [
+    { "eyebrow": "Forecast · IDC", "title": "Growth, with a cooling quarter",
+      "items": ["Display-less glasses: ~13.6M units in 2026", "Forecast: 27.3M by 2030", "Q2 2026: total XR growth cooled to 35%", "Source: IDC, June and Sept 2026"] },
+    { "eyebrow": "Where it may help", "title": "Hands-free work",
+      "items": ["Step-by-step checklists in view", "A remote expert sees what you see", "Voice notes captured on site", "Our view: early, so pilot small"] },
+    { "eyebrow": "What to do now", "title": "Prepare, don't buy yet", "style": "numbered",
+      "items": ["Write down your most-repeated field procedures", "Keep checklists and manuals digital", "Decide who may record video, and where", "Revisit in six months"] }
+  ],
+  "cta": { "eyebrow": "Plan the next step", "title": "Talk to us about AI strategy" }
+}
