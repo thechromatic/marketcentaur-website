@@ -112,6 +112,7 @@ MarketCentaur offers 121 services across 17 practices. Every engagement is scope
 <!-- insights:start -->
 ## Insights
 - [Insights hub](https://marketcentaur.com/insights/): Practical guides on competitive intelligence, B2B growth, AI and automation.
+- [What Is GEO? Generative Engine Optimization Explained for Small Businesses](https://marketcentaur.com/insights/what-is-geo-generative-engine-optimization): GEO means improving how AI assistants describe and cite your business. What it is, what the evidence supports, and six practical first steps.
 - [AI Chat and Voice Assistants: What They Should and Shouldn't Handle](https://marketcentaur.com/insights/ai-chat-voice-assistants-what-to-handle): Which customer conversations to give an AI chat or voice assistant, which to keep with people, and the guardrails that keep both safe.
 - [India's DPDP Rules: What to Finish Before 13 May 2027](https://marketcentaur.com/insights/dpdp-what-to-finish-before-may-2027): India's main DPDP duties start on 13 May 2027. A six-month plan for SMEs: data map, notices, consent, vendors, breaches and requests.
 - [Which Processes Should You Automate First? A Simple Scoring Method](https://marketcentaur.com/insights/which-processes-to-automate-first): A five-factor scoring method to decide which business processes to automate first, with a worked example and the warning signs that mean 'not yet'.
