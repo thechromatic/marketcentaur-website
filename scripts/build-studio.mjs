@@ -21,6 +21,18 @@ const SITE = 'https://marketcentaur.com';
 const { offers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/offers.json'), 'utf8'));
 const TODAY = new Date().toISOString().slice(0, 10);
 
+// Business twins: an offer's "forTeams" lists catalog service ids (content/catalog/) for teams and employers.
+const CATALOG = new Map();
+for (const f of ['practices-1.json', 'practices-2.json']) {
+  for (const p of JSON.parse(fs.readFileSync(path.join(ROOT, 'content/catalog', f), 'utf8'))) {
+    for (const s of p.offers) CATALOG.set(s.id, { ...s, url: `/practices/${p.slug}#${s.id}`, practice: p.name });
+  }
+}
+for (const o of offers) for (const id of o.forTeams || []) if (!CATALOG.has(id)) { console.error(`build-studio: unknown catalog service "${id}" in offer "${o.id}"`); process.exit(1); }
+const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const count = (n) => NUM[n] || String(n);
+const cap = (w) => w[0].toUpperCase() + w.slice(1);
+
 // Guard: no prices on Studio pages.
 const PRICE = /(₹|\$|€|£|\bINR\b|\bUSD\b|\bRs\.?\s?\d|\d+\s?%\s?off)/i;
 for (const o of offers) {
@@ -32,7 +44,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const lc = (s) => s.toLowerCase().replace(/\bai\b/g, 'AI');
 const jsonld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
-const COUNTRIES = ['India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Canada', 'Australia', 'Singapore', 'Saudi Arabia', 'Germany', 'New Zealand', 'Other'];
+const COUNTRIES = ['Australia', 'Canada', 'Germany', 'India', 'New Zealand', 'Saudi Arabia', 'Singapore', 'United Arab Emirates', 'United Kingdom', 'United States', 'Other'];
 
 const FOOTER = `<div class="wrap">
   <footer class="footer">
@@ -105,7 +117,20 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 const faqLd = (faq) => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const faqHtml = (faq) => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 
-const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>UPI</span><span>Cards</span><span>Netbanking</span><span>Razorpay</span><span>Stripe</span><span>PayPal</span><span>Bank transfer</span></div>';
+const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>Cards via Stripe</span><span>PayPal</span><span>Bank transfer</span><span>UPI (India)</span><span>Netbanking (India)</span><span>Razorpay (India)</span></div>';
+const PAY_TEXT = 'Pay by card through Stripe or by PayPal from anywhere, or by bank transfer. In India you can also pay by UPI, cards or netbanking through Razorpay.';
+
+function teamsSection(o) {
+  const list = (o.forTeams || []).map((id) => CATALOG.get(id));
+  if (!list.length) return '';
+  return `
+  <section aria-labelledby="teams-heading">
+    <div class="sectionhead"><div class="eyebrow">For teams and employers</div><h2 id="teams-heading">Need this for your team, clients or staff?</h2>
+      <p>The same work, scoped for organisations. Each business service starts with a short scoping call and a fixed quote.</p></div>
+    <div class="grid g3">${list.map((x) => `<article class="card"><div class="tag">For business · ${esc(x.practice)}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
+  </section>
+`;
+}
 
 function field(o, f) {
   const id = `f-${o.id}-${f.name}`;
@@ -186,7 +211,7 @@ function offerPage(o) {
     <div class="brief">
       <div><div class="eyebrow">Send a brief</div><h2 id="brief-heading" style="font-size:28px;margin:0 0 10px">Get your quote for ${esc(lc(o.short))}</h2>
         <p>Fill in what you can. The more detail you share, the more accurate the quote. You don't pay anything now.</p>
-        <p>Your quote arrives by email with the price, delivery time and payment options. You can pay by:</p>${PAY_CHIPS}
+        <p>Your quote arrives by email with the price, delivery time and payment options. ${PAY_TEXT}</p>${PAY_CHIPS}
         <p style="margin-top:18px">Questions first? Write to <a class="textlink" href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a>.</p></div>
       <div>${briefForm(o)}</div>
     </div>
@@ -196,7 +221,7 @@ function offerPage(o) {
     <div class="sectionhead"><div class="eyebrow">FAQ</div><h2 id="faq-heading">Questions about ${esc(lc(o.short))}</h2></div>
     ${faqHtml(o.faq)}
   </section>
-
+${teamsSection(o)}
   <section aria-labelledby="more-heading">
     <div class="sectionhead"><div class="eyebrow">More from Studio</div><h2 id="more-heading">You might also like</h2></div>
     <div class="grid g3">${others.map((x) => `<article class="card"><div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.card)}</p><a class="textlink bottom" href="/studio/${x.id}">See ${esc(lc(x.short))} →</a></article>`).join('')}</div>
@@ -209,17 +234,17 @@ ${TAIL()}`;
 const HUB_FAQ = [
   ['What is MarketCentaur Studio?', 'Studio is the part of MarketCentaur that makes things for individuals and families: videos, profiles, career documents, channels, study packs and personal AI setups. We use AI tools to work quickly, and a person reviews every piece before it reaches you.'],
   ['Why don\'t you show prices on the website?', 'Every order is a little different: the language, the length, the deadline and the extras all change the work. So you send a short brief and we email an exact quote, with secure payment options, usually within one working day. You pay only if you accept it.'],
-  ['How can I pay?', 'Customers in India can pay by UPI, cards or netbanking through Razorpay, or by bank transfer. Customers elsewhere can pay by card through Stripe, by PayPal, or by bank transfer. The options are listed in your quote email.'],
+  ['How can I pay?', `${PAY_TEXT} The options are listed in your quote email.`],
   ['What if I want changes?', 'Each order includes one round of changes after you see the first version. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.'],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
-  ['Do you work with customers outside India?', 'Yes. We work online with customers anywhere, in English and a growing list of other languages.'],
-  ['Is this for businesses too?', 'Studio is for personal orders. For business needs, see our services for businesses: websites, AI front desks, content, automation and more.'],
+  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, and quotes are in your region\'s currency.'],
+  ['Is this for businesses too?', 'Studio is for personal orders. Most Studio services have a business version, such as occasion videos for staff and clients, executive AI assistant setup, career transition support for departing staff and personal AI help as an employee benefit. Each one is listed on its Studio page and in our services for businesses.'],
 ];
 
 function hubPage() {
   const url = '/studio';
   const title = 'MarketCentaur Studio: Done-for-You AI Services for Individuals';
-  const description = 'Occasion videos, career makeovers, profiles, astrology reports, creator channels, AI setup and study packs, made with AI and checked by a person.';
+  const description = 'Occasion videos, CVs, AI coaching, research reports, family digital safety, event kits and study packs, made with AI and checked by a person.';
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'CollectionPage', name: 'MarketCentaur Studio', description, url: SITE + url, publisher: { '@id': `${SITE}/#organization` },
       mainEntity: { '@type': 'ItemList', itemListElement: offers.map((o, i) => ({ '@type': 'ListItem', position: i + 1, name: o.name, url: `${SITE}/studio/${o.id}` })) } },
@@ -240,7 +265,7 @@ function hubPage() {
 
   <section id="services" aria-labelledby="services-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="services-heading">What can Studio make for you?</h2>
-      <p>Nine services for individuals and families. Each one starts with a short brief and an emailed quote.</p></div>
+      <p>${cap(count(offers.length))} services for individuals and families. Each one starts with a short brief and an emailed quote.</p></div>
     <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${esc(o.name)}</h3><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
   </section>
 
@@ -257,10 +282,16 @@ function hubPage() {
   <section aria-labelledby="pay-heading">
     <div class="grid g2">
       <div><div class="eyebrow">Paying</div><h2 id="pay-heading" style="margin:0 0 12px">How can I pay?</h2>
-        <p style="color:var(--muted)">Your quote email includes secure payment options for your country. In India: UPI, cards and netbanking through Razorpay, or bank transfer. Elsewhere: cards through Stripe, PayPal, or bank transfer.</p>${PAY_CHIPS}</div>
+        <p style="color:var(--muted)">Your quote email includes secure payment options for your country. ${PAY_TEXT}</p>${PAY_CHIPS}</div>
       <div><div class="eyebrow">Our promise</div><h2 style="margin:0 0 12px">Made with AI, checked by a person</h2>
         <ul class="list"><li>A person reviews every video, document and report before it reaches you</li><li>We use licensed music, fonts and stock, never copyrighted songs or characters</li><li>Photo touch-ups keep you looking like you</li><li>Your files are used only for your order, and deleted on request</li></ul></div>
     </div>
+  </section>
+
+  <section aria-labelledby="employers-heading">
+    <div class="sectionhead"><div class="eyebrow">For employers and businesses</div><h2 id="employers-heading">Can a company order Studio services?</h2>
+      <p>Yes. HR teams and businesses can buy the same help for staff, clients or their own teams, scoped and quoted after a short call.</p></div>
+    <div class="grid g3">${['employee-ai-perk', 'team-occasion-videos', 'career-transition-support', 'executive-ai-assistant-setup', 'branded-channel-launch', 'lead-magnet-micro-course'].map((id) => CATALOG.get(id)).map((x) => `<article class="card"><div class="tag">For business</div><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
   </section>
 
   <section aria-labelledby="faq-heading">
@@ -298,7 +329,23 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (UPI, cards and netbanking via Razorpay in India; Stripe, PayPal or bank transfer elsewhere). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.name}](${SITE}/studio/${o.id}): ${o.card}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.name}](${SITE}/studio/${o.id}): ${o.card}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
+
+// Homepage Studio strip (featured offers), between studio-home markers in index.html.
+const HOME_FEATURED = ['occasion-videos', 'career-makeover', 'ai-coaching', 'family-digital-safety', 'study-packs', 'research-reports'];
+between('index.html', '<!-- studio-home:start -->', '<!-- studio-home:end -->',
+  `  <section id="studio" aria-labelledby="studio-heading">
+    <div class="sectionhead">
+      <div class="eyebrow">MarketCentaur Studio · For individuals and families</div>
+      <h2 id="studio-heading">Done-for-you AI for you and your family.</h2>
+      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Send a short brief, get a quote by email, and a person checks every piece before it reaches you.</p>
+    </div>
+    <div class="grid g3">
+${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${esc(o.name)}</h3><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
+    </div>
+    <p style="margin-top:18px"><a class="btn" href="/studio">See all ${count(offers.length)} Studio services</a></p>
+  </section>`,
+  (s, b) => s.replace('  <!-- 6. PROOF -->', `${b}\n\n  <!-- 6. PROOF -->`));
 
 console.log(`build-studio: wrote studio.html and ${offers.length} offer pages`);
