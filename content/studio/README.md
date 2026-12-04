@@ -20,6 +20,19 @@ node scripts/seo/audit.mjs
 
 Never add prices. The script stops with an error if it finds a currency amount or a "% off".
 
+## Packages, editions and life-moment pages
+
+- `packages.json`: every offer has the same three fixed-scope packages (Essential, Signature,
+  Complete) with what's included and the usual delivery time, plus personalised `editions` (by
+  country, culture, occasion or stage of life). They show on each offer page, and the brief form
+  gets a required **Package** select and an optional **Edition** select. Links such as
+  `/studio/career-makeover?package=Signature&edition=US%20resume%20edition#brief` preselect both.
+- `collections.json`: one page per life moment at `/studio/for/<slug>` (weddings, job seekers,
+  students and parents, families, creators, moving abroad), each with picks (offer + edition +
+  package). Seasonal pushes and social posts link here.
+- The build stops if an offer lacks the three packages or a collection names an unknown offer,
+  package or edition. Prices sheet: one row per Offer ID and Package.
+
 ## Quote-then-pay flow
 
 1. A customer sends a brief. `assets/studio.js` adds an order ref (`MCS-YYMMDD-XXXX`) and writes
