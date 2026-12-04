@@ -15,3 +15,7 @@
   X-Robots-Tag: noindex, nofollow
 /content/*
   X-Robots-Tag: noindex, nofollow
+
+# Internal operating notes, not a page.
+/CLAUDE.md
+  X-Robots-Tag: noindex, nofollow
