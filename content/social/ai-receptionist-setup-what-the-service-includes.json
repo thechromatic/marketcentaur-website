@@ -1,0 +1,16 @@
+{
+  "eyebrow": "Customer experience",
+  "title": "AI receptionist setup: what the service includes",
+  "subtitle": "and how a two-week launch runs",
+  "slides": [
+    { "eyebrow": "What's included", "title": "Six pieces of work", "style": "arrow",
+      "items": ["Map the calls and messages you get", "Knowledge base from your own content", "Calendar and CRM connected", "Guardrails and handoff rules", "Tested, then tuned monthly"] },
+    { "eyebrow": "How it runs", "title": "Live in about two weeks", "style": "numbered",
+      "items": ["Map the conversations", "Build and script", "Test with awkward scenarios", "Launch on after-hours calls first", "Improve every month"] },
+    { "eyebrow": "Keep with people", "title": "Never handled alone", "style": "cross",
+      "items": ["Refunds and discounts", "Complaints and emergencies", "Medical, legal or financial advice", "Anything not in the approved answers"] },
+    { "eyebrow": "Before go-live", "title": "Three checks", "style": "arrow",
+      "items": ["Tell callers they're speaking to AI", "Outbound AI calls need extra care", "Say how call data is used and kept"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Questions to ask any provider" }
+}

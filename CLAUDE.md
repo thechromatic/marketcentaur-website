@@ -15,16 +15,25 @@ When priorities compete, choose the action closest to money coming in:
 Judge ideas by time to first revenue, then setup cost, then how much AI can automate.
 
 ## What Claude may do without asking
-- Change the website: work on a `claude/` branch and open a pull request; it merges itself once
-  the checks pass (`.github/workflows/auto-merge-ai-briefs.yml`). Add the `hold` label to stop one.
+- Change the website: work on a `claude/`, `seo-content-` or `site-health-` branch and open a pull
+  request; it merges itself once every check passes (`.github/workflows/auto-merge-ai-briefs.yml`,
+  runs every 3 hours). `trend-brief-YYYY-MM-DD` pull requests merge on their date. Add the `hold`
+  label to stop one.
+- Anything touching legal pages, prices, refunds or commitments uses another branch name or the
+  `hold` label, and waits for the owner to merge.
 - Research, plan, analyse and write content, pages, proposals and quotes.
-- Prepare every outgoing message as a **draft** (Outlook, Buffer). The owner sends.
+- Social posts from the **weekly social** and **trend pulse** tasks are scheduled directly in Buffer
+  at their slot time (`customScheduled`, never `shareNow`). They publish unless the owner deletes
+  them. List existing Buffer posts first so nothing is duplicated, and re-check facts, prices, names
+  and links before scheduling; save a draft instead if a post fails that check or a channel is full.
+- Every other outgoing message is a **draft**: emails in Outlook, ad hoc social posts and replies in
+  Buffer. The owner sends.
 
 ## What always goes to the owner
 - Anything that **spends money**: purchases, subscriptions, plan upgrades, ads, paid tools.
 - **Commitments**: prices, discounts, contracts, refunds, deadlines promised to a client, hiring,
   legal or tax filings.
-- **Sending** anything to a person or publishing to social (drafts only, by the owner's choice).
+- **Sending** anything to a person, and any social post outside the two scheduled tasks above.
 
 ## Brand and legal rules
 - Never name the founder or any individual on our side on the website or in public or client-facing
@@ -39,7 +48,7 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
   business Microsoft 365 OneDrive. Read them first in a new session.
 - Leads: "MarketCentaur Leads.xlsx". Studio orders and prices: "MarketCentaur Studio.xlsx".
 - Scheduled tasks: daily operations (08:47 IST), afternoon urgent check (15:23), weekly CEO review
-  (Mon 09:37), weekly diversification plan (Mon 11:23), weekly social drafts (Mon), trend pulse
-  (every 2 days), weekly SEO content PR (Fri), monthly SEO check (1st).
+  (Mon 09:37), weekly diversification plan (Mon 11:23), weekly social (Mon, schedules Buffer posts),
+  trend pulse (every 2 days, schedules Buffer posts), weekly SEO content PR (Fri), monthly SEO check (1st).
 - Site build: `content/catalog/README.md`, `content/insights/README.md`, `content/studio/README.md`,
   `scripts/seo/README.md`. Run `node scripts/seo/audit.mjs` before opening a pull request.

@@ -57,6 +57,17 @@
     return { data: data, meta: meta };
   }
 
+  // How the visitor found us (first page of this visit, referring site, campaign tags), recorded by
+  // assets/events.js. Added to the email and the leads sheet so each enquiry shows its source.
+  function addSource(payload) {
+    var src = typeof window.mcSource === "function" ? window.mcSource() : {};
+    if (!src || !src.channel) return;
+    payload.data.lead_channel = src.channel;
+    payload.data.landing_page = src.landing_page || "";
+    if (src.referrer) payload.data.referrer = src.referrer;
+    if (src.campaign) payload.data.campaign = src.campaign;
+  }
+
   function send(payload) {
     var url, body;
     if (WEB3FORMS_KEY) {
@@ -128,6 +139,7 @@
     if (!isSiteForm(form) || event.defaultPrevented) return;
     event.preventDefault();
     var payload = collect(form);
+    addSource(payload);
     var next = payload.meta._next || "/contact-success";
     if (payload.meta._honey || payload.data.botcheck) { window.location.href = next; return; }
 
@@ -141,7 +153,8 @@
       if (typeof window.mcTrack === "function") {
         window.mcTrack("generate_lead", {
           form_name: form.getAttribute("data-mc-form") || form.id || "form",
-          service: (payload.data.service || "").slice(0, 60)
+          service: (payload.data.service || "").slice(0, 60),
+          lead_channel: payload.data.lead_channel || "unknown"
         });
       }
       // Forms marked data-mc-inline stay on the page (assistant, readiness score).

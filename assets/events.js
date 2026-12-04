@@ -15,6 +15,12 @@
  *                   link_text, link_url (path only), cta_location (header, footer or section id).
  * - contact_click   an email (mailto:) link was clicked. method: email.
  *
+ * Lead source (first touch): on the first page of a visit, the landing page, the referring site
+ * (host only) and any utm_source / utm_medium / utm_campaign are kept in sessionStorage (this tab
+ * only, no cookie) as "mc_source". assets/forms.js adds them to a form only when the visitor sends
+ * it, so each enquiry in the leads sheet shows which page, search engine, AI assistant or campaign
+ * brought it. Nothing is sent anywhere until a form is submitted.
+ *
  * In GA4, mark generate_lead as a key event (Admin → Events). To see the parameters in
  * reports, register form_name, tool_name and cta_location as custom dimensions.
  */
@@ -30,6 +36,40 @@
     } catch (e) { /* analytics must never break the page */ }
   }
   window.mcTrack = track;
+
+  // First-touch lead source for this visit (see the note at the top).
+  var AI_HOSTS = /(^|\.)(chatgpt\.com|chat\.openai\.com|openai\.com|perplexity\.ai|gemini\.google\.com|bard\.google\.com|copilot\.microsoft\.com|claude\.ai|meta\.ai|you\.com|phind\.com|deepseek\.com|grok\.com)$/i;
+  var SEARCH_HOSTS = /(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|yahoo\.com|yandex\.[a-z]+|ecosia\.org|baidu\.com|search\.brave\.com)$/i;
+  var SOCIAL_HOSTS = /(^|\.)(linkedin\.com|lnkd\.in|x\.com|t\.co|twitter\.com|instagram\.com|facebook\.com|youtube\.com|reddit\.com|quora\.com|medium\.com|threads\.net)$/i;
+  function channelOf(ref, q) {
+    var src = (q.get("utm_source") || "").toLowerCase();
+    var med = (q.get("utm_medium") || "").toLowerCase();
+    if (/chatgpt|openai|perplexity|gemini|copilot|claude/.test(src) || (ref && AI_HOSTS.test(ref))) return "ai-assistant";
+    if (med === "email" || med === "newsletter") return "email";
+    if (/cpc|paid|ads?$/.test(med)) return "paid";
+    if (med === "social" || (ref && SOCIAL_HOSTS.test(ref)) || /linkedin|twitter|^x$|instagram|facebook|youtube|buffer/.test(src)) return "social";
+    if (ref && SEARCH_HOSTS.test(ref)) return "search";
+    if (src) return "campaign";
+    if (ref) return "referral";
+    return "direct";
+  }
+  try {
+    if (window.sessionStorage && !sessionStorage.getItem("mc_source")) {
+      var q = new URLSearchParams(location.search);
+      var ref = "";
+      try { if (document.referrer) ref = new URL(document.referrer).hostname.replace(/^www\./, ""); } catch (e) { ref = ""; }
+      if (ref === location.hostname.replace(/^www\./, "")) ref = "";
+      sessionStorage.setItem("mc_source", JSON.stringify({
+        channel: channelOf(ref, q),
+        landing_page: location.pathname.slice(0, 120),
+        referrer: ref.slice(0, 80),
+        campaign: ["utm_source", "utm_medium", "utm_campaign"].map(function (k) { return (q.get(k) || "").slice(0, 60); }).filter(Boolean).join(" / ")
+      }));
+    }
+  } catch (e) { /* storage can be blocked; forms still work */ }
+  window.mcSource = function () {
+    try { return JSON.parse(sessionStorage.getItem("mc_source") || "{}"); } catch (e) { return {}; }
+  };
 
   function text(el) {
     return (el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
