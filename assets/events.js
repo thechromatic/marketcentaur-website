@@ -40,13 +40,19 @@
   // First-touch lead source for this visit (see the note at the top).
   var AI_HOSTS = /(^|\.)(chatgpt\.com|chat\.openai\.com|openai\.com|perplexity\.ai|gemini\.google\.com|bard\.google\.com|copilot\.microsoft\.com|claude\.ai|meta\.ai|you\.com|phind\.com|deepseek\.com|grok\.com)$/i;
   var SEARCH_HOSTS = /(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|yahoo\.com|yandex\.[a-z]+|ecosia\.org|baidu\.com|search\.brave\.com)$/i;
-  var SOCIAL_HOSTS = /(^|\.)(linkedin\.com|lnkd\.in|x\.com|t\.co|twitter\.com|instagram\.com|facebook\.com|youtube\.com|reddit\.com|quora\.com|medium\.com|threads\.net)$/i;
+  var SOCIAL_HOSTS = /(^|\.)(linkedin\.com|lnkd\.in|x\.com|t\.co|twitter\.com|instagram\.com|facebook\.com|youtube\.com|medium\.com|threads\.net|pinterest\.[a-z.]+|pin\.it|whatsapp\.com|wa\.me)$/i;
+  // Value-first answers and marketplace listings are tracked apart from our own social posts.
+  var COMMUNITY_HOSTS = /(^|\.)(reddit\.com|quora\.com|indiehackers\.com|news\.ycombinator\.com|producthunt\.com|substack\.com)$/i;
+  var MARKET_HOSTS = /(^|\.)(fiverr\.com|etsy\.com|gumroad\.com|payhip\.com|upwork\.com|contra\.com)$/i;
   function channelOf(ref, q) {
     var src = (q.get("utm_source") || "").toLowerCase();
     var med = (q.get("utm_medium") || "").toLowerCase();
     if (/chatgpt|openai|perplexity|gemini|copilot|claude/.test(src) || (ref && AI_HOSTS.test(ref))) return "ai-assistant";
     if (med === "email" || med === "newsletter") return "email";
     if (/cpc|paid|ads?$/.test(med)) return "paid";
+    if (/^(referral|partner|pr|community|marketplace)$/.test(med)) return med;
+    if (ref && COMMUNITY_HOSTS.test(ref)) return "community";
+    if (ref && MARKET_HOSTS.test(ref)) return "marketplace";
     if (med === "social" || (ref && SOCIAL_HOSTS.test(ref)) || /linkedin|twitter|^x$|instagram|facebook|youtube|buffer/.test(src)) return "social";
     if (ref && SEARCH_HOSTS.test(ref)) return "search";
     if (src) return "campaign";
