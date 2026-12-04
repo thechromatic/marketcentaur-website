@@ -37,7 +37,7 @@ const COUNTRIES = ['India', 'United States', 'United Kingdom', 'United Arab Emir
 const FOOTER = `<div class="wrap">
   <footer class="footer">
     <div><strong>MarketCentaur Studio</strong><br>Done-for-you AI services for individuals and families, from <a href="/">MarketCentaur</a><br><a href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a><p class="footnote">AI-assisted work is reviewed by a person before it reaches you. Each order is quoted by email before you pay. Results such as interview calls, views or matches depend on many factors and are not guaranteed.</p></div>
-    <div><a href="/studio">Studio</a> · ${offers.map((o) => `<a href="/studio/${o.id}">${esc(o.short)}</a>`).join(' · ')}<br><a href="/services">Services for businesses</a> · <a href="/about">About</a> · <a href="/faq">FAQs</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-service">Terms</a><br><a href="https://www.linkedin.com/company/marketcentaur" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/marketcentaur" rel="noopener" target="_blank">Instagram</a> · <a href="https://x.com/marketcentaur" rel="noopener" target="_blank">X</a></div>
+    <div><a href="/studio">Studio</a> · ${offers.map((o) => `<a href="/studio/${o.id}">${esc(o.short)}</a>`).join(' · ')}<br><a href="/services">Services for businesses</a> · <a href="/about">About</a> · <a href="/faq">FAQs</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-service">Terms</a> · <a href="/refund-policy">Refunds</a><br><a href="https://www.linkedin.com/company/marketcentaur" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/marketcentaur" rel="noopener" target="_blank">Instagram</a> · <a href="https://x.com/marketcentaur" rel="noopener" target="_blank">X</a></div>
   </footer>
 </div>`;
 
@@ -139,7 +139,7 @@ function briefForm(o) {
         ${o.fields.map((f) => field(o, f)).join('\n        ')}
         <label class="small" for="s-notes-${o.id}">Anything else? (optional)</label>
         <textarea id="s-notes-${o.id}" name="notes" rows="3" data-label="Other notes"></textarea>
-        <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I have the right to share the photos, documents and personal details in this brief, and I agree to the <a class="textlink" href="/terms-of-service">terms</a> and <a class="textlink" href="/privacy-policy">privacy policy</a>. *</span></label>
+        <label class="check"><input type="checkbox" name="consent" value="yes" required><span>I have the right to share the photos, documents and personal details in this brief, and I agree to the <a class="textlink" href="/terms-of-service#studio">terms</a>, <a class="textlink" href="/refund-policy">refund policy</a> and <a class="textlink" href="/privacy-policy">privacy policy</a>. *</span></label>
         <button class="btn primary" type="submit">Send brief and get my quote</button>
         <p class="fine">No payment now. We email your quote with secure payment options, usually within one working day.</p>
       </form>
@@ -211,6 +211,7 @@ const HUB_FAQ = [
   ['Why don\'t you show prices on the website?', 'Every order is a little different: the language, the length, the deadline and the extras all change the work. So you send a short brief and we email an exact quote, with secure payment options, usually within one working day. You pay only if you accept it.'],
   ['How can I pay?', 'Customers in India can pay by UPI, cards or netbanking through Razorpay, or by bank transfer. Customers elsewhere can pay by card through Stripe, by PayPal, or by bank transfer. The options are listed in your quote email.'],
   ['What if I want changes?', 'Each order includes one round of changes after you see the first version. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.'],
+  ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
   ['Do you work with customers outside India?', 'Yes. We work online with customers anywhere, in English and a growing list of other languages.'],
   ['Is this for businesses too?', 'Studio is for personal orders. For business needs, see our services for businesses: websites, AI front desks, content, automation and more.'],
 ];

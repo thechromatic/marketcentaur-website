@@ -1,16 +1,22 @@
-name: Auto-merge AI Briefs
+name: Auto-merge pull requests
 
-# Publishes AI Brief posts from the "MarketCentaur trend pulse" scheduled task without a manual merge.
-# Early every morning (04:37 IST) it merges each open pull request from a branch named
-# trend-brief-YYYY-MM-DD whose date is today or earlier, then runs Build Insights so the page
-# is live before the day's social posts (LinkedIn goes out at 10:00 IST).
+# Merges pull requests without a manual click, every 3 hours:
 #
-# To stop a brief from going live, add the label "hold" to its pull request (or close it).
-# Run it by hand from the Actions tab with "Run workflow" if you want to publish sooner.
+# 1. AI Briefs from the "MarketCentaur trend pulse" scheduled task (branches trend-brief-YYYY-MM-DD)
+#    merge once their date is today or earlier (IST), so each brief goes live on its day.
+#    The 04:37 IST run publishes them before the day's social posts (LinkedIn goes out at 10:00 IST).
+# 2. Site work from Claude and the scheduled content tasks (branches starting claude/, seo-content-
+#    or site-health-) merges as soon as every check on it has passed. Insights posts inside them
+#    still go live only on their own date, because Build Insights publishes by date.
+#
+# Never merged: drafts, pull requests from forks, pull requests with merge conflicts or failing or
+# unfinished checks, and anything labelled "hold". To stop a pull request going live, add the label
+# "hold" (or close it). Run it by hand from the Actions tab with "Run workflow" to merge sooner.
 
 on:
   schedule:
-    - cron: "7 23 * * *" # 04:37 IST daily
+    - cron: "7 23 * * *" # 04:37 IST daily, before the day's social posts
+    - cron: "7 2-20/3 * * *" # and every 3 hours after that
   workflow_dispatch:
 
 permissions:
@@ -19,7 +25,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: auto-merge-ai-briefs
+  group: auto-merge
   cancel-in-progress: false
 
 jobs:
@@ -29,22 +35,33 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
     steps:
-      - name: Merge due AI Brief pull requests
+      - name: Merge due pull requests
         run: |
           set -euo pipefail
           today="$(TZ=Asia/Kolkata date +%F)"
           merged=0
           gh pr list --repo "$REPO" --state open --base main --limit 100 \
-            --json number,headRefName,labels,title,isDraft \
-            --jq '.[] | select(.headRefName | startswith("trend-brief-")) | [.number, .headRefName, ([.labels[].name] | join(",")), .isDraft, .title] | @tsv' > prs.tsv
-          while IFS=$'\t' read -r num ref labels draft title; do
-            date="${ref#trend-brief-}"
-            date="${date:0:10}"
-            if ! [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-              echo "#$num ($ref): no date in branch name, skipped"; continue
-            fi
-            if [[ "$date" > "$today" ]]; then
-              echo "#$num ($ref): dated $date, not due yet"; continue
+            --json number,headRefName,labels,title,isDraft,isCrossRepository \
+            --jq '.[] | [.number, .headRefName, ([.labels[].name] | join(",")), .isDraft, .isCrossRepository, .title] | @tsv' > prs.tsv
+          while IFS=$'\t' read -r num ref labels draft fork title; do
+            case "$ref" in
+              trend-brief-*)
+                date="${ref#trend-brief-}"
+                date="${date:0:10}"
+                if ! [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+                  echo "#$num ($ref): no date in branch name, skipped"; continue
+                fi
+                if [[ "$date" > "$today" ]]; then
+                  echo "#$num ($ref): dated $date, not due yet"; continue
+                fi
+                needs_checks=false ;;
+              claude/*|seo-content-*|site-health-*)
+                needs_checks=true ;;
+              *)
+                echo "#$num ($ref): not an automated branch, left for a person"; continue ;;
+            esac
+            if [[ "$fork" == "true" ]]; then
+              echo "#$num ($ref): from a fork, skipped"; continue
             fi
             if [[ ",$labels," == *",hold,"* ]]; then
               echo "#$num ($ref): has the hold label, skipped"; continue
@@ -52,18 +69,31 @@ jobs:
             if [[ "$draft" == "true" ]]; then
               echo "#$num ($ref): draft pull request, skipped"; continue
             fi
+            if [[ "$needs_checks" == "true" ]]; then
+              # Every check must have finished, and none may have failed or been cancelled.
+              status="$(gh pr view "$num" --repo "$REPO" --json statusCheckRollup,mergeable --jq '
+                if .mergeable == "CONFLICTING" then "conflict"
+                elif ([.statusCheckRollup[] | select((.status // "COMPLETED") != "COMPLETED" or ((.state // "") == "PENDING"))] | length) > 0 then "pending"
+                elif ([.statusCheckRollup[] | (.conclusion // .state) | select(. != "SUCCESS" and . != "NEUTRAL" and . != "SKIPPED")] | length) > 0 then "failed"
+                elif (.statusCheckRollup | length) == 0 then "nochecks"
+                else "ok" end')"
+              if [[ "$status" != "ok" ]]; then
+                echo "#$num ($ref): checks $status, not merged yet"; continue
+              fi
+            fi
             if gh pr merge "$num" --repo "$REPO" --squash --delete-branch; then
               echo "#$num merged: $title"
               merged=$((merged + 1))
             else
               echo "#$num could not be merged (conflict or check failure)"
-              gh pr comment "$num" --repo "$REPO" --body "Auto-merge failed on $today. Please resolve and merge by hand so the brief goes live." || true
+              gh pr comment "$num" --repo "$REPO" --body "Auto-merge failed on $today. Please resolve and merge by hand so this goes live." || true
             fi
           done < prs.tsv
           echo "merged=$merged" >> "$GITHUB_ENV"
 
-      - name: Publish the merged briefs now
+      - name: Publish the merged pages now
         if: env.merged != '0'
         run: |
-          # Merges made with GITHUB_TOKEN don't trigger push workflows, so start Build Insights directly.
+          # Merges made with GITHUB_TOKEN don't trigger push workflows, so start Build Insights directly
+          # (it rebuilds and commits generated pages, then the SEO workflow pings IndexNow).
           gh workflow run build-insights.yml --repo "$REPO" --ref main
