@@ -17,7 +17,7 @@ export const MENU = [
         ['Growth Intelligence Retainer', '/services#retainer', 'Ongoing signals and support'],
       ], more: ['Compare the sprints', '/services#sprints'] },
       { title: 'Done-for-you AI', links: [
-        ['AI Search Visibility', '/services/ai-search-visibility', 'Get recommended by AI assistants'],
+        ['AI Search Visibility', '/services/ai-search-visibility', 'Be found and cited in AI answers'],
         ['AI Front Desk', '/services/ai-front-desk', 'Calls, WhatsApp and chat, after hours too'],
         ['AI Content & Video Studio', '/services/ai-content-studio', 'Content produced and reviewed for you'],
         ['AI Localization', '/services/ai-localization', 'Your site and content in more languages'],
