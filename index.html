@@ -60,7 +60,53 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
         "height": 356
       },
       "email": "hello@marketcentaur.com",
-      "areaServed": "Worldwide",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "European Union"
+        },
+        {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        },
+        {
+          "@type": "Country",
+          "name": "Saudi Arabia"
+        },
+        {
+          "@type": "Country",
+          "name": "Singapore"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "New Zealand"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        }
+      ],
+      "knowsLanguage": ["en"],
       "description": "AI-led transformation for every business: AI strategy and governance, workflow automation and AI agents, data and analytics, operations, finance and supply chain, customer experience and AI front desks, IT modernization, cybersecurity and privacy readiness, people and change, market intelligence, and growth across sales, marketing, web and AI search.",
       "sameAs": [
         "https://www.linkedin.com/company/marketcentaur",
