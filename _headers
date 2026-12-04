@@ -16,6 +16,6 @@
 /content/*
   X-Robots-Tag: noindex, nofollow
 
-# Internal operating notes, not a page.
+# Internal operating notes, not a page (functions/CLAUDE.md.js also returns 404 for it).
 /CLAUDE.md
   X-Robots-Tag: noindex, nofollow
