@@ -1,0 +1,42 @@
+{
+  "eyebrow": "Original data",
+  "title": "489 SME websites, checked for AI search",
+  "subtitle": "NSE Emerge, 4 Dec 2026",
+  "slides": [
+    {
+      "eyebrow": "Access",
+      "title": "Blocking is rare",
+      "items": [
+        "5.5% block any AI crawler",
+        "0.4% block AI search bots",
+        "18 of 27 blockers use a Cloudflare default",
+        "Most only block training crawlers"
+      ]
+    },
+    {
+      "eyebrow": "Clarity",
+      "title": "Identity is the gap",
+      "style": "cross",
+      "items": [
+        "38% have Organization markup",
+        "2% have FAQ schema",
+        "18% have llms.txt, many auto-made",
+        "26% have none of the four basics"
+      ]
+    },
+    {
+      "eyebrow": "Do this first",
+      "title": "Three cheap fixes",
+      "style": "numbered",
+      "items": [
+        "Check robots.txt for accidental blocks",
+        "Add Organization markup",
+        "Publish a sitemap and link it"
+      ]
+    }
+  ],
+  "cta": {
+    "eyebrow": "Read the full study",
+    "title": "Method, sector table and limits"
+  }
+}

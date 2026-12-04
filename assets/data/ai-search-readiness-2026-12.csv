@@ -1,0 +1,30 @@
+group,listed,sites_reached,pct_robots_txt,pct_names_ai_crawler,pct_blocks_any_ai_crawler,pct_blocks_ai_search_crawler,pct_llms_txt,pct_org_jsonld,pct_business_subtype_jsonld,pct_faqpage_jsonld,pct_sitemap,pct_org_sitemap_no_blocks,pct_none_of_four
+Industrials,170,144,78.5,8.3,6.2,0.0,16.0,41.7,6.2,4.2,78.5,40.3,20.1
+Consumer Discretionary,148,124,79.0,9.7,7.3,1.6,25.0,37.9,7.3,0.8,71.8,34.7,25.8
+Services,71,60,71.7,8.3,5.0,0.0,16.7,25.0,3.3,0.0,61.7,25.0,38.3
+Commodities,45,38,86.8,2.6,0.0,0.0,13.2,44.7,10.5,0.0,81.6,44.7,18.4
+Fast Moving Consumer Goods,39,34,76.5,17.6,8.8,0.0,5.9,20.6,5.9,2.9,73.5,20.6,26.5
+Information Technology,36,33,87.9,15.2,6.1,0.0,27.3,57.6,9.1,3.0,78.8,57.6,21.2
+Healthcare,35,30,66.7,0.0,0.0,0.0,16.7,36.7,10.0,3.3,76.7,36.7,23.3
+Other,31,26,73.1,7.7,3.8,0.0,7.7,30.8,3.8,0.0,61.5,30.8,38.5
+All,577,489,77.9,8.8,5.5,0.4,17.8,37.6,6.7,2.0,73.6,36.4,25.4
+
+all_sites: percent blocking each user agent in robots.txt (collected 2026-12-04)
+GPTBot,4.5
+OAI-SearchBot,0.4
+ChatGPT-User,0.4
+ClaudeBot,4.5
+Claude-SearchBot,0.4
+Claude-User,0.4
+anthropic-ai,4.3
+PerplexityBot,0.4
+Perplexity-User,0.4
+Google-Extended,4.5
+CCBot,5.3
+Bytespider,4.9
+Applebot-Extended,4.3
+Meta-ExternalAgent,4.3
+Amazonbot,4.3
+cohere-ai,4.1
+Googlebot,0.4
+Bingbot,0.4
