@@ -14,7 +14,8 @@
 ## Editing
 
 1. Edit the JSON. Each service has an `id`, `name`, `type` (`diagnose`, `build` or `run`),
-   `timeline`, `summary` and `includes`.
+   `timeline`, `summary` and `includes`. An optional `studio` names the matching Studio offer id
+   (content/studio/offers.json); the card then links to the personal version.
 2. Push. The Build Insights workflow runs the script and commits the pages. To preview
    locally: `node scripts/build-catalog.mjs`.
 

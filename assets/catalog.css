@@ -57,3 +57,4 @@ a.mc-tile:hover,a.mc-tile:focus-visible{border-color:var(--accent,#19D3FF);trans
 .mc-group li a:hover{color:var(--accent,#19D3FF)}
 @media(max-width:900px){.mc-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.mc-groups{grid-template-columns:1fr}}
+.mc-studio{margin:-6px 0 14px;font-size:13px;color:var(--muted,#A9B6D3)}.mc-studio a{color:var(--accent,#19D3FF)}

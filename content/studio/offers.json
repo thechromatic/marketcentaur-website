@@ -128,6 +128,10 @@
           "What if I need it urgently?",
           "Put the real date in the brief. If we can meet it, the quote will say so; if we can't, we'll tell you before you pay."
         ]
+      ],
+      "forTeams": [
+        "team-occasion-videos",
+        "brand-video-pack"
       ]
     },
     {
@@ -242,6 +246,10 @@
           "Is my CV kept private?",
           "Yes. We use your documents only to do the work and you can ask us to delete them once it's delivered. See our privacy policy for details."
         ]
+      ],
+      "forTeams": [
+        "career-transition-support",
+        "linkedin-makeover"
       ]
     },
     {
@@ -350,6 +358,9 @@
           "Will you write anything untrue?",
           "No. A good profile is honest. We help you present real details warmly and clearly."
         ]
+      ],
+      "forTeams": [
+        "linkedin-makeover"
       ]
     },
     {
@@ -561,6 +572,10 @@
           "Can I pause or stop monthly production?",
           "Yes. Monthly production runs month to month and can be paused or stopped with notice before the next month starts."
         ]
+      ],
+      "forTeams": [
+        "branded-channel-launch",
+        "video-studio"
       ]
     },
     {
@@ -670,6 +685,10 @@
           "Can you help my parents in another city?",
           "Yes. Sessions are online, so we can help family members anywhere, at a time that suits them."
         ]
+      ],
+      "forTeams": [
+        "executive-ai-assistant-setup",
+        "employee-ai-perk"
       ]
     },
     {
@@ -768,6 +787,10 @@
           "I run a registered business with staff. Is this for me?",
           "Our business services may suit you better. See the main MarketCentaur services for websites, AI front desks and content."
         ]
+      ],
+      "forTeams": [
+        "ai-built-website",
+        "ai-search-starter"
       ]
     },
     {
@@ -862,6 +885,10 @@
           "What if a file doesn't work for me?",
           "Reply to your delivery email and we'll help you get it working or fix the file."
         ]
+      ],
+      "forTeams": [
+        "lead-magnet-micro-course",
+        "ai-academy"
       ]
     },
     {
@@ -968,6 +995,535 @@
           "Can you include past-paper practice?",
           "We write practice questions in the style of the exam. We don't copy questions from copyrighted papers or books, but we can point you to official sample papers where they exist."
         ]
+      ],
+      "forTeams": [
+        "employee-ai-perk",
+        "ai-academy"
+      ]
+    },
+    {
+      "id": "ai-coaching",
+      "name": "1:1 AI coaching",
+      "short": "AI coaching",
+      "tag": "Learn AI",
+      "headline": "Learn to use AI for your own work, one session at a time",
+      "title": "1:1 AI Coaching: Personal ChatGPT, Claude and Gemini Lessons",
+      "description": "Private online AI lessons built around your job, studies or business: ChatGPT, Claude, Gemini or Copilot, plus your own prompt library.",
+      "lead": "1:1 AI coaching is a private online lesson, or a short series, where we teach you to use ChatGPT, Claude, Gemini or Copilot on your real tasks. You bring the work: emails, reports, lesson plans, research or a side business. You leave with prompts that fit it and the habit of checking what AI gets wrong.",
+      "card": "Private online lessons on ChatGPT, Claude, Gemini or Copilot, built around your own job, studies or side business.",
+      "gets": [
+        "A short questionnaire about your work, tools and what you want to get faster at",
+        "Online sessions (screen share) working on your own tasks, not generic examples",
+        "A personal prompt library saved in the tool you use",
+        "Clear rules on what not to paste into AI and how to check its answers",
+        "A written summary after each session with what to practise next"
+      ],
+      "goodFor": [
+        "Professionals who want to save time on writing, research and reports",
+        "Teachers, consultants and freelancers building AI into their work",
+        "Job seekers who want to show AI skills in interviews",
+        "Anyone who has tried AI and found the answers generic or unreliable"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your role, the tools you have and the tasks you want help with."
+        ],
+        [
+          "Get your quote",
+          "We email a quote for one session or a short series, with payment options."
+        ],
+        [
+          "Learn on your tasks",
+          "We work through your tasks together and send your prompt library and notes."
+        ]
+      ],
+      "needs": "Your role or field, the AI tools and devices you use, three or four tasks you would like to do faster, and times that suit you.",
+      "fields": [
+        {
+          "name": "level",
+          "label": "How do you use AI today?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Not yet",
+            "Occasionally",
+            "Most weeks",
+            "Daily, but I want better results"
+          ]
+        },
+        {
+          "name": "tools",
+          "label": "Tools you have or want to learn",
+          "type": "checkboxes",
+          "options": [
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Microsoft Copilot",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "goals",
+          "label": "What do you want AI to help with?",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "e.g. client emails, weekly reports, lesson plans, research for my business"
+        },
+        {
+          "name": "format",
+          "label": "Format",
+          "type": "select",
+          "options": [
+            "One session",
+            "A short series",
+            "Not sure, please suggest"
+          ]
+        },
+        {
+          "name": "session_language",
+          "label": "Language for the sessions",
+          "type": "text",
+          "placeholder": "e.g. English, Hindi"
+        }
+      ],
+      "faq": [
+        [
+          "Do I need a paid AI subscription?",
+          "No. We start with the free plans where they are enough. If a paid plan would help with your tasks, we explain the options and you decide; you pay the provider directly."
+        ],
+        [
+          "Is this the same as your team workshops?",
+          "It covers the same skills, one to one and around your own work. For a group from your company, see our team AI bootcamp and Academy workshops."
+        ],
+        [
+          "Will you see my work documents?",
+          "Only what you choose to share on screen. We show you how to remove client names and private details before using AI, and we never ask for passwords."
+        ],
+        [
+          "Can I learn in a language other than English?",
+          "Yes, where we can support it. Tell us your preferred language in the brief and we confirm it in the quote."
+        ]
+      ],
+      "forTeams": [
+        "team-ai-bootcamp",
+        "ai-academy"
+      ]
+    },
+    {
+      "id": "research-reports",
+      "name": "Personal research reports",
+      "short": "Research report",
+      "tag": "Decisions",
+      "headline": "A clear, sourced comparison before your next big decision",
+      "title": "Personal Research Reports: Compare Courses, Cities, Cars and More",
+      "description": "Sourced comparison reports for personal decisions: courses, universities, cities to move to, cars, laptops or schools.",
+      "lead": "A personal research report compares the options for one decision you are facing, such as a course, a city to move to, a car or a school, against the criteria that matter to you. We use AI to gather public information fast, a person checks the sources, and you get a short report with a comparison table and every source linked.",
+      "card": "Sourced comparison reports for big personal decisions: courses, universities, cities, cars, laptops or schools.",
+      "gets": [
+        "A short call or form to agree the decision, your options and what matters most",
+        "Research from official and public sources, each fact linked",
+        "A comparison table scored against your criteria",
+        "A plain-language summary of trade-offs and questions to ask before you decide",
+        "One round of follow-up questions answered"
+      ],
+      "goodFor": [
+        "Students and parents choosing courses, colleges or universities",
+        "Families planning a move to a new city or country",
+        "Anyone comparing cars, laptops, appliances or other big purchases",
+        "People who want the facts in one place before they talk to a seller or adviser"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us the decision, the options you are considering and what matters to you."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the delivery date and payment options."
+        ],
+        [
+          "Receive your report",
+          "We research, check every source and send your report as a PDF."
+        ]
+      ],
+      "needs": "The decision you are making, any options already on your list, your budget range if relevant to the choice, your location and the criteria that matter most.",
+      "fields": [
+        {
+          "name": "topic",
+          "label": "What are you deciding?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Course, college or university",
+            "City or country to move to",
+            "Car or vehicle",
+            "Laptop, phone or appliance",
+            "School for a child",
+            "Something else"
+          ]
+        },
+        {
+          "name": "options",
+          "label": "Options you are already considering (optional)",
+          "type": "textarea",
+          "placeholder": "List any names or links"
+        },
+        {
+          "name": "criteria",
+          "label": "What matters most to you?",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "e.g. cost of living, commute, safety, course ranking, running costs"
+        },
+        {
+          "name": "deadline",
+          "label": "When do you need to decide?",
+          "type": "date"
+        }
+      ],
+      "faq": [
+        [
+          "Do you give financial, legal, medical or immigration advice?",
+          "No. We compare public information so you can decide with the facts in front of you. For investments, legal questions, health or visas, please speak to a licensed adviser; our report can help you prepare questions for them."
+        ],
+        [
+          "Are you paid by any of the brands or institutions?",
+          "No. We do not take commissions from the options we compare, and we list every source we used."
+        ],
+        [
+          "How current is the information?",
+          "We use the latest public sources we can find at the time of research and date each one, so you can see how recent it is. Prices and policies change, so check the final details with the provider before you commit."
+        ],
+        [
+          "Can a business order this?",
+          "Yes, for market and supplier research we offer business reports, such as an industry landscape report or a supplier and partner scan."
+        ]
+      ],
+      "forTeams": [
+        "industry-landscape-report",
+        "supplier-partner-scan"
+      ]
+    },
+    {
+      "id": "family-digital-safety",
+      "name": "Family digital safety check",
+      "short": "Digital safety check",
+      "tag": "Safety",
+      "headline": "Protect your family from scams, deepfakes and account takeovers",
+      "title": "Family Digital Safety Check: Scams, Deepfakes, Privacy",
+      "description": "An online session to secure your family's phones and accounts: two-step sign-in, privacy settings, scam and deepfake awareness.",
+      "lead": "A family digital safety check is an online session where we go through your family's phones, email, WhatsApp and banking apps with you, switch on two-step sign-in and privacy settings, and explain how today's scams work, including AI voice and video fakes. You finish with a simple family safety plan.",
+      "card": "Phones and accounts secured with you on a call, scam and deepfake awareness, and a simple family safety plan.",
+      "gets": [
+        "A short questionnaire about the devices, apps and people to cover",
+        "A guided screen-share session to switch on two-step sign-in, backups and privacy settings",
+        "A walk-through of common scams, including AI voice cloning and fake video calls",
+        "A family code word plan and what to do if someone is targeted",
+        "A one-page checklist in your language"
+      ],
+      "goodFor": [
+        "Adult children helping parents in another city",
+        "Families with teenagers starting to use social media",
+        "Older adults who receive suspicious calls or messages",
+        "Anyone who has been targeted by a scam and wants to feel safer"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us who it's for, the devices they use and any worries."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with session options and payment options."
+        ],
+        [
+          "Secure it together",
+          "We fix settings with you on a call and send your checklist and plan."
+        ]
+      ],
+      "needs": "Who should be covered, the phones and computers they use, the apps they rely on (email, WhatsApp, banking, social media) and any recent suspicious messages.",
+      "fields": [
+        {
+          "name": "for_whom",
+          "label": "Who is it for?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Myself",
+            "My parent or grandparent",
+            "My whole family",
+            "A teenager"
+          ]
+        },
+        {
+          "name": "devices",
+          "label": "Devices",
+          "type": "checkboxes",
+          "options": [
+            "iPhone or iPad",
+            "Android phone or tablet",
+            "Windows computer",
+            "Mac"
+          ]
+        },
+        {
+          "name": "concerns",
+          "label": "What worries you most?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Scam calls and messages",
+            "Fake voice or video calls",
+            "Hacked email or WhatsApp",
+            "Online banking and UPI safety",
+            "Children's privacy and social media",
+            "Weak or reused passwords"
+          ]
+        },
+        {
+          "name": "session_language",
+          "label": "Language for the session",
+          "type": "text",
+          "placeholder": "e.g. English, Marathi"
+        }
+      ],
+      "faq": [
+        [
+          "Do you need my passwords or bank details?",
+          "Never. You sign in yourself during the session while we guide you. If anyone asks for your passwords or OTPs, including someone claiming to be us, it is a scam."
+        ],
+        [
+          "Can you recover money lost to a scam?",
+          "No. If money has been taken, contact your bank immediately and report it to the official cybercrime helpline in your country. We can help you secure your accounts afterwards."
+        ],
+        [
+          "Can you help a parent who isn't comfortable with technology?",
+          "Yes. We go slowly, use their language where we can, and can include you on the call so you can help them later."
+        ],
+        [
+          "Do you offer this for businesses?",
+          "Yes. For teams we offer a security basics check and a security policy and awareness training pack."
+        ]
+      ],
+      "forTeams": [
+        "security-basics-check",
+        "security-policy-training-pack"
+      ]
+    },
+    {
+      "id": "life-admin-organiser",
+      "name": "Life admin organiser",
+      "short": "Life admin organiser",
+      "tag": "Home admin",
+      "headline": "Your household paperwork, renewals and reminders, finally in one place",
+      "title": "Life Admin Organiser: Documents, Renewals and Reminders",
+      "description": "Household documents organised, renewal and bill reminders, a simple budget sheet and a shared family calendar, set up with you.",
+      "lead": "A life admin organiser sets up one system for your household paperwork. We help you sort important documents into a secure folder structure, list every renewal and bill with reminders, build a simple budget and subscriptions sheet, and connect a shared family calendar, using tools you already have such as Google Drive or OneDrive.",
+      "card": "Documents sorted, renewals and bills on reminders, a simple budget sheet and a shared family calendar.",
+      "gets": [
+        "A short call to list your documents, renewals, bills and subscriptions",
+        "A folder structure in Google Drive, OneDrive or iCloud with naming rules",
+        "A renewals and bills tracker with calendar reminders (insurance, licences, passports, warranties)",
+        "A simple monthly budget and subscriptions sheet",
+        "A shared family calendar and a short guide to keep it all up to date"
+      ],
+      "goodFor": [
+        "Busy households with paperwork in drawers, inboxes and phones",
+        "People managing a parent's documents and bills",
+        "Anyone who has missed a renewal or paid for forgotten subscriptions",
+        "Families preparing for a move or a new baby"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us what you want organised and the tools you use."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with session options and payment options."
+        ],
+        [
+          "Set it up together",
+          "We build the system with you on a call and send your guide."
+        ]
+      ],
+      "needs": "The cloud storage and calendar you use, a rough list of the documents, renewals and bills you manage, and who in the family should have access.",
+      "fields": [
+        {
+          "name": "tools",
+          "label": "Tools you use",
+          "type": "checkboxes",
+          "options": [
+            "Google Drive and Calendar",
+            "OneDrive and Outlook",
+            "iCloud",
+            "Excel or Google Sheets",
+            "Notion",
+            "None yet"
+          ]
+        },
+        {
+          "name": "organise",
+          "label": "What would you like organised?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Important documents",
+            "Renewals and expiry dates",
+            "Bills and subscriptions",
+            "Household budget",
+            "Family calendar",
+            "A parent's paperwork"
+          ]
+        },
+        {
+          "name": "people",
+          "label": "How many people share the household admin?",
+          "type": "select",
+          "options": [
+            "Just me",
+            "Two",
+            "Three or more"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Do you see my documents?",
+          "Only if you choose to share them during the session. We set up the structure and show you how to file things; you keep control of your accounts and files."
+        ],
+        [
+          "Is this financial or tax advice?",
+          "No. We organise information and set up reminders and sheets. For tax or investment decisions, please speak to a qualified professional."
+        ],
+        [
+          "Do I need to buy any software?",
+          "Usually not. We build on the free or existing tools you already use. If something paid would help, we explain why and you decide."
+        ],
+        [
+          "Do you do this for businesses?",
+          "Yes. For businesses we automate document handling and back-office tasks, such as a document processing pipeline or a back-office automation audit."
+        ]
+      ],
+      "forTeams": [
+        "document-processing-pipeline",
+        "back-office-automation-audit"
+      ]
+    },
+    {
+      "id": "event-planning-kit",
+      "name": "Event planning kit",
+      "short": "Event planning kit",
+      "tag": "Celebrations",
+      "headline": "A complete plan for your wedding, party or reunion, ready to share",
+      "title": "Event Planning Kit: Wedding, Party and Reunion Plans Made for You",
+      "description": "A planning kit for weddings, birthdays and reunions: timeline, budget sheet, vendor checklist, guest messages, RSVP form and invite.",
+      "lead": "An event planning kit gives you everything to organise a wedding function, milestone birthday or reunion in one place: a countdown timeline, a budget and guest sheet, vendor checklists, ready-to-send guest messages in your languages, an online RSVP form and a digital invite, all made around your event.",
+      "card": "Timeline, budget and guest sheet, vendor checklists, guest messages, RSVP form and a digital invite for your event.",
+      "gets": [
+        "A countdown timeline from today to the day after the event",
+        "A budget, guest list and RSVP tracker in Google Sheets or Excel",
+        "Vendor checklists and questions to ask (venue, catering, decor, photography)",
+        "Guest messages for WhatsApp and email: save-the-date, invite, reminders and thank-you",
+        "An online RSVP form and a digital invite card; add a video invite from our occasion videos"
+      ],
+      "goodFor": [
+        "Families planning a wedding function, engagement or anniversary",
+        "Milestone birthdays and retirement parties",
+        "School and college reunions",
+        "Anyone organising a gathering without an event planner"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us the event, the date, the guest count and the style you like."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the delivery date and payment options."
+        ],
+        [
+          "Plan with your kit",
+          "We send your kit, then make one round of changes."
+        ]
+      ],
+      "needs": "The type of event, date, city, approximate guest count, languages for guest messages, and any names, colours or themes for the invite.",
+      "fields": [
+        {
+          "name": "event_type",
+          "label": "Event",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Wedding or engagement function",
+            "Birthday or anniversary",
+            "Reunion",
+            "Retirement or farewell",
+            "Religious or cultural celebration",
+            "Something else"
+          ]
+        },
+        {
+          "name": "event_date",
+          "label": "Event date",
+          "type": "date"
+        },
+        {
+          "name": "guests",
+          "label": "Approximate guest count",
+          "type": "select",
+          "options": [
+            "Up to 50",
+            "50 to 150",
+            "150 to 400",
+            "More than 400"
+          ]
+        },
+        {
+          "name": "kit_parts",
+          "label": "What do you need?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Timeline",
+            "Budget and guest sheet",
+            "Vendor checklists",
+            "Guest messages",
+            "RSVP form",
+            "Digital invite",
+            "Video invite"
+          ]
+        },
+        {
+          "name": "languages",
+          "label": "Languages for guest messages",
+          "type": "text",
+          "placeholder": "e.g. English and Hindi"
+        }
+      ],
+      "faq": [
+        [
+          "Do you book vendors or manage the event on the day?",
+          "No. We prepare the plan, sheets and messages; you or your family run the event. Many people share the kit with a relative or planner who helps on the day."
+        ],
+        [
+          "Can you send the invites for me?",
+          "We prepare the messages and the RSVP form so you can send them from your own WhatsApp or email. We don't message your guests."
+        ],
+        [
+          "Can I add a video invite?",
+          "Yes. Choose 'Video invite' in the brief and we'll quote it with your kit, made by the occasion videos team."
+        ],
+        [
+          "Do you plan business events?",
+          "Yes. For companies we offer event strategy, webinar production and event lead follow-up."
+        ]
+      ],
+      "forTeams": [
+        "event-strategy-calendar",
+        "webinar-virtual-event-production"
       ]
     }
   ]

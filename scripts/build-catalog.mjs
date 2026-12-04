@@ -146,9 +146,14 @@ const ctaHtml = (heading, text, href, label) => `  <section aria-labelledby="nex
     </div>
   </section>`;
 
+// Studio (B2C) twins: an offer with "studio": "<offer-id>" links to its personal version.
+const studioOffers = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/offers.json'), 'utf8')).offers.map((s) => [s.id, s]));
+for (const o of offers.values()) if (o.studio && !studioOffers.has(o.studio)) throw new Error(`${o.id}: unknown Studio offer ${o.studio}`);
+const studioLink = (o) => (o.studio ? `<p class="mc-studio">For yourself or your family: <a href="/studio/${o.studio}">Studio ${esc(studioOffers.get(o.studio).name.toLowerCase().replace(/\bai\b/g, 'AI'))} →</a></p>` : '');
+
 function offerCard(o) {
   const cta = o.type === 'run' ? 'Talk to us' : 'Request a quote';
-  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul><a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
+  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
 }
 
 // ---------- practice pages ----------

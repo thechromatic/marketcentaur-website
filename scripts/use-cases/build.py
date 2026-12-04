@@ -511,8 +511,36 @@ def update_sitemap(urls):
     add = ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls if f'<loc>{SITE}{u}</loc>' not in s)
     if add: s = s.replace('</urlset>', add + '</urlset>'); open(p, 'w', encoding='utf-8').write(s)
 
+def link_industries():
+    """Adds a 'Use cases in this sector' block to each industry page that has use cases (idempotent)."""
+    start, end = '<!-- uc-links:start -->', '<!-- uc-links:end -->'
+    by_ind = {}
+    for u in USE_CASES: by_ind.setdefault(u['industry'], []).append(u)
+    n = 0
+    for slug, ucs in by_ind.items():
+        path = os.path.join(ROOT, 'industries', slug + '.html')
+        if not os.path.exists(path): continue
+        s = open(path, encoding='utf-8').read()
+        s = re.sub(re.escape(start) + r'.*?' + re.escape(end) + r'\n *', '', s, flags=re.S)
+        cards = ''.join(f'''<article class="card"><div class="tag">Use case</div><h3>{u['title']}</h3><p>{u['lead']}</p><a class="textlink bottom" href="/use-cases/{u['slug']}">Read the use case →</a></article>''' for u in ucs)
+        block = f'''{start}
+  <section aria-labelledby="uc-heading">
+    <div class="sectionhead"><div class="eyebrow">Use cases</div><h2 id="uc-heading">Worked examples for this sector</h2><p>Problems we solve in this sector, with the steps, what you receive and a sample report.</p></div>
+    <div class="grid g3">{cards}</div>
+    <p class="muted small" style="margin-top:14px"><a class="textlink" href="/use-cases">All use cases →</a></p>
+  </section>
+  {end}
+  '''
+        cta = s.rfind('<div class="cta">')
+        at = s.rfind('<section', 0, cta) if cta != -1 else -1
+        if at == -1: at = s.rfind('</div></main>')
+        if at == -1: continue
+        s = s[:at] + block + s[at:]
+        open(path, 'w', encoding='utf-8').write(s); n += 1
+    return n
+
 if __name__ == '__main__':
     assert len({u['slug'] for u in USE_CASES}) == len(USE_CASES)
     urls = [build_hub()] + [build_page(u) for u in USE_CASES]
     update_sitemap(urls)
-    print(f'built {len(urls)} pages')
+    print(f'built {len(urls)} pages; linked use cases on {link_industries()} industry pages')
