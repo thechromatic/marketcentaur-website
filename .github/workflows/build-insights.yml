@@ -18,7 +18,11 @@ on:
       - "scripts/**"
       - ".github/workflows/build-insights.yml"
   schedule:
-    - cron: "30 0 * * *" # 06:00 IST daily
+    # GitHub often starts scheduled runs hours late, so run three times overnight (IST).
+    # A post dated today must be live before the 10:00 IST LinkedIn slot that links to it.
+    - cron: "45 18 * * *" # 00:15 IST
+    - cron: "15 22 * * *" # 03:45 IST
+    - cron: "30 0 * * *" # 06:00 IST
   workflow_dispatch:
 
 permissions:
