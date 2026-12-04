@@ -1525,6 +1525,200 @@
         "event-strategy-calendar",
         "webinar-virtual-event-production"
       ]
+    },
+    {
+      "id": "freelancer-client-kit",
+      "name": "Freelancer client-winning kit",
+      "short": "Freelancer client kit",
+      "tag": "Freelancers",
+      "headline": "Win better clients on Upwork, Fiverr, LinkedIn and by referral",
+      "title": "Freelancer Client-Winning Kit: Profiles, Proposals and Portfolio",
+      "description": "For freelancers: marketplace and LinkedIn profiles, proposal templates, portfolio case studies, a service menu and client follow-up messages.",
+      "lead": "A freelancer client-winning kit gives you what clients look at before they hire: a marketplace profile on Upwork, Fiverr, Contra or Freelancer.com, a matching LinkedIn profile, proposal templates for the jobs you bid on, two or three portfolio case studies written from your past work, a clear service menu and polite follow-up messages.",
+      "card": "Marketplace and LinkedIn profiles, proposal templates, portfolio case studies and follow-up messages for freelancers.",
+      "gets": [
+        "A marketplace profile written for the platform you use, with a headline, overview and skills",
+        "A LinkedIn headline and About section that match it",
+        "Proposal templates for your three most common job types, with a checklist for tailoring each bid",
+        "Portfolio case studies written from your past projects (problem, what you did, result you can show)",
+        "A service menu, a client onboarding questionnaire and follow-up messages for quiet leads"
+      ],
+      "goodFor": [
+        "New freelancers setting up their first marketplace profile",
+        "Experienced freelancers moving to better-paid work",
+        "Designers, writers, developers, marketers, editors, virtual assistants and consultants",
+        "Anyone bidding on projects who gets few replies"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your skills, the platforms you use and the clients you want."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the delivery date and payment options."
+        ],
+        [
+          "Start bidding",
+          "We send your kit, then make one round of changes."
+        ]
+      ],
+      "needs": "Your current profiles or CV, two or three past projects you can describe, the platforms you use, and the kind of clients and projects you want.",
+      "fields": [
+        {
+          "name": "work_type",
+          "label": "What do you do?",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. logo design, React development, copywriting"
+        },
+        {
+          "name": "platforms",
+          "label": "Where do you find clients?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Upwork",
+            "Fiverr",
+            "Contra",
+            "Freelancer.com",
+            "LinkedIn",
+            "Referrals and my own site",
+            "Somewhere else"
+          ]
+        },
+        {
+          "name": "experience",
+          "label": "Freelance experience",
+          "type": "select",
+          "options": [
+            "Just starting",
+            "Under 2 years",
+            "2 to 5 years",
+            "More than 5 years"
+          ]
+        },
+        {
+          "name": "kit_parts",
+          "label": "What do you need?",
+          "type": "checkboxes",
+          "options": [
+            "Marketplace profile",
+            "LinkedIn profile",
+            "Proposal templates",
+            "Portfolio case studies",
+            "Service menu",
+            "Follow-up messages"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Can you guarantee I will win projects?",
+          "No. We make your profile, proposals and portfolio clear and specific; winning work still depends on your skills, your rates and the competition for each job."
+        ],
+        [
+          "Will you submit bids or message clients for me?",
+          "No. You stay in control of your accounts and send every bid yourself. We give you templates and a checklist so each bid takes minutes to tailor."
+        ],
+        [
+          "Do you follow the platforms' rules?",
+          "Yes. Profiles describe only your real skills and work, and we don't use fake reviews or keyword stuffing. Read each platform's terms for anything specific to your account."
+        ]
+      ],
+      "forTeams": []
+    },
+    {
+      "id": "gig-worker-money-kit",
+      "name": "Gig earnings and records kit",
+      "short": "Gig earnings kit",
+      "tag": "Gig workers",
+      "headline": "See what you really earn across apps, and keep records ready for tax time",
+      "title": "Gig Earnings and Records Kit for Drivers, Riders and Freelancers",
+      "description": "For gig workers: an earnings and expense tracker across apps, a monthly summary, invoice template, receipt routine and tax-season record pack.",
+      "lead": "A gig earnings and records kit is a simple system for people who earn from several apps or clients: one sheet that brings together earnings from each platform, your fuel, phone and equipment costs, a monthly take-home summary, an invoice template for direct clients, a weekly ten-minute receipt routine, and a record pack to hand to your accountant at tax time.",
+      "card": "Earnings and expense tracker across apps, monthly take-home summary, invoices and a tax-season record pack.",
+      "gets": [
+        "An earnings and expense tracker in Google Sheets or Excel, set up for the apps you work on",
+        "A monthly summary of earnings, costs, hours and take-home per hour",
+        "An invoice template and a simple client list for direct work",
+        "A weekly receipt and mileage routine that takes about ten minutes",
+        "A tax-season record pack: what to keep and a summary sheet for your accountant, for your country"
+      ],
+      "goodFor": [
+        "Ride-hailing and delivery drivers and riders",
+        "Home-service, cleaning and repair professionals booked through apps",
+        "Freelancers paid through marketplaces and directly",
+        "Anyone with two or more sources of income"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us the apps you work on, your country and what you track today."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the delivery date and payment options."
+        ],
+        [
+          "Use your kit",
+          "We send the kit with a short video walkthrough, then make one round of changes."
+        ]
+      ],
+      "needs": "Your country, the apps or clients you earn from, your main work costs, and whether you use Google Sheets or Excel. No passwords or bank logins are needed.",
+      "fields": [
+        {
+          "name": "country",
+          "label": "Country you file taxes in",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. United Kingdom"
+        },
+        {
+          "name": "platforms",
+          "label": "Apps and income sources",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Uber, Deliveroo, direct clients"
+        },
+        {
+          "name": "tool",
+          "label": "Spreadsheet you use",
+          "type": "select",
+          "options": [
+            "Google Sheets",
+            "Microsoft Excel",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "kit_parts",
+          "label": "What do you need?",
+          "type": "checkboxes",
+          "options": [
+            "Earnings and expense tracker",
+            "Monthly summary",
+            "Invoice template",
+            "Receipt routine",
+            "Tax-season record pack"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Is this tax advice?",
+          "No. We organise your records and explain what is commonly kept; a qualified accountant or your tax authority confirms what you can claim and how to file."
+        ],
+        [
+          "Do you need access to my bank or app accounts?",
+          "No. You copy earnings from your app statements into the tracker, or upload exported statements if you prefer. We never ask for passwords."
+        ],
+        [
+          "Does it work in my country?",
+          "Yes. The tracker works anywhere; the record pack is made for the country you name, using your tax authority's published guidance, which we link."
+        ]
+      ],
+      "forTeams": []
     }
   ]
 }

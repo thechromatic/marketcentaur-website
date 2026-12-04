@@ -300,6 +300,57 @@
           "Yes. Calls are booked in your time zone and the rest of the work runs by email."
         ]
       ]
+    },
+    {
+      "slug": "freelancers-and-gig-workers",
+      "name": "Freelancers and gig workers",
+      "tag": "Work for yourself",
+      "title": "Help for Freelancers and Gig Workers: Profiles, Bids and Records",
+      "description": "Marketplace profiles, proposal templates, portfolio case studies, an earnings and records kit, and AI coaching for freelancers and gig workers anywhere.",
+      "h1": "More of the right clients and less admin, for people who work for themselves",
+      "lead": "Profiles and proposals that win better projects, a simple system for earnings and records across apps, and coaching to handle the routine admin with AI.",
+      "short": "MarketCentaur Studio helps freelancers and gig workers anywhere. We write marketplace and LinkedIn profiles, proposal templates and portfolio case studies, set up an earnings and expense tracker across apps with a tax-season record pack, build one-page sites, and coach you to handle bids, replies and invoices with AI. A person checks everything.",
+      "picks": [
+        {
+          "offer": "freelancer-client-kit",
+          "edition": "Upwork edition",
+          "package": "Signature",
+          "why": "Profiles, proposals and case studies that make clients reply."
+        },
+        {
+          "offer": "gig-worker-money-kit",
+          "edition": "Drivers and riders edition",
+          "package": "Signature",
+          "why": "See real take-home per hour across apps and keep records ready."
+        },
+        {
+          "offer": "starter-kits",
+          "edition": "Freelancer edition",
+          "package": "Signature",
+          "why": "A portfolio-style page and service list clients can find."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Freelancer and gig worker edition",
+          "package": "Signature",
+          "why": "Learn to draft bids, replies and invoices with AI in minutes."
+        }
+      ],
+      "bundle": "Going freelance full time? Ask for the client-winning kit and the earnings and records kit in one brief: one quote, and your profiles, invoices and tracker use the same details.",
+      "faq": [
+        [
+          "Do you work with freelancers outside India?",
+          "Yes. Everything is delivered online, and the record pack follows the published guidance of the country you name."
+        ],
+        [
+          "Will you bid or message clients for me?",
+          "No. You keep control of every account and send each bid yourself; we give you templates and checklists."
+        ],
+        [
+          "Is the records kit tax advice?",
+          "No. It organises your records; an accountant or your tax authority confirms what applies to you."
+        ]
+      ]
     }
   ]
 }

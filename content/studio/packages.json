@@ -1,188 +1,973 @@
 {
   "_readme": "Fixed-scope packages and personalised editions for each Studio offer (keyed by the offer id in offers.json). Every offer has the same three package names (Essential, Signature, Complete) so the Prices sheet can hold one row per offer and package. Never add prices here: scripts/build-studio.mjs stops on a currency amount or a '% off'. 'delivery' is the usual time after payment and complete materials; the quote confirms the date.",
-  "tiers": ["Essential", "Signature", "Complete"],
+  "tiers": [
+    "Essential",
+    "Signature",
+    "Complete"
+  ],
   "offers": {
     "occasion-videos": {
       "packages": [
-        { "name": "Essential", "bestFor": "A quick invite, greeting or announcement to share on WhatsApp or Instagram", "includes": ["One vertical video, up to 30 seconds", "Up to 10 photos, your names, date and message on screen", "Licensed music and a ready-made style for the occasion", "Titles in one language", "One round of changes"], "delivery": "2 to 3 working days" },
-        { "name": "Signature", "bestFor": "Wedding invites, milestone birthdays and anniversary films", "includes": ["One video of about 1 minute, vertical or landscape", "Up to 30 photos or short clips, with a custom title design", "Titles in up to two languages", "A still image card for sharing or printing", "Two rounds of changes"], "delivery": "4 to 6 working days" },
-        { "name": "Complete", "bestFor": "Multi-event weddings, big celebrations and tributes for a screen", "includes": ["A main film of 2 to 3 minutes plus a short teaser cut", "Both vertical and landscape versions", "Up to 60 photos or clips, a separate card for each event", "Titles in up to three languages", "Two rounds of changes and priority scheduling"], "delivery": "7 to 10 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "A quick invite, greeting or announcement to share on WhatsApp or Instagram",
+          "includes": [
+            "One vertical video, up to 30 seconds",
+            "Up to 10 photos, your names, date and message on screen",
+            "Licensed music and a ready-made style for the occasion",
+            "Titles in one language",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Wedding invites, milestone birthdays and anniversary films",
+          "includes": [
+            "One video of about 1 minute, vertical or landscape",
+            "Up to 30 photos or short clips, with a custom title design",
+            "Titles in up to two languages",
+            "A still image card for sharing or printing",
+            "Two rounds of changes"
+          ],
+          "delivery": "4 to 6 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Multi-event weddings, big celebrations and tributes for a screen",
+          "includes": [
+            "A main film of 2 to 3 minutes plus a short teaser cut",
+            "Both vertical and landscape versions",
+            "Up to 60 photos or clips, a separate card for each event",
+            "Titles in up to three languages",
+            "Two rounds of changes and priority scheduling"
+          ],
+          "delivery": "7 to 10 working days"
+        }
       ],
       "editions": [
-        { "name": "Indian wedding edition", "for": "Multi-event weddings with mehendi, haldi, sangeet and reception", "changes": "A card or segment per function, bilingual titles such as English and Hindi, Marathi, Tamil or Gujarati, and a traditional or modern look." },
-        { "name": "Western wedding edition", "for": "Save-the-dates and invites in the US, UK, Europe and ANZ", "changes": "A clean save-the-date style, RSVP and wedding website details on screen, and a matching still card for email." },
-        { "name": "Gulf and Arabic-English edition", "for": "Families in the UAE, Saudi Arabia and the wider GCC", "changes": "Right-to-left Arabic titles alongside English, and modest, elegant styles for weddings, Eid and family events." },
-        { "name": "Festival greetings edition", "for": "Diwali, Christmas, Eid, Lunar New Year, Hanukkah and New Year", "changes": "A short family or personal greeting in the festival's colours, sized for WhatsApp Status, Reels and Stories." },
-        { "name": "Tribute and memorial edition", "for": "Funerals, remembrance and retirement or farewell films", "changes": "A calm pace, gentle music and careful wording, with extra time for family review." }
+        {
+          "name": "Indian wedding edition",
+          "for": "Multi-event weddings with mehendi, haldi, sangeet and reception",
+          "changes": "A card or segment per function, bilingual titles such as English and Hindi, Marathi, Tamil or Gujarati, and a traditional or modern look."
+        },
+        {
+          "name": "Western wedding edition",
+          "for": "Save-the-dates and invites in the US, UK, Europe and ANZ",
+          "changes": "A clean save-the-date style, RSVP and wedding website details on screen, and a matching still card for email."
+        },
+        {
+          "name": "Gulf and Arabic-English edition",
+          "for": "Families in the UAE, Saudi Arabia and the wider GCC",
+          "changes": "Right-to-left Arabic titles alongside English, and modest, elegant styles for weddings, Eid and family events."
+        },
+        {
+          "name": "Festival greetings edition",
+          "for": "Diwali, Christmas, Eid, Lunar New Year, Hanukkah and New Year",
+          "changes": "A short family or personal greeting in the festival's colours, sized for WhatsApp Status, Reels and Stories."
+        },
+        {
+          "name": "Tribute and memorial edition",
+          "for": "Funerals, remembrance and retirement or farewell films",
+          "changes": "A calm pace, gentle music and careful wording, with extra time for family review."
+        }
       ]
     },
     "career-makeover": {
       "packages": [
-        { "name": "Essential", "bestFor": "A focused job search with one target role", "includes": ["Resume rewritten in an ATS-friendly layout (Word and PDF)", "Aimed at one target role", "A tailored cover letter template", "One round of changes"], "delivery": "3 to 4 working days" },
-        { "name": "Signature", "bestFor": "Job seekers who want the resume and LinkedIn to tell one story", "includes": ["Everything in Essential", "LinkedIn headline, About, experience and skills, ready to paste in", "A keyword list for the roles you want", "Two rounds of changes"], "delivery": "5 to 7 working days" },
-        { "name": "Complete", "bestFor": "Career changers, senior roles and moves to another country", "includes": ["Everything in Signature", "A second version for another role or country", "A one-page portfolio or personal website", "Interview talking points for your top achievements", "Two rounds of changes"], "delivery": "7 to 10 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "A focused job search with one target role",
+          "includes": [
+            "Resume rewritten in an ATS-friendly layout (Word and PDF)",
+            "Aimed at one target role",
+            "A tailored cover letter template",
+            "One round of changes"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Job seekers who want the resume and LinkedIn to tell one story",
+          "includes": [
+            "Everything in Essential",
+            "LinkedIn headline, About, experience and skills, ready to paste in",
+            "A keyword list for the roles you want",
+            "Two rounds of changes"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Career changers, senior roles and moves to another country",
+          "includes": [
+            "Everything in Signature",
+            "A second version for another role or country",
+            "A one-page portfolio or personal website",
+            "Interview talking points for your top achievements",
+            "Two rounds of changes"
+          ],
+          "delivery": "7 to 10 working days"
+        }
       ],
       "editions": [
-        { "name": "US resume edition", "for": "Jobs in the United States", "changes": "A one or two page US resume with no photo or date of birth, US spelling and achievement-led bullet points." },
-        { "name": "UK and Ireland CV edition", "for": "Jobs in the UK and Ireland", "changes": "A two page CV with a personal statement, UK spelling and no photo, plus a cover letter in UK style." },
-        { "name": "Europe edition", "for": "Jobs in the EU", "changes": "A CV in the format employers in your target country expect, with a Europass version if you want one, and your language levels set out clearly." },
-        { "name": "Gulf edition", "for": "Jobs in the UAE, Saudi Arabia and the GCC", "changes": "A CV with the personal details Gulf employers often ask for, such as nationality, visa status and notice period, which you choose to include." },
-        { "name": "Singapore and ANZ edition", "for": "Jobs in Singapore, Australia and New Zealand", "changes": "A local-style CV with work rights stated clearly and referees noted as available on request." },
-        { "name": "Graduate and first-job edition", "for": "Students and recent graduates", "changes": "Projects, internships, volunteering and coursework turned into evidence, with a short LinkedIn profile to match." }
+        {
+          "name": "US resume edition",
+          "for": "Jobs in the United States",
+          "changes": "A one or two page US resume with no photo or date of birth, US spelling and achievement-led bullet points."
+        },
+        {
+          "name": "UK and Ireland CV edition",
+          "for": "Jobs in the UK and Ireland",
+          "changes": "A two page CV with a personal statement, UK spelling and no photo, plus a cover letter in UK style."
+        },
+        {
+          "name": "Europe edition",
+          "for": "Jobs in the EU",
+          "changes": "A CV in the format employers in your target country expect, with a Europass version if you want one, and your language levels set out clearly."
+        },
+        {
+          "name": "Gulf edition",
+          "for": "Jobs in the UAE, Saudi Arabia and the GCC",
+          "changes": "A CV with the personal details Gulf employers often ask for, such as nationality, visa status and notice period, which you choose to include."
+        },
+        {
+          "name": "Singapore and ANZ edition",
+          "for": "Jobs in Singapore, Australia and New Zealand",
+          "changes": "A local-style CV with work rights stated clearly and referees noted as available on request."
+        },
+        {
+          "name": "Graduate and first-job edition",
+          "for": "Students and recent graduates",
+          "changes": "Projects, internships, volunteering and coursework turned into evidence, with a short LinkedIn profile to match."
+        }
       ]
     },
     "profile-glow-up": {
       "packages": [
-        { "name": "Essential", "bestFor": "One bio or profile that sounds like you", "includes": ["One profile or bio written in your voice", "A short and a long version", "Light touch-ups on up to 3 photos", "One round of changes"], "delivery": "2 to 3 working days" },
-        { "name": "Signature", "bestFor": "Matrimonial and dating profiles across a few apps", "includes": ["Profile text for up to three apps or sites", "A designed matrimonial biodata (PDF and image) if you want one", "Natural touch-ups on up to 8 photos", "Two rounds of changes"], "delivery": "4 to 5 working days" },
-        { "name": "Complete", "bestFor": "A full personal presence: profiles, bio and a link-in-bio page", "includes": ["Everything in Signature", "A professional bio for work or speaking", "A simple link-in-bio page", "A version in a second language", "Two rounds of changes"], "delivery": "6 to 8 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "One bio or profile that sounds like you",
+          "includes": [
+            "One profile or bio written in your voice",
+            "A short and a long version",
+            "Light touch-ups on up to 3 photos",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Matrimonial and dating profiles across a few apps",
+          "includes": [
+            "Profile text for up to three apps or sites",
+            "A designed matrimonial biodata (PDF and image) if you want one",
+            "Natural touch-ups on up to 8 photos",
+            "Two rounds of changes"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A full personal presence: profiles, bio and a link-in-bio page",
+          "includes": [
+            "Everything in Signature",
+            "A professional bio for work or speaking",
+            "A simple link-in-bio page",
+            "A version in a second language",
+            "Two rounds of changes"
+          ],
+          "delivery": "6 to 8 working days"
+        }
       ],
       "editions": [
-        { "name": "Matrimonial biodata edition", "for": "Families and individuals in India and the Indian diaspora", "changes": "A biodata designed in a traditional or modern style, with family details laid out the way families expect to read them." },
-        { "name": "Dating app edition", "for": "Hinge, Bumble, Tinder and similar apps worldwide", "changes": "Prompt answers and a short bio that fit each app's format, with photos ordered for the first impression." },
-        { "name": "Professional bio edition", "for": "Speakers, freelancers and job seekers", "changes": "A third-person bio in three lengths, plus a matching LinkedIn About section." },
-        { "name": "Diaspora and second-language edition", "for": "People living abroad who want a profile in two languages", "changes": "The same profile in English and your family's language, written to read naturally in both." }
+        {
+          "name": "Matrimonial biodata edition",
+          "for": "Families and individuals in India and the Indian diaspora",
+          "changes": "A biodata designed in a traditional or modern style, with family details laid out the way families expect to read them."
+        },
+        {
+          "name": "Dating app edition",
+          "for": "Hinge, Bumble, Tinder and similar apps worldwide",
+          "changes": "Prompt answers and a short bio that fit each app's format, with photos ordered for the first impression."
+        },
+        {
+          "name": "Professional bio edition",
+          "for": "Speakers, freelancers and job seekers",
+          "changes": "A third-person bio in three lengths, plus a matching LinkedIn About section."
+        },
+        {
+          "name": "Diaspora and second-language edition",
+          "for": "People living abroad who want a profile in two languages",
+          "changes": "The same profile in English and your family's language, written to read naturally in both."
+        }
       ]
     },
     "astrology-reports": {
       "packages": [
-        { "name": "Essential", "bestFor": "A clear summary of your birth chart", "includes": ["Kundli (birth chart) summary in plain language", "Designed PDF report", "One language of your choice"], "delivery": "2 to 3 working days" },
-        { "name": "Signature", "bestFor": "A deeper look, or a compatibility report for two people", "includes": ["Either a detailed chart report with a yearly outlook, or a compatibility report for two people", "Designed PDF report", "A short narrated video summary", "Answers to up to three follow-up questions by email"], "delivery": "4 to 5 working days" },
-        { "name": "Complete", "bestFor": "Families who want reports for several people or the year ahead", "includes": ["Reports for up to three people, or a chart report plus compatibility", "Designed PDFs and narrated videos", "A month-by-month outlook for the next 12 months", "Answers to follow-up questions by email"], "delivery": "6 to 8 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "A clear summary of your birth chart",
+          "includes": [
+            "Kundli (birth chart) summary in plain language",
+            "Designed PDF report",
+            "One language of your choice"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A deeper look, or a compatibility report for two people",
+          "includes": [
+            "Either a detailed chart report with a yearly outlook, or a compatibility report for two people",
+            "Designed PDF report",
+            "A short narrated video summary",
+            "Answers to up to three follow-up questions by email"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Families who want reports for several people or the year ahead",
+          "includes": [
+            "Reports for up to three people, or a chart report plus compatibility",
+            "Designed PDFs and narrated videos",
+            "A month-by-month outlook for the next 12 months",
+            "Answers to follow-up questions by email"
+          ],
+          "delivery": "6 to 8 working days"
+        }
       ],
       "editions": [
-        { "name": "Pre-wedding compatibility edition", "for": "Couples and families before an engagement", "changes": "A compatibility report for two people in plain words, with the main points families usually ask about." },
-        { "name": "Newborn edition", "for": "Parents of a new baby", "changes": "A gentle birth chart summary for the family's records, designed as a keepsake PDF." },
-        { "name": "Regional language edition", "for": "Families who prefer Hindi, Marathi, Tamil, Telugu, Bengali or Gujarati", "changes": "The full report written in your language, with Sanskrit terms explained." }
+        {
+          "name": "Pre-wedding compatibility edition",
+          "for": "Couples and families before an engagement",
+          "changes": "A compatibility report for two people in plain words, with the main points families usually ask about."
+        },
+        {
+          "name": "Newborn edition",
+          "for": "Parents of a new baby",
+          "changes": "A gentle birth chart summary for the family's records, designed as a keepsake PDF."
+        },
+        {
+          "name": "Regional language edition",
+          "for": "Families who prefer Hindi, Marathi, Tamil, Telugu, Bengali or Gujarati",
+          "changes": "The full report written in your language, with Sanskrit terms explained."
+        }
       ]
     },
     "creator-channels": {
       "packages": [
-        { "name": "Essential", "bestFor": "A channel set up properly before you start posting", "includes": ["Niche and topic research with 30 video ideas", "Channel name ideas, logo, banner, profile and descriptions", "A 4-week posting calendar", "Two sample scripts"], "delivery": "5 to 7 working days" },
-        { "name": "Signature", "bestFor": "A launch month with videos ready to post", "includes": ["Everything in Essential", "Four finished videos (landscape or Shorts and Reels)", "Titles, descriptions and thumbnails", "A simple report after the first month"], "delivery": "10 to 14 working days" },
-        { "name": "Complete", "bestFor": "Ongoing production, month after month", "includes": ["Everything in Signature", "A set number of videos each month, agreed in your quote", "Monthly topic research and a short performance report", "Cancel at the end of any month"], "delivery": "First videos in 10 to 14 working days, then monthly" }
+        {
+          "name": "Essential",
+          "bestFor": "A channel set up properly before you start posting",
+          "includes": [
+            "Niche and topic research with 30 video ideas",
+            "Channel name ideas, logo, banner, profile and descriptions",
+            "A 4-week posting calendar",
+            "Two sample scripts"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A launch month with videos ready to post",
+          "includes": [
+            "Everything in Essential",
+            "Four finished videos (landscape or Shorts and Reels)",
+            "Titles, descriptions and thumbnails",
+            "A simple report after the first month"
+          ],
+          "delivery": "10 to 14 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Ongoing production, month after month",
+          "includes": [
+            "Everything in Signature",
+            "A set number of videos each month, agreed in your quote",
+            "Monthly topic research and a short performance report",
+            "Cancel at the end of any month"
+          ],
+          "delivery": "First videos in 10 to 14 working days, then monthly"
+        }
       ],
       "editions": [
-        { "name": "Faceless channel edition", "for": "Creators who don't want to be on camera", "changes": "AI-assisted visuals, stock footage and an AI or recorded voice, with every video checked by a person." },
-        { "name": "Regional language edition", "for": "Channels in Hindi, Marathi, Tamil, Spanish, Arabic and other languages", "changes": "Scripts written in the language from the start, not translated, with titles and tags researched in that language." },
-        { "name": "Expert and coach edition", "for": "Teachers, coaches and professionals building authority", "changes": "Topics drawn from questions your clients ask, with a link to your own booking page or offer." },
-        { "name": "Kids and family edition", "for": "Family, learning and craft channels", "changes": "Content planned around platform rules for children's content, with no personal details of children on screen." }
+        {
+          "name": "Faceless channel edition",
+          "for": "Creators who don't want to be on camera",
+          "changes": "AI-assisted visuals, stock footage and an AI or recorded voice, with every video checked by a person."
+        },
+        {
+          "name": "Regional language edition",
+          "for": "Channels in Hindi, Marathi, Tamil, Spanish, Arabic and other languages",
+          "changes": "Scripts written in the language from the start, not translated, with titles and tags researched in that language."
+        },
+        {
+          "name": "Expert and coach edition",
+          "for": "Teachers, coaches and professionals building authority",
+          "changes": "Topics drawn from questions your clients ask, with a link to your own booking page or offer."
+        },
+        {
+          "name": "Kids and family edition",
+          "for": "Family, learning and craft channels",
+          "changes": "Content planned around platform rules for children's content, with no personal details of children on screen."
+        }
       ]
     },
     "ai-concierge": {
       "packages": [
-        { "name": "Essential", "bestFor": "One person, one assistant, set up safely", "includes": ["A short call about your day", "One AI assistant set up on one device, privacy settings checked", "Ready-made instructions for your five most common tasks", "A one-page cheat sheet"], "delivery": "2 to 4 working days" },
-        { "name": "Signature", "bestFor": "Getting real time back on email, calendar, travel and documents", "includes": ["Everything in Essential", "Setup on your phone and computer", "Shortcuts for email, calendar, travel and documents", "A guided screen-share session", "A check-in a week later"], "delivery": "4 to 6 working days" },
-        { "name": "Complete", "bestFor": "You plus a parent or partner, set up together", "includes": ["Everything in Signature", "A separate, simpler setup for a parent or partner", "Scam and deepfake safety tips for them", "A cheat sheet in their language", "Two check-ins in the first month"], "delivery": "6 to 8 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "One person, one assistant, set up safely",
+          "includes": [
+            "A short call about your day",
+            "One AI assistant set up on one device, privacy settings checked",
+            "Ready-made instructions for your five most common tasks",
+            "A one-page cheat sheet"
+          ],
+          "delivery": "2 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Getting real time back on email, calendar, travel and documents",
+          "includes": [
+            "Everything in Essential",
+            "Setup on your phone and computer",
+            "Shortcuts for email, calendar, travel and documents",
+            "A guided screen-share session",
+            "A check-in a week later"
+          ],
+          "delivery": "4 to 6 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "You plus a parent or partner, set up together",
+          "includes": [
+            "Everything in Signature",
+            "A separate, simpler setup for a parent or partner",
+            "Scam and deepfake safety tips for them",
+            "A cheat sheet in their language",
+            "Two check-ins in the first month"
+          ],
+          "delivery": "6 to 8 working days"
+        }
       ],
       "editions": [
-        { "name": "Parents and grandparents edition", "for": "Older family members new to AI", "changes": "Large-text settings, voice use, a short list of safe tasks and clear warnings about scams and fake calls." },
-        { "name": "Busy professional edition", "for": "Managers, founders and freelancers", "changes": "Inbox triage, meeting notes, travel planning and document drafting, using the tools your employer allows." },
-        { "name": "Student edition", "for": "School and university students", "changes": "Study planning and research help that follows your school's rules on AI, with honest-use guidance." },
-        { "name": "Moving abroad edition", "for": "People relocating to a new country", "changes": "Help with translation, forms, local services and settling-in checklists for your new city." }
+        {
+          "name": "Parents and grandparents edition",
+          "for": "Older family members new to AI",
+          "changes": "Large-text settings, voice use, a short list of safe tasks and clear warnings about scams and fake calls."
+        },
+        {
+          "name": "Busy professional edition",
+          "for": "Managers, founders and freelancers",
+          "changes": "Inbox triage, meeting notes, travel planning and document drafting, using the tools your employer allows."
+        },
+        {
+          "name": "Student edition",
+          "for": "School and university students",
+          "changes": "Study planning and research help that follows your school's rules on AI, with honest-use guidance."
+        },
+        {
+          "name": "Moving abroad edition",
+          "for": "People relocating to a new country",
+          "changes": "Help with translation, forms, local services and settling-in checklists for your new city."
+        }
       ]
     },
     "starter-kits": {
       "packages": [
-        { "name": "Essential", "bestFor": "Looking professional on WhatsApp and Instagram this week", "includes": ["Logo, colours and fonts", "WhatsApp Business setup with a catalogue and quick replies", "Instagram profile set up or tidied up", "Ten launch posts with captions"], "delivery": "4 to 5 working days" },
-        { "name": "Signature", "bestFor": "Being found on Google and taking enquiries online", "includes": ["Everything in Essential", "A one-page website with services, photos and a contact or order form", "Google Business Profile set up or tidied up (where you qualify)", "A month of launch posts"], "delivery": "7 to 10 working days" },
-        { "name": "Complete", "bestFor": "A full launch, with name, brand and a month of content", "includes": ["Everything in Signature", "Name ideas and a simple brand story", "Price-list and order-form design (your prices, your call)", "Two months of posts and a simple content calendar", "A 30-minute handover session"], "delivery": "10 to 14 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "Looking professional on WhatsApp and Instagram this week",
+          "includes": [
+            "Logo, colours and fonts",
+            "WhatsApp Business setup with a catalogue and quick replies",
+            "Instagram profile set up or tidied up",
+            "Ten launch posts with captions"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Being found on Google and taking enquiries online",
+          "includes": [
+            "Everything in Essential",
+            "A one-page website with services, photos and a contact or order form",
+            "Google Business Profile set up or tidied up (where you qualify)",
+            "A month of launch posts"
+          ],
+          "delivery": "7 to 10 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A full launch, with name, brand and a month of content",
+          "includes": [
+            "Everything in Signature",
+            "Name ideas and a simple brand story",
+            "Price-list and order-form design (your prices, your call)",
+            "Two months of posts and a simple content calendar",
+            "A 30-minute handover session"
+          ],
+          "delivery": "10 to 14 working days"
+        }
       ],
       "editions": [
-        { "name": "Tutor and coach edition", "for": "Tutors, music teachers and coaches", "changes": "Booking and enquiry forms, class schedules and parent-friendly messaging." },
-        { "name": "Home baker and food edition", "for": "Home bakers, caterers and tiffin services", "changes": "A menu catalogue, order form and photo touch-ups for food, with allergen notes you supply." },
-        { "name": "Freelancer edition", "for": "Designers, writers, developers and consultants", "changes": "A portfolio-style page, service list and a LinkedIn profile that matches." },
-        { "name": "Beauty and wellness edition", "for": "Salons, makeup artists and yoga or fitness teachers", "changes": "Service menus, booking links and before-and-after posts that respect client consent." }
+        {
+          "name": "Tutor and coach edition",
+          "for": "Tutors, music teachers and coaches",
+          "changes": "Booking and enquiry forms, class schedules and parent-friendly messaging."
+        },
+        {
+          "name": "Home baker and food edition",
+          "for": "Home bakers, caterers and tiffin services",
+          "changes": "A menu catalogue, order form and photo touch-ups for food, with allergen notes you supply."
+        },
+        {
+          "name": "Freelancer edition",
+          "for": "Designers, writers, developers and consultants",
+          "changes": "A portfolio-style page, service list and a LinkedIn profile that matches."
+        },
+        {
+          "name": "Beauty and wellness edition",
+          "for": "Salons, makeup artists and yoga or fitness teachers",
+          "changes": "Service menus, booking links and before-and-after posts that respect client consent."
+        },
+        {
+          "name": "Local shop edition",
+          "for": "Shops, cafes, salons and repair services serving one neighbourhood",
+          "changes": "Google profile in your local languages, WhatsApp catalogue, opening hours and offers posts."
+        }
       ]
     },
     "digital-products": {
       "packages": [
-        { "name": "Essential", "bestFor": "One ready-made pack or template", "includes": ["One prompt pack, template or mini-course from our list", "Set up in the app you use", "A short how-to guide"], "delivery": "1 to 2 working days" },
-        { "name": "Signature", "bestFor": "A bundle for one goal, such as a job hunt, a wedding or exams", "includes": ["Three products chosen around one goal", "Small changes to fit your situation", "A short how-to video"], "delivery": "2 to 4 working days" },
-        { "name": "Complete", "bestFor": "A template or mini-course made to your own needs", "includes": ["A custom template or mini-course built from your brief", "Video walk-through", "One round of changes"], "delivery": "5 to 8 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "One ready-made pack or template",
+          "includes": [
+            "One prompt pack, template or mini-course from our list",
+            "Set up in the app you use",
+            "A short how-to guide"
+          ],
+          "delivery": "1 to 2 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A bundle for one goal, such as a job hunt, a wedding or exams",
+          "includes": [
+            "Three products chosen around one goal",
+            "Small changes to fit your situation",
+            "A short how-to video"
+          ],
+          "delivery": "2 to 4 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A template or mini-course made to your own needs",
+          "includes": [
+            "A custom template or mini-course built from your brief",
+            "Video walk-through",
+            "One round of changes"
+          ],
+          "delivery": "5 to 8 working days"
+        }
       ],
       "editions": [
-        { "name": "Job hunt bundle", "for": "Job seekers", "changes": "Job-hunting prompt pack, application tracker and an interview prep sheet." },
-        { "name": "Wedding planner bundle", "for": "Couples and families planning a wedding", "changes": "Wedding planner template, guest and budget sheet and guest message prompts." },
-        { "name": "Exam season bundle", "for": "Students and parents", "changes": "Study planner, studying prompt pack and a revision timetable." },
-        { "name": "Safe AI for families bundle", "for": "Parents and older family members", "changes": "AI for parents and spot-a-deepfake mini-courses, with a printable family safety sheet." }
+        {
+          "name": "Job hunt bundle",
+          "for": "Job seekers",
+          "changes": "Job-hunting prompt pack, application tracker and an interview prep sheet."
+        },
+        {
+          "name": "Wedding planner bundle",
+          "for": "Couples and families planning a wedding",
+          "changes": "Wedding planner template, guest and budget sheet and guest message prompts."
+        },
+        {
+          "name": "Exam season bundle",
+          "for": "Students and parents",
+          "changes": "Study planner, studying prompt pack and a revision timetable."
+        },
+        {
+          "name": "Safe AI for families bundle",
+          "for": "Parents and older family members",
+          "changes": "AI for parents and spot-a-deepfake mini-courses, with a printable family safety sheet."
+        }
       ]
     },
     "study-packs": {
       "packages": [
-        { "name": "Essential", "bestFor": "A plan to get from today to the exam", "includes": ["Day-by-day study plan built around the syllabus and time available", "Revision notes for one subject", "One round of changes"], "delivery": "2 to 3 working days" },
-        { "name": "Signature", "bestFor": "Revision for several subjects with practice", "includes": ["Study plan", "Revision notes for up to three subjects", "Practice question sets with worked answers", "A weekly check-in plan"], "delivery": "5 to 7 working days" },
-        { "name": "Complete", "bestFor": "Full exam prep, including short revision videos", "includes": ["Everything in Signature", "Notes and practice for up to five subjects", "Short revision videos for the hardest topics", "Notes in a second language if needed"], "delivery": "8 to 12 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "A plan to get from today to the exam",
+          "includes": [
+            "Day-by-day study plan built around the syllabus and time available",
+            "Revision notes for one subject",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Revision for several subjects with practice",
+          "includes": [
+            "Study plan",
+            "Revision notes for up to three subjects",
+            "Practice question sets with worked answers",
+            "A weekly check-in plan"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Full exam prep, including short revision videos",
+          "includes": [
+            "Everything in Signature",
+            "Notes and practice for up to five subjects",
+            "Short revision videos for the hardest topics",
+            "Notes in a second language if needed"
+          ],
+          "delivery": "8 to 12 working days"
+        }
       ],
       "editions": [
-        { "name": "US edition", "for": "SAT, ACT and AP students", "changes": "Plans and practice set out by the exam's sections and the time left to test day." },
-        { "name": "UK edition", "for": "GCSE and A-level students", "changes": "Plans and notes organised by exam board specification and paper." },
-        { "name": "IB and international schools edition", "for": "IB Diploma and international curriculum students", "changes": "Revision by subject guide, with time set aside for coursework deadlines." },
-        { "name": "India edition", "for": "CBSE, ICSE and state boards, JEE, NEET and CUET", "changes": "Plans built around the board or entrance exam syllabus, in English or a regional language." },
-        { "name": "Adult learner edition", "for": "Professional certificates and language exams such as IELTS", "changes": "Short daily sessions that fit around work, with practice in the exam's format." }
+        {
+          "name": "US edition",
+          "for": "SAT, ACT and AP students",
+          "changes": "Plans and practice set out by the exam's sections and the time left to test day."
+        },
+        {
+          "name": "UK edition",
+          "for": "GCSE and A-level students",
+          "changes": "Plans and notes organised by exam board specification and paper."
+        },
+        {
+          "name": "IB and international schools edition",
+          "for": "IB Diploma and international curriculum students",
+          "changes": "Revision by subject guide, with time set aside for coursework deadlines."
+        },
+        {
+          "name": "India edition",
+          "for": "CBSE, ICSE and state boards, JEE, NEET and CUET",
+          "changes": "Plans built around the board or entrance exam syllabus, in English or a regional language."
+        },
+        {
+          "name": "Adult learner edition",
+          "for": "Professional certificates and language exams such as IELTS",
+          "changes": "Short daily sessions that fit around work, with practice in the exam's format."
+        }
       ]
     },
     "ai-coaching": {
       "packages": [
-        { "name": "Essential", "bestFor": "One session to get started on your own tasks", "includes": ["A short questionnaire about your work and tools", "One online session working on your own tasks", "A starter prompt library saved in your tool", "A written summary of what to practise next"], "delivery": "Session booked within 3 to 5 working days" },
-        { "name": "Signature", "bestFor": "Building a real habit over a few weeks", "includes": ["Questionnaire", "Three sessions over three to four weeks", "A personal prompt library that grows each session", "Rules on what not to paste into AI and how to check answers", "Written summaries after each session"], "delivery": "Sessions over 3 to 4 weeks" },
-        { "name": "Complete", "bestFor": "Making AI part of your work or side business", "includes": ["Everything in Signature", "Six sessions over six to eight weeks", "One small workflow built with you, such as an email or research routine", "Email questions between sessions"], "delivery": "Sessions over 6 to 8 weeks" }
+        {
+          "name": "Essential",
+          "bestFor": "One session to get started on your own tasks",
+          "includes": [
+            "A short questionnaire about your work and tools",
+            "One online session working on your own tasks",
+            "A starter prompt library saved in your tool",
+            "A written summary of what to practise next"
+          ],
+          "delivery": "Session booked within 3 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Building a real habit over a few weeks",
+          "includes": [
+            "Questionnaire",
+            "Three sessions over three to four weeks",
+            "A personal prompt library that grows each session",
+            "Rules on what not to paste into AI and how to check answers",
+            "Written summaries after each session"
+          ],
+          "delivery": "Sessions over 3 to 4 weeks"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Making AI part of your work or side business",
+          "includes": [
+            "Everything in Signature",
+            "Six sessions over six to eight weeks",
+            "One small workflow built with you, such as an email or research routine",
+            "Email questions between sessions"
+          ],
+          "delivery": "Sessions over 6 to 8 weeks"
+        }
       ],
       "editions": [
-        { "name": "Job role edition", "for": "Marketers, teachers, HR, finance, sales and operations staff", "changes": "Sessions built around tasks from your role, using the tools your employer allows." },
-        { "name": "Small business owner edition", "for": "Shop owners, freelancers and side businesses", "changes": "Customer replies, product descriptions, simple bookkeeping help and social posts." },
-        { "name": "Over-60s edition", "for": "Retirees and older learners", "changes": "A slower pace, voice-first use and a strong focus on safety and scams." },
-        { "name": "Student edition", "for": "Students who want to use AI honestly and well", "changes": "Research, note-taking and revision, following your school's rules on AI." }
+        {
+          "name": "Job role edition",
+          "for": "Marketers, teachers, HR, finance, sales and operations staff",
+          "changes": "Sessions built around tasks from your role, using the tools your employer allows."
+        },
+        {
+          "name": "Small business owner edition",
+          "for": "Shop owners, freelancers and side businesses",
+          "changes": "Customer replies, product descriptions, simple bookkeeping help and social posts."
+        },
+        {
+          "name": "Over-60s edition",
+          "for": "Retirees and older learners",
+          "changes": "A slower pace, voice-first use and a strong focus on safety and scams."
+        },
+        {
+          "name": "Student edition",
+          "for": "Students who want to use AI honestly and well",
+          "changes": "Research, note-taking and revision, following your school's rules on AI."
+        },
+        {
+          "name": "Freelancer and gig worker edition",
+          "for": "Freelancers and gig workers who want to save admin time",
+          "changes": "Lessons on writing bids, replying to clients, invoicing and tracking income with AI."
+        }
       ]
     },
     "research-reports": {
       "packages": [
-        { "name": "Essential", "bestFor": "Comparing up to three options quickly", "includes": ["Up to three options compared", "Up to five criteria you choose", "A sourced comparison table", "A one-page summary"], "delivery": "3 to 4 working days" },
-        { "name": "Signature", "bestFor": "Bigger decisions such as a university or a city move", "includes": ["Up to five options compared", "Up to eight criteria", "A scored comparison table with every fact linked", "Trade-offs and questions to ask before you decide", "One round of follow-up questions"], "delivery": "5 to 7 working days" },
-        { "name": "Complete", "bestFor": "Life-changing decisions that need depth", "includes": ["Up to eight options compared", "Custom criteria and weighting", "A short call to walk through the findings", "Two rounds of follow-up questions"], "delivery": "8 to 10 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "Comparing up to three options quickly",
+          "includes": [
+            "Up to three options compared",
+            "Up to five criteria you choose",
+            "A sourced comparison table",
+            "A one-page summary"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Bigger decisions such as a university or a city move",
+          "includes": [
+            "Up to five options compared",
+            "Up to eight criteria",
+            "A scored comparison table with every fact linked",
+            "Trade-offs and questions to ask before you decide",
+            "One round of follow-up questions"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Life-changing decisions that need depth",
+          "includes": [
+            "Up to eight options compared",
+            "Custom criteria and weighting",
+            "A short call to walk through the findings",
+            "Two rounds of follow-up questions"
+          ],
+          "delivery": "8 to 10 working days"
+        }
       ],
       "editions": [
-        { "name": "Study abroad edition", "for": "Students and parents choosing universities in the US, UK, Europe, Canada or ANZ", "changes": "Courses, entry requirements, costs you can check at the source, visa basics and graduate outcomes where published." },
-        { "name": "Moving abroad edition", "for": "People choosing a city or country to move to", "changes": "Cost of living, housing, schools, healthcare access and visa routes, each linked to an official source." },
-        { "name": "School choice edition", "for": "Parents choosing a school", "changes": "Curriculum, inspection or accreditation reports where public, travel time and questions to ask on a visit." },
-        { "name": "Big purchase edition", "for": "Cars, laptops, phones and appliances", "changes": "Specs, running costs and reliability sources compared against how you will use it." }
+        {
+          "name": "Study abroad edition",
+          "for": "Students and parents choosing universities in the US, UK, Europe, Canada or ANZ",
+          "changes": "Courses, entry requirements, costs you can check at the source, visa basics and graduate outcomes where published."
+        },
+        {
+          "name": "Moving abroad edition",
+          "for": "People choosing a city or country to move to",
+          "changes": "Cost of living, housing, schools, healthcare access and visa routes, each linked to an official source."
+        },
+        {
+          "name": "School choice edition",
+          "for": "Parents choosing a school",
+          "changes": "Curriculum, inspection or accreditation reports where public, travel time and questions to ask on a visit."
+        },
+        {
+          "name": "Big purchase edition",
+          "for": "Cars, laptops, phones and appliances",
+          "changes": "Specs, running costs and reliability sources compared against how you will use it."
+        }
       ]
     },
     "family-digital-safety": {
       "packages": [
-        { "name": "Essential", "bestFor": "One person, secured in one session", "includes": ["A short questionnaire", "One guided screen-share session for one person", "Two-step sign-in, backups and privacy settings switched on", "A one-page checklist"], "delivery": "Session booked within 3 to 5 working days" },
-        { "name": "Signature", "bestFor": "A couple or a parent and adult child", "includes": ["Sessions for up to two people", "A walk-through of common scams, including AI voice cloning and fake video calls", "A family code word plan", "Checklists in your language"], "delivery": "Sessions within 5 to 7 working days" },
-        { "name": "Complete", "bestFor": "The whole family, including teenagers", "includes": ["Sessions for up to five people", "Teen privacy and social media settings, agreed with them", "A written family safety plan and what to do if someone is targeted", "A check-in a month later"], "delivery": "Sessions within 7 to 10 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "One person, secured in one session",
+          "includes": [
+            "A short questionnaire",
+            "One guided screen-share session for one person",
+            "Two-step sign-in, backups and privacy settings switched on",
+            "A one-page checklist"
+          ],
+          "delivery": "Session booked within 3 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A couple or a parent and adult child",
+          "includes": [
+            "Sessions for up to two people",
+            "A walk-through of common scams, including AI voice cloning and fake video calls",
+            "A family code word plan",
+            "Checklists in your language"
+          ],
+          "delivery": "Sessions within 5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "The whole family, including teenagers",
+          "includes": [
+            "Sessions for up to five people",
+            "Teen privacy and social media settings, agreed with them",
+            "A written family safety plan and what to do if someone is targeted",
+            "A check-in a month later"
+          ],
+          "delivery": "Sessions within 7 to 10 working days"
+        }
       ],
       "editions": [
-        { "name": "Parents abroad edition", "for": "Adult children living in another country from their parents", "changes": "Sessions in your parents' language and time zone, with a plan for how to verify urgent money requests." },
-        { "name": "Teen edition", "for": "Families with teenagers", "changes": "Privacy, location sharing and sextortion awareness, covered respectfully and with the teen in the room." },
-        { "name": "Banking and payments edition", "for": "Anyone who banks or pays on their phone", "changes": "Settings and habits for your bank's app, cards and local payment apps such as UPI, Zelle or PayNow." }
+        {
+          "name": "Parents abroad edition",
+          "for": "Adult children living in another country from their parents",
+          "changes": "Sessions in your parents' language and time zone, with a plan for how to verify urgent money requests."
+        },
+        {
+          "name": "Teen edition",
+          "for": "Families with teenagers",
+          "changes": "Privacy, location sharing and sextortion awareness, covered respectfully and with the teen in the room."
+        },
+        {
+          "name": "Banking and payments edition",
+          "for": "Anyone who banks or pays on their phone",
+          "changes": "Settings and habits for your bank's app, cards and local payment apps such as UPI, Zelle or PayNow."
+        }
       ]
     },
     "life-admin-organiser": {
       "packages": [
-        { "name": "Essential", "bestFor": "Documents sorted and renewals on reminders", "includes": ["A short call", "Folder structure and naming rules in your cloud storage", "A renewals tracker with calendar reminders", "A short guide to keep it up to date"], "delivery": "3 to 5 working days" },
-        { "name": "Signature", "bestFor": "A household that wants bills and budget under control", "includes": ["Everything in Essential", "Bills and subscriptions sheet", "A simple monthly budget", "A shared family calendar"], "delivery": "5 to 7 working days" },
-        { "name": "Complete", "bestFor": "Two households, such as yours and a parent's", "includes": ["Everything in Signature", "A second set-up for a parent's paperwork", "An emergency information sheet for the family", "A check-in a month later"], "delivery": "8 to 10 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "Documents sorted and renewals on reminders",
+          "includes": [
+            "A short call",
+            "Folder structure and naming rules in your cloud storage",
+            "A renewals tracker with calendar reminders",
+            "A short guide to keep it up to date"
+          ],
+          "delivery": "3 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A household that wants bills and budget under control",
+          "includes": [
+            "Everything in Essential",
+            "Bills and subscriptions sheet",
+            "A simple monthly budget",
+            "A shared family calendar"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Two households, such as yours and a parent's",
+          "includes": [
+            "Everything in Signature",
+            "A second set-up for a parent's paperwork",
+            "An emergency information sheet for the family",
+            "A check-in a month later"
+          ],
+          "delivery": "8 to 10 working days"
+        }
       ],
       "editions": [
-        { "name": "Expat and NRI edition", "for": "People managing paperwork in two countries", "changes": "Separate folders and reminders for each country, including passport, visa and tax deadlines you give us." },
-        { "name": "New parents edition", "for": "Families with a new baby", "changes": "Vaccination and check-up reminders, document checklist and a shared calendar for both parents." },
-        { "name": "Caring for a parent edition", "for": "Adult children helping an older parent", "changes": "Medical, insurance and pension paperwork organised, with shared access you control." }
+        {
+          "name": "Expat and NRI edition",
+          "for": "People managing paperwork in two countries",
+          "changes": "Separate folders and reminders for each country, including passport, visa and tax deadlines you give us."
+        },
+        {
+          "name": "New parents edition",
+          "for": "Families with a new baby",
+          "changes": "Vaccination and check-up reminders, document checklist and a shared calendar for both parents."
+        },
+        {
+          "name": "Caring for a parent edition",
+          "for": "Adult children helping an older parent",
+          "changes": "Medical, insurance and pension paperwork organised, with shared access you control."
+        }
       ]
     },
     "event-planning-kit": {
       "packages": [
-        { "name": "Essential", "bestFor": "A small event with a clear plan", "includes": ["Countdown timeline", "Budget, guest list and RSVP tracker", "Guest messages: invite, reminder and thank-you"], "delivery": "2 to 3 working days" },
-        { "name": "Signature", "bestFor": "A party or function with vendors to manage", "includes": ["Everything in Essential", "Vendor checklists and questions to ask", "An online RSVP form", "A digital invite card"], "delivery": "4 to 5 working days" },
-        { "name": "Complete", "bestFor": "A wedding or multi-day celebration", "includes": ["Everything in Signature", "A plan per event or function", "A short video invite from our occasion videos", "Day-of run sheet for the family and vendors"], "delivery": "6 to 8 working days" }
+        {
+          "name": "Essential",
+          "bestFor": "A small event with a clear plan",
+          "includes": [
+            "Countdown timeline",
+            "Budget, guest list and RSVP tracker",
+            "Guest messages: invite, reminder and thank-you"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A party or function with vendors to manage",
+          "includes": [
+            "Everything in Essential",
+            "Vendor checklists and questions to ask",
+            "An online RSVP form",
+            "A digital invite card"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A wedding or multi-day celebration",
+          "includes": [
+            "Everything in Signature",
+            "A plan per event or function",
+            "A short video invite from our occasion videos",
+            "Day-of run sheet for the family and vendors"
+          ],
+          "delivery": "6 to 8 working days"
+        }
       ],
       "editions": [
-        { "name": "Indian wedding edition", "for": "Multi-function weddings in India or abroad", "changes": "A timeline and guest sheet per function, with travel and accommodation tracking for out-of-town guests." },
-        { "name": "Destination event edition", "for": "Weddings and reunions in another city or country", "changes": "Guest travel, visa reminders, room blocks and a guest information page." },
-        { "name": "Milestone birthday edition", "for": "18th, 21st, 40th, 50th, 60th and 80th birthdays", "changes": "A surprise-friendly plan, guest messages and a memory collection from friends and family." },
-        { "name": "Religious and cultural edition", "for": "Pujas, naming ceremonies, bar and bat mitzvahs, Eid and Christmas gatherings", "changes": "Timings and checklists that follow the occasion's customs, which you confirm." }
+        {
+          "name": "Indian wedding edition",
+          "for": "Multi-function weddings in India or abroad",
+          "changes": "A timeline and guest sheet per function, with travel and accommodation tracking for out-of-town guests."
+        },
+        {
+          "name": "Destination event edition",
+          "for": "Weddings and reunions in another city or country",
+          "changes": "Guest travel, visa reminders, room blocks and a guest information page."
+        },
+        {
+          "name": "Milestone birthday edition",
+          "for": "18th, 21st, 40th, 50th, 60th and 80th birthdays",
+          "changes": "A surprise-friendly plan, guest messages and a memory collection from friends and family."
+        },
+        {
+          "name": "Religious and cultural edition",
+          "for": "Pujas, naming ceremonies, bar and bat mitzvahs, Eid and Christmas gatherings",
+          "changes": "Timings and checklists that follow the occasion's customs, which you confirm."
+        }
+      ]
+    },
+    "freelancer-client-kit": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "One platform profile done properly",
+          "includes": [
+            "One marketplace or LinkedIn profile",
+            "Two proposal templates",
+            "A bid-tailoring checklist",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Freelancers bidding regularly",
+          "includes": [
+            "Everything in Essential",
+            "A second profile so marketplace and LinkedIn match",
+            "Three proposal templates",
+            "Two portfolio case studies",
+            "Follow-up messages"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Moving up to better clients",
+          "includes": [
+            "Everything in Signature",
+            "Three portfolio case studies and a one-page portfolio site",
+            "A service menu and client onboarding questionnaire",
+            "A 30-minute call to plan your next month of bids"
+          ],
+          "delivery": "6 to 8 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Upwork edition",
+          "for": "Freelancers who bid on Upwork projects",
+          "changes": "Profile, specialised profiles and proposals shaped for how Upwork clients compare bids."
+        },
+        {
+          "name": "Fiverr edition",
+          "for": "Sellers who list gigs on Fiverr",
+          "changes": "Gig titles, descriptions, package wording and FAQs written for Fiverr buyers."
+        },
+        {
+          "name": "Creative edition",
+          "for": "Designers, video editors, photographers and illustrators",
+          "changes": "Case studies built around your visuals, with captions and a portfolio layout."
+        },
+        {
+          "name": "Tech edition",
+          "for": "Developers, data and no-code freelancers",
+          "changes": "Case studies with the stack, scope and outcome, and proposals with clear milestones."
+        }
+      ]
+    },
+    "gig-worker-money-kit": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "One or two apps and a simple setup",
+          "includes": [
+            "Earnings and expense tracker",
+            "Monthly summary tab",
+            "A weekly receipt routine",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Several apps plus direct clients",
+          "includes": [
+            "Everything in Essential",
+            "Tabs for each app and direct client",
+            "An invoice template and client list",
+            "A short video walkthrough"
+          ],
+          "delivery": "3 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Getting ready for tax season",
+          "includes": [
+            "Everything in Signature",
+            "A tax-season record pack for your country",
+            "A summary sheet for your accountant",
+            "A 30-minute setup call"
+          ],
+          "delivery": "5 to 7 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Drivers and riders edition",
+          "for": "Ride-hailing, delivery and courier work",
+          "changes": "Mileage, fuel or charging, vehicle and phone costs, and earnings per hour on the road."
+        },
+        {
+          "name": "Home services edition",
+          "for": "Cleaners, electricians, plumbers, beauticians and tutors booked through apps",
+          "changes": "Job log, materials and travel costs, and an invoice for repeat clients."
+        },
+        {
+          "name": "Online freelancer edition",
+          "for": "People paid through marketplaces and directly",
+          "changes": "Platform fees, currency conversion and income by client."
+        },
+        {
+          "name": "Multiple income edition",
+          "for": "A job plus gig or side income",
+          "changes": "Separates salary from gig income and shows the side income on its own."
+        }
       ]
     }
   }
