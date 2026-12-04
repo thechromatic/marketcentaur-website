@@ -70,6 +70,18 @@
     "supplier-data-request-kit",
     "tariff-exposure-brief"
    ]
+  },
+  {
+   "id": "local-business-pack",
+   "name": "Local Business Pack",
+   "tagline": "For shops, clinics, salons, restaurants and trades: be found in local and AI search in your customers' languages, answer every call and message, and keep reviews moving.",
+   "timeline": "3–5 weeks",
+   "offerIds": [
+    "local-language-ai-visibility-audit",
+    "chatgpt-business-profile-setup",
+    "ai-voice-front-desk",
+    "review-reputation-monitoring"
+   ]
   }
  ],
  "industries": [

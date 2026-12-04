@@ -70,3 +70,31 @@
     }
   });
 })();
+
+// Preselect package and edition from ?package= / ?edition= (links on package cards and /studio/for pages),
+// and from the "Choose" buttons without reloading the page.
+(function () {
+  "use strict";
+  function pick(name, value) {
+    if (!value) return;
+    document.querySelectorAll("form[data-mc-studio] select[name=" + name + "]").forEach(function (sel) {
+      Array.prototype.forEach.call(sel.options, function (o) { if (o.value === value || o.text === value) sel.value = o.value; });
+    });
+  }
+  function fromUrl() {
+    var q = new URLSearchParams(location.search);
+    pick("studio_package", q.get("package"));
+    pick("edition", q.get("edition"));
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("[data-pick-package],[data-pick-edition]");
+    if (!a) return;
+    e.preventDefault();
+    pick("studio_package", a.getAttribute("data-pick-package"));
+    pick("edition", a.getAttribute("data-pick-edition"));
+    var brief = document.getElementById("brief");
+    if (brief) brief.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
+  });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fromUrl); else fromUrl();
+})();

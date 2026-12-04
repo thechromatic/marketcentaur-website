@@ -1,0 +1,356 @@
+{
+  "_readme": "Studio collections: one landing page per life moment or audience at /studio/for/<slug>, grouping offers (ids from offers.json) with the edition and package that usually fit. Built by scripts/build-studio.mjs. These are the shared landing pages for B2C marketing: seasonal pushes and social posts link here. No prices.",
+  "collections": [
+    {
+      "slug": "weddings-and-celebrations",
+      "name": "Weddings and celebrations",
+      "tag": "Life moments",
+      "title": "Wedding and Celebration Help: Video Invites and Planning Kits",
+      "description": "Video invites, save-the-dates, planning kits, guest messages and profiles for weddings, birthdays and family celebrations anywhere. Send a brief, get a quote.",
+      "h1": "Everything for your wedding or celebration, done for you",
+      "lead": "From the first save-the-date to the thank-you message: video invites, a planning kit your family can share, guest messages and profiles, in the languages your guests speak.",
+      "short": "MarketCentaur Studio helps couples and families plan and share weddings, birthdays and family events. We make personalised video invites and save-the-dates, a shared planning kit with timeline, budget and RSVP tracker, and guest messages in your languages. Send a short brief, get an emailed quote, and a person checks everything before it reaches you.",
+      "picks": [
+        {
+          "offer": "occasion-videos",
+          "edition": "Indian wedding edition",
+          "package": "Signature",
+          "why": "A video invite or save-the-date your guests can open on WhatsApp or Instagram."
+        },
+        {
+          "offer": "event-planning-kit",
+          "edition": "Indian wedding edition",
+          "package": "Complete",
+          "why": "One shared plan for timeline, budget, guests, vendors and the day itself."
+        },
+        {
+          "offer": "digital-products",
+          "edition": "Wedding planner bundle",
+          "package": "Signature",
+          "why": "Ready-made templates if you'd rather plan it yourself."
+        },
+        {
+          "offer": "profile-glow-up",
+          "edition": "Matrimonial biodata edition",
+          "package": "Signature",
+          "why": "Before the wedding: a biodata or profile that reads like you."
+        }
+      ],
+      "bundle": "Planning a wedding? Ask for the occasion video and event planning kit together in one brief: one quote, one shared style for invites, messages and RSVP form.",
+      "faq": [
+        [
+          "Can you make invites in more than one language?",
+          "Yes. Tell us the languages in the brief. We can put two or three languages in one video or make a separate version for each group of guests."
+        ],
+        [
+          "How early should we order a wedding video invite?",
+          "Send the brief as soon as you have the date and venue. Our Signature video usually takes 4 to 6 working days after payment and complete materials, and the quote confirms the date."
+        ],
+        [
+          "Do you plan the wedding or book vendors?",
+          "No. We give you the plan, trackers, checklists and messages, and you or your planner book the vendors. That keeps every decision with your family."
+        ]
+      ]
+    },
+    {
+      "slug": "job-seekers",
+      "name": "Job seekers and career changers",
+      "tag": "Careers",
+      "title": "Job Search Help: Resume, LinkedIn and AI Coaching",
+      "description": "Resume and LinkedIn rewrites for the country you're applying in, interview talking points and AI coaching for your job search. Send a brief, get a quote.",
+      "h1": "Land your next role with a resume, profile and plan that fit",
+      "lead": "A resume written for the country and role you're targeting, a LinkedIn profile that tells the same story, and the AI skills employers now ask about.",
+      "short": "MarketCentaur Studio helps job seekers and career changers with a resume in the format employers in their target country expect, a matching LinkedIn profile, cover letter templates and interview talking points. We can also coach you to use AI tools well in your search and your next job. A person reviews every document before it reaches you.",
+      "picks": [
+        {
+          "offer": "career-makeover",
+          "edition": "US resume edition",
+          "package": "Signature",
+          "why": "Resume and LinkedIn rewritten together, aimed at the roles you want. Editions for the UK, EU, Gulf, Singapore and ANZ too."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Job role edition",
+          "package": "Signature",
+          "why": "Show up to interviews already using AI in your field."
+        },
+        {
+          "offer": "digital-products",
+          "edition": "Job hunt bundle",
+          "package": "Signature",
+          "why": "Prompt pack, application tracker and interview prep sheet."
+        },
+        {
+          "offer": "profile-glow-up",
+          "edition": "Professional bio edition",
+          "package": "Essential",
+          "why": "A bio for portfolios, speaker pages and networking."
+        }
+      ],
+      "bundle": "Changing career or country? Pick the Complete career makeover: two versions of your resume, a portfolio page and interview talking points in one order.",
+      "faq": [
+        [
+          "Will you invent experience to fill gaps?",
+          "No. We only write what is true, and we show your real experience in the clearest way. You check every line before you use it."
+        ],
+        [
+          "Can you make a resume for a different country?",
+          "Yes. We have editions for the US, UK and Ireland, the EU, the Gulf, Singapore and Australia and New Zealand, each following that market's usual format."
+        ],
+        [
+          "Do you guarantee interviews?",
+          "No one can. We make your documents clear, accurate and suited to the role, and the rest depends on the market and your applications."
+        ]
+      ]
+    },
+    {
+      "slug": "students-and-parents",
+      "name": "Students and parents",
+      "tag": "Study",
+      "title": "Study Help: Exam Plans and University Research",
+      "description": "Exam study plans and revision packs for SAT, GCSE, A-level, IB, CBSE and more, university comparison reports and honest AI coaching for students.",
+      "h1": "Study plans, exam prep and university choices, sorted",
+      "lead": "Day-by-day plans and revision packs for the exam you're facing, sourced reports to compare universities, and coaching to use AI honestly and well.",
+      "short": "MarketCentaur Studio helps students and parents with day-by-day study plans, revision notes and practice sets for school and entrance exams in the US, UK, India and IB schools. We also research and compare universities or courses with every fact linked to its source, and coach students to use AI within their school's rules.",
+      "picks": [
+        {
+          "offer": "study-packs",
+          "edition": "UK edition",
+          "package": "Signature",
+          "why": "A plan, notes and practice sets for several subjects. Editions for US, IB, India and adult learners too."
+        },
+        {
+          "offer": "research-reports",
+          "edition": "Study abroad edition",
+          "package": "Signature",
+          "why": "Universities or courses compared on the criteria that matter to your family."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Student edition",
+          "package": "Essential",
+          "why": "Use AI for research and revision without breaking school rules."
+        },
+        {
+          "offer": "digital-products",
+          "edition": "Exam season bundle",
+          "package": "Signature",
+          "why": "A study planner and prompt pack to use straight away."
+        }
+      ],
+      "bundle": "Exam year and university choices at once? Send one brief for a study pack and a study abroad report, and we'll quote them together.",
+      "faq": [
+        [
+          "Who places the order for a student under 18?",
+          "A parent or guardian. The brief form asks who is ordering, and we only work with an adult's agreement."
+        ],
+        [
+          "Do you write coursework or assignments?",
+          "No. We make study plans, revision notes and practice material. Students do their own graded work."
+        ],
+        [
+          "Which exams do you cover?",
+          "Common ones include SAT, ACT and AP, GCSE and A-level, the IB Diploma, CBSE and ICSE, JEE, NEET and CUET, and IELTS. Tell us the exam and syllabus in the brief."
+        ]
+      ]
+    },
+    {
+      "slug": "families-and-home",
+      "name": "Families and home",
+      "tag": "Home",
+      "title": "Family Help: Digital Safety, Life Admin, AI Setup",
+      "description": "Family digital safety checks, scam and deepfake awareness, paperwork and renewals organised, and AI assistants set up for you or your parents.",
+      "h1": "A safer, calmer, better organised family life",
+      "lead": "Phones and accounts secured, scams and fake calls explained, paperwork and renewals on reminders, and AI assistants set up for the people who need them most.",
+      "short": "MarketCentaur Studio helps families stay safe online and on top of paperwork. We secure phones and accounts with you on a call, explain scams including AI voice cloning, organise documents, renewals and bills with reminders, and set up AI assistants safely for you or your parents. Everything is done online, in your language.",
+      "picks": [
+        {
+          "offer": "family-digital-safety",
+          "edition": "Parents abroad edition",
+          "package": "Signature",
+          "why": "Two-step sign-in, backups, scam awareness and a family code word plan."
+        },
+        {
+          "offer": "life-admin-organiser",
+          "edition": "Caring for a parent edition",
+          "package": "Signature",
+          "why": "Documents, renewals, bills and a shared calendar in one place."
+        },
+        {
+          "offer": "ai-concierge",
+          "edition": "Parents and grandparents edition",
+          "package": "Complete",
+          "why": "An assistant set up for you and a simpler, safer one for a parent."
+        }
+      ],
+      "bundle": "Looking after parents from a distance? Pair the family digital safety check with the life admin organiser: one brief, one quote, sessions in their time zone.",
+      "faq": [
+        [
+          "Do you need our passwords?",
+          "No. We guide you on a screen-share call while you change settings yourself. We never ask for passwords or one-time codes."
+        ],
+        [
+          "Can you do this for my parents in another country?",
+          "Yes. Sessions run online in their language and time zone, and you can join the call."
+        ],
+        [
+          "What happens to our documents?",
+          "We set up folders and trackers in your own cloud storage. We don't keep copies, and anything you share for the order is deleted on request."
+        ]
+      ]
+    },
+    {
+      "slug": "creators-and-side-businesses",
+      "name": "Creators and side businesses",
+      "tag": "Side hustles",
+      "title": "Help for Creators and Side Businesses: Channels and Sites",
+      "description": "Brand kits, one-page websites, WhatsApp Business, done-for-you YouTube and Instagram channels and AI coaching for solo professionals and creators.",
+      "h1": "Launch your channel or side business without the busywork",
+      "lead": "A brand, a one-page site and launch posts for your side business, or a channel researched, branded and produced for you, with AI coaching to keep going on your own.",
+      "short": "MarketCentaur Studio helps creators and solo professionals launch faster. We set up brand kits, one-page websites, WhatsApp Business and Google profiles, produce done-for-you YouTube and Instagram channels, make templates and mini-courses, and coach you to run the routine work with AI. A person checks every piece before it goes live.",
+      "picks": [
+        {
+          "offer": "starter-kits",
+          "edition": "Tutor and coach edition",
+          "package": "Signature",
+          "why": "Brand kit, one-page site, WhatsApp Business and a month of posts."
+        },
+        {
+          "offer": "creator-channels",
+          "edition": "Faceless channel edition",
+          "package": "Signature",
+          "why": "Research, branding and four finished videos to launch with."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Small business owner edition",
+          "package": "Signature",
+          "why": "Learn to handle replies, posts and descriptions yourself with AI."
+        },
+        {
+          "offer": "digital-products",
+          "edition": null,
+          "package": "Complete",
+          "why": "A custom template or mini-course made to your brief, to use yourself or give to your audience."
+        }
+      ],
+      "bundle": "Starting from zero? Order the starter kit and a launch month of videos together, so your site, profiles and channel look like one brand.",
+      "faq": [
+        [
+          "Do I own what you make?",
+          "Yes. The brand kit, website content, scripts and videos are yours once paid. Licensed music and stock stay under their own licences, which we explain at delivery."
+        ],
+        [
+          "Can you guarantee views or sales?",
+          "No. We set things up properly and produce good content; growth depends on your niche, consistency and audience."
+        ],
+        [
+          "Do you run my accounts for me?",
+          "We can produce content monthly with the creator channels Complete package. You stay the owner of every account and login."
+        ]
+      ]
+    },
+    {
+      "slug": "moving-abroad",
+      "name": "Moving or living abroad",
+      "tag": "Global families",
+      "title": "Moving Abroad Help: City Research, Local CVs, Admin",
+      "description": "Sourced city and country comparisons, CVs in the local format, paperwork across two countries and digital safety for parents back home.",
+      "h1": "Moving abroad or living across two countries? We'll do the legwork",
+      "lead": "Compare cities with every fact sourced, get a CV in the format local employers expect, keep paperwork in two countries on reminders, and keep parents back home safe online.",
+      "short": "MarketCentaur Studio helps people moving abroad or living across two countries. We compare cities and countries using official sources, rewrite your CV in the local format for the US, UK, EU, Gulf, Singapore or ANZ, organise documents and deadlines in both countries, and run digital safety sessions for parents in their own language and time zone.",
+      "picks": [
+        {
+          "offer": "research-reports",
+          "edition": "Moving abroad edition",
+          "package": "Signature",
+          "why": "Cities or countries compared on cost, housing, schools and visa routes, each fact linked."
+        },
+        {
+          "offer": "career-makeover",
+          "edition": "UK and Ireland CV edition",
+          "package": "Complete",
+          "why": "Your CV and LinkedIn in the local format, with a second country version."
+        },
+        {
+          "offer": "life-admin-organiser",
+          "edition": "Expat and NRI edition",
+          "package": "Signature",
+          "why": "Passports, visas, renewals and bills in two countries, on reminders."
+        },
+        {
+          "offer": "family-digital-safety",
+          "edition": "Parents abroad edition",
+          "package": "Signature",
+          "why": "Keep parents safe from scams while you're far away."
+        }
+      ],
+      "bundle": "Relocating for work? Combine the moving abroad report with the career makeover for your new country in one brief.",
+      "faq": [
+        [
+          "Is this immigration or legal advice?",
+          "No. We research and summarise public information and link every source. For visas and tax, check with the official authority or a licensed adviser."
+        ],
+        [
+          "Which countries can you research?",
+          "Any country with public official sources. We most often compare the US, UK, EU countries, the UAE and GCC, Singapore, Australia, New Zealand and Canada."
+        ],
+        [
+          "Can you work in my time zone?",
+          "Yes. Calls are booked in your time zone and the rest of the work runs by email."
+        ]
+      ]
+    },
+    {
+      "slug": "freelancers-and-gig-workers",
+      "name": "Freelancers and gig workers",
+      "tag": "Work for yourself",
+      "title": "Help for Freelancers and Gig Workers: Profiles, Bids and Records",
+      "description": "Marketplace profiles, proposal templates, portfolio case studies, an earnings and records kit, and AI coaching for freelancers and gig workers anywhere.",
+      "h1": "More of the right clients and less admin, for people who work for themselves",
+      "lead": "Profiles and proposals that win better projects, a simple system for earnings and records across apps, and coaching to handle the routine admin with AI.",
+      "short": "MarketCentaur Studio helps freelancers and gig workers anywhere. We write marketplace and LinkedIn profiles, proposal templates and portfolio case studies, set up an earnings and expense tracker across apps with a tax-season record pack, build one-page sites, and coach you to handle bids, replies and invoices with AI. A person checks everything.",
+      "picks": [
+        {
+          "offer": "freelancer-client-kit",
+          "edition": "Upwork edition",
+          "package": "Signature",
+          "why": "Profiles, proposals and case studies that make clients reply."
+        },
+        {
+          "offer": "gig-worker-money-kit",
+          "edition": "Drivers and riders edition",
+          "package": "Signature",
+          "why": "See real take-home per hour across apps and keep records ready."
+        },
+        {
+          "offer": "starter-kits",
+          "edition": "Freelancer edition",
+          "package": "Signature",
+          "why": "A portfolio-style page and service list clients can find."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Freelancer and gig worker edition",
+          "package": "Signature",
+          "why": "Learn to draft bids, replies and invoices with AI in minutes."
+        }
+      ],
+      "bundle": "Going freelance full time? Ask for the client-winning kit and the earnings and records kit in one brief: one quote, and your profiles, invoices and tracker use the same details.",
+      "faq": [
+        [
+          "Do you work with freelancers outside India?",
+          "Yes. Everything is delivered online, and the record pack follows the published guidance of the country you name."
+        ],
+        [
+          "Will you bid or message clients for me?",
+          "No. You keep control of every account and send each bid yourself; we give you templates and checklists."
+        ],
+        [
+          "Is the records kit tax advice?",
+          "No. It organises your records; an accountant or your tax authority confirms what applies to you."
+        ]
+      ]
+    }
+  ]
+}

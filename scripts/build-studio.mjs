@@ -21,6 +21,25 @@ const SITE = 'https://marketcentaur.com';
 const { offers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/offers.json'), 'utf8'));
 const TODAY = new Date().toISOString().slice(0, 10);
 
+// Packages and personalised editions (content/studio/packages.json) and collection pages by life moment
+// (content/studio/collections.json, built to /studio/for/<slug>).
+const PKG = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/packages.json'), 'utf8'));
+const { collections } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/collections.json'), 'utf8'));
+const fail = (msg) => { console.error(`build-studio: ${msg}`); process.exit(1); };
+for (const o of offers) {
+  const p = PKG.offers[o.id];
+  if (!p) fail(`no packages for offer "${o.id}" in packages.json`);
+  if (p.packages.map((x) => x.name).join('|') !== PKG.tiers.join('|')) fail(`offer "${o.id}" packages must be ${PKG.tiers.join(', ')}`);
+  o.packages = p.packages; o.editions = p.editions || [];
+}
+for (const id of Object.keys(PKG.offers)) if (!offers.some((o) => o.id === id)) fail(`packages.json names unknown offer "${id}"`);
+for (const c of collections) for (const k of c.picks) {
+  const o = offers.find((x) => x.id === k.offer);
+  if (!o) fail(`collection "${c.slug}" names unknown offer "${k.offer}"`);
+  if (!PKG.tiers.includes(k.package)) fail(`collection "${c.slug}" names unknown package "${k.package}"`);
+  if (k.edition && !o.editions.some((e) => e.name === k.edition)) fail(`collection "${c.slug}" names unknown edition "${k.edition}" for "${k.offer}"`);
+}
+
 // Business twins: an offer's "forTeams" lists catalog service ids (content/catalog/) for teams and employers.
 const CATALOG = new Map();
 for (const f of ['practices-1.json', 'practices-2.json']) {
@@ -39,6 +58,7 @@ for (const o of offers) {
   const text = JSON.stringify(o);
   if (PRICE.test(text)) { console.error(`build-studio: price-like text in offer "${o.id}"`); process.exit(1); }
 }
+for (const c of collections) if (PRICE.test(JSON.stringify(c))) fail(`price-like text in collection "${c.slug}"`);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const lc = (s) => s.toLowerCase().replace(/\bai\b/g, 'AI');
@@ -62,6 +82,11 @@ const STYLE = `<style>
 .brief{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
 .brief p{color:var(--muted)}
 .sent{display:none;padding:18px 20px;border:1px solid var(--accent);border-radius:12px;font-size:15px;line-height:1.6}
+.pkgs .card h3{margin-bottom:4px}.pkgs .best{color:var(--muted);font-size:14px;margin:0 0 12px}.pkgs .when{font-size:13px;color:var(--accent);font-weight:700;margin:4px 0 14px}
+.pkgs .card.mid{border-color:var(--accent)}
+.eds .card p{font-size:14px}.eds .card .for{color:var(--accent);font-size:13px;font-weight:700;margin:0 0 6px}
+.pick .meta{font-size:13px;color:var(--accent);font-weight:700;margin:0 0 8px}
+.short{font-size:17px;line-height:1.65;max-width:820px;color:var(--muted)}
 .pay{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}.pay span{font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
 @media (max-width:820px){.brief{grid-template-columns:1fr;padding:22px}.leadform .row2{grid-template-columns:1fr}}
 </style>`;
@@ -132,6 +157,27 @@ function teamsSection(o) {
 `;
 }
 
+function packagesSection(o) {
+  return `
+  <section id="packages" aria-labelledby="packages-heading">
+    <div class="sectionhead"><div class="eyebrow">Packages</div><h2 id="packages-heading">Which ${esc(lc(o.short))} package fits?</h2>
+      <p>Three fixed-scope packages. Pick one in the brief, or ask us to suggest one. Your quote confirms the price and delivery date; delivery times count from payment and receiving your materials.</p></div>
+    <div class="grid g3 pkgs">${o.packages.map((p, i) => `<article class="card${i === 1 ? ' mid' : ''}"><div class="tag">${i === 1 ? 'Our usual pick' : 'Package'}</div><h3>${esc(p.name)}</h3><p class="best">${esc(p.bestFor)}</p><ul class="list">${p.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="when">Usual delivery: ${esc(p.delivery)}</p><a class="btn bottom" href="?package=${encodeURIComponent(p.name)}#brief" data-pick-package="${esc(p.name)}">Choose ${esc(p.name)}</a></article>`).join('')}</div>
+  </section>
+`;
+}
+
+function editionsSection(o) {
+  if (!o.editions.length) return '';
+  return `
+  <section id="editions" aria-labelledby="editions-heading">
+    <div class="sectionhead"><div class="eyebrow">Made for you</div><h2 id="editions-heading">Personalised editions</h2>
+      <p>Every order is made for one person or family. These editions shape the work for your country, culture, occasion or stage of life. Any package can be ordered in any edition.</p></div>
+    <div class="grid g3 eds">${o.editions.map((e) => `<article class="card"><h3>${esc(e.name)}</h3><p class="for">${esc(e.for)}</p><p>${esc(e.changes)}</p><a class="textlink bottom" href="?edition=${encodeURIComponent(e.name)}#brief" data-pick-edition="${esc(e.name)}">Choose this edition →</a></article>`).join('')}</div>
+  </section>
+`;
+}
+
 function field(o, f) {
   const id = `f-${o.id}-${f.name}`;
   const req = f.required ? ' required' : '';
@@ -161,6 +207,8 @@ function briefForm(o) {
         <div><label class="small" for="s-email-${o.id}">Email *</label><input id="s-email-${o.id}" type="email" name="email" required autocomplete="email" placeholder="Your quote is sent here"></div></div>
         <div class="row2"><div><label class="small" for="s-wa-${o.id}">WhatsApp or phone (optional)</label><input id="s-wa-${o.id}" type="tel" name="whatsapp" autocomplete="tel" placeholder="With country code"></div>
         <div><label class="small" for="s-country-${o.id}">Country *</label><select id="s-country-${o.id}" name="country" required><option value="">Choose…</option>${COUNTRIES.map((c) => `<option>${c}</option>`).join('')}</select></div></div>
+        <div class="row2"><div>${field(o, { name: 'studio_package', label: 'Package', type: 'select', required: true, options: [...PKG.tiers, 'Not sure, please suggest'] })}</div>
+        <div>${o.editions.length ? field(o, { name: 'edition', label: 'Edition', type: 'select', options: ['Standard', ...o.editions.map((e) => e.name), 'Not sure, please suggest'] }) : ''}</div></div>
         ${o.fields.map((f) => field(o, f)).join('\n        ')}
         <label class="small" for="s-notes-${o.id}">Anything else? (optional)</label>
         <textarea id="s-notes-${o.id}" name="notes" rows="3" data-label="Other notes"></textarea>
@@ -174,7 +222,8 @@ function briefForm(o) {
 function offerPage(o) {
   const url = `/studio/${o.id}`;
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Service', name: o.name, description: o.description, url: SITE + url, serviceType: o.name, audience: { '@type': 'PeopleAudience', audienceType: 'Individuals and families' }, areaServed: 'Worldwide', provider: { '@id': `${SITE}/#organization` } },
+    { '@type': 'Service', name: o.name, description: o.description, url: SITE + url, serviceType: o.name, audience: { '@type': 'PeopleAudience', audienceType: 'Individuals and families' }, areaServed: 'Worldwide', provider: { '@id': `${SITE}/#organization` },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: `${o.name} packages`, itemListElement: o.packages.map((p) => ({ '@type': 'Offer', name: `${o.name}: ${p.name}`, description: `${p.bestFor}. Includes: ${p.includes.join('; ')}. Usual delivery: ${p.delivery}.`, url: `${SITE}${url}#packages` })) } },
     crumbs([['Home', '/'], ['Studio', '/studio'], [o.short, url]]),
     faqLd(o.faq),
   ] };
@@ -200,6 +249,7 @@ function offerPage(o) {
     </div>
   </section>
 
+${packagesSection(o)}${editionsSection(o)}
   <section aria-labelledby="how-heading">
     <div class="sectionhead"><div class="eyebrow">How it works</div><h2 id="how-heading">How do I order?</h2>
       <p>Send a short brief. We reply with a quote by email, with secure payment options. Work starts once you've paid, and a person reviews everything before it reaches you.</p></div>
@@ -231,10 +281,69 @@ ${teamsSection(o)}
 ${TAIL()}`;
 }
 
+function collectionPage(c) {
+  const url = `/studio/for/${c.slug}`;
+  const picks = c.picks.map((k) => ({ ...k, o: offers.find((x) => x.id === k.offer) }));
+  const href = (k) => `/studio/${k.offer}?package=${encodeURIComponent(k.package)}${k.edition ? `&edition=${encodeURIComponent(k.edition)}` : ''}#brief`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', name: `MarketCentaur Studio for ${c.name.toLowerCase()}`, description: c.description, url: SITE + url, publisher: { '@id': `${SITE}/#organization` },
+      mainEntity: { '@type': 'ItemList', itemListElement: picks.map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.o.name, url: `${SITE}/studio/${k.offer}` })) } },
+    crumbs([['Home', '/'], ['Studio', '/studio'], [c.name, url]]),
+    faqLd(c.faq),
+  ] };
+  const others = collections.filter((x) => x.slug !== c.slug);
+  return `${head({ title: c.title, description: c.description, url, ogName: `studio-for-${c.slug}`, ld })}
+<main id="main"><div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">MarketCentaur Studio · ${esc(c.tag)}</div>
+    <h1>${esc(c.h1)}</h1>
+    <p class="lead">${esc(c.lead)}</p>
+    <div class="actions">
+      <a class="btn primary" href="#picks">See what fits</a>
+      <a class="textlink" href="/studio">All Studio services →</a>
+    </div>
+  </header>
+
+  <section aria-label="In short" style="border-top:0;padding-top:0">
+    <p class="short">${esc(c.short)}</p>
+  </section>
+
+  <section id="picks" aria-labelledby="picks-heading">
+    <div class="sectionhead"><div class="eyebrow">Our picks</div><h2 id="picks-heading">What can Studio do for ${esc(lc(c.name))}?</h2>
+      <p>Each pick shows the edition and package that usually fit. You can change both in the brief, and every order gets its own quote by email.</p></div>
+    <div class="grid g2">${picks.map((k) => `<article class="card pick"><div class="tag">${esc(k.o.tag)}</div><h3>${esc(k.o.name)}</h3><p class="meta">${k.edition ? `${esc(k.edition)} · ` : ''}${esc(k.package)} package</p><p>${esc(k.why)}</p><div class="actions" style="margin-top:auto"><a class="btn" href="${href(k)}">Send a brief</a><a class="textlink" href="/studio/${k.offer}#packages">Compare packages →</a></div></article>`).join('')}</div>
+    <p style="color:var(--muted);margin-top:22px"><strong style="color:var(--text)">Ordering more than one?</strong> ${esc(c.bundle)}</p>
+  </section>
+
+  <section aria-labelledby="how-heading">
+    <div class="sectionhead"><div class="eyebrow">How it works</div><h2 id="how-heading">How does ordering work?</h2>
+      <p>No sign-up and no payment up front. ${PAY_TEXT}</p></div>
+    <div class="grid g3">
+      <div class="step"><div class="n">STEP 1</div><h3>Send a brief</h3><p>Pick a service, a package and an edition, and tell us what you need and by when.</p></div>
+      <div class="step"><div class="n">STEP 2</div><h3>Get your quote</h3><p>We email the price, delivery date and secure payment options, usually within one working day.</p></div>
+      <div class="step"><div class="n">STEP 3</div><h3>Review and receive</h3><p>We make it, a person reviews it, you see a first version, and we deliver the final files after your changes.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-heading">
+    <div class="sectionhead"><div class="eyebrow">FAQ</div><h2 id="faq-heading">Questions from ${esc(lc(c.name))}</h2></div>
+    ${faqHtml(c.faq)}
+  </section>
+
+  <section aria-labelledby="more-heading">
+    <div class="sectionhead"><div class="eyebrow">More from Studio</div><h2 id="more-heading">Studio for other moments</h2></div>
+    <div class="grid g3">${others.slice(0, 3).map((x) => `<a class="card" href="/studio/for/${x.slug}"><div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.lead)}</p><span class="textlink bottom">See picks →</span></a>`).join('')}</div>
+  </section>
+</div></main>
+
+${TAIL()}`;
+}
+
 const HUB_FAQ = [
   ['What is MarketCentaur Studio?', 'Studio is the part of MarketCentaur that makes things for individuals and families: videos, profiles, career documents, channels, study packs and personal AI setups. We use AI tools to work quickly, and a person reviews every piece before it reaches you.'],
   ['Why don\'t you show prices on the website?', 'Every order is a little different: the language, the length, the deadline and the extras all change the work. So you send a short brief and we email an exact quote, with secure payment options, usually within one working day. You pay only if you accept it.'],
   ['How can I pay?', `${PAY_TEXT} The options are listed in your quote email.`],
+  ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists what is included and its usual delivery time; your quote confirms the price and date.'],
   ['What if I want changes?', 'Each order includes one round of changes after you see the first version. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.'],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
   ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, and quotes are in your region\'s currency.'],
@@ -269,9 +378,15 @@ function hubPage() {
     <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${esc(o.name)}</h3><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
   </section>
 
+  <section id="moments" aria-labelledby="moments-heading">
+    <div class="sectionhead"><div class="eyebrow">Shop by life moment</div><h2 id="moments-heading">What are you working on?</h2>
+      <p>Our picks for common moments, with the package and edition that usually fit.</p></div>
+    <div class="grid g3">${collections.map((c) => `<a class="card" href="/studio/for/${c.slug}"><div class="tag">${esc(c.tag)}</div><h3>${esc(c.name)}</h3><p>${esc(c.lead)}</p><span class="textlink bottom">See picks →</span></a>`).join('')}</div>
+  </section>
+
   <section aria-labelledby="how-heading">
     <div class="sectionhead"><div class="eyebrow">How it works</div><h2 id="how-heading">How does ordering work?</h2>
-      <p>No sign-up and no payment up front. You see the exact price before you decide.</p></div>
+      <p>No sign-up and no payment up front. Every service has three fixed-scope packages (Essential, Signature and Complete) and personalised editions for your country, culture or occasion. You see the exact price before you decide.</p></div>
     <div class="grid g3">
       <div class="step"><div class="n">STEP 1</div><h3>Send a brief</h3><p>Pick a service and fill in a short form: what you need, by when, in which language. Share photos or documents by link.</p></div>
       <div class="step"><div class="n">STEP 2</div><h3>Get your quote</h3><p>We email the price, delivery time and secure payment options, usually within one working day.</p></div>
@@ -314,6 +429,8 @@ ${TAIL()}`;
 fs.mkdirSync(path.join(ROOT, 'studio'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'studio.html'), hubPage());
 for (const o of offers) fs.writeFileSync(path.join(ROOT, 'studio', `${o.id}.html`), offerPage(o));
+fs.mkdirSync(path.join(ROOT, 'studio', 'for'), { recursive: true });
+for (const c of collections) fs.writeFileSync(path.join(ROOT, 'studio', 'for', `${c.slug}.html`), collectionPage(c));
 
 // sitemap.xml and llms.txt entries between Studio markers.
 function between(file, start, end, body, anchor) {
@@ -324,12 +441,12 @@ function between(file, start, end, body, anchor) {
   else s = anchor(s, block);
   fs.writeFileSync(p, s);
 }
-const urls = ['/studio', ...offers.map((o) => `/studio/${o.id}`)];
+const urls = ['/studio', ...offers.map((o) => `/studio/${o.id}`), ...collections.map((c) => `/studio/for/${c.slug}`)];
 between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.name}](${SITE}/studio/${o.id}): ${o.card}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.
@@ -348,4 +465,4 @@ ${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map
   </section>`,
   (s, b) => s.replace('  <!-- 6. PROOF -->', `${b}\n\n  <!-- 6. PROOF -->`));
 
-console.log(`build-studio: wrote studio.html and ${offers.length} offer pages`);
+console.log(`build-studio: wrote studio.html, ${offers.length} offer pages and ${collections.length} collection pages`);

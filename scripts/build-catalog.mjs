@@ -156,6 +156,27 @@ function offerCard(o) {
   return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
 }
 
+// Tailoring block on every practice page: the same service in three scopes, shaped by industry,
+// region, size, language and regulation. Region and industry links point at existing pages.
+const SCOPES = [
+  ['Starter', 'One team, one site or one market. The fastest way to prove the change works.'],
+  ['Growth', 'Several teams, locations or markets, with your tools connected and staff trained.'],
+  ['Scale', 'Multi-region roll-out with integrations, governance, documentation and a run plan.'],
+];
+const REGION_LINKS = [['/regions/united-states', 'United States'], ['/regions/united-kingdom', 'United Kingdom'], ['/regions/european-union', 'European Union'], ['/regions/uae-gcc', 'UAE and GCC'], ['/regions/singapore', 'Singapore'], ['/regions/australia-new-zealand', 'Australia and New Zealand']];
+function tailorHtml(p) {
+  return `  <section id="tailored" aria-labelledby="tailored-heading">
+    <div class="sectionhead"><div class="eyebrow">Tailored to you</div><h2 id="tailored-heading">How is ${esc(p.name.replace(/\bAI\b/g, 'AI'))} tailored to my business?</h2><p>Every service above comes in three scopes, and we shape it to your industry, market, size and language on the scoping call. Your written quote names the scope, deliverables and timeline.</p></div>
+    <div class="grid g3">
+${SCOPES.map(([n, d]) => `      <article class="card"><div class="tag">Scope</div><h3>${n}</h3><p>${d}</p></article>`).join('\n')}
+    </div>
+    <div class="grid g2" style="margin-top:22px">
+      <div><h3>Shaped by</h3><ul class="checklist"><li><strong>Industry:</strong> examples, data sources and rules from your sector. <a href="/industries">See industries</a></li><li><strong>Market:</strong> local search engines, platforms, payment habits and regulation where you sell</li><li><strong>Size:</strong> from owner-led teams to multi-location and enterprise groups</li><li><strong>Language:</strong> customer-facing work in your markets' languages, reviewed by a person. <a href="/services/ai-localization">AI Localization</a></li><li><strong>Regulation:</strong> privacy and AI rules that apply to you, with sources cited</li></ul></div>
+      <div><h3>Regional guides</h3><div class="pills">${REGION_LINKS.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}<a href="/regions">All regions</a></div></div>
+    </div>
+  </section>`;
+}
+
 // ---------- practice pages ----------
 const written = new Set();
 function write(rel, html) {
@@ -193,6 +214,7 @@ ${list.map(offerCard).join('\n')}
   </section>`);
   }
 
+  body.push(tailorHtml(p));
   body.push(`  <section id="more" aria-labelledby="more-heading">
     <div class="sectionhead"><div class="eyebrow">Also useful</div><h2 id="more-heading">Related services and practices</h2></div>
     <div class="pills">${p.specialist.map((h) => `<a href="${h}">${esc(pageTitle(h))}</a>`).join('')}${p.related.map((r) => { const rp = practices.find((x) => x.slug === r); return `<a href="${practiceUrl(rp)}">${esc(rp.name)}</a>`; }).join('')}<a href="/practices/">All 17 practices</a></div>
