@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Sales & RevOps",
+  "title": "Run a CRM health check",
+  "subtitle": "in one week",
+  "slides": [
+    {
+      "eyebrow": "Pull a sample",
+      "title": "What to test",
+      "style": "numbered",
+      "items": [
+        "Data quality: gaps and duplicates",
+        "Pipeline stages vs real deals",
+        "Owners and next steps",
+        "Automations and integrations",
+        "Reports, forecast and adoption"
+      ]
+    },
+    {
+      "eyebrow": "The week",
+      "title": "One step a day",
+      "style": "numbered",
+      "items": [
+        "Agree purpose, pull 100 contacts",
+        "Score data quality by field",
+        "Walk 20 open deals with reps",
+        "Test workflows and reports",
+        "Rank fixes, name owners"
+      ]
+    },
+    {
+      "eyebrow": "Fix first",
+      "title": "What usually pays back",
+      "items": [
+        "Every enquiry has an owner",
+        "One-line rule for each stage",
+        "Merge duplicates, stop new ones",
+        "Fewer, better required fields"
+      ]
+    },
+    {
+      "eyebrow": "Keep it healthy",
+      "title": "Track between checks",
+      "items": [
+        "Duplicate rate",
+        "Deals with no next step",
+        "Time to first follow-up",
+        "One named owner for CRM health"
+      ]
+    }
+  ],
+  "cta": {
+    "eyebrow": "Read the full guide",
+    "title": "The one-week CRM health check"
+  }
+}
