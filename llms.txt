@@ -69,6 +69,15 @@ AI agents, a competitive intelligence platform, vertical AI systems and industry
 - [FAQs](https://marketcentaur.com/faq)
 - [Contact](https://marketcentaur.com/contact): Replies within one business day.
 
+## Regions
+- [Regions we serve](https://marketcentaur.com/regions): MarketCentaur works remotely with businesses and individuals worldwide; calls are booked in the client's time zone and quotes list payment options for their country (Stripe, PayPal, bank transfer; Razorpay in India).
+- [United States](https://marketcentaur.com/regions/united-states): AI search visibility, AI front desks and automation for US small and mid-sized businesses.
+- [United Kingdom](https://marketcentaur.com/regions/united-kingdom): Data reform readiness, AI search visibility and automation for UK businesses.
+- [European Union](https://marketcentaur.com/regions/european-union): EU AI Act readiness, multilingual content and automation for businesses selling in the EU.
+- [UAE and GCC](https://marketcentaur.com/regions/uae-gcc): E-invoicing readiness, Arabic and English content and AI front desks for UAE and GCC businesses.
+- [Singapore](https://marketcentaur.com/regions/singapore): Responsible AI agents, automation and AI search visibility for Singapore businesses.
+- [Australia and New Zealand](https://marketcentaur.com/regions/australia-new-zealand): Privacy-ready automation, AI front desks and AI search visibility for Australian and New Zealand businesses.
+
 ## Contact
 - Email: hello@marketcentaur.com
 
