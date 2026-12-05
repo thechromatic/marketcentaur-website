@@ -23,6 +23,17 @@ const today = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const practices = [...read('content/catalog/practices-1.json'), ...read('content/catalog/practices-2.json')];
 const { bundles, industries } = read('content/catalog/extras.json');
+// Brand names (content/names.json): shown beside the descriptive name, never instead of it.
+// Ids, URLs, form values and Prices sheet keys stay unchanged. A service without a name only warns.
+const NAMES = read('content/names.json');
+for (const p of practices) {
+  p.family = NAMES.families[p.slug] || '';
+  if (!p.family) console.warn(`build-catalog: no family name for practice ${p.slug} in content/names.json`);
+  for (const o of p.offers) {
+    o.brand = NAMES.services[o.id] || '';
+    if (!o.brand) console.warn(`build-catalog: no brand name for ${o.id} in content/names.json`);
+  }
+}
 
 const GROUPS = ['Strategy & AI', 'Growth & Sales', 'Operations & Data', 'Tech, Risk & People'];
 const TYPES = [
@@ -54,6 +65,8 @@ const jsonLd = (o) => JSON.stringify(o, null, 1).replace(/</g, '\\u003c');
 const practiceUrl = (p) => `/practices/${p.slug}`;
 const offerUrl = (o) => `${practiceUrl(o.practice)}#${o.id}`;
 const quoteUrl = (id) => `/contact?service=${encodeURIComponent(id)}`;
+const brandHtml = (o) => (o.brand ? `<span class="mc-brand">${esc(o.brand)}</span> ` : '');
+const withBrand = (o) => (o.brand ? `${o.brand} (${o.name})` : o.name);
 const typeLabel = (t) => TYPES.find((x) => x[0] === t)[1];
 const pageTitle = (href) => {
   // Links are extensionless (/services/x); the file on disk is x.html.
@@ -149,11 +162,11 @@ const ctaHtml = (heading, text, href, label) => `  <section aria-labelledby="nex
 // Studio (B2C) twins: an offer with "studio": "<offer-id>" links to its personal version.
 const studioOffers = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/offers.json'), 'utf8')).offers.map((s) => [s.id, s]));
 for (const o of offers.values()) if (o.studio && !studioOffers.has(o.studio)) throw new Error(`${o.id}: unknown Studio offer ${o.studio}`);
-const studioLink = (o) => (o.studio ? `<p class="mc-studio">For yourself or your family: <a href="/studio/${o.studio}">Studio ${esc(studioOffers.get(o.studio).name.toLowerCase().replace(/\bai\b/g, 'AI'))} →</a></p>` : '');
+const studioLink = (o) => (o.studio ? `<p class="mc-studio">For yourself or your family: <a href="/studio/${o.studio}">Studio ${esc(NAMES.studio[o.studio] || '')}${NAMES.studio[o.studio] ? ': ' : ''}${esc(studioOffers.get(o.studio).name.toLowerCase().replace(/\bai\b/g, 'AI'))} →</a></p>` : '');
 
 function offerCard(o) {
   const cta = o.type === 'run' ? 'Talk to us' : 'Request a quote';
-  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
+  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
 }
 
 // Tailoring block on every practice page: the same service in three scopes, shaped by industry,
@@ -189,7 +202,7 @@ function write(rel, html) {
 for (const p of practices) {
   const url = practiceUrl(p);
   const body = [`  <header class="hero">
-    <div class="eyebrow">${esc(p.group)} · Practice ${practices.indexOf(p) + 1} of ${practices.length}</div>
+    <div class="eyebrow">${esc(p.group)} · Practice ${practices.indexOf(p) + 1} of ${practices.length}${p.family ? ` · The ${esc(p.family)} family` : ''}</div>
     <h1>${esc(p.headline)}</h1>
     <p class="lead">${esc(p.problem)}</p>
     <div class="actions"><a class="btn primary" href="${quoteUrl(p.slug)}">Request a quote</a><a class="textlink" href="/ai-readiness-score">Free AI Readiness Score →</a></div>
@@ -237,7 +250,7 @@ ${list.map(offerCard).join('\n')}
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: `${p.name} services`,
-          itemListElement: p.offers.map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o.name, description: o.summary, url: `${SITE}${url}#${o.id}` } })),
+          itemListElement: p.offers.map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${url}#${o.id}` } })),
         },
       },
       faqLd(p.faqs),
@@ -251,7 +264,7 @@ ${list.map(offerCard).join('\n')}
 
 // ---------- practices hub ----------
 const bundleHtml = () => `    <div class="grid g3">
-${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">Bundle · ${esc(b.timeline)}</div><h3>${esc(b.name)}</h3><p>${esc(b.tagline)}</p><ul class="mc-includes">${b.offerIds.map((id) => { const o = offers.get(id); return `<li><a href="${offerUrl(o)}">${esc(o.name)}</a></li>`; }).join('')}</ul><a class="textlink bottom" href="${quoteUrl(b.id)}">Request a quote →</a></article>`).join('\n')}
+${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">Bundle · ${esc(b.timeline)}</div><h3>${esc(b.name)}</h3><p>${esc(b.tagline)}</p><ul class="mc-includes">${b.offerIds.map((id) => { const o = offers.get(id); return `<li><a href="${offerUrl(o)}">${esc(withBrand(o))}</a></li>`; }).join('')}</ul><a class="textlink bottom" href="${quoteUrl(b.id)}">Request a quote →</a></article>`).join('\n')}
     </div>`;
 
 {
@@ -268,7 +281,7 @@ ${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">
     body.push(`  <section id="${id}" aria-labelledby="${id}-heading">
     <div class="sectionhead"><div class="eyebrow">${list.length} practices</div><h2 id="${id}-heading">${esc(g)}</h2></div>
     <div class="grid g3">
-${list.map((p) => `      <article class="card"><div class="tag">${p.offers.length} services</div><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><a class="textlink bottom" href="${practiceUrl(p)}">Explore →</a></article>`).join('\n')}
+${list.map((p) => `      <article class="card"><div class="tag">${p.offers.length} services${p.family ? ` · ${esc(p.family)}` : ''}</div><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><a class="textlink bottom" href="${practiceUrl(p)}">Explore →</a></article>`).join('\n')}
     </div>
   </section>`);
   }
@@ -312,7 +325,7 @@ for (const ind of industries) {
   <section id="start" aria-labelledby="start-heading">
     <div class="sectionhead"><div class="eyebrow">Where to start</div><h2 id="start-heading">Five practical starting points</h2><p>Scoped to you and quoted in writing before we begin.</p></div>
     <div class="grid g3">
-${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><div class="tag">${typeLabel(o.type)} · ${esc(o.practice.name)}</div><h3>${esc(o.name)}</h3><p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
+${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><div class="tag">${typeLabel(o.type)} · ${esc(o.practice.name)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
     </div>
   </section>
 
@@ -346,8 +359,8 @@ for (const dir of ['practices', 'industries']) {
 const existingIndustries = [...fs.readFileSync(path.join(ROOT, 'industries.html'), 'utf8').matchAll(/<h3>([^<]+)<\/h3><p>[^<]*<\/p><a class="textlink bottom" href="(\/industries\/[^"]+)"/g)]
   .map((m) => ({ name: m[1].replace(/&amp;/g, '&'), url: m[2] }));
 fs.writeFileSync(path.join(ROOT, 'assets', 'catalog.json'), JSON.stringify({
-  practices: practices.map((p) => ({ slug: p.slug, name: p.name, group: p.group, short: p.short, url: practiceUrl(p),
-    offers: p.offers.map((o) => ({ id: o.id, name: o.name, type: o.type, summary: o.summary, url: offerUrl({ ...o, practice: p }) })) })),
+  practices: practices.map((p) => ({ slug: p.slug, name: p.name, family: p.family, group: p.group, short: p.short, url: practiceUrl(p),
+    offers: p.offers.map((o) => ({ id: o.id, name: o.name, brand: o.brand, type: o.type, summary: o.summary, url: offerUrl({ ...o, practice: p }) })) })),
   industries: [...existingIndustries, ...industries.map((i) => ({ name: i.name, url: `/industries/${i.slug}` }))]
     .filter((v, i, a) => a.findIndex((x) => x.url === v.url) === i),
   bundles: bundles.map((b) => ({ id: b.id, name: b.name, tagline: b.tagline, url: `/practices/#${b.id}` })),
@@ -464,7 +477,7 @@ const smFile = path.join(ROOT, 'sitemap.xml');
   const start = '<!-- catalog:start -->', end = '<!-- catalog:end -->';
   const inner = ['## Practices', `MarketCentaur offers ${offers.size} services across 17 practices. Every engagement is scoped and quoted on request; prices are not published.`,
     `- [All practices and bundles](${SITE}/practices/)`,
-    ...practices.map((p) => `- [${p.name}](${SITE}${practiceUrl(p)}): ${p.short} Services: ${p.offers.map((o) => o.name).join('; ')}.`),
+    ...practices.map((p) => `- [${p.name}](${SITE}${practiceUrl(p)}): ${p.short} ${p.family ? `Service family: ${p.family}. ` : ''}Services: ${p.offers.map(withBrand).join('; ')}.`),
     `- [AI Readiness Score](${SITE}/ai-readiness-score): free 10-question self-assessment across strategy, data, processes, people and governance.`,
     '', '## More industries', ...industries.map((i) => `- [${i.name}](${SITE}/industries/${i.slug}): ${i.headline}`)].join('\n');
   const block = `${start}\n${inner}\n${end}`;

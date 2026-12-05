@@ -50,3 +50,5 @@ Never add prices. The script stops with an error if it finds a currency amount o
      and send by hand.
 
 Keep the *Offer ID* column in the Prices sheet in step with the `id` values in `offers.json`.
+
+Each offer's brand name (e.g. Reel Moments, Bedtime Hero) lives in `content/names.json` under `studio`, not in `offers.json`, so quotes, forms and Make keep matching on the id and descriptive name. See content/catalog/README.md.
