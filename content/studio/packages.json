@@ -969,6 +969,320 @@
           "changes": "Separates salary from gig income and shows the side income on its own."
         }
       ]
+    },
+    "speeches-and-vows": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A short toast or a set of vows",
+          "includes": [
+            "A speech or vows up to about 2 minutes",
+            "Written from your questionnaire answers",
+            "A cue-card version",
+            "One round of changes"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Best man, maid of honour and parent speeches",
+          "includes": [
+            "Everything in Essential",
+            "A speech up to about 5 minutes",
+            "A short call to draw out stories",
+            "A practice audio and delivery tips",
+            "Two rounds of changes"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Long speeches, two languages or several speeches for one event",
+          "includes": [
+            "Everything in Signature",
+            "Up to about 8 minutes, or two shorter speeches",
+            "A bilingual version if you need one",
+            "A rehearsal on a video call with feedback",
+            "Small edits until the day"
+          ],
+          "delivery": "5 to 7 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Indian wedding edition",
+          "for": "Sangeet, mehndi, reception and family speeches",
+          "changes": "Speeches that work for mixed-generation audiences, with Hindi, Punjabi, Gujarati or other languages mixed in where you want."
+        },
+        {
+          "name": "Western wedding edition",
+          "for": "Best man, maid of honour, father of the bride and groom",
+          "changes": "Classic structure and timings, with humour that lands without embarrassing anyone."
+        },
+        {
+          "name": "Eulogy and tribute edition",
+          "for": "Funerals, memorials and remembrance events",
+          "changes": "A calm, respectful tribute with a printable order-of-service version."
+        },
+        {
+          "name": "Workplace edition",
+          "for": "Retirement, farewell and award speeches",
+          "changes": "A speech that balances work stories and personal thanks, timed for the event."
+        }
+      ]
+    },
+    "trip-plans": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "Short trips to one place",
+          "includes": [
+            "Up to 4 days in one destination",
+            "A day-by-day plan with a saved map",
+            "Food picks and getting around",
+            "One round of changes"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A week or more, including multi-city trips",
+          "includes": [
+            "Up to 10 days and up to three bases",
+            "Everything in Essential",
+            "Transport between places with travel times",
+            "A budget estimate and booking checklist",
+            "Entry and visa links to official sources"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Long, special or complex trips",
+          "includes": [
+            "Up to 21 days and several countries",
+            "Everything in Signature",
+            "A designed PDF guide for everyone on the trip",
+            "Day trips and rainy-day alternatives",
+            "Questions answered by email until you travel"
+          ],
+          "delivery": "7 to 10 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Family with children edition",
+          "for": "Parents travelling with young children",
+          "changes": "Shorter days, nap and meal breaks, child-friendly food and places to let off steam."
+        },
+        {
+          "name": "Honeymoon edition",
+          "for": "Honeymoons and anniversary trips",
+          "changes": "Romantic stays, special dinners and slower mornings, with surprises you can plan ahead."
+        },
+        {
+          "name": "Parents and grandparents edition",
+          "for": "Older travellers",
+          "changes": "Easy walking, fewer stairs, step-free options where published, and rest built into each day."
+        },
+        {
+          "name": "Pilgrimage and heritage edition",
+          "for": "Religious and heritage journeys",
+          "changes": "Temple, church, mosque or gurdwara timings, dress codes and festival dates from official sources."
+        },
+        {
+          "name": "First trip abroad edition",
+          "for": "First international trips",
+          "changes": "Airport steps, money, SIM cards and local etiquette explained simply, with official entry links."
+        }
+      ]
+    },
+    "study-abroad-applications": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "Applicants who have a shortlist and need help with the statement",
+          "includes": [
+            "A profile review",
+            "An SOP or personal statement outline from your stories",
+            "Detailed feedback on one draft",
+            "An application tracker"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Applicants to up to five universities",
+          "includes": [
+            "Everything in Essential",
+            "A shortlist of up to eight courses with linked requirements",
+            "Feedback on up to three drafts and tailoring for up to five universities",
+            "An academic CV",
+            "Recommender briefs"
+          ],
+          "delivery": "7 to 10 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Competitive courses, scholarships and MBA applications",
+          "includes": [
+            "Everything in Signature",
+            "Tailoring for up to eight universities",
+            "Up to two scholarship essays coached",
+            "Two interview practice calls with feedback",
+            "Questions answered by email until your deadlines"
+          ],
+          "delivery": "2 to 3 weeks, in stages"
+        }
+      ],
+      "editions": [
+        {
+          "name": "UK and UCAS edition",
+          "for": "UK undergraduate and postgraduate applications",
+          "changes": "UCAS personal statement questions or postgraduate statements, with UK spelling and conventions."
+        },
+        {
+          "name": "US edition",
+          "for": "US graduate and undergraduate applications",
+          "changes": "Statements of purpose, personal history statements and supplemental essays as US universities ask for them."
+        },
+        {
+          "name": "Canada and Australia edition",
+          "for": "Canada, Australia and New Zealand",
+          "changes": "Statements and study plans in the formats these universities and student routes usually expect."
+        },
+        {
+          "name": "Europe edition",
+          "for": "Germany, the Netherlands, Ireland, France and other EU countries",
+          "changes": "Motivation letters, Europass CVs and English-taught course shortlists."
+        },
+        {
+          "name": "MBA edition",
+          "for": "MBA and executive programmes",
+          "changes": "Career goals essays and leadership stories built from your work experience."
+        }
+      ]
+    },
+    "life-story-books": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A short keepsake for a birthday or anniversary",
+          "includes": [
+            "Up to 12 questions",
+            "Up to 30 pages with photos",
+            "A print-ready PDF and an e-book",
+            "One round of changes"
+          ],
+          "delivery": "About 4 weeks from the first question"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A full memoir of a parent or grandparent",
+          "includes": [
+            "Up to 26 questions",
+            "Up to 80 pages with photos",
+            "Family members can add memories",
+            "A designed cover",
+            "Two rounds of changes"
+          ],
+          "delivery": "About 8 to 12 weeks"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A family history to keep for generations",
+          "includes": [
+            "Up to 52 questions",
+            "Up to 150 pages with photos",
+            "A bilingual edition if you want one",
+            "An audio edition with voice clips",
+            "Two rounds of changes"
+          ],
+          "delivery": "About 4 to 6 months"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Grandparent edition",
+          "for": "Grandparents' life stories for grandchildren",
+          "changes": "Questions about childhood, work, love and advice, with a section for grandchildren's questions."
+        },
+        {
+          "name": "Family recipes edition",
+          "for": "Recipes and the stories behind them",
+          "changes": "Recipes recorded and written up with measurements, photos and the memories around each dish."
+        },
+        {
+          "name": "Migration story edition",
+          "for": "Families who moved between countries",
+          "changes": "Questions about leaving, arriving and building a life, with places and dates set out clearly."
+        },
+        {
+          "name": "Bilingual edition",
+          "for": "Storytellers who are most at home in another language",
+          "changes": "Stories told in the storyteller's language, with a side-by-side translation."
+        }
+      ]
+    },
+    "kids-storybooks": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A quick birthday or festival gift",
+          "includes": [
+            "A 12-page illustrated story",
+            "Your child as the hero, with up to two family members or pets",
+            "A print-ready PDF and an e-book",
+            "One round of changes"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A keepsake book for a big moment",
+          "includes": [
+            "A 20-page illustrated story",
+            "Up to five family members or pets",
+            "A dedication page and a designed cover",
+            "Two rounds of changes"
+          ],
+          "delivery": "6 to 8 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Bilingual families and gifts from grandparents",
+          "includes": [
+            "A 24-page illustrated story",
+            "Everything in Signature",
+            "A bilingual edition side by side",
+            "A narrated read-aloud video",
+            "Printable colouring pages"
+          ],
+          "delivery": "8 to 10 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "New sibling edition",
+          "for": "Preparing a child for a new baby",
+          "changes": "A gentle story about becoming a big brother or sister."
+        },
+        {
+          "name": "First day edition",
+          "for": "Starting nursery or school",
+          "changes": "A brave first-day story with your child's real school routine."
+        },
+        {
+          "name": "Festival edition",
+          "for": "Diwali, Eid, Christmas, Lunar New Year and other festivals",
+          "changes": "A story set during your family's festival, with its traditions explained for young readers."
+        },
+        {
+          "name": "Bilingual edition",
+          "for": "Families raising children in two languages",
+          "changes": "Every page in two languages side by side."
+        }
+      ]
     }
   }
 }

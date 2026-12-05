@@ -16,13 +16,16 @@
         "Your names, dates, venue details and message, with titles in the language or languages you choose",
         "Licensed background music and a style that fits the occasion, from traditional to modern",
         "One round of changes after you see the first version",
-        "Optional extras: a short teaser cut, a still image card for printing or sharing, extra language versions"
+        "Optional extras: a short teaser cut, a still image card for printing or sharing, extra language versions",
+        "Optional: a group video. We give you a private upload link for friends, family or colleagues to send clips and messages, then edit them into one film",
+        "Delivered as files to keep and as a private link you can share"
       ],
       "goodFor": [
         "Wedding invites and save-the-dates, including multi-event and multi-language weddings",
         "Birthday surprises, milestone birthdays and anniversaries",
         "Baby announcements, naming ceremonies, housewarmings and festival greetings",
-        "Retirement, farewell and memorial tributes, made with care"
+        "Retirement, farewell and memorial tributes, made with care",
+        "Group birthday, farewell and retirement videos with messages from many people"
       ],
       "steps": [
         [
@@ -54,6 +57,7 @@
             "Festival greeting",
             "Retirement or farewell",
             "Memorial or tribute",
+            "Group video (others send clips)",
             "Other"
           ]
         },
@@ -127,6 +131,10 @@
         [
           "What if I need it urgently?",
           "Put the real date in the brief. If we can meet it, the quote will say so; if we can't, we'll tell you before you pay."
+        ],
+        [
+          "Can friends and family send their own clips?",
+          "Yes. Choose the group video option and we send you a private upload link to share. People record a short message or upload photos from their phone, and we edit everything into one video. You decide who gets the link and the deadline for sending clips."
         ]
       ],
       "forTeams": [
@@ -149,7 +157,10 @@
         "LinkedIn headline, About section, experience entries and skills, ready to paste in",
         "A cover letter template you can adapt for each application",
         "Optional: a one-page portfolio or personal website with your work samples",
-        "Optional: versions for a second target role or country, and interview talking points"
+        "Optional: versions for a second target role or country, and interview talking points",
+        "Optional: a mock interview on a video call for your target role, with written feedback and stronger answers to practise",
+        "Optional: thank-you and follow-up email templates for after each interview",
+        "Express delivery when your deadline is close; we confirm the date in your quote"
       ],
       "goodFor": [
         "Job seekers changing roles, industries or countries",
@@ -183,7 +194,10 @@
             "LinkedIn profile makeover",
             "Cover letter",
             "Portfolio or personal website",
-            "Interview talking points"
+            "Interview talking points",
+            "Mock interview practice",
+            "Thank-you and follow-up emails",
+            "Express delivery"
           ]
         },
         {
@@ -267,7 +281,8 @@
         "A designed matrimonial biodata (PDF and image) if you need one",
         "Natural photo touch-ups: lighting, colour, background clean-up and cropping",
         "Short and long versions to fit different apps and sites",
-        "Optional: a simple personal link-in-bio page"
+        "Optional: a simple personal link-in-bio page",
+        "Optional: AI-styled professional headshots made from your own recent photos, in the outfits and backgrounds you choose"
       ],
       "goodFor": [
         "Matrimonial profiles and biodata, for yourself or a family member (with their consent)",
@@ -302,7 +317,8 @@
             "Dating profile",
             "Personal or professional bio",
             "Link-in-bio page",
-            "Photo touch-ups"
+            "Photo touch-ups",
+            "AI professional headshots"
           ]
         },
         {
@@ -357,6 +373,10 @@
         [
           "Will you write anything untrue?",
           "No. A good profile is honest. We help you present real details warmly and clearly."
+        ],
+        [
+          "Will AI headshots still look like me?",
+          "We work from 10 to 15 of your own recent photos and change only the outfit, background and lighting, not your face. You choose which images to use, and we leave out any that don't look like you. Some dating and matrimonial apps ask for unedited photos, so check their rules before you upload."
         ]
       ],
       "forTeams": [
@@ -377,7 +397,8 @@
         "A personalised report based on your Vedic (Jyotish) birth chart, written in plain language",
         "Your choice of a designed PDF, a short narrated video, or both",
         "Reports in English or another language you choose",
-        "Optional: a compatibility report for two people, or a monthly video horoscope"
+        "Optional: a compatibility report for two people, or a monthly video horoscope",
+        "Optional: a numerology report, a shortlist of auspicious dates (muhurat) for an event, or baby name ideas by birth star"
       ],
       "goodFor": [
         "Kundli (birth chart) summaries for yourself or a newborn",
@@ -411,6 +432,9 @@
             "Compatibility report for two people",
             "Yearly outlook",
             "Monthly video horoscope",
+            "Numerology report",
+            "Muhurat (auspicious dates) for an event",
+            "Baby name ideas by birth star (nakshatra)",
             "Other"
           ]
         },
@@ -906,7 +930,9 @@
         "Revision notes and summaries for the subjects and chapters you choose",
         "Practice question sets with worked answers, in the style of the exam",
         "Optional: short revision videos and a weekly check-in plan",
-        "Content in English or another language you choose"
+        "Content in English or another language you choose",
+        "Optional: flashcard decks you can import into Anki or Quizlet",
+        "Optional: a timed mock test with marking and a list of topics to revise next"
       ],
       "goodFor": [
         "School students preparing for unit tests, finals and board exams (ordered by a parent or guardian)",
@@ -937,7 +963,9 @@
           "required": true,
           "options": [
             "Parent or guardian (student is under 18)",
-            "Adult learner (18 or over)"
+            "Adult learner (18 or over)",
+            "Flashcard decks",
+            "Timed mock test with marking"
           ]
         },
         {
@@ -1221,7 +1249,8 @@
         "A guided screen-share session to switch on two-step sign-in, backups and privacy settings",
         "A walk-through of common scams, including AI voice cloning and fake video calls",
         "A family code word plan and what to do if someone is targeted",
-        "A one-page checklist in your language"
+        "A one-page checklist in your language",
+        "Optional: a personal data clean-up. We search people-search and data-broker sites for your details, help you file removal requests and give you a list to recheck in three months"
       ],
       "goodFor": [
         "Adult children helping parents in another city",
@@ -1265,7 +1294,8 @@
             "iPhone or iPad",
             "Android phone or tablet",
             "Windows computer",
-            "Mac"
+            "Mac",
+            "My details on people-search sites"
           ]
         },
         {
@@ -1327,7 +1357,9 @@
         "A folder structure in Google Drive, OneDrive or iCloud with naming rules",
         "A renewals and bills tracker with calendar reminders (insurance, licences, passports, warranties)",
         "A simple monthly budget and subscriptions sheet",
-        "A shared family calendar and a short guide to keep it all up to date"
+        "A shared family calendar and a short guide to keep it all up to date",
+        "Optional: a subscription review listing every recurring charge, with the ones you may not use flagged and step-by-step cancellation links",
+        "Optional: a 'just in case' folder so your family can find accounts, policies and contacts (an organiser, not a will or legal document)"
       ],
       "goodFor": [
         "Busy households with paperwork in drawers, inboxes and phones",
@@ -1375,7 +1407,9 @@
             "Bills and subscriptions",
             "Household budget",
             "Family calendar",
-            "A parent's paperwork"
+            "A parent's paperwork",
+            "Subscription review",
+            "Just-in-case family folder"
           ]
         },
         {
@@ -1427,7 +1461,9 @@
         "A budget, guest list and RSVP tracker in Google Sheets or Excel",
         "Vendor checklists and questions to ask (venue, catering, decor, photography)",
         "Guest messages for WhatsApp and email: save-the-date, invite, reminders and thank-you",
-        "An online RSVP form and a digital invite card; add a video invite from our occasion videos"
+        "An online RSVP form and a digital invite card; add a video invite from our occasion videos",
+        "Optional: a simple event website with the schedule, venue map, travel notes, FAQs and RSVP",
+        "Optional: a seating plan sheet; and speeches or vows from our speeches service"
       ],
       "goodFor": [
         "Families planning a wedding function, engagement or anniversary",
@@ -1462,7 +1498,9 @@
             "Reunion",
             "Retirement or farewell",
             "Religious or cultural celebration",
-            "Something else"
+            "Something else",
+            "Event website",
+            "Seating plan"
           ]
         },
         {
@@ -1541,7 +1579,8 @@
         "A LinkedIn headline and About section that match it",
         "Proposal templates for your three most common job types, with a checklist for tailoring each bid",
         "Portfolio case studies written from your past projects (problem, what you did, result you can show)",
-        "A service menu, a client onboarding questionnaire and follow-up messages for quiet leads"
+        "A service menu, a client onboarding questionnaire and follow-up messages for quiet leads",
+        "Optional: a profile review comparing yours with top-ranked profiles in your category, with the changes that matter most"
       ],
       "goodFor": [
         "New freelancers setting up their first marketplace profile",
@@ -1595,7 +1634,8 @@
             "Just starting",
             "Under 2 years",
             "2 to 5 years",
-            "More than 5 years"
+            "More than 5 years",
+            "Profile review against top profiles"
           ]
         },
         {
@@ -1719,6 +1759,546 @@
         ]
       ],
       "forTeams": []
+    },
+    {
+      "id": "speeches-and-vows",
+      "name": "Speeches, toasts and vows",
+      "short": "Speeches and vows",
+      "tag": "Celebrations",
+      "headline": "Wedding speeches, toasts, vows and tributes written in your voice",
+      "title": "Wedding Speech, Toast, Vows and Eulogy Writing Service",
+      "description": "Best man, maid of honour and parent speeches, wedding vows, toasts, eulogies and farewell speeches written from your stories, in your voice. Get a quote.",
+      "lead": "Tell us about the people, the stories and the mood you want. We write a speech that sounds like you, timed to the minutes you have, with cue cards and tips for the day.",
+      "card": "Wedding speeches, vows, toasts, eulogies and farewell speeches written from your stories, in your voice and language.",
+      "gets": [
+        "A speech written from your own stories and in your own voice, timed to the length you need",
+        "A printable cue-card version and a read-aloud version with pauses marked",
+        "A practice audio of the speech read at a natural pace, so you can learn the rhythm",
+        "Delivery tips for the room: where to look, when to pause, how to handle nerves",
+        "Speeches in English, another language, or two languages mixed, as your guests speak",
+        "Optional: a rehearsal on a video call with feedback"
+      ],
+      "goodFor": [
+        "Best man, maid of honour, groom and parent-of-the-couple speeches",
+        "Wedding vows and sangeet, reception or mehndi night speeches",
+        "Birthday, anniversary and retirement toasts",
+        "Eulogies and memorial tributes, written with care"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us the occasion, your role, the length you have and the people involved, and answer a short questionnaire about your stories."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the price, delivery time and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send a first draft, make your changes, and deliver the final speech, cue cards and practice audio."
+        ]
+      ],
+      "needs": "The occasion and your role, how long you have to speak, names and how you know the people, three to five stories or memories, the tone you want (funny, warm, formal) and anything to avoid.",
+      "fields": [
+        {
+          "name": "speech_type",
+          "label": "What you need",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Wedding speech or toast",
+            "Wedding vows",
+            "Sangeet, mehndi or reception speech",
+            "Birthday or anniversary toast",
+            "Retirement or farewell speech",
+            "Eulogy or tribute",
+            "Other"
+          ]
+        },
+        {
+          "name": "event_date",
+          "label": "Date of the event",
+          "type": "date"
+        },
+        {
+          "name": "length",
+          "label": "How long you have to speak",
+          "type": "select",
+          "options": [
+            "About 2 minutes",
+            "About 3 to 5 minutes",
+            "About 5 to 8 minutes",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "tone",
+          "label": "Tone",
+          "type": "checkboxes",
+          "options": [
+            "Funny",
+            "Warm and heartfelt",
+            "Formal",
+            "Short and simple"
+          ]
+        },
+        {
+          "name": "stories",
+          "label": "Stories, names and details to include",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "Who the speech is about, how you know them, and a few stories or memories"
+        },
+        {
+          "name": "speech_language",
+          "label": "Language or languages",
+          "type": "text",
+          "placeholder": "e.g. English, Hindi and English, Arabic"
+        }
+      ],
+      "faq": [
+        [
+          "Will it sound like me?",
+          "We build it from your answers and stories and keep your way of speaking. If you send a voice note of yourself telling one story, we match the rhythm even more closely."
+        ],
+        [
+          "How much notice do you need?",
+          "A week is comfortable. If your event is sooner, say so in the brief and we will tell you in the quote whether we can meet the date."
+        ],
+        [
+          "Can you write a eulogy at short notice?",
+          "Yes, we treat these with care and priority. Share what you can; a few memories and the person's name are enough to start."
+        ],
+        [
+          "Is my information kept private?",
+          "Yes. We use your stories only to write your speech and you can ask us to delete them once it is delivered."
+        ]
+      ],
+      "forTeams": [
+        "team-occasion-videos"
+      ]
+    },
+    {
+      "id": "trip-plans",
+      "name": "Personal trip plans",
+      "short": "Trip plans",
+      "tag": "Travel",
+      "headline": "A day-by-day trip plan built around how you like to travel",
+      "title": "Personalised Travel Itinerary Planning Service, Any Destination",
+      "description": "Day-by-day itineraries for any destination: places, food, transport, budget and a booking checklist, researched for how you travel. Get a quote.",
+      "lead": "Tell us where, when, who's going and what you enjoy. We research and write a day-by-day plan with places, food, transport and a budget, with every booking link and opening time checked at the source.",
+      "card": "Day-by-day itineraries for any destination: places, food, transport, budget estimate and a booking checklist.",
+      "gets": [
+        "A day-by-day itinerary that fits your dates, pace, interests and budget",
+        "A saved map with every stop, so you can navigate on your phone",
+        "Food and café picks that fit your diet, from street food to special dinners",
+        "Transport between places, with travel times and options",
+        "A budget estimate and a booking checklist with what to book ahead and official links",
+        "Entry and visa basics linked to official government sources for you to check",
+        "Optional: a designed PDF guide to share with everyone on the trip"
+      ],
+      "goodFor": [
+        "Family holidays with children or older parents",
+        "Honeymoons and anniversary trips",
+        "First trips abroad and multi-city trips",
+        "Pilgrimage, heritage and festival travel"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us the destination, dates, who's travelling, your budget range and what you enjoy."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the price, delivery time and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the plan and map, answer questions and make one round of changes."
+        ]
+      ],
+      "needs": "Destination or region, dates or number of days, who is travelling (ages help), budget range, travel style and pace, diets or mobility needs, and anything already booked.",
+      "fields": [
+        {
+          "name": "destination",
+          "label": "Destination or region",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Japan, Kerala, Italy and Switzerland"
+        },
+        {
+          "name": "dates",
+          "label": "Dates or number of days",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. 12 to 20 April, or 7 days in May"
+        },
+        {
+          "name": "travellers",
+          "label": "Who's travelling",
+          "type": "text",
+          "placeholder": "e.g. 2 adults and 2 children aged 6 and 10"
+        },
+        {
+          "name": "style",
+          "label": "Travel style",
+          "type": "checkboxes",
+          "options": [
+            "Relaxed pace",
+            "Packed days",
+            "Food and markets",
+            "Culture and history",
+            "Nature and outdoors",
+            "Shopping",
+            "Budget-conscious",
+            "Comfort first"
+          ]
+        },
+        {
+          "name": "extras",
+          "label": "Extras",
+          "type": "checkboxes",
+          "options": [
+            "Saved map",
+            "Designed PDF guide",
+            "Restaurant shortlist",
+            "Day trips"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Do you book anything for me?",
+          "No. We plan and give you the links and a checklist; you book directly with airlines, hotels and attractions, so you keep full control of payments and cancellations."
+        ],
+        [
+          "Is the visa information advice?",
+          "No. We link to the official government pages for your passport and destination so you can check the current rules yourself, and we flag anything that needs applying for early."
+        ],
+        [
+          "How current is the information?",
+          "We check opening times, prices you will see at the source and transport options when we prepare the plan, and link each one so you can recheck it before you go."
+        ],
+        [
+          "Can you plan for older parents or young children?",
+          "Yes. Tell us about walking, stairs, naps or diets and we plan the pace and stops around them."
+        ]
+      ]
+    },
+    {
+      "id": "study-abroad-applications",
+      "name": "Study abroad application support",
+      "short": "Study abroad applications",
+      "tag": "Students",
+      "headline": "Statements of purpose, personal statements and applications that tell your real story",
+      "title": "SOP and Personal Statement Help for Study Abroad Applications",
+      "description": "SOP and personal statement coaching, university shortlists, academic CVs, recommender briefs and scholarship essays for study abroad. Get a quote.",
+      "lead": "Share your background, the courses you want and the countries you're applying to. We help you shape your own experiences into a clear statement, a shortlist and an application plan, with every requirement linked to the university.",
+      "card": "SOP and personal statement coaching, university shortlists, academic CVs, recommender briefs and scholarship essays.",
+      "gets": [
+        "A profile review: your grades, tests, experience and goals against the courses you want",
+        "A university and course shortlist with entry requirements, deadlines and costs linked to each university",
+        "Statement of purpose or personal statement coaching: an outline from your stories, then feedback and edits on your drafts",
+        "An academic CV in the format universities expect",
+        "A short brief for each recommender listing what they could mention; they write and sign their own letter",
+        "An application tracker with every deadline and document",
+        "Optional: scholarship essays and interview practice"
+      ],
+      "goodFor": [
+        "Master's and MBA applicants to the US, UK, Canada, Europe, Australia and Asia",
+        "Undergraduate applicants and their parents",
+        "Scholarship applicants",
+        "Working professionals returning to study"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your background, the courses and countries you're aiming for, and your intake."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the price, delivery time and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the shortlist, outline and feedback in stages, and you finish each document in your own words."
+        ]
+      ],
+      "needs": "Your CV or a summary of your education and work, test scores if you have them, the courses and countries you're considering, your intake and budget range, and any drafts you've started.",
+      "fields": [
+        {
+          "name": "level",
+          "label": "Level",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Undergraduate",
+            "Master's",
+            "MBA",
+            "PhD",
+            "Diploma or certificate"
+          ]
+        },
+        {
+          "name": "countries",
+          "label": "Countries you're considering",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. UK, Germany, Canada"
+        },
+        {
+          "name": "course",
+          "label": "Course or subject",
+          "type": "text",
+          "placeholder": "e.g. MSc Data Science"
+        },
+        {
+          "name": "intake",
+          "label": "Intake",
+          "type": "text",
+          "placeholder": "e.g. September 2027"
+        },
+        {
+          "name": "needs_list",
+          "label": "What you need",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Profile review",
+            "University shortlist",
+            "SOP or personal statement",
+            "Academic CV",
+            "Recommender briefs",
+            "Scholarship essays",
+            "Interview practice",
+            "Application tracker"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Will you write my statement for me?",
+          "We coach rather than ghost-write. We build the outline from your own experiences, give detailed feedback and edits on your drafts, and the final statement is in your words. Many universities and UCAS ask that personal statements are your own work, and some set rules on AI or outside help, so check each university's policy; we will point you to it."
+        ],
+        [
+          "Do you write recommendation letters?",
+          "No. We prepare a short brief for each recommender with the achievements they could mention. They write and sign their own letters."
+        ],
+        [
+          "Can you guarantee admission?",
+          "No one can. We help you apply to a sensible mix of courses with a clear, honest application."
+        ],
+        [
+          "Do you help with visas?",
+          "We link to the official visa pages for your destination and add the documents to your tracker. For visa advice, use the official service or a registered adviser."
+        ]
+      ]
+    },
+    {
+      "id": "life-story-books",
+      "name": "Life story books",
+      "short": "Life story books",
+      "tag": "Family",
+      "headline": "Turn a parent's or grandparent's stories into a book the family keeps",
+      "title": "Life Story Book and Family Memoir Service, From Voice Notes",
+      "description": "A family memoir from weekly questions answered by voice note, call or email, edited into a book with photos. Print-ready file and e-book. Get a quote.",
+      "lead": "We send your storyteller one gentle question at a time by WhatsApp, email or a short call. They answer in their own words and language, by voice or text, and we edit it all into a book with photos.",
+      "card": "Weekly questions answered by voice note or call, edited into a memoir with photos: print-ready file and e-book.",
+      "gets": [
+        "A list of questions chosen with you, sent one at a time on WhatsApp, email or a short call",
+        "Voice notes and calls transcribed, translated if you want, and lightly edited so they still sound like the storyteller",
+        "Chapters arranged by life stage, with photos and captions",
+        "A designed cover, a print-ready PDF for any photo-book printer, and an e-book",
+        "Family members can add their own memories and photos",
+        "Optional: an audio edition with the storyteller's own voice clips"
+      ],
+      "goodFor": [
+        "Gifts for parents and grandparents",
+        "Preserving family history and recipes across countries and languages",
+        "Milestone birthdays and anniversaries",
+        "Families living apart who want to hear the stories"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us about the storyteller, the language they're most comfortable in, how they'd like to answer and when you'd like the book."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the price, delivery time and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send questions on the schedule you choose, share chapters as they come together, and deliver the final book files."
+        ]
+      ],
+      "needs": "The storyteller's name and language, how they prefer to answer (voice notes, calls or writing), how often to send questions, any topics to include or avoid, and photos when you have them.",
+      "fields": [
+        {
+          "name": "storyteller",
+          "label": "Who is the storyteller?",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. my grandmother, 82, speaks Gujarati and English"
+        },
+        {
+          "name": "answer_by",
+          "label": "How they'd like to answer",
+          "type": "checkboxes",
+          "options": [
+            "WhatsApp voice notes",
+            "Phone or video calls",
+            "Email or writing",
+            "A mix"
+          ]
+        },
+        {
+          "name": "cadence",
+          "label": "How often to send questions",
+          "type": "select",
+          "options": [
+            "Once a week",
+            "Twice a week",
+            "Every day for a few weeks",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "book_language",
+          "label": "Language of the book",
+          "type": "text",
+          "placeholder": "e.g. English, with some quotes in Gujarati"
+        },
+        {
+          "name": "needed_by",
+          "label": "Needed by (optional)",
+          "type": "date"
+        }
+      ],
+      "faq": [
+        [
+          "What if my parent isn't comfortable writing?",
+          "Most storytellers answer by voice note or a short call. We transcribe and edit their words so the book still sounds like them."
+        ],
+        [
+          "Who prints the book?",
+          "We give you a print-ready PDF sized for common photo-book printers in your country, plus an e-book. You order printed copies from the printer you prefer, as many as the family wants."
+        ],
+        [
+          "Can the book be in two languages?",
+          "Yes. We can keep quotes in the original language with an English translation, or make the whole book bilingual."
+        ],
+        [
+          "Are the stories private?",
+          "Yes. We use them only to make your book, share drafts only with you and the people you name, and delete recordings when you ask."
+        ]
+      ]
+    },
+    {
+      "id": "kids-storybooks",
+      "name": "Personalised children's storybooks",
+      "short": "Kids' storybooks",
+      "tag": "Family",
+      "headline": "An illustrated story where your child is the hero",
+      "title": "Personalised Children's Storybook With Your Child as the Hero",
+      "description": "An illustrated storybook starring your child: their name, family, interests and language, for birthdays, new siblings, first days and festivals. Get a quote.",
+      "lead": "Tell us about your child, their favourite things and the moment you want to mark. We write and illustrate a short story with them as the hero, in your language, as a print-ready book and a read-aloud video.",
+      "card": "Illustrated stories starring your child, in your language: print-ready book, e-book and an optional read-aloud video.",
+      "gets": [
+        "An original story of 12 to 24 pages with your child as the hero, written for their age",
+        "Illustrations in a consistent style, with a character who looks like your child from your description",
+        "Family, pets, places and favourite things woven into the story",
+        "A print-ready PDF for any photo-book printer, and an e-book",
+        "Stories in English, another language, or both side by side",
+        "Optional: a narrated read-aloud video for bedtime or sharing with grandparents"
+      ],
+      "goodFor": [
+        "Birthdays and festivals",
+        "A new baby brother or sister, a move or a first day at school",
+        "Gifts from grandparents living far away",
+        "Bilingual families who want stories in their home language"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your child's name, age, look, favourite things and the theme or moment for the story."
+        ],
+        [
+          "Get your quote",
+          "We email a quote with the price, delivery time and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the story and sample pages for review, make your changes, and deliver the finished book files."
+        ]
+      ],
+      "needs": "Your child's first name, age, a description of how they look (photos are optional), favourite things, family members or pets to include, the theme or moment, and the language.",
+      "fields": [
+        {
+          "name": "child",
+          "label": "Child's first name and age",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Aarav, 5"
+        },
+        {
+          "name": "theme",
+          "label": "Theme or moment",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Birthday",
+            "New baby in the family",
+            "First day at school",
+            "Moving home or country",
+            "Festival or holiday",
+            "Bravery or a big feeling",
+            "An adventure in their favourite world",
+            "Other"
+          ]
+        },
+        {
+          "name": "favourites",
+          "label": "Favourite things, people and pets",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "e.g. dinosaurs, Grandma Meera, our cat Biscuit, football"
+        },
+        {
+          "name": "story_language",
+          "label": "Language",
+          "type": "text",
+          "placeholder": "e.g. English and Hindi side by side"
+        },
+        {
+          "name": "extras",
+          "label": "Extras",
+          "type": "checkboxes",
+          "options": [
+            "Read-aloud video",
+            "Extra copy with a sibling as hero",
+            "Printable colouring pages"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Do I need to send photos of my child?",
+          "No. A written description of hair, skin tone, glasses and favourite clothes is enough. If you share photos, we use them only to guide the illustrations and delete them afterwards."
+        ],
+        [
+          "Are the illustrations made with AI?",
+          "Yes, the illustrations are made with AI image tools and every page is checked and corrected by a person for consistency and anything unsuitable."
+        ],
+        [
+          "Who prints the book?",
+          "We send a print-ready PDF for common photo-book printers and an e-book. You order printed copies from the printer you prefer."
+        ],
+        [
+          "What ages is it for?",
+          "Stories are written for ages 2 to 9. Tell us your child's age and reading level and we pitch the words to fit."
+        ]
+      ]
     }
   ]
 }

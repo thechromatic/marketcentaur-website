@@ -5,7 +5,7 @@ families, at `/studio` and `/studio/<offer-id>`.
 
 ## Pages
 
-`offers.json` holds the Studio offers (16 in December 2026); an optional `forTeams` list names catalog service ids, shown as "For teams and employers" cards. `scripts/build-studio.mjs` turns it into:
+`offers.json` holds the Studio offers (21 in December 2026); an optional `forTeams` list names catalog service ids, shown as "For teams and employers" cards. `scripts/build-studio.mjs` turns it into:
 
 - `studio.html` (hub) and `studio/<offer-id>.html` (one page per offer, each with a brief form)
 - the Studio entries in `sitemap.xml` and `llms.txt` (between the `studio:start` / `studio:end` markers)
