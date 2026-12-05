@@ -93,7 +93,9 @@ for (const file of [...walk(ROOT)].sort()) {
   if (!/twitter:card" content="summary_large_image"/.test(s)) warn.push('twitter:card is not summary_large_image');
 
   const body = s.replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
-  const words = body.split(/\s+/).filter(Boolean).length;
+  // Chinese and Japanese text has no spaces: count about two CJK characters as one word.
+  const cjk = (body.match(/[\u3040-\u30ff\u3400-\u9fff]/g) || []).length;
+  const words = body.replace(/[\u3040-\u30ff\u3400-\u9fff]/g, ' ').split(/\s+/).filter(Boolean).length + Math.round(cjk / 2);
   if (words < 300 && !/^(contact|privacy|terms)/.test(rel)) warn.push(`thin: ${words} words`);
 
   errors += err.length; warnings += warn.length;
