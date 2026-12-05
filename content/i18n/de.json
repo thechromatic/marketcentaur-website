@@ -46,7 +46,12 @@
       "life-admin-organiser": ["Ordnung im Papierkram", "Unterlagen sortiert, Erinnerungen an Rechnungen und Fristen, Haushaltsbuch und Familienkalender."],
       "event-planning-kit": ["Kit für die Feierplanung", "Zeitplan, Budget, Gästeliste, Dienstleister, Nachrichten und Zusagen für Ihre Feier."],
       "freelancer-client-kit": ["Kundengewinnungs-Kit für Freelancer", "Profile auf Upwork, Fiverr, LinkedIn oder freelancermap, Angebotsvorlagen und Fallstudien."],
-      "gig-worker-money-kit": ["Einnahmen-Kit für Plattformarbeit", "Einnahmen und Ausgaben aller Apps in einer Tabelle, Belege bereit für die Steuererklärung."]
+      "gig-worker-money-kit": ["Einnahmen-Kit für Plattformarbeit", "Einnahmen und Ausgaben aller Apps in einer Tabelle, Belege bereit für die Steuererklärung."],
+      "speeches-and-vows": ["Reden, Toasts und Gelübde", "Hochzeitsreden, Gelübde, Toasts, Trauerreden und Abschiedsreden aus Ihren Geschichten, in Ihrer Stimme und Sprache."],
+      "trip-plans": ["Persönliche Reisepläne", "Tag-für-Tag-Reisepläne für jedes Ziel: Orte, Essen, Verkehrsmittel, Budgetschätzung und Buchungs-Checkliste."],
+      "study-abroad-applications": ["Unterstützung fürs Auslandsstudium", "Coaching für Motivationsschreiben, Hochschul-Shortlist, akademischer Lebenslauf, Hinweise für Gutachter und Stipendienessays."],
+      "life-story-books": ["Lebensgeschichte als Buch", "Wöchentliche Fragen per Sprachnachricht oder Anruf beantwortet und zu Memoiren mit Fotos bearbeitet: druckfertige Datei und E-Book."],
+      "kids-storybooks": ["Personalisierte Kinderbücher", "Illustrierte Geschichten mit Ihrem Kind als Held, in Ihrer Sprache: druckfertiges Buch, E-Book und optionales Vorlesevideo."]
     }
   },
   "local": {

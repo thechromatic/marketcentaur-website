@@ -34,6 +34,18 @@
           "edition": "Matrimonial biodata edition",
           "package": "Signature",
           "why": "Before the wedding: a biodata or profile that reads like you."
+        },
+        {
+          "offer": "speeches-and-vows",
+          "edition": "Indian wedding edition",
+          "package": "Signature",
+          "why": "A speech or vows that sound like you, with cue cards and a practice audio."
+        },
+        {
+          "offer": "trip-plans",
+          "edition": "Honeymoon edition",
+          "package": "Signature",
+          "why": "A honeymoon planned day by day, with a map and booking checklist."
         }
       ],
       "bundle": "Planning a wedding? Ask for the occasion video and event planning kit together in one brief: one quote, one shared style for invites, messages and RSVP form.",
@@ -136,6 +148,12 @@
           "edition": "Exam season bundle",
           "package": "Signature",
           "why": "A study planner and prompt pack to use straight away."
+        },
+        {
+          "offer": "study-abroad-applications",
+          "edition": "UK and UCAS edition",
+          "package": "Signature",
+          "why": "A shortlist, a statement in your own words and every deadline in one tracker."
         }
       ],
       "bundle": "Exam year and university choices at once? Send one brief for a study pack and a study abroad report, and we'll quote them together.",
@@ -181,6 +199,18 @@
           "edition": "Parents and grandparents edition",
           "package": "Complete",
           "why": "An assistant set up for you and a simpler, safer one for a parent."
+        },
+        {
+          "offer": "life-story-books",
+          "edition": "Grandparent edition",
+          "package": "Signature",
+          "why": "A parent's or grandparent's stories, told by voice note, turned into a book."
+        },
+        {
+          "offer": "kids-storybooks",
+          "edition": "Bilingual edition",
+          "package": "Signature",
+          "why": "An illustrated story with your child as the hero, in your home language."
         }
       ],
       "bundle": "Looking after parents from a distance? Pair the family digital safety check with the life admin organiser: one brief, one quote, sessions in their time zone.",
@@ -283,6 +313,12 @@
           "edition": "Parents abroad edition",
           "package": "Signature",
           "why": "Keep parents safe from scams while you're far away."
+        },
+        {
+          "offer": "study-abroad-applications",
+          "edition": "Canada and Australia edition",
+          "package": "Signature",
+          "why": "Applications for study abroad, with requirements linked to each university."
         }
       ],
       "bundle": "Relocating for work? Combine the moving abroad report with the career makeover for your new country in one brief.",

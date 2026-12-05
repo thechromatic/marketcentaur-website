@@ -557,7 +557,9 @@ def build_lang_studio(l):
     offers = json.load(open(os.path.join(ROOT, 'content', 'studio', 'offers.json'), encoding='utf-8'))['offers']
     missing = [o['id'] for o in offers if o['id'] not in t['offers']]
     assert not missing, (l['code'], 'untranslated Studio offers', missing)
-    cards = ''.join(f'<article class="card"><h3>{t["offers"][o["id"]][0]}</h3><p>{t["offers"][o["id"]][1]}</p>'
+    brands = json.load(open(os.path.join(ROOT, 'content', 'names.json'), encoding='utf-8'))['studio']  # brand names stay in English
+    brand = lambda i: f'<span class="mc-brand" lang="en">{brands[i]}</span> ' if brands.get(i) else ''
+    cards = ''.join(f'<article class="card"><h3>{brand(o["id"])}{t["offers"][o["id"]][0]}</h3><p>{t["offers"][o["id"]][1]}</p>'
                     f'<a class="textlink bottom" href="/studio/{o["id"]}?lang={l["code"]}#brief">{t["cta"]} →</a></article>' for o in offers)
     how = ''.join(f'<article class="card"><div class="tag">{i}</div><h3>{a_}</h3><p>{b_}</p></article>' for i, (a_, b_) in enumerate(t['how'], 1))
     inner = (subnav(l, 'studio') +
