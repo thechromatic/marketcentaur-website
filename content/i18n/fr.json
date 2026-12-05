@@ -29,7 +29,12 @@
       "life-admin-organiser": ["Organisation de la paperasse", "Documents classés, rappels pour factures et échéances, budget et agenda familial."],
       "event-planning-kit": ["Kit d’organisation d’événement", "Rétroplanning, budget, liste des invités, prestataires, messages et confirmations pour votre événement."],
       "freelancer-client-kit": ["Kit pour décrocher des clients en freelance", "Profils Malt, Upwork, Fiverr et LinkedIn, modèles de propositions et études de cas."],
-      "gig-worker-money-kit": ["Kit revenus pour travailleurs des plateformes", "Vos revenus et frais de toutes les applis dans un tableau, et vos justificatifs prêts pour la déclaration."]
+      "gig-worker-money-kit": ["Kit revenus pour travailleurs des plateformes", "Vos revenus et frais de toutes les applis dans un tableau, et vos justificatifs prêts pour la déclaration."],
+      "speeches-and-vows": ["Discours, toasts et vœux", "Discours de mariage, vœux, toasts et éloges écrits à partir de vos histoires, avec vos mots."],
+      "trip-plans": ["Itinéraires de voyage personnalisés", "Des itinéraires jour par jour pour toute destination : lieux, repas, transports, budget et réservations."],
+      "study-abroad-applications": ["Accompagnement pour étudier à l'étranger", "Lettre de motivation, sélection d'universités, CV académique et suivi des dates limites."],
+      "life-story-books": ["Livres de souvenirs de famille", "Les histoires de vos parents ou grands-parents, racontées en messages vocaux, réunies dans un livre illustré."],
+      "kids-storybooks": ["Livres personnalisés pour enfants", "Une histoire illustrée dont votre enfant est le héros, dans votre langue."]
     }
   },
   "local": {
