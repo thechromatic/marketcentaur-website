@@ -64,7 +64,7 @@ LOCALIZED = [
 LB_FAQ = [
  ('Is AI worth it for a business my size?', 'Often the first useful step is small: answering missed calls, keeping a Google profile current or cutting one weekly admin task. We start with a free check or a short call and suggest one manageable improvement.'),
  ('Do you work with sole traders and one-person businesses?', 'Yes. Sole traders can order through ' + a('/studio', 'MarketCentaur Studio') + ' with a short brief, or book a scoping call for business services.'),
- ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site has summary pages in ' + a('/languages', 'ten languages') + '.'),
+ ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site is available in ' + a('/languages', 'twelve more languages') + '.'),
  ('Where are your prices?', 'We don\'t publish prices. Business work gets a fixed quote after a free scoping call; Studio orders get a quote by email after a short brief.'),
 ]
 
@@ -141,25 +141,25 @@ def build_local():
 LANGS = [
  dict(code='es', hreflang='es', native='Español', english='Spanish', rtl=False,
   title='MarketCentaur en español: servicios de IA para empresas y personas',
-  desc='Ayudamos a negocios locales, pequeñas empresas, freelancers y familias a usar la IA. Presupuesto cerrado, trabajo revisado por una persona.',
+  desc='Ayudamos a negocios locales, pequeñas empresas, freelancers y familias a usar la IA. Cotización cerrada y cada trabajo revisado por una persona.',
   eyebrow='MarketCentaur en español',
   h1='Transformación con IA para cualquier negocio, y servicios de IA hechos para ti',
-  lead='Ayudamos a negocios locales, pequeñas empresas, freelancers y familias a usar la IA: aparecer en internet, responder a cada cliente, reducir el trabajo repetitivo y terminar proyectos personales. La IA hace la mayor parte del trabajo y una persona de nuestro equipo lo revisa.',
+  lead='Ayudamos a negocios locales, pymes, emprendedores, freelancers y familias a usar la IA: aparecer en internet, responder a cada cliente, reducir el trabajo repetitivo y terminar proyectos personales. La IA hace la mayor parte del trabajo y una persona de nuestro equipo lo revisa.',
   short_label='Respuesta corta',
-  short='MarketCentaur es un equipo de servicios de IA que trabaja en línea con clientes de todo el mundo. Las empresas empiezan con una llamada gratuita y un presupuesto cerrado. Las personas envían un breve formulario a MarketCentaur Studio y reciben un presupuesto por correo. Una persona revisa cada entrega antes de que llegue a ti.',
+  short='MarketCentaur es un equipo de servicios de IA que trabaja en línea con clientes de todo el mundo. Las empresas empiezan con una llamada gratuita y una cotización cerrada. Las personas envían un breve formulario a MarketCentaur Studio y reciben una cotización por correo. Una persona revisa cada entrega antes de que llegue a ti.',
   cards_title='¿Qué necesitas?',
   cards=[('Negocios locales y pequeñas empresas', 'Aparece en Google y en los asistentes de IA en el idioma de tus clientes, responde llamadas y mensajes de WhatsApp y consigue más reseñas.', 'Para negocios locales'),
-         ('Para personas y familias', 'Vídeos para ocasiones especiales, CV, planes de estudio, informes de investigación y clases de IA, hechos para ti.', 'Ver MarketCentaur Studio'),
+         ('Para personas y familias', 'Videos para fechas especiales, currículum, planes de estudio, informes de investigación y clases de IA, hechos para ti.', 'Ver MarketCentaur Studio'),
          ('Freelancers y trabajadores de plataformas', 'Perfiles en plataformas, propuestas, casos de portafolio y un kit para controlar ingresos y gastos.', 'Ver opciones'),
          ('Herramientas gratuitas', 'Comprueba gratis si los asistentes de IA mencionan tu negocio.', 'Probar gratis')],
   steps_title='Cómo funciona',
   steps=[('Cuéntanos qué necesitas', 'Usa el formulario de contacto o un brief de Studio. Puedes escribirnos en español.'),
-         ('Recibe un presupuesto cerrado', 'Respondemos por correo con el alcance, la fecha de entrega y las formas de pago de tu país.'),
+         ('Recibe una cotización cerrada', 'Respondemos por correo con el alcance, la fecha de entrega y las formas de pago de tu país.'),
          ('Recibe un trabajo revisado', 'La IA hace la mayor parte del trabajo y una persona lo revisa todo antes de la entrega.')],
   note='Esta página se ha traducido con ayuda de IA. La mayor parte de nuestro sitio está en inglés, y la versión en inglés es la de referencia. Podemos preparar contenido para tus clientes en español.',
   faq_title='Preguntas frecuentes',
-  faq=[('¿Puedo escribiros en español?', 'Sí. Escríbenos en español. Respondemos en español siempre que podemos, o en inglés, y te lo indicamos.'),
-       ('¿Trabajáis en mi país?', 'Sí. Trabajamos en línea con clientes de todo el mundo. Tu presupuesto muestra la moneda y las formas de pago disponibles en tu país.')],
+  faq=[('¿Puedo escribirles en español?', 'Sí. Escríbenos en español. Respondemos en español siempre que podemos, o en inglés, y te lo indicamos.'),
+       ('¿Trabajan en mi país?', 'Sí. Trabajamos en línea con clientes de todo el mundo. Tu cotización muestra la moneda y las formas de pago disponibles en tu país.')],
   cta_title='Empecemos', cta_text='Escríbenos en español y te respondemos con un siguiente paso concreto.', btn='Contactar', btn2='Ver Studio', other='Otros idiomas'),
 
  dict(code='hi', hreflang='hi', native='हिन्दी', english='Hindi', rtl=False,
@@ -370,13 +370,27 @@ LANGS = [
   cta_title='Mari mulai', cta_text='Tulis kepada kami dalam Bahasa Indonesia dan kami akan membalas dengan langkah berikutnya yang jelas.', btn='Hubungi kami', btn2='Lihat Studio', other='Bahasa lain'),
 ]
 
-CARD_LINKS = ['/local-business', '/studio', '/studio/for/freelancers-and-gig-workers', '/ai-visibility-check']
+I18N_DIR = os.path.join(ROOT, 'content', 'i18n')
+I18N = {f[:-5]: json.load(open(os.path.join(I18N_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(I18N_DIR)) if f.endswith('.json')}
+EXTRA = [('de', 'de', 'Deutsch', 'German'), ('ja', 'ja', '日本語', 'Japanese'),
+         ('es-es', 'es-ES', 'Español (España)', 'Spanish (Spain)'), ('pt-pt', 'pt-PT', 'Português (Portugal)', 'Portuguese (Portugal)')]
+for code, hl, native, english in EXTRA:
+    LANGS.append(dict(code=code, hreflang=hl, native=native, english=english, rtl=False, **I18N[code]['landing']))
+for l in LANGS:
+    if l['code'] == 'es': l['english'] = 'Spanish (Latin America)'
+    if l['code'] == 'pt': l['native'], l['english'] = 'Português (Brasil)', 'Portuguese (Brazil)'
+    l['base'] = l['code'].split('-')[0]          # es-es uses the /es/ Studio and local pages
+LOCALIZED_LANGS = [l for l in LANGS if 'studio' in I18N.get(l['code'], {})]
+
+def cluster(en_url, suffix, langs):
+    """hreflang block for one page and its translations."""
+    lines = [f'<link rel="alternate" hreflang="en" href="{SITE}{en_url}">'] + \
+            [f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["code"]}/{suffix}">' for l in langs] + \
+            [f'<link rel="alternate" hreflang="x-default" href="{SITE}{en_url}">']
+    return '<!-- hreflang:start -->\n' + '\n'.join(lines) + '\n<!-- hreflang:end -->'
 
 def hreflang_block():
-    lines = [f'<link rel="alternate" hreflang="en" href="{SITE}/">'] + \
-            [f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["code"]}/">' for l in LANGS] + \
-            [f'<link rel="alternate" hreflang="x-default" href="{SITE}/">']
-    return '<!-- hreflang:start -->\n' + '\n'.join(lines) + '\n<!-- hreflang:end -->'
+    return cluster('/', '', LANGS)
 
 LANG_CSS = reg.CSS + '''
 .lang-page{font-family:Manrope,system-ui,-apple-system,"Segoe UI","Noto Sans","Noto Sans Devanagari","Noto Sans Bengali","Noto Naskh Arabic","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
@@ -385,6 +399,7 @@ LANG_CSS = reg.CSS + '''
 .lang-page .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .lang-page .card h3{margin:0 0 6px;font-size:17px}.lang-page .card p{margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.7}
 .lang-list a{margin:0 10px 8px 0;display:inline-block}
+.lang-sub{margin:22px 0 0}.lang-sub a[aria-current]{border-color:var(--accent);color:var(--accent)}
 @media(max-width:900px){.lang-page .cards4,.lang-page .steps3{grid-template-columns:1fr}}'''
 
 def build_lang(l):
@@ -394,7 +409,7 @@ def build_lang(l):
          'dateModified': TODAY, 'isPartOf': {'@id': f'{SITE}/#website'}, 'about': {'@id': f'{SITE}/#organization'}},
         {'@type': 'FAQPage', '@id': f'{SITE}{url}#faq', 'inLanguage': l['hreflang'], 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': ans}} for q, ans in l['faq']]},
         crumbs([('MarketCentaur', '/'), (l['native'], url)])]}
-    cards = ''.join(f'<article class="card"><h3>{t}</h3><p>{d}</p><a class="textlink bottom" href="{h}">{lt} →</a></article>' for (t, d, lt), h in zip(l['cards'], CARD_LINKS))
+    cards = ''.join(f'<article class="card"><h3>{t}</h3><p>{d}</p><a class="textlink bottom" href="{h}">{lt} →</a></article>' for (t, d, lt), h in zip(l['cards'], [f"/{l['base']}/local-business", f"/{l['base']}/studio", '/studio/for/freelancers-and-gig-workers', '/ai-visibility-check']))
     steps = ''.join(f'<article class="card"><div class="tag">{i}</div><h3>{t}</h3><p>{d}</p></article>' for i, (t, d) in enumerate(l['steps'], 1))
     faq = ''.join(f'<details class="more"><summary>{q}</summary><p>{ans}</p></details>' for q, ans in l['faq'])
     others = ''.join(f'<a class="textlink" href="/{o["code"]}/" hreflang="{o["hreflang"]}" lang="{o["hreflang"]}">{o["native"]}</a>' for o in LANGS if o is not l)
@@ -402,6 +417,7 @@ def build_lang(l):
     body = f'''
 <main id="main" class="lang-page" lang="{l['hreflang']}"{dirattr}>
 <div class="wrap">
+  {subnav(l, '') if 'nav' in I18N.get(l['code'], {}) else ''}
   <header class="hero" style="padding-bottom:28px">
     <div class="eyebrow">{l['eyebrow']}</div>
     <h1>{l['h1']}</h1>
@@ -440,14 +456,15 @@ def build_lang(l):
     return write(url, out, f'{l["code"]}/index.html')
 
 LANG_FAQ = [
- ('Why these languages?', 'They are the most widely spoken languages after English, by total speakers, as listed by Ethnologue and summarised by ' + a('https://www.britannica.com/topic/languages-by-total-number-of-speakers-2228881', 'Britannica') + ': Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu and Indonesian.'),
+ ('Why these languages?', 'They are the most widely spoken languages after English, by total speakers, as listed by Ethnologue and summarised by ' + a('https://www.britannica.com/topic/languages-by-total-number-of-speakers-2228881', 'Britannica') + ': Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu and Indonesian. We added German and Japanese because they are among the most used languages for website content, after English and Spanish, according to ' + a('https://w3techs.com/technologies/history_overview/content_language', 'W3Techs') + '.'),
+ ('Why local phrasing instead of word-for-word translation?', 'Each page is written the way people in that market talk about the same things: a cotización in Latin America and a presupuesto in Spain, MEI in Brazil, autónomos in Spain, UMKM and ojol drivers in Indonesia, 確定申告 in Japan and ITR in India. Spanish and Portuguese have separate pages for Spain and Portugal. Arabic pages use Modern Standard Arabic, which is how businesses write across the Arab world.'),
  ('Who translated these pages?', 'Each page was translated with AI assistance from our English text. The English site is the reference; if anything reads oddly, tell us and we will fix it.'),
  ('Can you make content for my customers in these languages?', 'Yes. Customer-facing content such as web pages, profiles, messages and campaigns can be produced in these and other languages through ' + a('/services/ai-localization', 'AI Localization') + ', with a review step agreed for each language.'),
 ]
 
 def build_languages():
     url = '/languages'
-    desc = 'MarketCentaur in your language: summary pages in Spanish, Hindi, Arabic, French, Portuguese, Chinese, Bengali, Russian, Urdu and Indonesian.'
+    desc = 'MarketCentaur in 12 languages: Spanish, Hindi, Arabic, French, Portuguese, Chinese, Bengali, Russian, Urdu, Indonesian, German and Japanese, written with local phrasing.'
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': f'{SITE}{url}#collection', 'name': 'MarketCentaur in your language', 'description': desc, 'url': f'{SITE}{url}',
          'hasPart': [{'@id': f'{SITE}/{l["code"]}/'} for l in LANGS]},
@@ -461,9 +478,9 @@ def build_languages():
   <header class="hero" style="padding-bottom:28px">
     <div class="eyebrow">Languages</div>
     <h1>MarketCentaur in your language</h1>
-    <p class="lead">A short guide to what we do and how to work with us, in the ten most widely spoken languages after English. You can write to us in any of them.</p>
+    <p class="lead">What we do, our Studio services and our help for local businesses, freelancers and gig workers, in the most widely spoken and written languages after English. You can write to us in any of them.</p>
   </header>
-  <div class="short-answer"><div class="tag">Short answer</div><p>Our main site is in English. These pages summarise our services for businesses and individuals in Spanish, Hindi, Arabic, French, Portuguese, Chinese, Bengali, Russian, Urdu and Indonesian. They were translated with AI assistance. Write to us in your language and we reply in it where we can, or in English.</p></div>
+  <div class="short-answer"><div class="tag">Short answer</div><p>Our main site is in English. In 12 other languages we have a home page, all 16 Studio services and our page for local businesses, freelancers and gig workers, written with AI assistance in the phrasing people use locally, with separate versions for Spain and Portugal. Write to us in your language and we reply in it where we can, or in English.</p></div>
   <section aria-labelledby="list-heading" style="border-top:0">
     <div class="sectionhead"><h2 id="list-heading">Choose a language</h2></div>
     <div class="grid g3 lang-cards">{cards}</div>
@@ -476,7 +493,7 @@ def build_languages():
 </main>
 
 '''
-    out = page_head(url, 'MarketCentaur in Your Language: 10 Languages | MarketCentaur', desc, 'languages', ld, reg.CSS) + body + FOOT
+    out = page_head(url, 'MarketCentaur in Your Language: 12 Languages | MarketCentaur', desc, 'languages', ld, reg.CSS) + body + FOOT
     return write(url, out, 'languages.html')
 
 def update_home():
@@ -504,13 +521,84 @@ def update_llms():
     p = os.path.join(ROOT, 'llms.txt'); s = open(p, encoding='utf-8').read()
     block = ('<!-- local:start -->\n## Local businesses, freelancers and languages\n\n'
              f'- [AI for local businesses, freelancers and gig workers]({SITE}/local-business): {LB_SHORT}\n'
-             f'- [MarketCentaur in your language]({SITE}/languages): summary pages, translated with AI assistance, in '
-             + ', '.join(f'[{l["english"]}]({SITE}/{l["code"]}/)' for l in LANGS) + '. Clients can write in these languages.\n<!-- local:end -->')
+             f'- [MarketCentaur in your language]({SITE}/languages): pages written with AI assistance in '
+             + ', '.join(f'[{l["english"]}]({SITE}/{l["code"]}/)' for l in LANGS) + '. Each language also has a Studio page (/<code>/studio) and a local-business page (/<code>/local-business), written with local phrasing. Clients can write in these languages.\n<!-- local:end -->')
     if '<!-- local:start -->' in s: s = re.sub(r'<!-- local:start -->.*?<!-- local:end -->', block, s, flags=re.S)
     else: s = s.rstrip('\n') + '\n\n' + block + '\n'
     open(p, 'w', encoding='utf-8').write(s)
 
+def subnav(l, here):
+    t = I18N[l['code']]['nav']
+    items = [('', t['home']), ('studio', t['studio']), ('local-business', t['local'])]
+    return f'<nav class="pills lang-sub" aria-label="{l["native"]}">' + ''.join(
+        f'<a href="/{l["code"]}/{u}"' + (' aria-current="page"' if u == here else '') + f'>{n}</a>' for u, n in items) + '</nav>'
+
+def lang_shell(l, url, en_url, suffix, title, desc, ld, body):
+    out = page_head(url, title, desc.replace('"', '&quot;'), 'languages', ld, LANG_CSS) + body + FOOT
+    out = out.replace('<html lang="en-US">', f'<html lang="{l["hreflang"]}">', 1)
+    return out.replace(f'<link rel="canonical" href="{SITE}{url}">', f'<link rel="canonical" href="{SITE}{url}">\n{cluster(en_url, suffix, LOCALIZED_LANGS)}', 1)
+
+def page_ld(l, url, name, desc, faq):
+    return {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': f'{SITE}{url}', 'name': name, 'description': desc, 'url': f'{SITE}{url}', 'inLanguage': l['hreflang'],
+         'dateModified': TODAY, 'isPartOf': {'@id': f'{SITE}/#website'}, 'about': {'@id': f'{SITE}/#organization'}},
+        {'@type': 'FAQPage', '@id': f'{SITE}{url}#faq', 'inLanguage': l['hreflang'], 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': ans}} for q, ans in faq]},
+        crumbs([('MarketCentaur', '/'), (l['native'], f'/{l["code"]}/'), (name, url)])]}
+
+def lang_main(l, inner):
+    dirattr = ' dir="rtl"' if l['rtl'] else ''
+    return f'\n<main id="main" class="lang-page" lang="{l["hreflang"]}"{dirattr}>\n<div class="wrap">\n{inner}\n</div>\n</main>\n\n'
+
+def details(faq):
+    return ''.join(f'<details class="more"><summary>{q}</summary><p>{ans}</p></details>' for q, ans in faq)
+
+def build_lang_studio(l):
+    t = I18N[l['code']]['studio']; url = f'/{l["code"]}/studio'
+    offers = json.load(open(os.path.join(ROOT, 'content', 'studio', 'offers.json'), encoding='utf-8'))['offers']
+    missing = [o['id'] for o in offers if o['id'] not in t['offers']]
+    assert not missing, (l['code'], 'untranslated Studio offers', missing)
+    cards = ''.join(f'<article class="card"><h3>{t["offers"][o["id"]][0]}</h3><p>{t["offers"][o["id"]][1]}</p>'
+                    f'<a class="textlink bottom" href="/studio/{o["id"]}?lang={l["code"]}#brief">{t["cta"]} →</a></article>' for o in offers)
+    how = ''.join(f'<article class="card"><div class="tag">{i}</div><h3>{a_}</h3><p>{b_}</p></article>' for i, (a_, b_) in enumerate(t['how'], 1))
+    inner = (subnav(l, 'studio') +
+             f'<header class="hero" style="padding-bottom:28px"><div class="eyebrow">MarketCentaur Studio</div><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p></header>'
+             f'<div class="short-answer"><div class="tag">{l["short_label"]}</div><p>{t["short"]}</p></div>'
+             f'<section aria-labelledby="offers-heading" style="border-top:0"><div class="sectionhead"><h2 id="offers-heading">{t["offers_title"]}</h2></div><div class="grid g3">{cards}</div></section>'
+             f'<section aria-labelledby="how-heading"><div class="sectionhead"><h2 id="how-heading">{t["how_title"]}</h2></div><div class="steps3">{how}</div>'
+             f'<p class="muted small" style="margin-top:14px">{l["note"]} <a class="textlink" href="/studio" hreflang="en" lang="en">English</a></p></section>'
+             f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{t["faq_title"]}</h2></div><div class="faq-list">{details(t["faq"])}</div></section>')
+    out = lang_shell(l, url, '/studio', 'studio', t['title'], t['desc'], page_ld(l, url, t['h1'], t['desc'], t['faq']), lang_main(l, inner))
+    return write(url, out, f'{l["code"]}/studio.html')
+
+LOCAL_LINKS = ['/practices/#local-business-pack', '/services', '/studio/freelancer-client-kit', '/studio/gig-worker-money-kit']
+
+def build_lang_local(l):
+    t = I18N[l['code']]['local']; url = f'/{l["code"]}/local-business'
+    paths = ''.join(f'<article class="card"><h3>{a_}</h3><p>{b_}</p><a class="textlink bottom" href="{h}">{t["more"]} →</a></article>' for (a_, b_), h in zip(t['paths'], LOCAL_LINKS))
+    loc = ''.join(f'<article class="card"><h3>{a_}</h3><p>{b_}</p></article>' for a_, b_ in t['loc'])
+    inner = (subnav(l, 'local-business') +
+             f'<header class="hero" style="padding-bottom:28px"><div class="eyebrow">{I18N[l["code"]]["nav"]["local"]}</div><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p></header>'
+             f'<div class="short-answer"><div class="tag">{l["short_label"]}</div><p>{t["short"]}</p></div>'
+             f'<section aria-labelledby="paths-heading" style="border-top:0"><div class="sectionhead"><h2 id="paths-heading">{t["paths_title"]}</h2></div><div class="cards4">{paths}</div></section>'
+             f'<section aria-labelledby="loc-heading"><div class="sectionhead"><h2 id="loc-heading">{t["loc_title"]}</h2></div><div class="cards4">{loc}</div>'
+             f'<p class="muted small" style="margin-top:14px">{l["note"]} <a class="textlink" href="/local-business" hreflang="en" lang="en">English</a></p></section>'
+             f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{l["faq_title"]}</h2></div><div class="faq-list">{details(t["faq"])}</div></section>'
+             f'<section aria-labelledby="cta-heading" style="border-top:0;padding-top:10px"><div class="cta"><div><h2 id="cta-heading">{t["cta_title"]}</h2><p>{t["cta_text"]}</p></div>'
+             f'<a class="btn primary" href="/contact?lang={l["code"]}&amp;service=local-business-pack">{t["btn"]}</a></div></section>')
+    out = lang_shell(l, url, '/local-business', 'local-business', t['title'], t['desc'], page_ld(l, url, t['h1'], t['desc'], t['faq']), lang_main(l, inner))
+    return write(url, out, f'{l["code"]}/local-business.html')
+
+def add_cluster(file, en_url, suffix):
+    p = os.path.join(ROOT, file); s = open(p, encoding='utf-8').read()
+    block = cluster(en_url, suffix, LOCALIZED_LANGS)
+    if '<!-- hreflang:start -->' in s: s = re.sub(r'<!-- hreflang:start -->.*?<!-- hreflang:end -->', block, s, flags=re.S)
+    else: s = s.replace(f'<link rel="canonical" href="{SITE}{en_url}">', f'<link rel="canonical" href="{SITE}{en_url}">\n{block}', 1)
+    open(p, 'w', encoding='utf-8').write(s)
+
 if __name__ == '__main__':
     urls = [build_local(), build_languages()] + [build_lang(l) for l in LANGS]
+    urls += [build_lang_studio(l) for l in LOCALIZED_LANGS] + [build_lang_local(l) for l in LOCALIZED_LANGS]
+    add_cluster('local-business.html', '/local-business', 'local-business')
+    add_cluster('studio.html', '/studio', 'studio')  # build-studio.mjs keeps this block on rebuild
     update_home(); update_sitemap(urls); update_llms()
     print(f'built {len(urls)} pages')

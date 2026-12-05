@@ -1,0 +1,49 @@
+{
+  "_note": "Spanish for Latin America (neutral, tú; 'cotización', 'celular'). Written with AI assistance from the English pages; English is the reference. Built by scripts/local/build.py.",
+  "nav": {"home": "Inicio", "studio": "Studio", "local": "Negocios locales"},
+  "studio": {
+    "title": "MarketCentaur Studio en español: servicios de IA hechos para ti",
+    "desc": "Videos para ocasiones especiales, currículum, planes de estudio, clases de IA y kits para freelancers. Envía un brief y recibe tu cotización por correo.",
+    "h1": "Servicios de IA hechos para ti y tu familia",
+    "lead": "MarketCentaur Studio hace el trabajo por ti: videos para tus fechas importantes, un currículum que consigue entrevistas, planes de estudio, informes para decidir mejor y kits para freelancers. Lo hace la IA y lo revisa una persona.",
+    "short": "Elige un servicio, envía un brief corto (puedes escribir en español) y te mandamos una cotización por correo con la fecha de entrega y las formas de pago de tu país. No pagas nada por adelantado. Cada entrega la revisa una persona de nuestro equipo.",
+    "offers_title": "Los 16 servicios de Studio",
+    "cta": "Enviar un brief",
+    "how_title": "Cómo funciona",
+    "how": [["Envía tu brief", "Cuéntanos qué necesitas y para cuándo. El formulario está en inglés, pero puedes responder en español."], ["Recibe tu cotización", "Te escribimos con el precio, la fecha de entrega y cómo pagar desde tu país."], ["Recibe tu pedido", "Te lo entregamos revisado y hacemos una ronda de cambios."]],
+    "faq_title": "Preguntas frecuentes",
+    "faq": [["¿Puedo pedir el trabajo en español?", "Sí. Los videos, mensajes, currículums y planes se pueden hacer en español, o en español e inglés."], ["¿Cómo pago?", "Tu cotización muestra las opciones de tu país, por ejemplo tarjeta con Stripe o PayPal, o transferencia bancaria."]],
+    "offers": {
+      "occasion-videos": ["Videos personalizados para ocasiones", "Invitaciones de boda, quinceañeras, cumpleaños, aniversarios y homenajes, hechos con tus fotos y tu historia."],
+      "career-makeover": ["Renovación profesional", "Currículum, perfil de LinkedIn, cartas de presentación y una página de portafolio para el puesto que buscas."],
+      "profile-glow-up": ["Perfil renovado", "Biografías, perfiles para apps de citas y páginas de enlaces, con retoques naturales de fotos."],
+      "astrology-reports": ["Informes de astrología védica", "Carta natal, compatibilidad y previsión del año, explicados en palabras sencillas."],
+      "creator-channels": ["Canales de creador llave en mano", "Tu canal de YouTube o Instagram investigado, con marca, guiones y videos semanales."],
+      "ai-concierge": ["Asistente de IA configurado para ti", "Correo, calendario, recordatorios, viajes y documentos organizados con IA, para ti o tus papás."],
+      "starter-kits": ["Kits de arranque para emprendedores", "Marca, página web de una sola página, WhatsApp Business y perfil de Google para tu emprendimiento."],
+      "digital-products": ["Plantillas, prompts y minicursos", "Packs de prompts, plantillas de Notion y Excel y cursos cortos para usar el mismo día."],
+      "study-packs": ["Packs de estudio con IA", "Planes día a día, resúmenes y ejercicios para exámenes escolares, de admisión y de certificación."],
+      "ai-coaching": ["Clases de IA uno a uno", "Aprende ChatGPT, Claude, Gemini o Copilot con ejemplos de tu propio trabajo o negocio."],
+      "research-reports": ["Informes para decidir", "Comparativas con fuentes para elegir universidad, ciudad, curso, auto o computadora."],
+      "family-digital-safety": ["Seguridad digital familiar", "Celulares y cuentas protegidos contigo en una llamada, y un plan contra estafas y deepfakes."],
+      "life-admin-organiser": ["Organizador de trámites del hogar", "Documentos ordenados, recordatorios de pagos y vencimientos, presupuesto y calendario familiar."],
+      "event-planning-kit": ["Kit para organizar eventos", "Cronograma, presupuesto, lista de invitados, proveedores, mensajes y confirmaciones para tu evento."],
+      "freelancer-client-kit": ["Kit para conseguir clientes freelance", "Perfiles en Upwork, Fiverr y LinkedIn, plantillas de propuestas y casos de portafolio."],
+      "gig-worker-money-kit": ["Kit de ingresos para trabajadores de apps", "Tus ganancias y gastos de todas las apps en una hoja, y tus registros listos para la declaración anual."]
+    }
+  },
+  "local": {
+    "title": "IA para negocios locales, pymes, freelancers y trabajadores de apps | MarketCentaur",
+    "desc": "Ayuda práctica con IA para tiendas, pymes, freelancers y repartidores: aparecer en Google en tu idioma, responder WhatsApp y llevar tus cuentas.",
+    "h1": "IA práctica para negocios del barrio, pymes, freelancers y trabajadores de apps",
+    "lead": "Para la tienda de la esquina, el consultorio, el taller, la pyme que crece, el freelancer que busca mejores clientes y quien maneja o reparte con apps. Trabajo a tu medida, sin necesidad de un equipo grande.",
+    "short": "Te ayudamos a que los clientes de tu zona te encuentren en Google y en los asistentes de IA, a contestar cada llamada y cada WhatsApp, y a quitarte trabajo repetitivo. Si eres freelancer o trabajas con apps, te armamos perfiles, propuestas y un control de tus ingresos. Siempre con cotización previa y revisión de una persona.",
+    "paths_title": "¿Por dónde empiezo?",
+    "paths": [["Negocios locales", "Tiendas, cafeterías, restaurantes, salones de belleza, consultorios, academias y talleres de tu colonia o barrio."], ["Pymes", "Equipos de 2 a 50 personas que quieren más clientes y menos papeleo, sin contratar más gente."], ["Freelancers", "Diseñadores, redactores, programadores, editores, asistentes virtuales y consultores que consiguen clientes en línea."], ["Trabajadores de apps", "Conductores, repartidores y profesionales de servicios a domicilio que ganan en varias apps."]],
+    "more": "Ver opciones",
+    "loc_title": "Hecho para tu ciudad, tu mercado y tu idioma",
+    "loc": [["En el idioma de tus clientes", "Perfil de Google, respuestas de WhatsApp, menús y páginas en español, y en otros idiomas si los necesitas."], ["En las búsquedas de tu zona", "Fichas correctas en Google Maps y otros mapas, y respuestas a reseñas que suenan como tú."], ["Con las reglas de tu país", "Privacidad, facturación y uso de IA cambian según el país; lo tenemos en cuenta desde el inicio."], ["En tu horario y tu moneda", "Llamadas en tu zona horaria y una cotización con las formas de pago de tu país."]],
+    "faq": [["¿La IA sirve para un negocio tan pequeño como el mío?", "Sí, si empiezas por algo concreto: no perder llamadas, tener tu perfil de Google al día o quitarte una tarea semanal. Te proponemos un primer paso manejable."], ["¿Publican precios?", "No. Las empresas reciben una cotización cerrada después de una llamada gratuita; los pedidos de Studio, después de un brief corto."]],
+    "cta_title": "Cuéntanos qué quieres mejorar", "cta_text": "Escríbenos en español y te respondemos con un siguiente paso concreto.", "btn": "Contactar"
+  }
+}
