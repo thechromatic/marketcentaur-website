@@ -1,0 +1,67 @@
+{
+  "_note": "Spanish for Spain (vosotros, 'presupuesto', 'móvil', autónomos, pymes). Landing page only; Studio and local pages link to the Latin American Spanish versions. Written with AI assistance; English is the reference.",
+  "landing": {
+    "title": "MarketCentaur en España: servicios de IA para empresas, autónomos y particulares",
+    "desc": "Ayudamos a comercios, pymes, autónomos y familias a usar la IA. Presupuesto cerrado y cada trabajo revisado por una persona.",
+    "eyebrow": "MarketCentaur para España",
+    "h1": "Transformación con IA para cualquier negocio, y servicios de IA hechos para ti",
+    "lead": "Ayudamos a comercios de barrio, pymes, autónomos y familias a sacarle partido a la IA: que os encuentren en internet, contestar a cada cliente, quitaros trabajo repetitivo y sacar adelante proyectos personales. La IA hace la mayor parte del trabajo y una persona de nuestro equipo lo revisa.",
+    "short_label": "En resumen",
+    "short": "MarketCentaur es un equipo de servicios de IA que trabaja en línea con clientes de todo el mundo. Las empresas empiezan con una llamada gratuita y un presupuesto cerrado. Los particulares envían un breve formulario a MarketCentaur Studio y reciben el presupuesto por correo. Una persona revisa cada entrega antes de que te llegue.",
+    "cards_title": "¿Qué necesitas?",
+    "cards": [
+      [
+        "Comercios, pymes y autónomos",
+        "Aparece en Google y en los asistentes de IA, contesta llamadas y mensajes de WhatsApp y consigue más reseñas.",
+        "Para negocios locales"
+      ],
+      [
+        "Para particulares y familias",
+        "Vídeos para bodas y celebraciones, CV, planes de estudio, informes y clases de IA, hechos para ti.",
+        "Ver MarketCentaur Studio"
+      ],
+      [
+        "Freelancers y repartidores",
+        "Perfiles en plataformas, propuestas, casos de portfolio y un kit para llevar tus ingresos y gastos de cara a la renta.",
+        "Ver opciones"
+      ],
+      [
+        "Herramientas gratuitas",
+        "Comprueba gratis si los asistentes de IA mencionan tu negocio.",
+        "Probar gratis"
+      ]
+    ],
+    "steps_title": "Cómo funciona",
+    "steps": [
+      [
+        "Cuéntanos qué necesitas",
+        "Usa el formulario de contacto o un brief de Studio. Puedes escribirnos en español."
+      ],
+      [
+        "Recibe un presupuesto cerrado",
+        "Te respondemos por correo con el alcance, la fecha de entrega y las formas de pago."
+      ],
+      [
+        "Recibe un trabajo revisado",
+        "La IA hace la mayor parte del trabajo y una persona lo revisa todo antes de la entrega."
+      ]
+    ],
+    "note": "Esta página se ha traducido con ayuda de IA. La mayor parte de nuestra web está en inglés, y la versión en inglés es la de referencia. Podemos preparar contenido para tus clientes en español, catalán u otros idiomas.",
+    "faq_title": "Preguntas frecuentes",
+    "faq": [
+      [
+        "¿Puedo escribiros en español?",
+        "Sí. Escríbenos en español. Respondemos en español siempre que podemos, o en inglés, y te lo indicamos."
+      ],
+      [
+        "¿Trabajáis con clientes en España?",
+        "Sí. Trabajamos en línea con clientes de todo el mundo. Tu presupuesto muestra la moneda y las formas de pago disponibles."
+      ]
+    ],
+    "cta_title": "Empecemos",
+    "cta_text": "Escríbenos y te respondemos con un siguiente paso concreto.",
+    "btn": "Contactar",
+    "btn2": "Ver Studio",
+    "other": "Otros idiomas"
+  }
+}

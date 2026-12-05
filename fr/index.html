@@ -39,6 +39,10 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 <link rel="alternate" hreflang="ru" href="https://marketcentaur.com/ru/">
 <link rel="alternate" hreflang="ur" href="https://marketcentaur.com/ur/">
 <link rel="alternate" hreflang="id" href="https://marketcentaur.com/id/">
+<link rel="alternate" hreflang="de" href="https://marketcentaur.com/de/">
+<link rel="alternate" hreflang="ja" href="https://marketcentaur.com/ja/">
+<link rel="alternate" hreflang="es-ES" href="https://marketcentaur.com/es-es/">
+<link rel="alternate" hreflang="pt-PT" href="https://marketcentaur.com/pt-pt/">
 <link rel="alternate" hreflang="x-default" href="https://marketcentaur.com/">
 <!-- hreflang:end -->
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
@@ -82,6 +86,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 .lang-page .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .lang-page .card h3{margin:0 0 6px;font-size:17px}.lang-page .card p{margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.7}
 .lang-list a{margin:0 10px 8px 0;display:inline-block}
+.lang-sub{margin:22px 0 0}.lang-sub a[aria-current]{border-color:var(--accent);color:var(--accent)}
 @media(max-width:900px){.lang-page .cards4,.lang-page .steps3{grid-template-columns:1fr}}
 </style>
 </head>
@@ -93,6 +98,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 
 <main id="main" class="lang-page" lang="fr">
 <div class="wrap">
+  <nav class="pills lang-sub" aria-label="Français"><a href="/fr/" aria-current="page">Accueil</a><a href="/fr/studio">Studio</a><a href="/fr/local-business">Commerces et indépendants</a></nav>
   <header class="hero" style="padding-bottom:28px">
     <div class="eyebrow">MarketCentaur en français</div>
     <h1>La transformation par l’IA pour toutes les entreprises, et des services d’IA faits pour vous</h1>
@@ -101,7 +107,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <div class="short-answer"><div class="tag">En bref</div><p>MarketCentaur est une équipe de services d’IA qui travaille en ligne avec des clients du monde entier. Les entreprises commencent par un appel gratuit et un devis ferme. Les particuliers envoient un court brief à MarketCentaur Studio et reçoivent un devis par e-mail. Une personne relit chaque livrable avant qu’il vous parvienne.</p></div>
   <section aria-labelledby="need-heading" style="border-top:0">
     <div class="sectionhead"><h2 id="need-heading">De quoi avez-vous besoin ?</h2></div>
-    <div class="cards4"><article class="card"><h3>Commerces de proximité et petites entreprises</h3><p>Soyez visible sur Google et dans les assistants IA dans la langue de vos clients, répondez aux appels et aux messages WhatsApp, et obtenez plus d’avis.</p><a class="textlink bottom" href="/local-business">Pour les commerces de proximité →</a></article><article class="card"><h3>Pour les particuliers et les familles</h3><p>Vidéos pour les grandes occasions, CV, plans de révision, rapports de recherche et cours d’IA, faits pour vous.</p><a class="textlink bottom" href="/studio">Découvrir MarketCentaur Studio →</a></article><article class="card"><h3>Freelances et travailleurs des plateformes</h3><p>Profils sur les plateformes, propositions, études de cas pour votre portfolio et un kit pour suivre revenus et dépenses.</p><a class="textlink bottom" href="/studio/for/freelancers-and-gig-workers">Voir les options →</a></article><article class="card"><h3>Outils gratuits</h3><p>Vérifiez gratuitement si les assistants IA mentionnent votre entreprise.</p><a class="textlink bottom" href="/ai-visibility-check">Essayer gratuitement →</a></article></div>
+    <div class="cards4"><article class="card"><h3>Commerces de proximité et petites entreprises</h3><p>Soyez visible sur Google et dans les assistants IA dans la langue de vos clients, répondez aux appels et aux messages WhatsApp, et obtenez plus d’avis.</p><a class="textlink bottom" href="/fr/local-business">Pour les commerces de proximité →</a></article><article class="card"><h3>Pour les particuliers et les familles</h3><p>Vidéos pour les grandes occasions, CV, plans de révision, rapports de recherche et cours d’IA, faits pour vous.</p><a class="textlink bottom" href="/fr/studio">Découvrir MarketCentaur Studio →</a></article><article class="card"><h3>Freelances et travailleurs des plateformes</h3><p>Profils sur les plateformes, propositions, études de cas pour votre portfolio et un kit pour suivre revenus et dépenses.</p><a class="textlink bottom" href="/studio/for/freelancers-and-gig-workers">Voir les options →</a></article><article class="card"><h3>Outils gratuits</h3><p>Vérifiez gratuitement si les assistants IA mentionnent votre entreprise.</p><a class="textlink bottom" href="/ai-visibility-check">Essayer gratuitement →</a></article></div>
   </section>
   <section aria-labelledby="how-heading">
     <div class="sectionhead"><h2 id="how-heading">Comment ça marche</h2></div>
@@ -118,7 +124,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <div class="actions"><a class="btn primary" href="/contact?lang=fr">Nous contacter</a> <a class="btn" href="/studio">Voir Studio</a></div>
     </div>
   </section>
-  <p class="muted small lang-list" style="margin-top:18px">Autres langues: <a class="textlink" href="/" hreflang="en" lang="en">English</a> <a class="textlink" href="/es/" hreflang="es" lang="es">Español</a><a class="textlink" href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a class="textlink" href="/ar/" hreflang="ar" lang="ar">العربية</a><a class="textlink" href="/pt/" hreflang="pt" lang="pt">Português</a><a class="textlink" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a class="textlink" href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a class="textlink" href="/ru/" hreflang="ru" lang="ru">Русский</a><a class="textlink" href="/ur/" hreflang="ur" lang="ur">اردو</a><a class="textlink" href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a class="textlink" href="/languages" lang="en">All languages</a></p>
+  <p class="muted small lang-list" style="margin-top:18px">Autres langues: <a class="textlink" href="/" hreflang="en" lang="en">English</a> <a class="textlink" href="/es/" hreflang="es" lang="es">Español</a><a class="textlink" href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a class="textlink" href="/ar/" hreflang="ar" lang="ar">العربية</a><a class="textlink" href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a class="textlink" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a class="textlink" href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a class="textlink" href="/ru/" hreflang="ru" lang="ru">Русский</a><a class="textlink" href="/ur/" hreflang="ur" lang="ur">اردو</a><a class="textlink" href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a class="textlink" href="/de/" hreflang="de" lang="de">Deutsch</a><a class="textlink" href="/ja/" hreflang="ja" lang="ja">日本語</a><a class="textlink" href="/es-es/" hreflang="es-ES" lang="es-ES">Español (España)</a><a class="textlink" href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a> · <a class="textlink" href="/languages" lang="en">All languages</a></p>
 </div>
 </main>
 
