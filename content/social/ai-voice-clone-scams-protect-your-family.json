@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Everyday AI · Family safety",
+  "title": "AI voice clone scams",
+  "subtitle": "A 30-minute family plan",
+  "slides": [
+    { "eyebrow": "Warning signs", "title": "Pressure is the tell", "style": "cross", "items": ["Urgent money request", "Keep it secret", "Gift cards, crypto or wire", "New number, short call"] },
+    { "eyebrow": "The plan", "title": "Set it up today", "style": "numbered", "items": ["Agree a family code word", "Hang up and call back", "Never pay under pressure", "Make social accounts private", "Two-step sign-in on email and bank"] },
+    { "eyebrow": "If it happens", "title": "Act fast", "items": ["Call the bank on its official number", "Report to the national fraud service", "Change passwords", "Warn the family"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Sources: FBI and FTC advice" }
+}

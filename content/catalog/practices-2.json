@@ -91,7 +91,8 @@
     "faqs": [
       {"q": "Which workplace platforms do you support?", "a": "Microsoft 365, Google Workspace and connected cloud services, based on your environment and requirements."},
       {"q": "Can you work with our current IT provider?", "a": "Yes. We coordinate with your provider, clarify responsibilities and document decisions."},
-      {"q": "Will a setup interrupt normal work?", "a": "We plan changes around your operations, agree communications and schedule any transition steps with you."}
+      {"q": "Will a setup interrupt normal work?", "a": "We plan changes around your operations, agree communications and schedule any transition steps with you."},
+      {"q": "What does a Copilot rollout consultant do for a small business?", "a": "We review readiness and data access first, so Copilot or Gemini only sees what each person should, then plan the configuration and rollout, give each team use cases and prompt examples, and run adoption checkpoints before handing over. A Copilot & Gemini Rollout usually takes 2–4 weeks."}
     ],
     "related": ["web-apps-no-code", "cyber-privacy", "ai-training-change"],
     "specialist": ["/services/ai-training", "/services/business-operations"]

@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Everyday AI · Home",
+  "title": "New Year life admin reset",
+  "subtitle": "One weekend, four parts",
+  "slides": [
+    { "eyebrow": "The system", "title": "Four parts", "items": ["Document folders", "Renewals and bills tracker", "Subscriptions and budget sheet", "Shared family calendar"] },
+    { "eyebrow": "The weekend", "title": "Key steps", "style": "numbered", "items": ["Set up folders and naming", "Scan and gather", "List every renewal", "Review 3 months of statements", "Secure accounts with two-step sign-in"] },
+    { "eyebrow": "Keep out of AI chats", "title": "Mask first", "style": "cross", "items": ["ID numbers", "Bank and card numbers", "Passwords", "Medical records"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Plan, table and FAQ" }
+}

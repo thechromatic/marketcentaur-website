@@ -50,3 +50,7 @@ Never add prices. The script stops with an error if it finds a currency amount o
      and send by hand.
 
 Keep the *Offer ID* column in the Prices sheet in step with the `id` values in `offers.json`.
+
+## Translated Studio pages
+
+`/<lang>/studio` pages (12 languages) are built by `scripts/local/build.py` from `content/i18n/<lang>.json`. When you add a Studio offer, add its name and card to each `studio.offers` block there (the build stops if one is missing), then run `python3 scripts/local/build.py` after `node scripts/build-studio.mjs`.

@@ -39,6 +39,10 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 <link rel="alternate" hreflang="ru" href="https://marketcentaur.com/ru/">
 <link rel="alternate" hreflang="ur" href="https://marketcentaur.com/ur/">
 <link rel="alternate" hreflang="id" href="https://marketcentaur.com/id/">
+<link rel="alternate" hreflang="de" href="https://marketcentaur.com/de/">
+<link rel="alternate" hreflang="ja" href="https://marketcentaur.com/ja/">
+<link rel="alternate" hreflang="es-ES" href="https://marketcentaur.com/es-es/">
+<link rel="alternate" hreflang="pt-PT" href="https://marketcentaur.com/pt-pt/">
 <link rel="alternate" hreflang="x-default" href="https://marketcentaur.com/">
 <!-- hreflang:end -->
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
@@ -82,6 +86,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 .lang-page .steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .lang-page .card h3{margin:0 0 6px;font-size:17px}.lang-page .card p{margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.7}
 .lang-list a{margin:0 10px 8px 0;display:inline-block}
+.lang-sub{margin:22px 0 0}.lang-sub a[aria-current]{border-color:var(--accent);color:var(--accent)}
 @media(max-width:900px){.lang-page .cards4,.lang-page .steps3{grid-template-columns:1fr}}
 </style>
 </head>
@@ -93,6 +98,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 
 <main id="main" class="lang-page" lang="zh-Hans">
 <div class="wrap">
+  <nav class="pills lang-sub" aria-label="简体中文"><a href="/zh/" aria-current="page">首页</a><a href="/zh/studio">Studio</a><a href="/zh/local-business">小微商户</a></nav>
   <header class="hero" style="padding-bottom:28px">
     <div class="eyebrow">MarketCentaur 中文页面</div>
     <h1>为每一家企业提供 AI 转型，也为你提供省心的 AI 服务</h1>
@@ -101,7 +107,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <div class="short-answer"><div class="tag">简要回答</div><p>MarketCentaur 是一支在线为全球客户提供服务的 AI 团队。企业客户从一次免费沟通电话和一份固定报价开始；个人客户向 MarketCentaur Studio 提交一份简短需求，通过电子邮件收到报价。每一项交付在送到你手中之前，都会由团队成员审核。</p></div>
   <section aria-labelledby="need-heading" style="border-top:0">
     <div class="sectionhead"><h2 id="need-heading">你需要什么？</h2></div>
-    <div class="cards4"><article class="card"><h3>本地商家和小企业</h3><p>用客户使用的语言出现在 Google 和 AI 助手中，接听电话、回复 WhatsApp 消息，获得更多评价。</p><a class="textlink bottom" href="/local-business">查看本地商家服务 →</a></article><article class="card"><h3>个人和家庭</h3><p>纪念日视频、简历、学习计划、调研报告和 AI 课程，为你量身制作。</p><a class="textlink bottom" href="/studio">了解 MarketCentaur Studio →</a></article><article class="card"><h3>自由职业者和零工</h3><p>平台个人资料、项目提案、作品集案例，以及记录收入和支出的工具包。</p><a class="textlink bottom" href="/studio/for/freelancers-and-gig-workers">查看选项 →</a></article><article class="card"><h3>免费工具</h3><p>免费检查 AI 助手是否会提到你的企业。</p><a class="textlink bottom" href="/ai-visibility-check">免费试用 →</a></article></div>
+    <div class="cards4"><article class="card"><h3>本地商家和小企业</h3><p>用客户使用的语言出现在 Google 和 AI 助手中，接听电话、回复 WhatsApp 消息，获得更多评价。</p><a class="textlink bottom" href="/zh/local-business">查看本地商家服务 →</a></article><article class="card"><h3>个人和家庭</h3><p>纪念日视频、简历、学习计划、调研报告和 AI 课程，为你量身制作。</p><a class="textlink bottom" href="/zh/studio">了解 MarketCentaur Studio →</a></article><article class="card"><h3>自由职业者和零工</h3><p>平台个人资料、项目提案、作品集案例，以及记录收入和支出的工具包。</p><a class="textlink bottom" href="/studio/for/freelancers-and-gig-workers">查看选项 →</a></article><article class="card"><h3>免费工具</h3><p>免费检查 AI 助手是否会提到你的企业。</p><a class="textlink bottom" href="/ai-visibility-check">免费试用 →</a></article></div>
   </section>
   <section aria-labelledby="how-heading">
     <div class="sectionhead"><h2 id="how-heading">合作流程</h2></div>
@@ -118,7 +124,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <div class="actions"><a class="btn primary" href="/contact?lang=zh">联系我们</a> <a class="btn" href="/studio">查看 Studio</a></div>
     </div>
   </section>
-  <p class="muted small lang-list" style="margin-top:18px">其他语言: <a class="textlink" href="/" hreflang="en" lang="en">English</a> <a class="textlink" href="/es/" hreflang="es" lang="es">Español</a><a class="textlink" href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a class="textlink" href="/ar/" hreflang="ar" lang="ar">العربية</a><a class="textlink" href="/fr/" hreflang="fr" lang="fr">Français</a><a class="textlink" href="/pt/" hreflang="pt" lang="pt">Português</a><a class="textlink" href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a class="textlink" href="/ru/" hreflang="ru" lang="ru">Русский</a><a class="textlink" href="/ur/" hreflang="ur" lang="ur">اردو</a><a class="textlink" href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a class="textlink" href="/languages" lang="en">All languages</a></p>
+  <p class="muted small lang-list" style="margin-top:18px">其他语言: <a class="textlink" href="/" hreflang="en" lang="en">English</a> <a class="textlink" href="/es/" hreflang="es" lang="es">Español</a><a class="textlink" href="/hi/" hreflang="hi" lang="hi">हिन्दी</a><a class="textlink" href="/ar/" hreflang="ar" lang="ar">العربية</a><a class="textlink" href="/fr/" hreflang="fr" lang="fr">Français</a><a class="textlink" href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a class="textlink" href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a class="textlink" href="/ru/" hreflang="ru" lang="ru">Русский</a><a class="textlink" href="/ur/" hreflang="ur" lang="ur">اردو</a><a class="textlink" href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a class="textlink" href="/de/" hreflang="de" lang="de">Deutsch</a><a class="textlink" href="/ja/" hreflang="ja" lang="ja">日本語</a><a class="textlink" href="/es-es/" hreflang="es-ES" lang="es-ES">Español (España)</a><a class="textlink" href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a> · <a class="textlink" href="/languages" lang="en">All languages</a></p>
 </div>
 </main>
 

@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Everyday AI · Study",
+  "title": "An exam study plan you'll follow",
+  "subtitle": "Built with AI, based on research",
+  "slides": [
+    { "eyebrow": "Rated high utility", "title": "What works", "items": ["Practice testing", "Spaced practice over weeks"] },
+    { "eyebrow": "Rated low utility", "title": "What doesn't", "style": "cross", "items": ["Rereading notes", "Highlighting", "Summarising"] },
+    { "eyebrow": "Build the plan", "title": "Key steps", "style": "numbered", "items": ["Collect dates, syllabus, past papers", "Count the hours you really have", "Ask AI for a spaced draft", "Check it against the syllabus", "Review and rebalance weekly"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Sample week and FAQ" }
+}

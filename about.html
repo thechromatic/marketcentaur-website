@@ -39,7 +39,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 <meta property="og:image:alt" content="Half machine, half human, by design.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://marketcentaur.com/assets/og/about.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About MarketCentaur","url":"https://marketcentaur.com/about","mainEntity":{"@id":"https://marketcentaur.com/#organization"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "name": "About MarketCentaur", "url": "https://marketcentaur.com/about", "mainEntity": {"@id": "https://marketcentaur.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketcentaur.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://marketcentaur.com/about"}]}]}</script>
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site-nav.css">

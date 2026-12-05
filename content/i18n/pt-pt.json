@@ -1,0 +1,67 @@
+{
+  "_note": "European Portuguese (o senhor/a / tu-neutral, 'telemóvel', 'equipa', trabalhadores independentes, PME). Landing page only; Studio and local pages link to the Brazilian versions. Written with AI assistance; English is the reference.",
+  "landing": {
+    "title": "MarketCentaur em Portugal: serviços de IA para empresas, independentes e particulares",
+    "desc": "Ajudamos comércio local, PME, trabalhadores independentes e famílias a usar IA. Orçamento fechado e cada trabalho revisto por uma pessoa.",
+    "eyebrow": "MarketCentaur para Portugal",
+    "h1": "Transformação com IA para qualquer negócio, e serviços de IA feitos à sua medida",
+    "lead": "Ajudamos o comércio de bairro, as PME, os trabalhadores independentes e as famílias a tirar partido da IA: ser encontrado na internet, responder a cada cliente, reduzir o trabalho repetitivo e concluir projetos pessoais. A IA faz a maior parte do trabalho e uma pessoa da nossa equipa revê tudo.",
+    "short_label": "Em resumo",
+    "short": "A MarketCentaur é uma equipa de serviços de IA que trabalha online com clientes de todo o mundo. As empresas começam com uma chamada gratuita e um orçamento fechado. Os particulares enviam um pequeno briefing ao MarketCentaur Studio e recebem o orçamento por e-mail. Cada entrega é revista por uma pessoa antes de lhe chegar.",
+    "cards_title": "De que precisa?",
+    "cards": [
+      [
+        "Comércio local, PME e independentes",
+        "Apareça no Google e nos assistentes de IA, responda a chamadas e mensagens de WhatsApp e consiga mais avaliações.",
+        "Para negócios locais"
+      ],
+      [
+        "Para particulares e famílias",
+        "Vídeos para casamentos e celebrações, CV, planos de estudo, relatórios e aulas de IA, feitos para si.",
+        "Ver o MarketCentaur Studio"
+      ],
+      [
+        "Freelancers e estafetas",
+        "Perfis nas plataformas, propostas, casos de portefólio e um kit para registar rendimentos e despesas para o IRS.",
+        "Ver opções"
+      ],
+      [
+        "Ferramentas gratuitas",
+        "Verifique gratuitamente se os assistentes de IA mencionam o seu negócio.",
+        "Experimentar grátis"
+      ]
+    ],
+    "steps_title": "Como funciona",
+    "steps": [
+      [
+        "Diga-nos do que precisa",
+        "Use o formulário de contacto ou um briefing do Studio. Pode escrever em português."
+      ],
+      [
+        "Receba um orçamento fechado",
+        "Respondemos por e-mail com o âmbito, a data de entrega e as formas de pagamento."
+      ],
+      [
+        "Receba um trabalho revisto",
+        "A IA faz a maior parte do trabalho e uma pessoa revê tudo antes da entrega."
+      ]
+    ],
+    "note": "Esta página foi traduzida com a ajuda de IA. A maior parte do nosso site está em inglês, e a versão inglesa é a de referência. Podemos produzir conteúdo em português para os seus clientes.",
+    "faq_title": "Perguntas frequentes",
+    "faq": [
+      [
+        "Posso escrever-vos em português?",
+        "Sim. Escreva em português. Respondemos em português sempre que possível, ou em inglês, e avisamos."
+      ],
+      [
+        "Trabalham com clientes em Portugal?",
+        "Sim. Trabalhamos online com clientes de todo o mundo. O orçamento indica a moeda e as formas de pagamento disponíveis."
+      ]
+    ],
+    "cta_title": "Vamos começar",
+    "cta_text": "Escreva-nos e respondemos com um próximo passo concreto.",
+    "btn": "Contacte-nos",
+    "btn2": "Ver o Studio",
+    "other": "Outros idiomas"
+  }
+}
