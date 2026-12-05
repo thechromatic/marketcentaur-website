@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Everyday AI · Careers",
+  "title": "Tailor your CV for each job with AI",
+  "subtitle": "Without it sounding like AI",
+  "slides": [
+    { "eyebrow": "Step 1–2", "title": "Start from the advert", "style": "numbered",
+      "items": ["List essential and desirable requirements", "Note the keywords the employer repeats", "Write one real example for each requirement"] },
+    { "eyebrow": "Step 3–4", "title": "Let AI draft, not invent", "items": ["Give it your CV, the list and your evidence", "Ask it to use only the facts given", "Flag gaps instead of filling them", "Put the most relevant role first"] },
+    { "eyebrow": "Step 5–6", "title": "Edit out the AI voice", "style": "cross", "items": ["Stacked adjectives", "Vague verbs used everywhere", "Claims without evidence", "Facts that don't match LinkedIn"] },
+    { "eyebrow": "Tailor each time", "title": "Four parts change", "items": ["Profile at the top", "Order of experience", "Top 3–5 bullet points", "Skills list"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Prompts, table and FAQ" }
+}

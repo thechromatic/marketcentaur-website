@@ -51,21 +51,62 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
    "applicationCategory": "BusinessApplication",
    "operatingSystem": "Any (web browser)",
    "isAccessibleForFree": true,
-   "provider": {"@id": "https://marketcentaur.com/#organization"}
+   "provider": {
+    "@id": "https://marketcentaur.com/#organization"
+   }
   },
   {
    "@type": "FAQPage",
    "mainEntity": [
-    {"@type": "Question", "name": "What does the AI Readiness Score measure?", "acceptedAnswer": {"@type": "Answer", "text": "It scores five dimensions that decide whether AI projects succeed: strategy, data, processes, people and governance. Each has two questions answered on a 0 to 4 scale."}},
-    {"@type": "Question", "name": "Do I need to sign up?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your score and recommendations appear immediately. You can optionally email yourself the results and ask for a call."}},
-    {"@type": "Question", "name": "Is this a full AI assessment?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a quick self-assessment based only on your answers. The AI Readiness Scan is the full, evidence-based version delivered in 5 business days."}}
+    {
+     "@type": "Question",
+     "name": "What does the AI Readiness Score measure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It scores five dimensions that decide whether AI projects succeed: strategy, data, processes, people and governance. Each has two questions answered on a 0 to 4 scale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to sign up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your score and recommendations appear immediately. You can optionally email yourself the results and ask for a call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this a full AI assessment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is a quick self-assessment based only on your answers. The AI Readiness Scan is the full, evidence-based version delivered in 5 business days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is an AI readiness assessment for a small business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a structured look at five areas: whether you have clear goals for AI, usable data, documented processes, people with the skills and time to adopt it, and basic rules for safe use. The result is a short list of where AI could help first and what to fix before you invest."
+     }
+    }
    ]
   },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketcentaur.com/"},
-    {"@type": "ListItem", "position": 2, "name": "AI Readiness Score", "item": "https://marketcentaur.com/ai-readiness-score"}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://marketcentaur.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI Readiness Score",
+     "item": "https://marketcentaur.com/ai-readiness-score"
+    }
    ]
   }
  ]
@@ -97,6 +138,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <h1>How ready is your business for AI?</h1>
     <p class="lead">Answer 10 questions across strategy, data, processes, people and governance. You get a score out of 100, a readiness tier and the next steps that fit your gaps. About 2 minutes, instant results, no sign-up needed.</p>
   </header>
+  <aside class="short-answer" aria-label="Short answer"><div class="tag">Short answer</div><p>An AI readiness assessment checks whether a business has the strategy, data, processes, people and governance in place to use AI well, and where to start. Our free AI Readiness Score asks 10 questions, takes about two minutes and returns a score out of 100, a readiness tier and next steps. Our AI Readiness Scan is the full, evidence-based version, delivered in 5 business days.</p></aside>
 
   <section aria-labelledby="quiz-heading">
     <form class="tool" id="rs-form" novalidate>
@@ -128,6 +170,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <details><summary>What does the AI Readiness Score measure?</summary><p>It scores five dimensions that decide whether AI projects succeed: strategy, data, processes, people and governance. Each has two questions answered on a 0 to 4 scale.</p></details>
       <details><summary>Do I need to sign up?</summary><p>No. Your score and recommendations appear immediately. You can optionally email yourself the results and ask for a call.</p></details>
       <details><summary>Is this a full AI assessment?</summary><p>No. It is a quick self-assessment based only on your answers. The <a class="textlink" href="/practices/ai-strategy#ai-readiness-scan">AI Readiness Scan</a> is the full, evidence-based version delivered in 5 business days.</p></details>
+      <details><summary>What is an AI readiness assessment for a small business?</summary><p>It is a structured look at five areas: whether you have clear goals for AI, usable data, documented processes, people with the skills and time to adopt it, and basic rules for safe use. The result is a short list of where AI could help first and what to fix before you invest.</p></details>
     </div>
   </section>
 </div></main>

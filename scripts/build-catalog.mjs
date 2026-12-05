@@ -199,6 +199,14 @@ function write(rel, html) {
   written.add(rel);
 }
 
+// Answer-first block for search and AI assistants: what the practice does and where most work starts.
+const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+const shortAnswer = (p) => {
+  const first = p.offers.find((o) => o.type === 'diagnose') || p.offers[0];
+  const text = `Our ${p.name} practice helps you ${lowerFirst(p.short).replace(/\.$/, '')}. Most engagements start with the ${first.name} (${first.timeline}): ${lowerFirst(first.summary).replace(/\.$/, '')}. Every engagement is scoped to you and quoted in writing after a short call.`;
+  return `  <aside class="short-answer" aria-label="Short answer"><div class="tag">Short answer</div><p>${esc(text)}</p></aside>`;
+};
+
 for (const p of practices) {
   const url = practiceUrl(p);
   const body = [`  <header class="hero">
@@ -208,6 +216,7 @@ for (const p of practices) {
     <div class="actions"><a class="btn primary" href="${quoteUrl(p.slug)}">Request a quote</a><a class="textlink" href="/ai-readiness-score">Free AI Readiness Score →</a></div>
     ${p.note ? `<p class="muted small" style="margin-top:14px">${esc(p.note)}</p>` : ''}
   </header>
+${shortAnswer(p)}
 
   <section aria-labelledby="who-heading">
     <div class="problem">

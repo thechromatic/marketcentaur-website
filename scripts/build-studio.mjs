@@ -100,6 +100,9 @@ const STYLE = `<style>
 @media (max-width:820px){.brief{grid-template-columns:1fr;padding:22px}.leadform .row2{grid-template-columns:1fr}}
 </style>`;
 
+// hreflang links to /<lang>/studio, written by scripts/local/build.py; kept across rebuilds
+const HREFLANG = (() => { try { const m = fs.readFileSync(path.join(ROOT, 'studio.html'), 'utf8').match(/\n<!-- hreflang:start -->[\s\S]*?<!-- hreflang:end -->/); return m ? m[0] : ''; } catch { return ''; } })();
+
 function head({ title, description, url, ogName, ld }) {
   return `<!doctype html>
 <html lang="en-US">
@@ -111,7 +114,7 @@ ${GA4_BLOCK}
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#020C24">
-<link rel="canonical" href="${SITE}${url}">
+<link rel="canonical" href="${SITE}${url}">${url === '/studio' ? HREFLANG : ''}
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MarketCentaur Studio">

@@ -52,3 +52,7 @@ Never add prices. The script stops with an error if it finds a currency amount o
 Keep the *Offer ID* column in the Prices sheet in step with the `id` values in `offers.json`.
 
 Each offer's brand name (e.g. Reel Moments, Bedtime Hero) lives in `content/names.json` under `studio`, not in `offers.json`, so quotes, forms and Make keep matching on the id and descriptive name. See content/catalog/README.md.
+
+## Translated Studio pages
+
+`/<lang>/studio` pages (12 languages) are built by `scripts/local/build.py` from `content/i18n/<lang>.json`. When you add a Studio offer, add its name and card to each `studio.offers` block there (the build stops if one is missing), then run `python3 scripts/local/build.py` after `node scripts/build-studio.mjs`.
