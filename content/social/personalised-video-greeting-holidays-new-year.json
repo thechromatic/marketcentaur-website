@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Everyday AI · Celebrations",
+  "title": "Make a personalised video greeting",
+  "subtitle": "For the holidays, New Year or a milestone",
+  "slides": [
+    { "eyebrow": "What makes it personal", "title": "Three things", "items": ["Specific moments, not stock clips", "Names and real voices", "One clear message"] },
+    { "eyebrow": "Plan it", "title": "Key steps", "style": "numbered", "items": ["Who it's for and where they watch", "60–90 second script", "15–30 photos or clips", "Vertical for phones, landscape for screens", "Licensed music, titles in their language"] },
+    { "eyebrow": "Before you send", "title": "Check", "items": ["Every name and date", "Everyone is happy to be shared", "Music licence covers it", "Preview on a phone"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Formats for every occasion" }
+}
