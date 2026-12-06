@@ -48,7 +48,7 @@
     "more": "Voir les options",
     "loc_title": "Pensé pour votre ville, votre marché et votre langue",
     "loc": [["Dans la langue de vos clients", "Fiche Google, réponses WhatsApp, cartes et pages en français, et dans d’autres langues si besoin."], ["Dans les recherches locales", "Des fiches exactes sur Google Maps et Apple Plans, et des réponses aux avis qui vous ressemblent."], ["Selon les règles de votre pays", "RGPD, facturation électronique et usage de l’IA varient selon les pays ; nous en tenons compte dès le départ."], ["À votre heure et dans votre devise", "Des appels sur votre fuseau horaire et un devis avec les moyens de paiement de votre pays."]],
-    "faq": [["L’IA, c’est utile pour une petite structure comme la mienne ?", "Oui, si l’on commence par quelque chose de concret : ne plus rater d’appels, tenir sa fiche Google à jour ou supprimer une corvée hebdomadaire. Nous proposons une première étape réaliste."], ["Affichez-vous vos tarifs ?", "Non. Les entreprises reçoivent un devis ferme après un appel gratuit ; les commandes Studio après un court brief."]],
+    "faq": [["L’IA, c’est utile pour une petite structure comme la mienne ?", "Oui, si l’on commence par quelque chose de concret : ne plus rater d’appels, tenir sa fiche Google à jour ou supprimer une corvée hebdomadaire. Nous proposons une première étape réaliste."], ["Affichez-vous vos tarifs ?", "Oui pour Studio : chaque service aux particuliers affiche sur sa page des prix fixes par formule, en dollars américains. Les projets d’entreprise reçoivent un devis ferme après un appel gratuit."]],
     "cta_title": "Dites-nous ce que vous voulez améliorer", "cta_text": "Écrivez-nous en français, nous répondons avec une prochaine étape concrète.", "btn": "Nous contacter"
   }
 }

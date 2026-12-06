@@ -1,5 +1,5 @@
 {
-  "_readme": "Studio collections: one landing page per life moment or audience at /studio/for/<slug>, grouping offers (ids from offers.json) with the edition and package that usually fit. Built by scripts/build-studio.mjs. These are the shared landing pages for B2C marketing: seasonal pushes and social posts link here. No prices.",
+  "_readme": "Studio collections: one landing page per life moment or audience at /studio/for/<slug>, grouping offers (ids from offers.json) with the edition and package that usually fit. Built by scripts/build-studio.mjs. These are the shared landing pages for B2C marketing: seasonal pushes and social posts link here. No prices here: pick prices come from prices.json.",
   "collections": [
     {
       "slug": "weddings-and-celebrations",

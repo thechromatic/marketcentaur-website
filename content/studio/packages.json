@@ -1,5 +1,5 @@
 {
-  "_readme": "Fixed-scope packages and personalised editions for each Studio offer (keyed by the offer id in offers.json). Every offer has the same three package names (Essential, Signature, Complete) so the Prices sheet can hold one row per offer and package. Never add prices here: scripts/build-studio.mjs stops on a currency amount or a '% off'. 'delivery' is the usual time after payment and complete materials; the quote confirms the date.",
+  "_readme": "Fixed-scope packages and personalised editions for each Studio offer (keyed by the offer id in offers.json). Every offer has the same three package names (Essential, Signature, Complete) so the Prices sheet can hold one row per offer and package. Never add prices here: they live in prices.json (the build stops on a currency amount or a '% off' here). 'delivery' is the usual time after payment and complete materials; the quote confirms the date.",
   "tiers": [
     "Essential",
     "Signature",

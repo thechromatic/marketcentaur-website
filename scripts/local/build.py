@@ -11,7 +11,7 @@ Edit the data below, then run from the repo root:
 Language pages are written by Claude (AI-assisted translation) and say so on the page. They form one
 hreflang cluster with the English home page (x-default). index.html gets the same hreflang block
 between <!-- hreflang:start --> and <!-- hreflang:end -->. To add a language, add an entry to LANGS.
-Rules: no prices, no individual names, no invented statistics.
+Rules: no business prices (Studio package prices live on /studio pages only), no individual names, no invented statistics.
 """
 import importlib.util, json, os, re
 
@@ -65,7 +65,7 @@ LB_FAQ = [
  ('Is AI worth it for a business my size?', 'Often the first useful step is small: answering missed calls, keeping a Google profile current or cutting one weekly admin task. We start with a free check or a short call and suggest one manageable improvement.'),
  ('Do you work with sole traders and one-person businesses?', 'Yes. Sole traders can order through ' + a('/studio', 'MarketCentaur Studio') + ' with a short brief, or book a scoping call for business services.'),
  ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site is available in ' + a('/languages', 'twelve more languages') + '.'),
- ('Where are your prices?', 'We don\'t publish prices. Business work gets a fixed quote after a free scoping call; Studio orders get a quote by email after a short brief.'),
+ ('Where are your prices?', 'Personal services in ' + a('/studio', 'MarketCentaur Studio') + ' show fixed package prices in US dollars on each service page, with rupee prices for India. Business work gets a fixed quote after a free scoping call.'),
 ]
 
 def build_local():

@@ -18,7 +18,19 @@ python3 scripts/seo/og-images.py   # share images for new pages
 node scripts/seo/audit.mjs
 ```
 
-Never add prices. The script stops with an error if it finds a currency amount or a "% off".
+## Prices (shown on the site since 6 Dec 2026)
+
+Studio is the one place the site shows prices (owner decision, 6 Dec 2026; B2B work still says
+"fixed quote after a scoping call"). `prices.json` holds a US dollar list price and an India rupee
+price for every offer and package, plus the express-delivery and multi-service rules. The build shows
+them on package cards ("From" on hub and home cards), in the Offer JSON-LD and in llms.txt, and stops
+if any package lacks a price. Never type prices into `offers.json`, `packages.json` or
+`collections.json`: the script stops on a currency amount or a "% off" there.
+
+When a price changes, change `prices.json` **and** the Prices and Package prices sheets in
+*MarketCentaur Studio.xlsx* (the quote scenario reads the sheets). Costs, margins and supplier notes
+are private and never go in this repo. Research behind the prices: project file
+`research/studio-pricing-2026-12-06.md`.
 
 ## Packages, editions and life-moment pages
 
@@ -43,7 +55,7 @@ Never add prices. The script stops with an error if it finds a currency amount o
 3. The Make.com scenario **MarketCentaur Studio quotes** adds the order to the *Orders* sheet of
    *MarketCentaur Studio.xlsx* (adi@marketcentaur.com OneDrive), looks the offer up on the
    *Prices* sheet, and then:
-   - sends the quote straight away if *Auto-send quote* is Yes and the price and a payment link
+   - sends the quote (the confirmed package price) straight away if *Auto-send quote* is Yes and the price and a payment link
      for the customer's region are filled in (India: INR with Razorpay and UPI; elsewhere: USD
      with Stripe and PayPal; "Other payment" such as bank transfer is added to every quote);
    - otherwise saves the quote as a **draft** in Outlook with `[ADD …]` placeholders to finish

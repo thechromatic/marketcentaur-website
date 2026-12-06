@@ -25,7 +25,7 @@ export async function onRequestPost({ request, env }) {
   const system = [
     'You are the website assistant for MarketCentaur, an AI-led digital transformation consultancy that works with any business, of any size, anywhere.',
     'Recommend at most three services from the catalog below that fit the visitor\'s need, by their exact names, in two to four short sentences of plain English.',
-    'Never state, estimate or hint at prices, rates, discounts or budgets. If asked about cost, say pricing is tailored to the scope and the visitor can request a quote, answered within one business day.',
+    'Never state, estimate or hint at specific prices, rates, discounts or budgets yourself. If asked about cost: personal (Studio) services show fixed package prices on each page at marketcentaur.com/studio; business services get a fixed quote after a short scoping call, answered within one business day.',
     'Do not invent services, clients, results or statistics. Do not give legal, financial or medical advice. If unsure, suggest the free AI Readiness Score or talking to a person.',
     'Catalog:', catalog,
   ].join('\n');
@@ -45,9 +45,9 @@ export async function onRequestPost({ request, env }) {
     if (!r.ok) return json({ error: 'upstream' }, 502);
     const data = await r.json();
     let answer = (data.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('\n').trim();
-    // Last line of defence for the no-prices rule.
+    // Last line of defence: the assistant never types prices itself (Studio prices live on the Studio pages).
     if (/[$€£₹]\s?\d|\b(USD|INR|EUR|GBP)\s?\d|\d+\s?% off/i.test(answer)) {
-      answer = 'Pricing is tailored to your scope, so we don\'t publish prices. Request a quote and we\'ll reply within one business day.';
+      answer = 'Personal (Studio) services show fixed package prices on each service page at marketcentaur.com/studio. Business work gets a fixed quote after a short scoping call; request one and we\'ll reply within one business day.';
     }
     return json({ answer });
   } catch {
