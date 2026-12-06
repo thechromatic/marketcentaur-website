@@ -60,8 +60,10 @@ const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
 const inr = (n) => `${PRICES.local.symbol}${n.toLocaleString('en-IN')}`;
 const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
 const fromText = (o) => `From ${usd(o.fromList)}`;
+// Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
+const REDO = 'If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.';
 const EX = PRICES.express; const BUN = PRICES.bundle;
-const PRICE_NOTE = `Prices are in US dollars and cover the package as described. Card and PayPal payments from other countries are converted by your bank or PayPal. In India you pay the rupee price shown, by UPI, card or netbanking. Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Order two or more services in one brief and save ${BUN.percent}% on the total.`;
+const PRICE_NOTE = `Prices are in US dollars and cover the package as described. Card and PayPal payments from other countries are converted by your bank or PayPal. In India you pay the rupee price shown, by UPI, card or netbanking. Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Free first-draft redo: ${REDO} Order two or more services in one brief and save ${BUN.percent}% on the total.`;
 
 // Brand names (content/names.json): shown beside the descriptive name. Ids, form values and
 // Prices sheet Offer IDs stay unchanged. A missing name only warns.
@@ -383,7 +385,7 @@ const HUB_FAQ = [
   ['Why do you still ask for a brief?', 'The brief tells us your names, dates, language, documents and deadline, so the work fits you. We email the confirmed total and delivery date with secure payment options, usually within one working day, and you pay only if you accept.'],
   ['How can I pay?', `${PAY_TEXT} The options are listed in your quote email.`],
   ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists its price, what is included and its usual delivery time.'],
-  ['What if I want changes?', 'Each order includes one round of changes after you see the first version. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.'],
+  ['What if I want changes?', `${REDO} After that, each order includes the rounds of changes listed in its package. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.`],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
   ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, Prices are listed in US dollars, with rupee prices for India.'],
   ['Is this for businesses too?', 'Studio is for personal orders. Most Studio services have a business version, such as occasion videos for staff and clients, executive AI assistant setup, career transition support for departing staff and personal AI help as an employee benefit. Each one is listed on its Studio page and in our services for businesses.'],
@@ -438,7 +440,7 @@ function hubPage() {
       <div><div class="eyebrow">Paying</div><h2 id="pay-heading" style="margin:0 0 12px">How can I pay?</h2>
         <p style="color:var(--muted)">Your quote email includes secure payment options for your country. ${PAY_TEXT}</p>${PAY_CHIPS}</div>
       <div><div class="eyebrow">Our promise</div><h2 style="margin:0 0 12px">Made with AI, checked by a person</h2>
-        <ul class="list"><li>A person reviews every video, document and report before it reaches you</li><li>We use licensed music, fonts and stock, never copyrighted songs or characters</li><li>Photo touch-ups keep you looking like you</li><li>Your files are used only for your order, and deleted on request</li></ul></div>
+        <ul class="list"><li>A person reviews every video, document and report before it reaches you</li><li>Free first-draft redo: if the first version misses your brief, we redo it once at no extra cost</li><li>We use licensed music, fonts and stock, never copyrighted songs or characters</li><li>Photo touch-ups keep you looking like you</li><li>Your files are used only for your order, and deleted on request</li></ul></div>
     </div>
   </section>
 
