@@ -152,8 +152,8 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 const faqLd = (faq) => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const faqHtml = (faq) => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 
-const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>Cards via Stripe</span><span>PayPal</span><span>Bank transfer</span><span>UPI (India)</span><span>Netbanking (India)</span><span>Razorpay (India)</span></div>';
-const PAY_TEXT = 'Pay by card through Stripe or by PayPal from anywhere, or by bank transfer. In India you can also pay by UPI, cards or netbanking through Razorpay.';
+const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>Cards via Stripe</span><span>PayPal</span><span>Bank transfer</span><span>Local methods where available</span></div>';
+const PAY_TEXT = 'Pay by card through Stripe or by PayPal from almost any country, or by bank transfer. Where we can, your quote also lists local methods, such as UPI and netbanking in India through Razorpay.';
 
 function teamsSection(o) {
   const list = (o.forTeams || []).map((id) => CATALOG.get(id));
@@ -456,7 +456,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.

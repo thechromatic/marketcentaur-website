@@ -47,14 +47,19 @@
       ],
       "editions": [
         {
-          "name": "Indian wedding edition",
-          "for": "Multi-event weddings with mehendi, haldi, sangeet and reception",
-          "changes": "A card or segment per function, bilingual titles such as English and Hindi, Marathi, Tamil or Gujarati, and a traditional or modern look."
-        },
-        {
           "name": "Western wedding edition",
           "for": "Save-the-dates and invites in the US, UK, Europe and ANZ",
           "changes": "A clean save-the-date style, RSVP and wedding website details on screen, and a matching still card for email."
+        },
+        {
+          "name": "Multicultural wedding edition",
+          "for": "Weddings that bring together two cultures or several traditions, for example Nigerian, Chinese, Jewish, Latin American or South Asian celebrations",
+          "changes": "A segment or card per ceremony, titles in the languages your guests speak, and a look that respects each tradition."
+        },
+        {
+          "name": "Indian wedding edition",
+          "for": "Multi-event weddings with mehendi, haldi, sangeet and reception",
+          "changes": "A card or segment per function, bilingual titles such as English and Hindi, Marathi, Tamil or Gujarati, and a traditional or modern look."
         },
         {
           "name": "Gulf and Arabic-English edition",
@@ -182,11 +187,6 @@
       ],
       "editions": [
         {
-          "name": "Matrimonial biodata edition",
-          "for": "Families and individuals in India and the Indian diaspora",
-          "changes": "A biodata designed in a traditional or modern style, with family details laid out the way families expect to read them."
-        },
-        {
           "name": "Dating app edition",
           "for": "Hinge, Bumble, Tinder and similar apps worldwide",
           "changes": "Prompt answers and a short bio that fit each app's format, with photos ordered for the first impression."
@@ -200,6 +200,11 @@
           "name": "Diaspora and second-language edition",
           "for": "People living abroad who want a profile in two languages",
           "changes": "The same profile in English and your family's language, written to read naturally in both."
+        },
+        {
+          "name": "Matrimonial biodata edition",
+          "for": "Families and individuals using matrimonial sites or biodata, including South Asian, Middle Eastern and diaspora communities",
+          "changes": "A biodata designed in a traditional or modern style, with family details laid out the way families expect to read them."
         }
       ]
     },
@@ -735,7 +740,7 @@
         {
           "name": "Banking and payments edition",
           "for": "Anyone who banks or pays on their phone",
-          "changes": "Settings and habits for your bank's app, cards and local payment apps such as UPI, Zelle or PayNow."
+          "changes": "Settings and habits for your bank's app, cards and local payment apps such as Zelle, Pix, UPI, PayNow or M-Pesa."
         }
       ]
     },
@@ -830,14 +835,19 @@
       ],
       "editions": [
         {
-          "name": "Indian wedding edition",
-          "for": "Multi-function weddings in India or abroad",
-          "changes": "A timeline and guest sheet per function, with travel and accommodation tracking for out-of-town guests."
-        },
-        {
           "name": "Destination event edition",
           "for": "Weddings and reunions in another city or country",
           "changes": "Guest travel, visa reminders, room blocks and a guest information page."
+        },
+        {
+          "name": "Multicultural wedding edition",
+          "for": "Weddings with several ceremonies or traditions, at home or abroad",
+          "changes": "A timeline and guest sheet per ceremony, with travel, dress code and language notes for guests from different countries."
+        },
+        {
+          "name": "Indian wedding edition",
+          "for": "Multi-function weddings in India or abroad",
+          "changes": "A timeline and guest sheet per function, with travel and accommodation tracking for out-of-town guests."
         },
         {
           "name": "Milestone birthday edition",
@@ -1010,14 +1020,19 @@
       ],
       "editions": [
         {
-          "name": "Indian wedding edition",
-          "for": "Sangeet, mehndi, reception and family speeches",
-          "changes": "Speeches that work for mixed-generation audiences, with Hindi, Punjabi, Gujarati or other languages mixed in where you want."
-        },
-        {
           "name": "Western wedding edition",
           "for": "Best man, maid of honour, father of the bride and groom",
           "changes": "Classic structure and timings, with humour that lands without embarrassing anyone."
+        },
+        {
+          "name": "Multicultural wedding edition",
+          "for": "Couples and families from different cultures or countries",
+          "changes": "Speeches and vows that explain traditions to guests who don't know them, with phrases in each family's language where you want."
+        },
+        {
+          "name": "Indian wedding edition",
+          "for": "Sangeet, mehndi, reception and family speeches",
+          "changes": "Speeches that work for mixed-generation audiences, with Hindi, Punjabi, Gujarati or other languages mixed in where you want."
         },
         {
           "name": "Eulogy and tribute edition",

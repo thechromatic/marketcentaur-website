@@ -57,7 +57,7 @@ Then keep the register current. Each time a tool is added or a new use starts, a
 
 ## How does this connect to privacy law?
 
-An AI use policy sits next to your privacy obligations rather than replacing them. If you handle personal data of people in India, the DPDP Rules bring most duties into force on 13 May 2027; our [DPDP readiness guide](/insights/dpdp-what-to-finish-before-may-2027) sets out what to finish first. In the EU and UK, data protection law already applies to personal data entered into AI tools. Your data rules should match what your privacy notices say you do with personal data. This is a practical summary, not legal advice; your own counsel decides what applies.
+An AI use policy sits next to your privacy obligations rather than replacing them. In the EU and UK, data protection law (GDPR and UK GDPR) already applies to personal data entered into AI tools, and the same is true under laws such as Brazil's LGPD and several US state privacy laws. If you handle personal data of people in India, the DPDP Rules bring most duties into force on 13 May 2027; our [DPDP readiness guide](/insights/dpdp-what-to-finish-before-may-2027) sets out what to finish first. Your data rules should match what your privacy notices say you do with personal data. This is a practical summary, not legal advice; your own counsel decides what applies.
 
 ## Where can we get help?
 
