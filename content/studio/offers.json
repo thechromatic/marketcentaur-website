@@ -1,5 +1,5 @@
 {
-  "_readme": "MarketCentaur Studio: done-for-you AI services for individuals and families. Edit this file, then run `node scripts/build-studio.mjs` from the repo root. Never add prices here: quotes are emailed after a brief is sent (see content/studio/README.md). Field types: text, email, tel, url, date, textarea, select, checkboxes.",
+  "_readme": "MarketCentaur Studio: done-for-you AI services for individuals and families. Edit this file, then run `node scripts/build-studio.mjs` from the repo root. Never add prices here: package prices live in content/studio/prices.json (see content/studio/README.md). Field types: text, email, tel, url, date, textarea, select, checkboxes.",
   "offers": [
     {
       "id": "occasion-videos",
@@ -34,7 +34,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and share",
@@ -175,7 +175,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and apply",
@@ -297,7 +297,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and publish",
@@ -413,7 +413,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Receive your report",
@@ -632,7 +632,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, session options and secure payment options."
+          "We email the confirmed price, session times and secure payment options."
         ],
         [
           "Set up together",
@@ -745,7 +745,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Launch",
@@ -947,7 +947,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Study",
@@ -1791,7 +1791,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and receive",
@@ -1910,7 +1910,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and receive",
@@ -2017,7 +2017,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and receive",
@@ -2125,7 +2125,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and receive",
@@ -2225,7 +2225,7 @@
         ],
         [
           "Get your quote",
-          "We email a quote with the price, delivery time and secure payment options."
+          "We email the confirmed price, delivery time and secure payment options."
         ],
         [
           "Review and receive",

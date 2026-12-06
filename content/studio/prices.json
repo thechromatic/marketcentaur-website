@@ -1,0 +1,31 @@
+{
+  "_readme": "Public Studio package prices (owner decision 6 Dec 2026: B2C prices are shown on the website; B2B stays quote-after-scoping). One entry per offer id and package in packages.json; the build stops if one is missing. usd = list price in US dollars (shown everywhere), inr = price for customers paying in India (Razorpay/UPI). monthly: true marks a 'from' price per month. Keep in step with the Prices and Package prices sheets in MarketCentaur Studio.xlsx (the Make quote scenario reads those). Research and sources: Studio pricing research doc (Dec 2026). Costs, margins and supplier notes stay private, never here.",
+  "updated": "2026-12-06",
+  "currency": { "code": "USD", "symbol": "US$" },
+  "local": { "code": "INR", "symbol": "₹", "country": "India" },
+  "express": { "percent": 50, "minUsd": 15, "minInr": 499 },
+  "bundle": { "minServices": 2, "percent": 10 },
+  "offers": {
+    "occasion-videos": { "Essential": [25, 899], "Signature": [69, 2499], "Complete": [149, 5499] },
+    "career-makeover": { "Essential": [49, 1499], "Signature": [99, 3499], "Complete": [179, 6499] },
+    "profile-glow-up": { "Essential": [35, 1199], "Signature": [79, 2799], "Complete": [149, 4999] },
+    "astrology-reports": { "Essential": [19, 699], "Signature": [49, 1699], "Complete": [99, 3499] },
+    "creator-channels": { "Essential": [79, 2999], "Signature": [299, 9999], "Complete": [399, 12999, "monthly"] },
+    "ai-concierge": { "Essential": [49, 1499], "Signature": [99, 3499], "Complete": [179, 5999] },
+    "starter-kits": { "Essential": [99, 3499], "Signature": [249, 8999], "Complete": [449, 15999] },
+    "digital-products": { "Essential": [9, 299], "Signature": [24, 799], "Complete": [79, 2499] },
+    "study-packs": { "Essential": [29, 999], "Signature": [79, 2499], "Complete": [149, 4999] },
+    "ai-coaching": { "Essential": [49, 1499], "Signature": [129, 3999], "Complete": [249, 7499] },
+    "research-reports": { "Essential": [49, 1499], "Signature": [99, 3499], "Complete": [199, 6999] },
+    "family-digital-safety": { "Essential": [39, 1299], "Signature": [79, 2499], "Complete": [149, 4999] },
+    "life-admin-organiser": { "Essential": [49, 1499], "Signature": [89, 2999], "Complete": [159, 5499] },
+    "event-planning-kit": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [129, 4499] },
+    "freelancer-client-kit": { "Essential": [39, 1299], "Signature": [89, 2999], "Complete": [169, 5999] },
+    "gig-worker-money-kit": { "Essential": [19, 699], "Signature": [39, 1299], "Complete": [79, 2499] },
+    "speeches-and-vows": { "Essential": [49, 1499], "Signature": [119, 3999], "Complete": [199, 6999] },
+    "trip-plans": { "Essential": [39, 1299], "Signature": [99, 3499], "Complete": [199, 6999] },
+    "study-abroad-applications": { "Essential": [149, 4999], "Signature": [349, 11999], "Complete": [699, 23999] },
+    "life-story-books": { "Essential": [149, 4999], "Signature": [399, 13999], "Complete": [899, 29999] },
+    "kids-storybooks": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] }
+  }
+}

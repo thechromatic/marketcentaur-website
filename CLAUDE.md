@@ -20,7 +20,7 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
   runs every 3 hours). `trend-brief-YYYY-MM-DD` pull requests merge on their date. Add the `hold`
   label to stop one.
 - Anything touching legal pages, prices, refunds or commitments uses another branch name or the
-  `hold` label, and waits for the owner to merge.
+  `hold` label, and waits for the owner to merge, unless the owner asked for that exact change.
 - Research, plan, analyse and write content, pages, proposals and quotes.
 - Social posts from the **weekly social** and **trend pulse** tasks are scheduled directly in Buffer
   at their slot time (`customScheduled`, never `shareNow`). They publish unless the owner deletes
@@ -38,10 +38,14 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
 ## Brand and legal rules
 - Never name the founder or any individual on our side on the website or in public or client-facing
   text. Write as "we" / "the MarketCentaur team".
-- Never show prices on the website. Quotes come after a short call or a Studio brief.
+- Prices on the website: Studio (B2C) shows fixed package prices from `content/studio/prices.json`
+  (USD list, INR for India), researched against competitors (owner decision, 6 Dec 2026). B2B
+  pages never show prices: "fixed quote after a scoping call". Changing a Studio price means
+  changing `prices.json` and the Prices sheets in MarketCentaur Studio.xlsx together.
 - Never invent clients, results, testimonials or statistics. Cite sources.
 - Never claim to be a person; replies are "prepared with AI assistance and reviewed by the team".
-- This repository is public: never commit customer or lead details, prices, or private notes.
+- This repository is public: never commit customer or lead details, private quotes, costs or
+  margins, or private notes (public Studio list prices in `prices.json` are fine).
 - Global first: examples, news, markets, sources and platforms come from every region (North and
   Latin America, Europe, the Middle East, Africa, Asia-Pacific). India is one market among many.
 

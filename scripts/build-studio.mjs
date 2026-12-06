@@ -6,8 +6,9 @@
 //
 //   node scripts/build-studio.mjs
 //
-// Pages never show prices. Each offer page has a brief form; forms.js sends it by email, to the
-// leads workbook, and to the Studio quotes scenario in Make.com, which emails a quote with
+// Package prices come only from content/studio/prices.json (USD list price, INR for India); offers.json
+// and collections.json stay price-free. Each offer page has a brief form; forms.js sends it by email,
+// to the leads workbook, and to the Studio quotes scenario in Make.com, which emails a quote with
 // payment links (see content/studio/README.md).
 
 import fs from 'node:fs';
@@ -41,6 +42,27 @@ for (const c of collections) for (const k of c.picks) {
   if (k.edition && !o.editions.some((e) => e.name === k.edition)) fail(`collection "${c.slug}" names unknown edition "${k.edition}" for "${k.offer}"`);
 }
 
+// Public package prices (content/studio/prices.json). Every offer needs all three packages priced.
+const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/prices.json'), 'utf8'));
+for (const id of Object.keys(PRICES.offers)) if (!offers.some((o) => o.id === id)) fail(`prices.json names unknown offer "${id}"`);
+for (const o of offers) {
+  const pr = PRICES.offers[o.id];
+  if (!pr) fail(`no prices for offer "${o.id}" in prices.json`);
+  for (const p of o.packages) {
+    const v = pr[p.name];
+    if (!Array.isArray(v) || !(v[0] > 0) || !(v[1] > 0)) fail(`price missing for "${o.id}" ${p.name} in prices.json`);
+    p.listPrice = v[0]; p.localPrice = v[1]; p.monthly = v[2] === 'monthly';
+  }
+  o.fromList = Math.min(...o.packages.map((p) => p.listPrice));
+  o.fromLocal = Math.min(...o.packages.map((p) => p.localPrice));
+}
+const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
+const inr = (n) => `${PRICES.local.symbol}${n.toLocaleString('en-IN')}`;
+const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
+const fromText = (o) => `From ${usd(o.fromList)}`;
+const EX = PRICES.express; const BUN = PRICES.bundle;
+const PRICE_NOTE = `Prices are in US dollars and cover the package as described. Card and PayPal payments from other countries are converted by your bank or PayPal. In India you pay the rupee price shown, by UPI, card or netbanking. Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Order two or more services in one brief and save ${BUN.percent}% on the total.`;
+
 // Brand names (content/names.json): shown beside the descriptive name. Ids, form values and
 // Prices sheet Offer IDs stay unchanged. A missing name only warns.
 const NAMES = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/names.json'), 'utf8'));
@@ -62,7 +84,7 @@ const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eig
 const count = (n) => NUM[n] || String(n);
 const cap = (w) => w[0].toUpperCase() + w.slice(1);
 
-// Guard: no prices on Studio pages.
+// Guard: no hand-typed prices in offer or collection copy (prices live in prices.json only).
 const PRICE = /(₹|\$|€|£|\bINR\b|\bUSD\b|\bRs\.?\s?\d|\d+\s?%\s?off)/i;
 for (const o of offers) {
   const text = JSON.stringify(o);
@@ -91,6 +113,9 @@ const STYLE = `<style>
 .sent{display:none;padding:18px 20px;border:1px solid var(--accent);border-radius:12px;font-size:15px;line-height:1.6}
 .pkgs .card h3{margin-bottom:4px}.pkgs .best{color:var(--muted);font-size:14px;margin:0 0 12px}.pkgs .when{font-size:13px;color:var(--accent);font-weight:700;margin:4px 0 14px}
 .pkgs .card.mid{border-color:var(--accent)}
+.pkgs .price{font-size:30px;font-weight:800;margin:2px 0 0;color:var(--text)}.pkgs .price .loc{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:2px}
+.from{font-size:14px;font-weight:800;color:var(--accent);margin:0 0 10px}
+.pricenote{font-size:14px;color:var(--muted);max-width:860px;margin-top:20px;line-height:1.6}
 .eds .card p{font-size:14px}.eds .card .for{color:var(--accent);font-size:13px;font-weight:700;margin:0 0 6px}
 .pick .meta{font-size:13px;color:var(--accent);font-weight:700;margin:0 0 8px}
 .short{font-size:17px;line-height:1.65;max-width:820px;color:var(--muted)}
@@ -171,8 +196,9 @@ function packagesSection(o) {
   return `
   <section id="packages" aria-labelledby="packages-heading">
     <div class="sectionhead"><div class="eyebrow">Packages</div><h2 id="packages-heading">Which ${esc(lc(o.short))} package fits?</h2>
-      <p>Three fixed-scope packages. Pick one in the brief, or ask us to suggest one. Your quote confirms the price and delivery date; delivery times count from payment and receiving your materials.</p></div>
-    <div class="grid g3 pkgs">${o.packages.map((p, i) => `<article class="card${i === 1 ? ' mid' : ''}"><div class="tag">${i === 1 ? 'Our usual pick' : 'Package'}</div><h3>${esc(p.name)}</h3><p class="best">${esc(p.bestFor)}</p><ul class="list">${p.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="when">Usual delivery: ${esc(p.delivery)}</p><a class="btn bottom" href="?package=${encodeURIComponent(p.name)}#brief" data-pick-package="${esc(p.name)}">Choose ${esc(p.name)}</a></article>`).join('')}</div>
+      <p>Three fixed-scope packages at fixed prices. Pick one in the brief, or ask us to suggest one. We confirm the total and delivery date by email before you pay; delivery times count from payment and receiving your materials.</p></div>
+    <div class="grid g3 pkgs">${o.packages.map((p, i) => `<article class="card${i === 1 ? ' mid' : ''}"><div class="tag">${i === 1 ? 'Our usual pick' : 'Package'}</div><h3>${esc(p.name)}</h3><p class="price">${priceOf(p)}<span class="loc">${p.monthly ? 'From ' : ''}${inr(p.localPrice)}${p.monthly ? ' a month' : ''} in India</span></p><p class="best">${esc(p.bestFor)}</p><ul class="list">${p.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="when">Usual delivery: ${esc(p.delivery)}</p><a class="btn bottom" href="?package=${encodeURIComponent(p.name)}#brief" data-pick-package="${esc(p.name)}">Choose ${esc(p.name)}</a></article>`).join('')}</div>
+    <p class="pricenote">${esc(PRICE_NOTE)}</p>
   </section>
 `;
 }
@@ -233,7 +259,7 @@ function offerPage(o) {
   const url = `/studio/${o.id}`;
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur Studio ${o.brand}` } : {}), description: o.description, url: SITE + url, serviceType: o.name, audience: { '@type': 'PeopleAudience', audienceType: 'Individuals and families' }, areaServed: 'Worldwide', provider: { '@id': `${SITE}/#organization` },
-      hasOfferCatalog: { '@type': 'OfferCatalog', name: `${o.name} packages`, itemListElement: o.packages.map((p) => ({ '@type': 'Offer', name: `${o.name}: ${p.name}`, description: `${p.bestFor}. Includes: ${p.includes.join('; ')}. Usual delivery: ${p.delivery}.`, url: `${SITE}${url}#packages` })) } },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: `${o.name} packages`, itemListElement: o.packages.map((p) => ({ '@type': 'Offer', name: `${o.name}: ${p.name}`, description: `${p.bestFor}. Includes: ${p.includes.join('; ')}. Usual delivery: ${p.delivery}.`, url: `${SITE}${url}#packages`, price: String(p.listPrice), priceCurrency: 'USD', availability: 'https://schema.org/InStock', ...(p.monthly ? { priceSpecification: { '@type': 'UnitPriceSpecification', price: String(p.listPrice), priceCurrency: 'USD', unitText: 'MONTH' } } : {}) })) } },
     crumbs([['Home', '/'], ['Studio', '/studio'], [o.short, url]]),
     faqLd(o.faq),
   ] };
@@ -244,6 +270,7 @@ function offerPage(o) {
     <div class="eyebrow">MarketCentaur Studio · ${o.brand ? `${esc(o.brand)} · ` : ''}${esc(o.tag)}</div>
     <h1>${esc(o.headline)}</h1>
     <p class="lead">${esc(o.lead)}</p>
+    <p class="from">${fromText(o)} · ${inr(o.fromLocal)} in India · <a class="textlink" href="#packages">See packages</a></p>
     <div class="actions">
       <a class="btn primary" href="#brief">Send a brief</a>
       <a class="textlink" href="/studio">All Studio services →</a>
@@ -271,7 +298,7 @@ ${packagesSection(o)}${editionsSection(o)}
     <div class="brief">
       <div><div class="eyebrow">Send a brief</div><h2 id="brief-heading" style="font-size:28px;margin:0 0 10px">Get your quote for ${esc(lc(o.short))}</h2>
         <p>Fill in what you can. The more detail you share, the more accurate the quote. You don't pay anything now.</p>
-        <p>Your quote arrives by email with the price, delivery time and payment options. ${PAY_TEXT}</p>${PAY_CHIPS}
+        <p>Your package price is on this page. We email you the confirmed total, delivery date and payment options, usually within one working day. ${PAY_TEXT}</p>${PAY_CHIPS}
         <p style="margin-top:18px">Questions first? Write to <a class="textlink" href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a>.</p></div>
       <div>${briefForm(o)}</div>
     </div>
@@ -284,7 +311,7 @@ ${packagesSection(o)}${editionsSection(o)}
 ${teamsSection(o)}
   <section aria-labelledby="more-heading">
     <div class="sectionhead"><div class="eyebrow">More from Studio</div><h2 id="more-heading">You might also like</h2></div>
-    <div class="grid g3">${others.map((x) => `<article class="card"><div class="tag">${esc(x.tag)}</div><h3>${brandHtml(x)}${esc(x.name)}</h3><p>${esc(x.card)}</p><a class="textlink bottom" href="/studio/${x.id}">See ${esc(lc(x.short))} →</a></article>`).join('')}</div>
+    <div class="grid g3">${others.map((x) => `<article class="card"><div class="tag">${esc(x.tag)}</div><h3>${brandHtml(x)}${esc(x.name)}</h3><p class="from">${fromText(x)}</p><p>${esc(x.card)}</p><a class="textlink bottom" href="/studio/${x.id}">See ${esc(lc(x.short))} →</a></article>`).join('')}</div>
   </section>
 </div></main>
 
@@ -321,8 +348,9 @@ function collectionPage(c) {
   <section id="picks" aria-labelledby="picks-heading">
     <div class="sectionhead"><div class="eyebrow">Our picks</div><h2 id="picks-heading">What can Studio do for ${esc(lc(c.name))}?</h2>
       <p>Each pick shows the edition and package that usually fit. You can change both in the brief, and every order gets its own quote by email.</p></div>
-    <div class="grid g2">${picks.map((k) => `<article class="card pick"><div class="tag">${esc(k.o.tag)}</div><h3>${brandHtml(k.o)}${esc(k.o.name)}</h3><p class="meta">${k.edition ? `${esc(k.edition)} · ` : ''}${esc(k.package)} package</p><p>${esc(k.why)}</p><div class="actions" style="margin-top:auto"><a class="btn" href="${href(k)}">Send a brief</a><a class="textlink" href="/studio/${k.offer}#packages">Compare packages →</a></div></article>`).join('')}</div>
-    <p style="color:var(--muted);margin-top:22px"><strong style="color:var(--text)">Ordering more than one?</strong> ${esc(c.bundle)}</p>
+    <div class="grid g2">${picks.map((k) => `<article class="card pick"><div class="tag">${esc(k.o.tag)}</div><h3>${brandHtml(k.o)}${esc(k.o.name)}</h3><p class="meta">${k.edition ? `${esc(k.edition)} · ` : ''}${esc(k.package)} package · ${priceOf(k.o.packages.find((p) => p.name === k.package))}</p><p>${esc(k.why)}</p><div class="actions" style="margin-top:auto"><a class="btn" href="${href(k)}">Send a brief</a><a class="textlink" href="/studio/${k.offer}#packages">Compare packages →</a></div></article>`).join('')}</div>
+    <p style="color:var(--muted);margin-top:22px"><strong style="color:var(--text)">Ordering more than one?</strong> ${esc(c.bundle)} Two or more services in one brief save ${BUN.percent}% on the total.</p>
+    <p class="pricenote">${esc(PRICE_NOTE)}</p>
   </section>
 
   <section aria-labelledby="how-heading">
@@ -330,7 +358,7 @@ function collectionPage(c) {
       <p>No sign-up and no payment up front. ${PAY_TEXT}</p></div>
     <div class="grid g3">
       <div class="step"><div class="n">STEP 1</div><h3>Send a brief</h3><p>Pick a service, a package and an edition, and tell us what you need and by when.</p></div>
-      <div class="step"><div class="n">STEP 2</div><h3>Get your quote</h3><p>We email the price, delivery date and secure payment options, usually within one working day.</p></div>
+      <div class="step"><div class="n">STEP 2</div><h3>Confirm and pay</h3><p>We email the confirmed total, delivery date and secure payment options, usually within one working day.</p></div>
       <div class="step"><div class="n">STEP 3</div><h3>Review and receive</h3><p>We make it, a person reviews it, you see a first version, and we deliver the final files after your changes.</p></div>
     </div>
   </section>
@@ -351,12 +379,13 @@ ${TAIL()}`;
 
 const HUB_FAQ = [
   ['What is MarketCentaur Studio?', 'Studio is the part of MarketCentaur that makes things for individuals and families: videos, profiles, career documents, channels, study packs and personal AI setups. We use AI tools to work quickly, and a person reviews every piece before it reaches you.'],
-  ['Why don\'t you show prices on the website?', 'Every order is a little different: the language, the length, the deadline and the extras all change the work. So you send a short brief and we email an exact quote, with secure payment options, usually within one working day. You pay only if you accept it.'],
+  ['How much do Studio services cost?', `Every service has three fixed-price packages, shown on its page. Prices start at ${usd(Math.min(...offers.map((o) => o.fromList)))} for a template or prompt pack and most single services start between ${usd(25)} and ${usd(49)}. ${PRICE_NOTE}`],
+  ['Why do you still ask for a brief?', 'The brief tells us your names, dates, language, documents and deadline, so the work fits you. We email the confirmed total and delivery date with secure payment options, usually within one working day, and you pay only if you accept.'],
   ['How can I pay?', `${PAY_TEXT} The options are listed in your quote email.`],
-  ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists what is included and its usual delivery time; your quote confirms the price and date.'],
+  ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists its price, what is included and its usual delivery time.'],
   ['What if I want changes?', 'Each order includes one round of changes after you see the first version. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.'],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
-  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, and quotes are in your region\'s currency.'],
+  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, Prices are listed in US dollars, with rupee prices for India.'],
   ['Is this for businesses too?', 'Studio is for personal orders. Most Studio services have a business version, such as occasion videos for staff and clients, executive AI assistant setup, career transition support for departing staff and personal AI help as an employee benefit. Each one is listed on its Studio page and in our services for businesses.'],
 ];
 
@@ -384,8 +413,8 @@ function hubPage() {
 
   <section id="services" aria-labelledby="services-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="services-heading">What can Studio make for you?</h2>
-      <p>${cap(count(offers.length))} services for individuals and families. Each one starts with a short brief and an emailed quote.</p></div>
-    <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
+      <p>${cap(count(offers.length))} services for individuals and families, each with three fixed-price packages. Send a short brief, we confirm by email, and you pay securely.</p></div>
+    <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p class="from">${fromText(o)}</p><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
   </section>
 
   <section id="moments" aria-labelledby="moments-heading">
@@ -396,10 +425,10 @@ function hubPage() {
 
   <section aria-labelledby="how-heading">
     <div class="sectionhead"><div class="eyebrow">How it works</div><h2 id="how-heading">How does ordering work?</h2>
-      <p>No sign-up and no payment up front. Every service has three fixed-scope packages (Essential, Signature and Complete) and personalised editions for your country, culture or occasion. You see the exact price before you decide.</p></div>
+      <p>No sign-up and no payment up front. Every service has three fixed-scope packages (Essential, Signature and Complete) and personalised editions for your country, culture or occasion. Prices are on every service page, and we confirm the total before you pay.</p></div>
     <div class="grid g3">
       <div class="step"><div class="n">STEP 1</div><h3>Send a brief</h3><p>Pick a service and fill in a short form: what you need, by when, in which language. Share photos or documents by link.</p></div>
-      <div class="step"><div class="n">STEP 2</div><h3>Get your quote</h3><p>We email the price, delivery time and secure payment options, usually within one working day.</p></div>
+      <div class="step"><div class="n">STEP 2</div><h3>Confirm and pay</h3><p>We email the confirmed total, delivery time and secure payment options, usually within one working day.</p></div>
       <div class="step"><div class="n">STEP 3</div><h3>Review and receive</h3><p>Once you've paid, we make it, send a first version for review, make one round of changes and deliver the final files.</p></div>
     </div>
   </section>
@@ -427,7 +456,7 @@ function hubPage() {
   <section aria-labelledby="cta-heading" style="border-top:0;padding-top:10px">
     <div class="cta">
       <div><h2 id="cta-heading">Not sure which service fits?</h2>
-        <p>Write to us with what you have in mind and we'll suggest the right option and quote it.</p></div>
+        <p>Write to us with what you have in mind and we'll suggest the right package.</p></div>
       <a class="btn primary" href="mailto:hello@marketcentaur.com?subject=Studio%20question">Email the Studio team</a>
     </div>
   </section>
@@ -456,7 +485,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (US dollars, with rupee prices for India). Customers send a brief and receive a confirmation by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.
@@ -466,10 +495,10 @@ between('index.html', '<!-- studio-home:start -->', '<!-- studio-home:end -->',
     <div class="sectionhead">
       <div class="eyebrow">MarketCentaur Studio · For individuals and families</div>
       <h2 id="studio-heading">Done-for-you AI for you and your family.</h2>
-      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Send a short brief, get a quote by email, and a person checks every piece before it reaches you.</p>
+      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Fixed prices on every service, a short brief, and a person checks every piece before it reaches you.</p>
     </div>
     <div class="grid g3">
-${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
+${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p class="from">${fromText(o)}</p><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
     </div>
     <p style="margin-top:18px"><a class="btn" href="/studio">See all ${count(offers.length)} Studio services</a></p>
   </section>`,

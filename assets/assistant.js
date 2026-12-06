@@ -4,7 +4,7 @@
  *   and recommends practices and services with links.
  * - If the Cloudflare Pages Function at /api/ask is configured (ANTHROPIC_API_KEY set), it
  *   uses that for a written answer and still shows the matching services.
- * - Never quotes prices. Leads are sent through /assets/forms.js (Web3Forms + optional webhook).
+ * - Never types prices itself: Studio prices live on /studio pages; business work is quoted. Leads are sent through /assets/forms.js (Web3Forms + optional webhook).
  */
 (function () {
   "use strict";
@@ -137,7 +137,7 @@
       thinking.textContent = "";
       if (text) { var p = el("p", null, text); p.style.margin = "0 0 6px"; thinking.appendChild(p); history.push({ role: "assistant", text: text }); }
       if (isPriceQuestion(q) && !text) {
-        thinking.appendChild(el("p", null, "Pricing is tailored to your scope, so we don't publish prices. Tell us what you need and we'll send a written quote within one business day."));
+        thinking.appendChild(el("p", null, "Personal services in MarketCentaur Studio show fixed package prices on each page at /studio. Business work is scoped to you, so tell us what you need and we'll send a fixed quote within one business day."));
       }
       thinking.appendChild(recommendations(res));
       thinking.appendChild(leadForm(q));
