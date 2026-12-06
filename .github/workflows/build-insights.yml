@@ -68,6 +68,9 @@ jobs:
           export BUILD_DATE="$(date +%F)"
           python3 scripts/use-cases/build.py
 
+      - name: Rebuild the "Find a service" search index
+        run: node scripts/nav/build-search-index.mjs
+
       - name: Render Open Graph images for new pages
         run: |
           pip install --quiet pillow
@@ -87,7 +90,7 @@ jobs:
 
       - name: Commit generated pages
         run: |
-          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json practices industries index.html services.html how-it-works.html industries.html
+          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json assets/search-index.json practices industries index.html services.html how-it-works.html industries.html
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
