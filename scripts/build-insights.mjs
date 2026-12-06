@@ -13,7 +13,14 @@
 //   seo_title: Shorter <title> under 60 chars (optional; defaults to "Title | MarketCentaur")
 //   updated: 2026-11-20             (optional; dateModified)
 //   draft: true                      (optional; drafts are skipped)
+//   helps_offer: studio/<offer-id> | practices/<practice>#<service-id> | services/<page>
+//   helps: 1-2 sentences on what that offer does for the reader on this topic (concrete outcome)
+//   helps_tool: /ai-readiness-score  (optional free tool linked next to the offer)
 //   ---
+//
+// Every post gets a "How MarketCentaur helps" section (placed just before the FAQ) built from
+// helps_offer/helps, with the brand name from content/names.json. The closing call to action
+// follows the same offer. A post without them gets a generic block and an AEO warning.
 //
 // A "## FAQ" (or "## Frequently asked questions") section whose questions are "### " headings
 // is also published as FAQPage structured data. Missing AEO elements are reported as warnings.
@@ -34,6 +41,73 @@ const OUT = path.join(ROOT, 'insights');
 const SITE = 'https://marketcentaur.com';
 const GENERATOR = '<meta name="generator" content="marketcentaur-insights">';
 const DEFAULT_AUTHOR = 'The MarketCentaur Team';
+
+// --- "How MarketCentaur helps": offer lookup from names.json, the catalog and Studio offers.
+const readJson = (...p) => JSON.parse(fs.readFileSync(path.join(ROOT, ...p), 'utf8'));
+const NAMES = readJson('content', 'names.json');
+const CATALOG = new Map();
+for (const f of ['practices-1.json', 'practices-2.json']) {
+  for (const pr of readJson('content', 'catalog', f)) for (const o of pr.offers) CATALOG.set(`${pr.slug}#${o.id}`, o.name);
+}
+const STUDIO = new Map([].concat(readJson('content', 'studio', 'offers.json').offers || []).map((o) => [o.id, o.name]));
+const FLAGSHIP_LABELS = {
+  'ai-search-visibility': 'AI Search Visibility', 'ai-front-desk': 'AI Front Desk', 'ai-content-studio': 'AI Content & Video Studio',
+  'ai-localization': 'AI Localization', 'ai-training': 'AI Training & Workshops', 'market-competitor-intelligence': 'Market & Competitor Intelligence',
+};
+const TOOLS = {
+  '/ai-readiness-score': 'AI Readiness Score', '/ai-visibility-check': 'AI visibility check', '/growth-check': 'growth check',
+  '/website-enquiry-readiness': 'website enquiry check', '/automation-payback-calculator': 'automation payback calculator',
+  '/toolkit': 'toolkit templates', '/sample-intelligence-brief': 'sample intelligence brief',
+};
+const STUDIO_NOTE = 'Studio services are quoted after a short brief, before any work starts.';
+const B2B_NOTE = 'You get a fixed quote after a short scoping call. AI does most of the work and a person on our team reviews it before it reaches you.';
+
+function resolveOffer(ref, file) {
+  if (!ref) return null;
+  let m = ref.match(/^studio\/([a-z0-9-]+)$/);
+  if (m) {
+    if (!STUDIO.has(m[1])) throw new Error(`${file}: helps_offer "${ref}" is not a Studio offer in content/studio/offers.json`);
+    return { kind: 'studio', brand: NAMES.studio?.[m[1]], label: STUDIO.get(m[1]), href: `/studio/${m[1]}`, cta: `/studio/${m[1]}#brief` };
+  }
+  m = ref.match(/^practices\/([a-z0-9-]+)#([a-z0-9-]+)$/);
+  if (m) {
+    const label = CATALOG.get(`${m[1]}#${m[2]}`);
+    if (!label) throw new Error(`${file}: helps_offer "${ref}" is not a service in content/catalog/`);
+    return { kind: m[1] === 'market-intelligence' ? 'intel' : 'b2b', brand: NAMES.services?.[m[2]], label, href: `/${ref}`, cta: '/contact' };
+  }
+  m = ref.match(/^services\/([a-z0-9-]+)$/);
+  if (m) {
+    if (!fs.existsSync(path.join(ROOT, 'services', `${m[1]}.html`))) throw new Error(`${file}: helps_offer "${ref}" has no services/${m[1]}.html`);
+    return { kind: m[1] === 'market-competitor-intelligence' ? 'intel' : 'b2b', brand: NAMES.flagship?.[m[1]], label: FLAGSHIP_LABELS[m[1]] || m[1], href: `/${ref}`, cta: '/contact' };
+  }
+  throw new Error(`${file}: helps_offer "${ref}" should look like studio/<id>, practices/<practice>#<service> or services/<page>`);
+}
+
+function helpsBlock(p) {
+  const o = p.offer;
+  const tool = p.helps_tool && TOOLS[p.helps_tool]
+    ? ` <a class="textlink" href="${esc(p.helps_tool)}">${p.helps_tool.includes('sample') ? 'See the' : 'Try the free'} ${esc(TOOLS[p.helps_tool])} →</a>` : '';
+  if (!o || !p.helps) {
+    return `<section class="mc-helps" aria-labelledby="helps-heading"><h2 id="helps-heading">How MarketCentaur helps</h2><p>We put AI to work for businesses and individuals, and a person on our team reviews every deliverable. Find where AI would save you the most time, or tell us what you need and we will suggest the right service.</p><p class="mc-helps-links"><a class="btn primary" href="/ai-readiness-score">Get your free AI Readiness Score</a> <a class="textlink" href="/studio">For individuals and families: Studio →</a></p></section>`;
+  }
+  const name = o.brand ? `${esc(o.brand)} (${esc(o.label)})` : esc(o.label);
+  const btn = o.kind === 'studio' ? `Start a ${esc(o.brand || o.label)} brief` : `See ${esc(o.brand || o.label)}`;
+  const btnHref = o.kind === 'studio' ? o.cta : o.href;
+  const more = o.kind === 'studio' ? ` <a class="textlink" href="${o.href}">What you get →</a>` : '';
+  return `<section class="mc-helps" aria-labelledby="helps-heading"><h2 id="helps-heading">How MarketCentaur helps</h2><p><strong><a href="${o.href}">${name}</a>:</strong> ${marked.parseInline(p.helps)}</p><p class="mc-helps-links"><a class="btn primary" href="${btnHref}">${btn}</a>${more}${tool}</p><p class="mc-helps-note">${o.kind === 'studio' ? STUDIO_NOTE : B2B_NOTE}</p></section>`;
+}
+
+// Inserts the block just before the FAQ heading, so the post still ends with its FAQ.
+function withHelps(html, block) {
+  const m = html.match(/<h2[^>]*>\s*(?:FAQs?|Frequently asked questions)\s*<\/h2>/i);
+  return m ? html.slice(0, m.index) + block + '\n' + html.slice(m.index) : `${html.trim()}\n${block}`;
+}
+
+function ctaVars(o) {
+  if (o?.kind === 'studio') return { ctaTitle: 'Want it done for you?', ctaText: `Tell us what you need in a short brief. ${STUDIO_NOTE}`, ctaHref: o.cta, ctaLabel: `Start a ${esc(o.brand || o.label)} brief` };
+  if (!o || o.kind === 'intel') return { ctaTitle: 'Want this done for you every week?', ctaText: 'We monitor your competitors and send a sourced weekly brief with recommended responses. See what one looks like.', ctaHref: '/sample-intelligence-brief', ctaLabel: 'See a sample brief' };
+  return { ctaTitle: 'Want help putting this into practice?', ctaText: `Tell us what you are working on. ${B2B_NOTE}`, ctaHref: '/contact', ctaLabel: 'Book a scoping call' };
+}
 
 const today = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 
@@ -77,6 +151,7 @@ function loadPosts() {
       url: `${SITE}/insights/${slug}`,
       path: `/insights/${slug}`,
       html: marked.parse(body),
+      offer: resolveOffer(meta.helps_offer, file),
       faqs: extractFaqs(body),
       wordCount: words,
       body,
@@ -123,6 +198,7 @@ function aeoWarnings(p, body) {
   if (!p.faqs.length) w.push('no "## FAQ" section with "### Question" entries');
   if ((p.seo_title || `${p.title} | MarketCentaur`).length > 65) w.push('title over 65 chars: add a shorter "seo_title:"');
   if (p.description.length > 160) w.push(`description is ${p.description.length} chars (max 160)`);
+  if (!p.helps_offer || !p.helps) w.push('no "helps_offer:" and "helps:" (How MarketCentaur helps block uses a generic fallback)');
   if (!/\]\(\/(?:services|practices|industries|studio|use-cases|automation-payback-calculator|toolkit|ai-readiness-score|ai-visibility-check|website-enquiry|growth-check|sample-intelligence)/.test(body)) w.push('no internal link to a service page or free tool');
   return w;
 }
@@ -163,6 +239,7 @@ function build() {
       author: { '@type': 'Organization', name: p.author, url: `${SITE}/editorial-standards`, parentOrganization: { '@id': `${SITE}/#organization` } },
       publisher: { '@id': `${SITE}/#organization` },
       inLanguage: 'en-US',
+      ...(p.offer ? { mentions: [{ '@type': 'Service', name: p.offer.brand ? `${p.offer.brand} (${p.offer.label})` : p.offer.label, url: `${SITE}${p.offer.href}`, provider: { '@id': `${SITE}/#organization` } }] } : {}),
     }, {
       '@type': 'BreadcrumbList',
       itemListElement: [
@@ -195,7 +272,8 @@ function build() {
       author: esc(p.author),
       readTime: String(p.readTime),
       jsonld: jsonLd(ld),
-      body: p.html.trim().split('\n').map((l) => (l ? `      ${l}` : l)).join('\n'),
+      ...ctaVars(p.offer),
+      body: withHelps(p.html, helpsBlock(p)).trim().split('\n').map((l) => (l ? `      ${l}` : l)).join('\n'),
       more,
     }));
     const file = `${p.slug}.html`;

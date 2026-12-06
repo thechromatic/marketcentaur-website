@@ -5,6 +5,9 @@ date: 2026-11-17
 category: AI governance
 summary: "The EU AI omnibus moved most high-risk obligations to 2 December 2027 and 2 August 2028, but transparency duties already apply. Generative AI systems placed on the EU market before 2 August 2026 must mark their outputs by 2 December 2026. Start with a register of where you use AI, then check chatbots, generated content and any high-risk uses."
 seo_title: "EU AI Act: The 2 December 2026 Deadline Explained"
+helps_offer: practices/ai-governance#ai-governance-eu-ai-act
+helps: "We list the AI systems you build or use, make a first assessment of each one's risk level and your role under the Act, and give you a dated readiness plan with named owners, so you know what applies now and what can wait until 2027 or 2028."
+helps_tool: /toolkit
 ---
 
 Many businesses read "EU AI Act delayed" in the summer and moved it down the list. Part of that is right: the high-risk rules did move. Part of it is not, and one date falls in a few weeks.

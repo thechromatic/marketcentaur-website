@@ -5,6 +5,8 @@ date: 2026-12-07
 category: Everyday AI
 summary: "Tailor your CV by matching it to each job description: list the skills and keywords the role asks for, rewrite your top bullet points with real evidence for those skills, reorder sections so the most relevant experience comes first, and check every claim yourself. AI tools speed up the matching and drafting; your facts and judgement make it credible."
 seo_title: "How to Tailor Your CV for Each Job With AI"
+helps_offer: studio/career-makeover
+helps: "If you would rather not do it yourself, we rewrite your resume in an ATS-friendly layout around your real results, refresh your LinkedIn profile and write cover letters for the roles you are targeting, so each application starts from a strong base."
 ---
 
 A tailored CV is one written for a specific role: it uses the employer's own words for the skills they want and backs each one with evidence from your experience. AI tools make this much faster, but they also make it easy to send a CV that sounds polished and says nothing. This guide shows a method that keeps the speed and loses the generic tone.

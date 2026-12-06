@@ -5,6 +5,9 @@ date: 2027-01-14
 category: Sales and RevOps
 summary: "A CRM health check tests whether your system can be trusted for selling and forecasting. In one week, pull a sample of records, score data quality, compare pipeline stages with how deals really move, check owners and follow-ups, test automations and reports, then fix the five problems that cost the most and give each an owner."
 seo_title: "How to Run a CRM Health Check (One-Week Plan)"
+helps_offer: practices/sales-revops#crm-health-check
+helps: "We run this health check for you in one to two weeks: configuration, data quality, lifecycle stages, pipeline and reporting, and you get a prioritised fix plan your team can work through."
+helps_tool: /website-enquiry-readiness
 ---
 
 Most CRMs drift. Contacts change jobs, deals sit in stages nobody uses, automations fire on fields that were renamed a year ago, and the forecast slowly becomes a guess. Nobody decides to let this happen; it is the default when no one owns the system.

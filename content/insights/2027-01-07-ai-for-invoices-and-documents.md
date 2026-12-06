@@ -5,6 +5,9 @@ date: 2027-01-07
 category: Automation
 summary: "AI works well for reading recurring, mostly digital documents such as supplier invoices, purchase orders and standard forms, where it extracts fields and a person checks low-confidence results. It struggles with poor scans, unusual layouts and anything needing judgement. Structured e-invoices often need no AI at all, so check your formats first."
 seo_title: "AI for Invoices and Documents: Where It Works"
+helps_offer: practices/knowledge-document-ai#document-processing-pipeline
+helps: "We build the workflow for the document types you agree: fields extracted and checked, low-confidence results sent to a person for review, and the data passed into your accounting or ERP system, then tested and handed over with notes."
+helps_tool: /automation-payback-calculator
 ---
 
 AI document tools are good at one specific job: turning a document a person would read into fields a system can use. They are much less good at deciding what those fields mean for your business. If you design around that difference, invoice and document automation is one of the most reliable places to start with AI.

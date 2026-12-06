@@ -5,6 +5,8 @@ date: 2026-12-21
 category: Everyday AI
 summary: "A life admin reset takes one weekend: gather documents into one secure folder structure, list every renewal and bill with a reminder date, review three months of bank statements for subscriptions, cancel unused ones, and turn on two-step sign-in for email and banking. AI assistants help sort, summarise and draft; keep sensitive documents in storage you control."
 seo_title: "New Year Life Admin Reset: Documents and Renewals"
+helps_offer: studio/life-admin-organiser
+helps: "We do the reset with you: one short call to list documents, renewals, bills and subscriptions, then a ready folder structure in Google Drive, OneDrive or iCloud, renewal reminders, a simple budget sheet and a shared family calendar."
 ---
 
 Life admin is the paperwork that keeps a household running: IDs and certificates, insurance, bills, renewals, warranties and subscriptions. Most of it is spread across drawers, inboxes and phones until something expires. The quiet days at the turn of the year are a good time to put it in one place.

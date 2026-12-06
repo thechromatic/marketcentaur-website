@@ -5,6 +5,9 @@ date: 2026-11-24
 category: Data privacy
 summary: "India's DPDP Rules were notified on 13 November 2025 and apply in phases. Consent manager rules started on 13 November 2026; the main duties on notice, consent, security, breach reporting and data principal rights start on 13 May 2027. Six months is enough if you start with a data map and work through notices, vendors and breach handling."
 seo_title: "DPDP Rules: A 6-Month Plan Before 13 May 2027"
+helps_offer: practices/cyber-privacy#data-privacy-readiness
+helps: "We map where personal data enters and moves through your business, find the gaps in your notices and consent records, and set up the request and breach workflows the Rules expect, with templates and a named owner for each task before the May 2027 deadline."
+helps_tool: /ai-readiness-score
 ---
 
 India's Digital Personal Data Protection Rules arrived in stages, and the stage most businesses care about is now six months away. If your business collects names, phone numbers, emails, addresses or payment details from people in India, this applies to you, whatever your size.

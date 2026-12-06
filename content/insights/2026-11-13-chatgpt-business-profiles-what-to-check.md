@@ -5,6 +5,9 @@ date: 2026-11-13
 category: AI search visibility
 summary: "On 10 November 2026 OpenAI launched Businesses in ChatGPT: eligible businesses can claim and verify a profile, add product feeds with prices and availability, see how often they are mentioned and, in the US, launch a business agent. Before claiming yours, check what ChatGPT already says about you, fix the facts it relies on and record a baseline."
 seo_title: "ChatGPT Business Profiles: What to Check First"
+helps_offer: practices/search-web-ecommerce#chatgpt-business-profile-setup
+helps: "We claim and verify your business profile in ChatGPT, connect a clean product feed and set up a business agent where you are eligible, then check that what ChatGPT says about your prices, stock and policies matches your own site."
+helps_tool: /ai-visibility-check
 ---
 
 For two years, the question for most businesses was whether AI assistants mention them at all. That question now has a second half. On 10 November 2026 OpenAI launched a beta called Businesses in ChatGPT, which lets companies claim a profile inside ChatGPT, supply product data and, in some cases, run their own agent there ([PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/openai-gives-businesses-new-tools-to-reach-chatgpt-users/)).

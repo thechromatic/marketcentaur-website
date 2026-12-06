@@ -5,6 +5,8 @@ date: 2026-12-12
 category: Everyday AI
 summary: "A personalised video greeting works when it is short, specific and made for where it will be watched. Pick one message and one audience, write a 60–90 second script, gather 15–30 photos or clips, choose vertical for phones or landscape for screens, use licensed music, add titles in the recipients' language, and preview it on a phone before sending."
 seo_title: "How to Make a Personalised Holiday Video Greeting"
+helps_offer: studio/occasion-videos
+helps: "Send us your photos and a few lines about the people in them, and we make the finished greeting for you in vertical format for WhatsApp and Reels or landscape for a screen, with names and messages in the language you choose."
 ---
 
 A personalised video greeting is a short video made for specific people: your photos and clips, their names, and a message only you would send. At year end it replaces the forwarded image card for many families, friend groups and small teams. AI tools now handle most of the editing, so the work that matters is planning what to say and gathering the right material.
