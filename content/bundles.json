@@ -1,0 +1,1011 @@
+{
+  "_readme": "Bundles: two or more existing services sold together. kind 'you' = Studio services only (priced from content/studio/prices.json when that file exists, with the Studio multi-service saving); 'business' = catalog services only; 'both' = business and Studio services together for employers, founders and teams. 'business' and 'both' never show prices: fixed quote after a scoping call. Items name a Studio offer id plus package, or a catalog service id. Every bundle needs a two-word brand name that doesn't clash with content/names.json. Built by scripts/build-bundles.mjs to /bundles and /bundles/<id>; it also adds 'Bundle and save' blocks to Studio and practice pages. No prices, results or client names in this file.",
+  "groups": {
+    "you": {
+      "label": "For you and your family",
+      "short": "For you",
+      "intro": "Studio services that are often ordered together, in one brief, one quote and one payment. Each bundle saves on ordering the same packages one by one."
+    },
+    "both": {
+      "label": "For employers, founders and teams",
+      "short": "Business and people",
+      "intro": "Business services paired with Studio services for the people involved: staff perks, gifting, leavers, relocations, founders and their teams. One scoping call, one fixed quote."
+    },
+    "business": {
+      "label": "For businesses",
+      "short": "For business",
+      "intro": "Business services that work best in sequence: a diagnosis, the build, then ongoing care. One scoping call, one fixed quote, one team."
+    }
+  },
+  "bundles": [
+    {
+      "id": "offer-ready",
+      "name": "Offer Ready",
+      "kind": "you",
+      "tag": "Job hunt",
+      "headline": "Everything a job search needs, written and polished in one go",
+      "for": "Job seekers, graduates and career changers in any country",
+      "why": "Recruiters read your CV, cover letter and LinkedIn side by side. We write them together, so your story, keywords and achievements line up everywhere.",
+      "items": [
+        {
+          "studio": "career-makeover",
+          "package": "Signature"
+        },
+        {
+          "studio": "profile-glow-up",
+          "package": "Essential"
+        },
+        {
+          "studio": "ai-coaching",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "forever-plan",
+      "name": "Forever Plan",
+      "kind": "you",
+      "tag": "Weddings",
+      "headline": "Wedding plan, video invite and speech, made to match",
+      "for": "Couples and families planning a wedding, in one country or across several",
+      "why": "Your timeline, invite and speech draw on the same names, dates and story. One brief covers all three, so details stay consistent and you answer our questions once.",
+      "items": [
+        {
+          "studio": "event-planning-kit",
+          "package": "Signature"
+        },
+        {
+          "studio": "occasion-videos",
+          "package": "Signature"
+        },
+        {
+          "studio": "speeches-and-vows",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "milestone-toast",
+      "name": "Milestone Toast",
+      "kind": "you",
+      "tag": "Celebrations",
+      "headline": "A video and a speech for a big birthday, anniversary or retirement",
+      "for": "Anyone hosting or speaking at a milestone celebration",
+      "why": "The film plays, then you speak. Writing both from the same memories gives the evening one thread instead of two separate pieces.",
+      "items": [
+        {
+          "studio": "occasion-videos",
+          "package": "Signature"
+        },
+        {
+          "studio": "speeches-and-vows",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "grand-tribute",
+      "name": "Grand Tribute",
+      "kind": "you",
+      "tag": "Family legacy",
+      "headline": "A life story book, tribute film and speech for someone you love",
+      "for": "Families marking a parent's or grandparent's milestone, retirement or memorial",
+      "why": "The interviews and photos you gather once become a printed book, a film for the gathering and the words you say on the day.",
+      "items": [
+        {
+          "studio": "life-story-books",
+          "package": "Essential"
+        },
+        {
+          "studio": "occasion-videos",
+          "package": "Signature"
+        },
+        {
+          "studio": "speeches-and-vows",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "keepsake-trio",
+      "name": "Keepsake Trio",
+      "kind": "you",
+      "tag": "Family gifts",
+      "headline": "Three family keepsakes: a storybook, a short life story and a video greeting",
+      "for": "Grandparents, parents and anyone looking for a personal family gift",
+      "why": "Three gifts from one set of family photos and stories. Good for festivals, birthdays and year-end gifting across generations.",
+      "items": [
+        {
+          "studio": "kids-storybooks",
+          "package": "Essential"
+        },
+        {
+          "studio": "life-story-books",
+          "package": "Essential"
+        },
+        {
+          "studio": "occasion-videos",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "campus-abroad",
+      "name": "Campus Abroad",
+      "kind": "you",
+      "tag": "Study abroad",
+      "headline": "From shortlist and applications to your first weeks in a new country",
+      "for": "Students and parents applying to universities abroad",
+      "why": "Applications, the move and the paperwork after arrival are one journey. We plan them together, so deadlines, documents and travel dates fit.",
+      "items": [
+        {
+          "studio": "study-abroad-applications",
+          "package": "Signature"
+        },
+        {
+          "studio": "trip-plans",
+          "package": "Essential"
+        },
+        {
+          "studio": "life-admin-organiser",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "top-marks",
+      "name": "Top Marks",
+      "kind": "you",
+      "tag": "Exams",
+      "headline": "A study plan with revision material, plus coaching on using AI to study well",
+      "for": "School, university and professional exam students",
+      "why": "A plan only works if you follow it. The study pack gives you the material; the coaching shows you how to quiz yourself and stay on track with AI tools.",
+      "items": [
+        {
+          "studio": "study-packs",
+          "package": "Signature"
+        },
+        {
+          "studio": "ai-coaching",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "little-learners",
+      "name": "Little Learners",
+      "kind": "you",
+      "tag": "Kids",
+      "headline": "A storybook starring your child, a learning pack and a safer family setup",
+      "for": "Parents of young children",
+      "why": "Reading, learning and screen time in one order: a personalised book, practice material at the right level and safer settings on the family devices.",
+      "items": [
+        {
+          "studio": "kids-storybooks",
+          "package": "Signature"
+        },
+        {
+          "studio": "study-packs",
+          "package": "Essential"
+        },
+        {
+          "studio": "family-digital-safety",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "home-base",
+      "name": "Home Base",
+      "kind": "you",
+      "tag": "Family and home",
+      "headline": "Family paperwork organised and every device made safer",
+      "for": "Households who want their documents, accounts and devices in order",
+      "why": "Organising documents and securing accounts touch the same logins and files. Doing them together means one clean-up, not two.",
+      "items": [
+        {
+          "studio": "life-admin-organiser",
+          "package": "Signature"
+        },
+        {
+          "studio": "family-digital-safety",
+          "package": "Signature"
+        }
+      ]
+    },
+    {
+      "id": "new-shores",
+      "name": "New Shores",
+      "kind": "you",
+      "tag": "Moving abroad",
+      "headline": "Research, plan and organise a move to a new country",
+      "for": "People and families relocating for work, study or a new start",
+      "why": "A researched brief on your destination, a plan for the first weeks and an organised document folder: the three things people say they wish they had before moving.",
+      "items": [
+        {
+          "studio": "research-reports",
+          "package": "Essential"
+        },
+        {
+          "studio": "trip-plans",
+          "package": "Signature"
+        },
+        {
+          "studio": "life-admin-organiser",
+          "package": "Signature"
+        }
+      ]
+    },
+    {
+      "id": "time-back",
+      "name": "Time Back",
+      "kind": "you",
+      "tag": "Productivity",
+      "headline": "Everyday tasks handled for you, and the skills to do more yourself",
+      "for": "Busy professionals and parents",
+      "why": "We take tasks off your plate now and teach you the AI habits that keep saving time after we finish.",
+      "items": [
+        {
+          "studio": "ai-concierge",
+          "package": "Signature"
+        },
+        {
+          "studio": "ai-coaching",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "solo-launch",
+      "name": "Solo Launch",
+      "kind": "you",
+      "tag": "Freelancers",
+      "headline": "Proposals, profiles and money admin for going freelance",
+      "for": "New and growing freelancers on any platform or none",
+      "why": "Winning work, looking credible and keeping your earnings in order are the first three jobs of a freelancer. This bundle sets up all three.",
+      "items": [
+        {
+          "studio": "freelancer-client-kit",
+          "package": "Signature"
+        },
+        {
+          "studio": "profile-glow-up",
+          "package": "Essential"
+        },
+        {
+          "studio": "gig-worker-money-kit",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "shift-smart",
+      "name": "Shift Smart",
+      "kind": "you",
+      "tag": "Gig workers",
+      "headline": "Earnings tracking and paperwork sorted for gig and platform workers",
+      "for": "Drivers, riders, delivery partners and other platform workers",
+      "why": "A tracker for income and costs plus an organised folder for receipts, IDs and tax papers, so year-end is a short job.",
+      "items": [
+        {
+          "studio": "gig-worker-money-kit",
+          "package": "Signature"
+        },
+        {
+          "studio": "life-admin-organiser",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "spotlight-set",
+      "name": "Spotlight Set",
+      "kind": "you",
+      "tag": "Creators",
+      "headline": "A channel, a first product to sell and a profile that converts",
+      "for": "Creators and experts turning an audience into income",
+      "why": "Content brings people in, a product earns from them and your profile links the two. We build them as one funnel.",
+      "items": [
+        {
+          "studio": "creator-channels",
+          "package": "Essential"
+        },
+        {
+          "studio": "digital-products",
+          "package": "Signature"
+        },
+        {
+          "studio": "profile-glow-up",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "side-venture",
+      "name": "Side Venture",
+      "kind": "you",
+      "tag": "Side businesses",
+      "headline": "Research an idea, launch it and have something to sell on day one",
+      "for": "People starting a side business or small online shop",
+      "why": "A short market check before you spend, a starter kit to open and a first digital product to sell, all built around the same idea.",
+      "items": [
+        {
+          "studio": "research-reports",
+          "package": "Essential"
+        },
+        {
+          "studio": "starter-kits",
+          "package": "Essential"
+        },
+        {
+          "studio": "digital-products",
+          "package": "Signature"
+        }
+      ]
+    },
+    {
+      "id": "open-doors",
+      "name": "Open Doors",
+      "kind": "you",
+      "tag": "New small business",
+      "headline": "Start a small business with a ready setup and AI skills to run it",
+      "for": "Shop owners, tutors, salons, cafes and other new local businesses",
+      "why": "The starter kit gets you open; the coaching shows you how to keep posts, replies and admin going with AI after we hand over.",
+      "items": [
+        {
+          "studio": "starter-kits",
+          "package": "Signature"
+        },
+        {
+          "studio": "ai-coaching",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "star-wedding",
+      "name": "Star Wedding",
+      "kind": "you",
+      "tag": "Weddings",
+      "headline": "An astrology report for the couple and a wedding plan built around it",
+      "for": "Couples and families who consult astrology when planning a wedding",
+      "why": "Dates and rituals shape the plan. We prepare the report first, then plan the events around the dates you choose.",
+      "items": [
+        {
+          "studio": "astrology-reports",
+          "package": "Signature"
+        },
+        {
+          "studio": "event-planning-kit",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "staff-perks",
+      "name": "Staff Perks",
+      "kind": "both",
+      "tag": "Employee benefit",
+      "headline": "Personal AI help for your people, with training to start them off",
+      "for": "Employers and HR teams looking for a modern, useful benefit",
+      "why": "Staff get Studio services for their own lives (CVs for internal moves, study plans, trip plans, family safety), and a short team session shows them how to use AI at work and home.",
+      "items": [
+        {
+          "service": "employee-ai-perk"
+        },
+        {
+          "service": "team-ai-bootcamp"
+        },
+        {
+          "studio": "ai-concierge"
+        },
+        {
+          "studio": "study-packs"
+        },
+        {
+          "studio": "family-digital-safety"
+        }
+      ]
+    },
+    {
+      "id": "gifting-desk",
+      "name": "Gifting Desk",
+      "kind": "both",
+      "tag": "Corporate gifting",
+      "headline": "Personalised gifts for staff and clients, from one brief",
+      "for": "Companies sending year-end, festival, birthday or work-anniversary gifts",
+      "why": "Branded greeting videos for clients and teams, plus personal gifts such as a storybook starring an employee's child or a recipient's own video message.",
+      "items": [
+        {
+          "service": "team-occasion-videos"
+        },
+        {
+          "studio": "kids-storybooks"
+        },
+        {
+          "studio": "occasion-videos"
+        }
+      ]
+    },
+    {
+      "id": "next-chapter",
+      "name": "Next Chapter",
+      "kind": "both",
+      "tag": "Outplacement",
+      "headline": "Practical career help for departing staff",
+      "for": "Employers handling restructures, role changes or voluntary exits",
+      "why": "Each leaver gets a rewritten CV, LinkedIn profile and job-search plan. It helps people land well and protects your reputation as an employer.",
+      "items": [
+        {
+          "service": "career-transition-support"
+        },
+        {
+          "studio": "career-makeover"
+        },
+        {
+          "studio": "profile-glow-up"
+        }
+      ]
+    },
+    {
+      "id": "relocate-right",
+      "name": "Relocate Right",
+      "kind": "both",
+      "tag": "Relocation",
+      "headline": "Move people and their families with less stress",
+      "for": "Employers relocating staff, and universities supporting international students",
+      "why": "Destination research, first-weeks plans and organised paperwork for each person, plus translated onboarding material where needed.",
+      "items": [
+        {
+          "service": "localization"
+        },
+        {
+          "studio": "research-reports"
+        },
+        {
+          "studio": "trip-plans"
+        },
+        {
+          "studio": "life-admin-organiser"
+        }
+      ]
+    },
+    {
+      "id": "safe-at-home",
+      "name": "Safe at Home",
+      "kind": "both",
+      "tag": "Security",
+      "headline": "Security training for the team, and a safer setup for their families",
+      "for": "Small and mid-sized businesses, especially with remote or hybrid staff",
+      "why": "Most attacks reach a company through personal phones and home networks. We train the team and help each person secure their household.",
+      "items": [
+        {
+          "service": "security-basics-check"
+        },
+        {
+          "service": "security-policy-training-pack"
+        },
+        {
+          "studio": "family-digital-safety"
+        }
+      ]
+    },
+    {
+      "id": "skill-ladder",
+      "name": "Skill Ladder",
+      "kind": "both",
+      "tag": "AI upskilling",
+      "headline": "Team training, then one-to-one AI coaching for the people who want more",
+      "for": "Teams starting with AI who want everyone to progress, not just early adopters",
+      "why": "A group bootcamp sets the baseline; one-to-one coaching and the self-paced academy take keen staff further.",
+      "items": [
+        {
+          "service": "team-ai-bootcamp"
+        },
+        {
+          "service": "ai-academy"
+        },
+        {
+          "studio": "ai-coaching"
+        }
+      ]
+    },
+    {
+      "id": "exec-circle",
+      "name": "Exec Circle",
+      "kind": "both",
+      "tag": "Executives",
+      "headline": "An AI assistant set up for a leader, with help at home too",
+      "for": "Founders, executives and their assistants",
+      "why": "Leaders' work and home admin overlap. We set up the work assistant, take personal tasks off their plate and secure the family's accounts.",
+      "items": [
+        {
+          "service": "executive-ai-assistant-setup"
+        },
+        {
+          "studio": "ai-concierge"
+        },
+        {
+          "studio": "family-digital-safety"
+        }
+      ]
+    },
+    {
+      "id": "solo-scale",
+      "name": "Solo Scale",
+      "kind": "both",
+      "tag": "Freelancer to business",
+      "headline": "From freelancer to small business: website, search and client systems",
+      "for": "Freelancers and consultants ready to grow beyond one person",
+      "why": "Your proposals and profile already work. Next come a proper website, being found in search and AI answers, and local listings or reviews.",
+      "items": [
+        {
+          "studio": "freelancer-client-kit"
+        },
+        {
+          "service": "ai-built-website"
+        },
+        {
+          "service": "ai-search-starter"
+        },
+        {
+          "service": "local-listings-review-care"
+        }
+      ]
+    },
+    {
+      "id": "main-street",
+      "name": "Main Street",
+      "kind": "both",
+      "tag": "Local business",
+      "headline": "A local business that's open, found and answering every enquiry",
+      "for": "Shops, clinics, salons, cafes, trades and other local businesses",
+      "why": "The starter kit opens the doors; listings, AI search visibility and a chat assistant make sure nearby customers find you and get an answer.",
+      "items": [
+        {
+          "studio": "starter-kits"
+        },
+        {
+          "service": "local-listings-review-care"
+        },
+        {
+          "service": "ai-search-starter"
+        },
+        {
+          "service": "website-chat-assistant"
+        }
+      ]
+    },
+    {
+      "id": "brand-leap",
+      "name": "Brand Leap",
+      "kind": "both",
+      "tag": "Creators to brands",
+      "headline": "Turn a creator channel into a business with products and a mailing list",
+      "for": "Creators, coaches and experts building a brand",
+      "why": "Studio gets the channel going; the business services add a lead magnet, a newsletter and a proper channel launch that grow into revenue.",
+      "items": [
+        {
+          "studio": "creator-channels"
+        },
+        {
+          "service": "branded-channel-launch"
+        },
+        {
+          "service": "lead-magnet-micro-course"
+        },
+        {
+          "service": "email-newsletter-programs"
+        }
+      ]
+    },
+    {
+      "id": "stage-ready",
+      "name": "Stage Ready",
+      "kind": "both",
+      "tag": "Events",
+      "headline": "Plan the event, produce it and write what the speakers say",
+      "for": "Companies running conferences, launches, awards nights and team events",
+      "why": "Event strategy and production on the business side; speeches, toasts and tribute videos for the people on stage.",
+      "items": [
+        {
+          "service": "event-strategy-calendar"
+        },
+        {
+          "service": "webinar-virtual-event-production"
+        },
+        {
+          "studio": "speeches-and-vows"
+        },
+        {
+          "studio": "occasion-videos"
+        }
+      ]
+    },
+    {
+      "id": "found-and-chosen",
+      "name": "Found & Chosen",
+      "kind": "business",
+      "tag": "Search and conversion",
+      "headline": "Get found in search and AI answers, then turn visits into enquiries",
+      "for": "Businesses whose website gets too few enquiries",
+      "why": "Visibility without conversion wastes traffic, and conversion work without visibility has little to work on. We fix both, and track the result.",
+      "items": [
+        {
+          "service": "ai-search-visibility-audit"
+        },
+        {
+          "service": "website-conversion-sprint"
+        },
+        {
+          "service": "analytics-tracking-setup"
+        },
+        {
+          "service": "ai-search-starter"
+        }
+      ]
+    },
+    {
+      "id": "always-answered",
+      "name": "Always Answered",
+      "kind": "business",
+      "tag": "Customer experience",
+      "headline": "Every call, chat and review answered, day and night",
+      "for": "Businesses that miss calls, messages or reviews after hours",
+      "why": "Customers use whichever channel is closest. Chat, voice and review replies set up together give them one consistent answer.",
+      "items": [
+        {
+          "service": "customer-experience-review"
+        },
+        {
+          "service": "website-chat-assistant"
+        },
+        {
+          "service": "ai-voice-front-desk"
+        },
+        {
+          "service": "review-reputation-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "content-flywheel",
+      "name": "Content Flywheel",
+      "kind": "business",
+      "tag": "Content",
+      "headline": "A content plan, the production to deliver it, and short ads cut from it",
+      "for": "Marketing teams and founders who need steady content without a studio",
+      "why": "One plan feeds articles, videos, newsletters and ads, so each piece is reused across channels instead of made once.",
+      "items": [
+        {
+          "service": "content-strategy-calendar"
+        },
+        {
+          "service": "content-engine"
+        },
+        {
+          "service": "podcast-webinar-repurposing"
+        },
+        {
+          "service": "ai-short-form-ad-pack"
+        }
+      ]
+    },
+    {
+      "id": "back-office-reset",
+      "name": "Back Office Reset",
+      "kind": "business",
+      "tag": "Operations",
+      "headline": "Find the manual work, automate invoices and documents, keep it running",
+      "for": "Finance and operations teams buried in repetitive work",
+      "why": "The audit ranks the work worth automating, the builds remove it, and monthly care keeps the automations working as things change.",
+      "items": [
+        {
+          "service": "back-office-automation-audit"
+        },
+        {
+          "service": "finance-ops-automation"
+        },
+        {
+          "service": "document-processing-pipeline"
+        },
+        {
+          "service": "ops-care"
+        }
+      ]
+    },
+    {
+      "id": "safe-ai-stack",
+      "name": "Safe AI Stack",
+      "kind": "business",
+      "tag": "Governance",
+      "headline": "AI policy, security and privacy readiness in one programme",
+      "for": "Organisations using AI with customer or employee data",
+      "why": "Regulators, customers and insurers ask the same questions. One programme answers them with a policy, a security review and privacy readiness.",
+      "items": [
+        {
+          "service": "ai-policy-use-register"
+        },
+        {
+          "service": "ai-security-review"
+        },
+        {
+          "service": "data-privacy-readiness"
+        },
+        {
+          "service": "ai-governance-eu-ai-act"
+        }
+      ]
+    },
+    {
+      "id": "new-market-pass",
+      "name": "New Market Pass",
+      "kind": "business",
+      "tag": "Market entry",
+      "headline": "Research a new country, localise for it and be found there",
+      "for": "Businesses selling into a new country or language",
+      "why": "Entry research, translated material and local-language search visibility, planned together so the launch is ready on day one.",
+      "items": [
+        {
+          "service": "market-entry-brief"
+        },
+        {
+          "service": "localization"
+        },
+        {
+          "service": "local-language-ai-visibility-audit"
+        },
+        {
+          "service": "marketplace-listings-setup"
+        }
+      ]
+    },
+    {
+      "id": "shelf-to-cart",
+      "name": "Shelf to Cart",
+      "kind": "business",
+      "tag": "Ecommerce",
+      "headline": "More sales from your store, marketplaces and AI shopping assistants",
+      "for": "Online shops and brands selling on their own site and marketplaces",
+      "why": "Store fixes, marketplace listings and accurate product answers in AI assistants, then retention emails that bring buyers back.",
+      "items": [
+        {
+          "service": "ecommerce-growth-sprint"
+        },
+        {
+          "service": "marketplace-listings-setup"
+        },
+        {
+          "service": "ai-shopping-accuracy-monitor"
+        },
+        {
+          "service": "email-retention-flows"
+        }
+      ]
+    },
+    {
+      "id": "clear-numbers",
+      "name": "Clear Numbers",
+      "kind": "business",
+      "tag": "Data",
+      "headline": "Clean data, one dashboard and someone to keep it current",
+      "for": "Teams who argue about numbers or rebuild the same report every week",
+      "why": "A readiness check and cleanup make the data trustworthy; the dashboard and ongoing analytics make it used.",
+      "items": [
+        {
+          "service": "data-readiness-check"
+        },
+        {
+          "service": "data-cleanup-migration"
+        },
+        {
+          "service": "kpi-dashboard-build"
+        },
+        {
+          "service": "analytics-as-a-service"
+        }
+      ]
+    },
+    {
+      "id": "modern-workplace",
+      "name": "Modern Workplace",
+      "kind": "business",
+      "tag": "Workplace and IT",
+      "headline": "Workspace, AI assistants and security basics, set up properly",
+      "for": "Small and mid-sized teams on Microsoft 365 or Google Workspace",
+      "why": "Copilot or Gemini only helps when files, permissions and security are in order. We set all three up in the right order and look after it.",
+      "items": [
+        {
+          "service": "m365-workspace-setup"
+        },
+        {
+          "service": "copilot-gemini-rollout"
+        },
+        {
+          "service": "security-basics-check"
+        },
+        {
+          "service": "it-care"
+        }
+      ]
+    },
+    {
+      "id": "market-radar",
+      "name": "Market Radar",
+      "kind": "business",
+      "tag": "Intelligence",
+      "headline": "Know what competitors and the market are doing, every week",
+      "for": "Leadership, sales and product teams in competitive markets",
+      "why": "A snapshot sets the baseline; weekly signals and offer monitoring keep it current, so changes reach you before they reach your customers.",
+      "items": [
+        {
+          "service": "competitor-snapshot"
+        },
+        {
+          "service": "signal-watch"
+        },
+        {
+          "service": "price-offer-monitor"
+        }
+      ]
+    },
+    {
+      "id": "ai-quick-start",
+      "name": "AI Quick Start",
+      "kind": "business",
+      "tag": "AI strategy",
+      "headline": "See where you stand, find quick wins and get your team using AI with confidence",
+      "for": "Organisations taking their first serious steps with AI",
+      "why": "A readiness scan shows where you stand, an automation audit finds the quick wins, and a bootcamp gets the team using AI with confidence the same week.",
+      "items": [
+        {
+          "service": "ai-readiness-scan"
+        },
+        {
+          "service": "automation-opportunity-audit"
+        },
+        {
+          "service": "team-ai-bootcamp"
+        }
+      ]
+    },
+    {
+      "id": "growth-stack",
+      "name": "Growth Stack",
+      "kind": "business",
+      "tag": "Growth",
+      "headline": "Get found on Google and in AI answers, look credible and publish consistently",
+      "for": "Service businesses that want a steady flow of enquiries from search",
+      "why": "Being found on Google and in AI answers, a credible website and consistent content work as one system. We build all three and keep the content going monthly.",
+      "items": [
+        {
+          "service": "ai-search-visibility-audit"
+        },
+        {
+          "service": "ai-built-website"
+        },
+        {
+          "service": "content-engine"
+        }
+      ]
+    },
+    {
+      "id": "pipeline-pack",
+      "name": "Pipeline Pack",
+      "kind": "business",
+      "tag": "Sales",
+      "headline": "A clean CRM, a sharp LinkedIn presence and an outbound engine that books meetings",
+      "for": "B2B teams that need more qualified sales conversations",
+      "why": "Outbound only works on clean data and a credible profile. We fix the CRM, sharpen LinkedIn and run the outbound engine that books meetings.",
+      "items": [
+        {
+          "service": "crm-health-check"
+        },
+        {
+          "service": "crm-setup-migration"
+        },
+        {
+          "service": "linkedin-makeover"
+        },
+        {
+          "service": "outbound-engine"
+        }
+      ]
+    },
+    {
+      "id": "launch-pack",
+      "name": "Launch Pack",
+      "kind": "business",
+      "tag": "Launches",
+      "headline": "Everything needed to take a new product, service or market live",
+      "for": "Teams taking a new product, service or market live",
+      "why": "Research tells you who to target, a landing page and brand films carry the message, and tracking shows what works from launch day.",
+      "items": [
+        {
+          "service": "market-entry-brief"
+        },
+        {
+          "service": "landing-page-sprint"
+        },
+        {
+          "service": "brand-video-pack"
+        },
+        {
+          "service": "analytics-tracking-setup"
+        }
+      ]
+    },
+    {
+      "id": "90-day-transformation",
+      "name": "90-Day Transformation Program",
+      "kind": "business",
+      "tag": "Transformation",
+      "headline": "A roadmap, first automations, aligned leaders and senior AI leadership for a quarter",
+      "for": "Leadership teams ready to make AI part of how the business runs",
+      "why": "A roadmap, the first automations live, an aligned leadership team and senior AI leadership for a full quarter, so momentum survives the first project.",
+      "items": [
+        {
+          "service": "ai-transformation-roadmap"
+        },
+        {
+          "service": "workflow-automation-sprint"
+        },
+        {
+          "service": "leadership-ai-workshop"
+        },
+        {
+          "service": "fractional-ai-officer"
+        }
+      ]
+    },
+    {
+      "id": "export-pivot-pack",
+      "name": "Export Pivot Pack",
+      "kind": "business",
+      "tag": "Exports",
+      "headline": "Reach buyers in a new export market: market research, a ranked buyer list, localized content and ready answers to buyer data requests",
+      "for": "Manufacturers and exporters moving into a new market",
+      "why": "Research on the new market, a ranked buyer list, localised content and ready answers to buyer data and tariff questions, planned together.",
+      "items": [
+        {
+          "service": "market-entry-brief"
+        },
+        {
+          "service": "account-persona-map"
+        },
+        {
+          "service": "localization"
+        },
+        {
+          "service": "supplier-data-request-kit"
+        },
+        {
+          "service": "tariff-exposure-brief"
+        }
+      ]
+    },
+    {
+      "id": "local-business-pack",
+      "name": "Local Business Pack",
+      "kind": "business",
+      "tag": "Local business",
+      "headline": "For shops, clinics, salons, restaurants and trades: be found in local and AI search in your customers' languages, answer every call and message, and keep reviews moving",
+      "for": "Shops, clinics, salons, restaurants and trades",
+      "why": "Be found in local and AI search in your customers' languages, answer every call and message, and keep reviews moving.",
+      "items": [
+        {
+          "service": "local-language-ai-visibility-audit"
+        },
+        {
+          "service": "chatgpt-business-profile-setup"
+        },
+        {
+          "service": "ai-voice-front-desk"
+        },
+        {
+          "service": "review-reputation-monitoring"
+        }
+      ]
+    }
+  ]
+}

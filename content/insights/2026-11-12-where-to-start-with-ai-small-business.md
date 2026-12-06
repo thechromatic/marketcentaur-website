@@ -5,6 +5,9 @@ date: 2026-11-12
 category: AI strategy
 summary: "Start with one costly, repetitive problem rather than a tool. In 30 days you can list where time goes, agree simple ground rules for data and review, run one small pilot with the tools you already pay for, and measure it against a baseline. Then decide to scale, change or stop it."
 seo_title: "Where to Start with AI: A 30-Day Plan for SMEs"
+helps_offer: practices/ai-strategy#ai-readiness-scan
+helps: "In five business days we review where your team's time goes, your data and your ground rules, then hand you a written list of the AI opportunities worth starting with and a sensible first pilot. It turns the 30-day plan above into a decision you can act on."
+helps_tool: /ai-readiness-score
 ---
 
 Most small and mid-sized businesses don't need an AI strategy document to get started. They need one useful result, achieved safely, that the team trusts. The plan below gets you there in about 30 days, using tools you probably already pay for.

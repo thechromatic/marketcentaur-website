@@ -222,3 +222,12 @@ sup a{color:var(--accent);font-weight:700}
 .short-answer p{margin:0;font-size:17px;line-height:1.65;color:var(--text)}
 /* Service brand names (content/names.json), shown above the descriptive name in card headings */
 .mc-brand{display:block;font-size:.68em;font-weight:850;letter-spacing:.03em;color:var(--accent,#19D3FF);margin-bottom:4px}
+.mc-helps{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:20px 24px;margin:32px 0;max-width:760px}
+.mc-helps h2{margin-top:0}
+.mc-helps p{margin:0 0 12px}
+.mc-helps .mc-helps-links{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:16px 0 10px}
+.mc-helps .mc-helps-note{margin:0;font-size:14px;color:var(--muted)}
+.mc-helps .btn{text-decoration:none}
+
+/* Bundles (scripts/build-bundles.mjs): item chips on bundle cards, used on Studio, practice and bundle pages */
+.bn-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.bn-chips span{font-size:12px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}

@@ -5,6 +5,8 @@ date: 2026-12-14
 category: Everyday AI
 summary: "Start from the exam date and the syllabus, count the study hours you really have, and split every subject into topics. Then schedule each topic more than once, spaced out over the weeks, and make most sessions practice questions rather than rereading. AI tools can draft the timetable, notes and practice questions; you check them against the syllabus."
 seo_title: "How to Make an Exam Study Plan With AI"
+helps_offer: studio/study-packs
+helps: "Tell us the exam, the date and the hours you have, and we build the day-by-day plan for you, with revision notes and practice sets for the chapters you choose, so the student starts studying the same week instead of planning."
 ---
 
 A good exam study plan is a calendar that tells you what to study each day, from today to the exam, and builds in repeated practice. AI assistants can draft one in minutes. Whether it works depends on two things the AI won't know unless you tell it: your real syllabus and your real free time.

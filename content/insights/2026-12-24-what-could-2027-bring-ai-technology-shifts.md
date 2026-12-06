@@ -5,6 +5,9 @@ date: 2026-12-24
 category: Future & trends
 summary: "Published forecasts for 2027 agree on three shifts: AI agents doing more real work, closer scrutiny of AI costs and trust, and buyers using AI to research and shortlist. These are forecasts, not facts. The dates you can plan on are regulatory, such as India's DPDP duties in May 2027 and EU AI Act high-risk rules in December 2027."
 seo_title: "What Could 2027 Bring? AI and Tech Shifts to Watch"
+helps_offer: practices/ai-strategy#ai-transformation-roadmap
+helps: "We turn shifts like these into a sequenced plan for your business: which AI initiatives to start, stop or wait on, in what order, with named owners and the governance each one needs."
+helps_tool: /ai-readiness-score
 ---
 
 Every autumn the large research firms publish their predictions for the coming year. They are useful, but they are not facts. Each one is an analyst's view of where things are heading, and some will turn out wrong.

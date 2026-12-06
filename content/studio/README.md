@@ -68,3 +68,15 @@ Each offer's brand name (e.g. Reel Moments, Bedtime Hero) lives in `content/name
 ## Translated Studio pages
 
 `/<lang>/studio` pages (12 languages) are built by `scripts/local/build.py` from `content/i18n/<lang>.json`. When you add a Studio offer, add its name and card to each `studio.offers` block there (the build stops if one is missing), then run `python3 scripts/local/build.py` after `node scripts/build-studio.mjs`.
+
+## Bundles and cross-sell
+
+`content/bundles.json` holds every bundle (Studio-only "you", business "business", and "both" for employers,
+founders and teams that pair business services with Studio services). `node scripts/build-bundles.mjs`
+(run after `build-studio.mjs` and `build-catalog.mjs`; the nightly Build Insights workflow runs it) builds
+`/bundles` and `/bundles/<id>`, and adds "Bundle and save" blocks to Studio offer pages, the Studio hub,
+the Studio thank-you box and practice pages. Studio bundles show a price only when `content/studio/prices.json`
+exists (sum of the package prices less its `bundle.percent`). Business and "both" bundles never show prices.
+Studio bundle briefs reach the Studio quotes scenario with Offer ID `bundle-<id>` and Package "Bundle";
+keep a Prices sheet row per Studio bundle. Every bundle needs a two-word brand name that doesn't clash with
+`content/names.json` (the build checks). The 7 catalog bundles in `content/catalog/extras.json` also have pages here.

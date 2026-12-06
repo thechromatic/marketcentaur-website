@@ -5,6 +5,9 @@ date: 2026-12-04
 category: AI search visibility
 summary: "We checked the official websites of 489 reachable companies listed on NSE Emerge. Only 6% block any AI crawler and 0.4% block AI search bots, so access is rarely the problem. The gaps are elsewhere: 38% have Organization markup, 18% have llms.txt and 2% have FAQ schema."
 seo_title: "AI Search Readiness of 489 Indian SME Websites"
+helps_offer: practices/search-web-ecommerce#ai-search-visibility-audit
+helps: "We run the same checks on your own website (AI crawler access, llms.txt, structured data, answer-ready pages) plus a search and entity review, and hand you a prioritised list of fixes in the order that matters most for being found in AI answers."
+helps_tool: /ai-visibility-check
 ---
 
 Most small and mid-sized company websites let AI assistants in. What they don't do is say clearly who the company is. We checked the public websites of 489 companies on NSE Emerge, India's SME exchange platform, for crawler rules, llms.txt, schema and sitemaps. Results are aggregated by sector, and no company is named.

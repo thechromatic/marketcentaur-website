@@ -5,6 +5,9 @@ date: 2027-01-21
 category: Competitive intelligence
 summary: "Choose a do-it-yourself process if you track a few competitors and have an hour a week. Choose competitive intelligence software if you have an analyst or a large team to act on alerts. Choose a managed service if you want sourced, analysed findings without adding headcount. Judge any option by whether it changes a decision each quarter."
 seo_title: "Competitive Intelligence Tools vs. a Managed Service"
+helps_offer: practices/market-intelligence#signal-watch
+helps: "If a managed service fits, we track the competitors and sources you choose and send a sourced brief with the changes that matter and suggested responses. The sample brief shows exactly what you would receive."
+helps_tool: /sample-intelligence-brief
 ---
 
 Once a business decides to track competitors properly, the next question is how. There are three broad options: do it yourself with free tools, buy competitive intelligence software, or use a managed service where someone else does the monitoring and analysis.
