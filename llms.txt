@@ -125,6 +125,7 @@ MarketCentaur offers 129 services across 17 practices. Every engagement is scope
 <!-- insights:start -->
 ## Insights
 - [Insights hub](https://marketcentaur.com/insights/): Practical guides on competitive intelligence, B2B growth, AI and automation.
+- [How to Tailor Your CV for Each Job With AI (Without It Sounding Like AI)](https://marketcentaur.com/insights/tailor-cv-for-each-job-with-ai): A step-by-step way to tailor your CV and cover letter to each job with AI tools, keep it truthful, and avoid the generic phrasing recruiters skip.
 - [AI Search Readiness of 489 Listed Indian SME Websites: What We Found](https://marketcentaur.com/insights/ai-search-readiness-listed-sme-websites): We checked robots.txt, llms.txt, schema and sitemaps on 489 NSE Emerge company websites. Only 6% block AI crawlers; the real gap is structured data.
 - [What Is GEO? Generative Engine Optimization Explained for Small Businesses](https://marketcentaur.com/insights/what-is-geo-generative-engine-optimization): GEO means improving how AI assistants describe and cite your business. What it is, what the evidence supports, and six practical first steps.
 - [AI Chat and Voice Assistants: What They Should and Shouldn't Handle](https://marketcentaur.com/insights/ai-chat-voice-assistants-what-to-handle): Which customer conversations to give an AI chat or voice assistant, which to keep with people, and the guardrails that keep both safe.
