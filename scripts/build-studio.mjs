@@ -15,6 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GA4_BLOCK } from './seo/ga4.mjs';
 import { renderNav } from './nav/nav.mjs';
+import { renderFooter } from './nav/footer.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://marketcentaur.com';
@@ -76,10 +77,7 @@ const jsonld = (o) => `<script type="application/ld+json">${JSON.stringify(o).re
 const COUNTRIES = ['Australia', 'Canada', 'Germany', 'India', 'New Zealand', 'Saudi Arabia', 'Singapore', 'United Arab Emirates', 'United Kingdom', 'United States', 'Other'];
 
 const FOOTER = `<div class="wrap">
-  <footer class="footer">
-    <div><strong>MarketCentaur Studio</strong><br>Done-for-you AI services for individuals and families, from <a href="/">MarketCentaur</a><br><a href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a><p class="footnote">AI-assisted work is reviewed by a person before it reaches you. Each order is quoted by email before you pay. Results such as interview calls, views or matches depend on many factors and are not guaranteed.</p></div>
-    <div><a href="/studio">Studio</a> · ${offers.map((o) => `<a href="/studio/${o.id}">${esc(o.short)}</a>`).join(' · ')}<br><a href="/services">Services for businesses</a> · <a href="/about">About</a> · <a href="/faq">FAQs</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-service">Terms</a> · <a href="/refund-policy">Refunds</a><br><a href="https://www.linkedin.com/company/marketcentaur" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/marketcentaur" rel="noopener" target="_blank">Instagram</a> · <a href="https://x.com/marketcentaur" rel="noopener" target="_blank">X</a></div>
-  </footer>
+  ${renderFooter()}
 </div>`;
 
 const STYLE = `<style>
