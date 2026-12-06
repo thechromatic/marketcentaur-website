@@ -1,0 +1,13 @@
+{
+  "type": "card",
+  "style": "signal",
+  "eyebrow": "Trend watch",
+  "headline": "Salesforce gives AI agents their own identity, apart from staff logins",
+  "body": "Agent Identity and scoped access reach general availability on 8 December.",
+  "items": [
+    "Give each agent its own login",
+    "Limit what it can reach",
+    "Keep an audit trail per agent"
+  ],
+  "source": "Source: Salesforce, 3 Dec 2026"
+}
