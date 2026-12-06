@@ -5,6 +5,9 @@ date: 2026-12-08
 category: Customer experience
 summary: "An AI receptionist setup service maps the calls and messages you get, builds a knowledge base from your own content, connects your calendar and CRM, writes handoff rules, tests with real scenarios and tunes the assistant after launch. Expect about two weeks to go live. Check AI disclosure and call-recording rules before you switch it on."
 seo_title: "AI Receptionist Setup: What the Service Includes"
+helps_offer: services/ai-front-desk
+helps: "We do every step described here for you: map your calls and messages, build the knowledge base from your own content, connect your calendar, write the handoff rules and test with real scenarios before go-live, then keep the answers up to date as your business changes."
+helps_tool: /website-enquiry-readiness
 ---
 
 An AI receptionist answers calls and messages when your team can't: it handles common questions, books appointments, takes details and passes anything sensitive to a person. Buying one is easy. Setting it up well is the real work, and that is what a setup service is for.

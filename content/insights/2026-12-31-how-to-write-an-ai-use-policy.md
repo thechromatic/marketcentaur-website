@@ -5,6 +5,9 @@ date: 2026-12-31
 category: AI governance
 summary: "A useful AI use policy fits on two pages. It names the approved tools, sets out which data must never go into them, says when a person must review AI output, and explains when to tell customers that AI was used. Write it with the people who use AI daily, train on real tasks, keep a register and review it every quarter."
 seo_title: "How to Write an AI Use Policy for Your Team"
+helps_offer: practices/ai-governance#ai-policy-use-register
+helps: "We find out which AI tools your team already uses, record them in a simple register and draft the two-page policy described here with you: approved tools, data rules, review points and when to tell customers."
+helps_tool: /ai-readiness-score
 ---
 
 Most teams already use AI at work, whether or not there is a policy. In the Microsoft and LinkedIn 2024 Work Trend Index, 75% of knowledge workers said they use generative AI at work, and 78% of those users bring their own tools rather than ones their employer provides ([Microsoft](https://blogs.microsoft.com/blog/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/)). The same survey found that only 39% of AI users had received AI training from their company.

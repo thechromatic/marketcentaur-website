@@ -5,6 +5,9 @@ date: 2026-12-17
 category: Competitive intelligence
 summary: "To read a competitor's pricing page, identify who it is written for, find the value metric they charge on, note which features are held back for higher tiers, check where they say 'contact us' instead of showing a price, and read the small print and FAQs. Then track changes over time, because each change reflects a real decision."
 seo_title: "How to Read a Competitor's Pricing Page"
+helps_offer: practices/market-intelligence#price-offer-monitor
+helps: "We check the public pricing and offer pages of the competitors you choose on a regular schedule and send each change with a screenshot, its source and what it could mean for your own packaging."
+helps_tool: /ai-visibility-check
 ---
 
 A pricing page is one of the few places where a company has to make clear choices in public. It has to decide who each plan is for, what's included, what's held back and how much to charge. Read carefully, it tells you a lot about a competitor's strategy.

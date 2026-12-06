@@ -5,6 +5,9 @@ date: 2026-11-19
 category: Automation
 summary: "Automate first the processes that run often, take real time, follow clear rules, use digital inputs and are low-risk if something goes wrong. Score each candidate from 1 to 5 on those five factors, fix the process before automating it, and start with the highest score that has a willing owner."
 seo_title: "Which Processes to Automate First: A Scoring Method"
+helps_offer: practices/automation-ai-agents#automation-opportunity-audit
+helps: "We run the scoring method above with your team: we map the workflows, rate each one on frequency, time, rules, inputs and risk, check which of your existing tools can do the job, and hand you a ranked brief with the first automation to build."
+helps_tool: /automation-payback-calculator
 ---
 
 The best first automation is rarely the most impressive one. It's a process that happens often, wastes real time, follows clear rules and won't cause harm if it occasionally needs a human to step in. This article gives you a simple way to find it.

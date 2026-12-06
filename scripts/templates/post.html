@@ -70,10 +70,10 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section aria-labelledby="cta-heading" style="border-top:0;padding-top:10px">
     <div class="cta">
       <div>
-        <h2 id="cta-heading">Want this done for you every week?</h2>
-        <p>We monitor your competitors daily and send a sourced weekly brief with recommended responses. See what one looks like.</p>
+        <h2 id="cta-heading">{{ctaTitle}}</h2>
+        <p>{{ctaText}}</p>
       </div>
-      <a class="btn primary" href="/sample-intelligence-brief">See a sample brief</a>
+      <a class="btn primary" href="{{ctaHref}}">{{ctaLabel}}</a>
     </div>
   </section>
 

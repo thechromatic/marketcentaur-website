@@ -5,6 +5,8 @@ date: 2026-12-19
 category: Everyday AI
 summary: "AI voice clone scams copy a relative's voice from a short clip and call with an urgent request for money. Protect your family with a code word, a rule to hang up and call back on a known number, private social accounts, two-step sign-in, and an agreement that nobody pays under pressure."
 seo_title: "AI Voice Clone Scams: How to Protect Your Family"
+helps_offer: studio/family-digital-safety
+helps: "On a guided screen-share call we switch on two-step sign-in, backups and privacy settings on your family's phones and accounts, explain how voice clone and deepfake scams work, and leave you with a written family safety plan, including your code word routine."
 ---
 
 An AI voice clone scam is a phone or video call that sounds like someone you love, made with software trained on a short recording of their voice. The caller is in trouble, needs money now, and asks you not to tell anyone. Holidays bring more travel, more online shopping and more family messages, which gives these scams more cover.

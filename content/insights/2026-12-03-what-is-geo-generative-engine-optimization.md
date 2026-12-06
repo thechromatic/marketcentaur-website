@@ -5,6 +5,9 @@ date: 2026-12-03
 category: AI search visibility
 summary: "Generative engine optimization (GEO) is the practice of improving how often and how accurately AI assistants such as ChatGPT, Perplexity and Google AI Mode mention and cite your business. For small businesses it is mostly good SEO plus clear facts, original evidence, genuine third-party mentions and regular testing of what those assistants say."
 seo_title: "What Is GEO? A Guide for Small Businesses"
+helps_offer: services/ai-search-visibility
+helps: "We check how ChatGPT, Gemini, Perplexity and Google AI answers describe your business today, fix the gaps on your site and in the listings they rely on, and re-check the same questions every month, so you can see whether you are being mentioned and cited."
+helps_tool: /ai-visibility-check
 ---
 
 GEO, short for generative engine optimization, is the work of making your business easier for AI assistants to find, describe correctly and cite when someone asks for a recommendation. It doesn't replace SEO, and nobody can control what an assistant says. For most small businesses it comes down to a short list of practical work, set out below.

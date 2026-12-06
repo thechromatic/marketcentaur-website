@@ -5,6 +5,9 @@ date: 2026-11-26
 category: Customer experience
 summary: "Give AI assistants frequent, factual and low-risk conversations: opening hours, bookings, order status, routing and first answers from your own content. Keep people in charge of refunds, complaints, exceptions, sensitive situations and anything legally binding. Disclose that customers are talking to AI, ground answers in approved content and make handover to a person easy."
 seo_title: "AI Chat and Voice Assistants: What to Automate"
+helps_offer: services/ai-front-desk
+helps: "We set up an assistant for calls, WhatsApp and website chat that answers the frequent, factual questions from your own content, books appointments and hands refunds, complaints and anything sensitive to a person on your team, following the rules in this article."
+helps_tool: /website-enquiry-readiness
 ---
 
 AI chat and voice assistants can answer customers at any hour, in several languages, without making them wait. They can also give a confident wrong answer that your business has to stand behind. The difference comes down to which conversations you give them, and the guardrails around those conversations.
