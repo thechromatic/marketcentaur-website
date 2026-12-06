@@ -58,7 +58,9 @@
     'background:#0E2A66;color:#f5f7fa;font:700 14px/1.2 inherit;font-family:inherit;cursor:pointer}' +
     '.mcc-actions button:hover{border-color:#19d3ff}' +
     '.mcc-actions button:focus-visible{outline:2px solid #19d3ff;outline-offset:2px}' +
-    '@media (max-width:560px){.mcc{left:0;right:0;bottom:0;width:100%;border-radius:14px 14px 0 0;border-bottom:0}}';
+    '@media (max-width:560px){.mcc{left:0;right:0;bottom:0;width:100%;padding:12px 14px 12px;border-radius:14px 14px 0 0;border-bottom:0;font-size:13px;line-height:1.45}' +
+    '.mcc h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.mcc p{margin-bottom:10px}' +
+    '.mcc-actions button{min-height:42px;padding:8px 12px;flex-basis:120px}}';
 
   function addStyles() {
     if (document.getElementById('mcc-css')) return;
@@ -105,6 +107,7 @@
   }
 
   function addFooterLinks() {
+    if (document.querySelector('footer [data-cookie-settings]')) return; // footer already has the link
     var links = document.querySelectorAll('footer a[href="/privacy-policy"]');
     Array.prototype.forEach.call(links, function (a) {
       if (a.parentNode.querySelector('[data-cookie-settings]')) return;

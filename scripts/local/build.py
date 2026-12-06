@@ -503,13 +503,8 @@ def update_home():
         s = re.sub(r'<!-- hreflang:start -->.*?<!-- hreflang:end -->', block, s, flags=re.S)
     else:
         s = s.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/">\n{block}', 1)
-    strip_html = '<!-- langs:start --><p class="muted small" style="text-align:center;margin:24px 0 0">Read about us in your language: ' + \
-        ' · '.join(f'<a class="textlink" href="/{l["code"]}/" hreflang="{l["hreflang"]}" lang="{l["hreflang"]}">{l["native"]}</a>' for l in LANGS) + \
-        ' · <a class="textlink" href="/local-business">For local businesses, freelancers and gig workers</a></p><!-- langs:end -->'
-    if '<!-- langs:start -->' in s:
-        s = re.sub(r'<!-- langs:start -->.*?<!-- langs:end -->', strip_html, s, flags=re.S)
-    else:
-        i = s.index('</main>'); s = s[:i] + strip_html + '\n' + s[i:]
+    # Language links now live in the footer's language menu (scripts/nav/footer.mjs); drop the old strip.
+    s = re.sub(r'<!-- langs:start -->.*?<!-- langs:end -->\n?', '', s, flags=re.S)
     open(p, 'w', encoding='utf-8').write(s)
 
 def update_sitemap(urls):

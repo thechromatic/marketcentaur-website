@@ -3,12 +3,43 @@
 // To change the menu: edit MENU below, then run `node scripts/nav/apply-nav.mjs` from the repo root.
 
 export const CTA = { label: 'Book a scoping call', href: '/contact' };
+// Studio (B2C) visitors get a Studio call to action instead of the B2B scoping call.
+export const STUDIO_CTA = { label: 'Choose a Studio service', href: '/studio#services' };
+export const STUDIO_OFFER_CTA = { label: 'Send a brief', href: '#brief' };
 
 // Each top-level item: id, label, href (overview page), optional panel of columns.
 // Column: { title, links: [[label, href, note?]], more?: [label, href] }
 export const MENU = [
   {
-    id: 'services', label: 'Services', href: '/services',
+    id: 'studio', label: 'For you', href: '/studio',
+    panel: [
+      { title: 'Popular with individuals', links: [
+        ['Occasion videos', '/studio/occasion-videos', 'Invites, birthdays, anniversaries, tributes'],
+        ['Career makeover', '/studio/career-makeover', 'CV, cover letter and LinkedIn'],
+        ['Speeches and vows', '/studio/speeches-and-vows', 'Wedding, birthday and farewell words'],
+        ['Trip plans', '/studio/trip-plans', 'Day-by-day itinerary for your dates'],
+        ['Study abroad applications', '/studio/study-abroad-applications', 'Shortlists, SOPs and checklists'],
+        ['Kids\' storybooks', '/studio/kids-storybooks', 'Your child as the hero'],
+      ], more: ['All 21 Studio services', '/studio#services'] },
+      { title: 'Find help for', links: [
+        ['Weddings and celebrations', '/studio/for/weddings-and-celebrations'],
+        ['Job seekers and career changers', '/studio/for/job-seekers'],
+        ['Students and parents', '/studio/for/students-and-parents'],
+        ['Families and home', '/studio/for/families-and-home'],
+        ['Creators and side businesses', '/studio/for/creators-and-side-businesses'],
+        ['Moving or living abroad', '/studio/for/moving-abroad'],
+        ['Freelancers and gig workers', '/studio/for/freelancers-and-gig-workers'],
+      ] },
+      { title: 'Start here', links: [
+        ['Profile glow-up', '/studio/profile-glow-up', 'Dating, LinkedIn and creator bios'],
+        ['AI concierge', '/studio/ai-concierge', 'Everyday tasks handled for you'],
+        ['Local businesses and freelancers', '/local-business', 'Simple AI help for small operators'],
+        ['Not sure? Tell us what you need', '/contact', 'We reply with the right service'],
+      ] },
+    ],
+  },
+  {
+    id: 'services', label: 'For business', href: '/services',
     panel: [
       { title: 'Start with a sprint', links: [
         ['Website Conversion Sprint', '/services#conversion-sprint', 'More inquiries from the traffic you have'],
@@ -31,7 +62,6 @@ export const MENU = [
         ['Ongoing support', '/recurring-services'],
         ['Academy workshops', '/academy'],
         ['Labs', '/labs'],
-        ['Studio: for individuals & families', '/studio'],
         ['Local businesses, freelancers & gig workers', '/local-business'],
         ['White-label desk for agencies', '/white-label'],
         ['Partner program', '/partners'],
@@ -103,7 +133,8 @@ export const MENU = [
 // Which top-level item a URL path belongs to (for aria-current).
 export function sectionFor(urlPath) {
   const p = urlPath.replace(/index\.html$/, '');
-  if (/^\/(services(\.html|\/|$)|practices\/|recurring-services|labs|partners|academy|white-label|studio)/.test(p)) return 'services';
+  if (/^\/(studio|local-business)/.test(p)) return 'studio';
+  if (/^\/(services(\.html|\/|$)|practices\/|recurring-services|labs|partners|academy|white-label)/.test(p)) return 'services';
   if (/^\/industries/.test(p)) return 'industries';
   if (/^\/(use-cases|samples|sample-intelligence-brief|how-it-works|editorial-standards|briefings|faq|ai-visibility-check|ai-readiness-score|growth-check|website-enquiry-readiness|toolkit|automation-payback-calculator)/.test(p)) return 'resources';
   if (/^\/insights\//.test(p)) return 'insights';
@@ -125,6 +156,9 @@ function renderPanel(item) {
 
 export function renderNav(urlPath = '/') {
   const current = sectionFor(urlPath);
+  const p = urlPath.replace(/\.html$/, '');
+  const isOffer = /^\/studio\/(?!for\/)[a-z0-9-]+$/.test(p);
+  const cta = current === 'studio' && /^\/studio/.test(p) ? (isOffer ? STUDIO_OFFER_CTA : STUDIO_CTA) : CTA;
   const items = MENU.map((item) => {
     const cur = item.id === current ? ' aria-current="true"' : '';
     if (!item.panel) return `<li class="mc-item"><a class="mc-top" href="${item.href}"${cur}>${item.label}</a></li>`;
@@ -134,8 +168,9 @@ export function renderNav(urlPath = '/') {
   }).join('');
   return `<nav class="mc-nav" aria-label="Main navigation">` +
     `<a class="mc-logo" href="/" aria-label="MarketCentaur home"><img src="/assets/marketcentaur-logo-transparent.png" alt="MarketCentaur" width="608" height="308"></a>` +
+    `<button class="mc-search-btn" type="button" aria-haspopup="dialog" aria-label="Find a service"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="mc-search-label">Find a service</span></button>` +
     `<button class="mc-burger" type="button" aria-expanded="false" aria-controls="mc-menu" aria-label="Open menu"><span aria-hidden="true"></span></button>` +
     `<div class="mc-menu" id="mc-menu"><ul class="mc-items">${items}</ul>` +
-    `<a class="mc-cta" href="${CTA.href}">${CTA.label}</a></div>` +
+    `<a class="mc-cta" href="${cta.href}">${cta.label}</a></div>` +
     `</nav>`;
 }
