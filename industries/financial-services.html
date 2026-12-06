@@ -206,9 +206,32 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 </div></main>
 
 <div class="wrap">
-  <footer class="footer">
-    <div><strong>MarketCentaur</strong><br>AI-led transformation for every business · Serving businesses worldwide<br><a href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a><p class="footnote">AI-assisted work is reviewed by a person before it reaches you. Scope, deliverables and timelines are agreed in writing; business outcomes such as leads, rankings or AI mentions depend on many factors.</p></div>
-    <div><a href="/services">Services</a> · <a href="/industries">Industries</a> · <a href="/recurring-services">Ongoing support</a> · <a href="/labs">Labs</a> · <a href="/insights/">Insights</a> · <a href="/partners">Partners</a><br><a href="/ai-visibility-check">Free AI visibility check</a> · <a href="/website-enquiry-readiness">Free website check</a> · <a href="/growth-check">Growth checks</a> · <a href="/toolkit">Free toolkit</a> · <a href="/briefings">Briefings</a><br><a href="/about">About</a> · <a href="/faq">FAQs</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-service">Terms</a> · <a href="/refund-policy">Refunds</a><br><a href="https://www.linkedin.com/company/marketcentaur" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://www.instagram.com/marketcentaur" rel="noopener" target="_blank">Instagram</a> · <a href="https://x.com/marketcentaur" rel="noopener" target="_blank">X</a></div>
+  <footer class="footer mc-footer">
+    <div class="mcf-brand">
+      <strong>MarketCentaur</strong>
+      <p>AI-led transformation for every business. Serving businesses and individuals worldwide.</p>
+      <p><a href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a></p>
+      <details class="mcf-lang">
+        <summary aria-label="Choose a language"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 4 6 4 9.5s-1.4 6.9-4 9.5c-2.6-2.6-4-6-4-9.5s1.4-6.9 4-9.5z"/></svg><span>Language</span></summary>
+        <div class="mcf-lang-panel">
+          <p class="mcf-lang-h">Written in your language</p>
+          <ul class="mcf-lang-list"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español (Latinoamérica)</a></li><li><a href="/es-es/" hreflang="es-ES" lang="es-ES">Español (España)</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a></li><li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/bn/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="/ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li></ul>
+          <form class="mcf-mt" action="https://translate.google.com/translate" method="get" target="_blank" rel="noopener">
+            <label class="mcf-lang-h" for="mcf-mt-select">Machine-translate this page</label>
+            <input type="hidden" name="sl" value="auto"><input type="hidden" name="u" value="https://marketcentaur.com/industries/financial-services">
+            <div class="mcf-mt-row"><select id="mcf-mt-select" name="tl"><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="zh-CN">中文（简体）</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="tr">Türkçe</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="sw">Kiswahili</option></select><button type="submit">Translate</button></div>
+            <p class="mcf-mt-note">Opens in Google Translate.</p>
+          </form>
+        </div>
+      </details>
+      <p class="footnote">AI-assisted work, reviewed by a person before it reaches you. Scope and timelines agreed in writing.</p>
+    </div>
+    <nav class="mcf-cols" aria-label="Footer">
+      <div class="mcf-col"><h2 class="mcf-h">Services</h2><ul><li><a href="/studio">Studio for individuals</a></li><li><a href="/services">All services</a></li><li><a href="/practices/">Practices</a></li><li><a href="/industries">Industries</a></li><li><a href="/use-cases">Use cases</a></li><li><a href="/recurring-services">Ongoing support</a></li><li><a href="/local-business">Local businesses, freelancers and gig workers</a></li><li><a href="/regions">Regions we serve</a></li><li><a href="/labs">Labs</a></li><li><a href="/partners">Partners</a></li></ul></div>
+      <div class="mcf-col"><h2 class="mcf-h">Free tools</h2><ul><li><a href="/ai-readiness-score">AI Readiness Score</a></li><li><a href="/ai-visibility-check">AI visibility check</a></li><li><a href="/website-enquiry-readiness">Website check</a></li><li><a href="/growth-check">Growth checks</a></li><li><a href="/automation-payback-calculator">Automation payback calculator</a></li><li><a href="/toolkit">Free toolkit</a></li><li><a href="/briefings">Briefings</a></li><li><a href="/insights/">Insights</a></li></ul></div>
+      <div class="mcf-col"><h2 class="mcf-h">Company</h2><ul><li><a href="/about">About</a></li><li><a href="/how-it-works">How we engage</a></li><li><a href="/samples">Samples</a></li><li><a href="/faq">FAQs</a></li><li><a href="/press">Press</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div class="mcf-col"><h2 class="mcf-h">Legal</h2><ul><li><a href="/privacy-policy">Privacy</a></li><li><a href="#cookie-settings" data-cookie-settings>Cookie settings</a></li><li><a href="/terms-of-service">Terms</a></li><li><a href="/refund-policy">Refunds</a></li></ul><h2 class="mcf-h mcf-h2">Follow us</h2><ul><li><a href="https://www.linkedin.com/company/marketcentaur" rel="noopener" target="_blank">LinkedIn</a></li><li><a href="https://www.instagram.com/marketcentaur" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://x.com/marketcentaur" rel="noopener" target="_blank">X</a></li></ul></div>
+    </nav>
   </footer>
 </div>
 <script src="/assets/language-selector.js" defer></script>

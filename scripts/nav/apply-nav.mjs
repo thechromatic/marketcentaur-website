@@ -1,9 +1,10 @@
-// Applies the canonical header from nav.mjs to every static page and the Insights templates,
+// Applies the canonical header from nav.mjs and footer from footer.mjs to every static page and the Insights templates,
 // and points pages at /assets/site-nav.{css,js}. Safe to re-run.
 // Usage (from the repo root): node scripts/nav/apply-nav.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import { renderNav } from './nav.mjs';
+import { renderFooter } from './footer.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const SKIP = new Set(['.git', 'node_modules', 'functions']);
@@ -56,6 +57,11 @@ for (const file of walk(ROOT)) {
   } else {
     problems.push(`no nav found: ${path.relative(ROOT, file)}`);
   }
+
+  // Footer: one canonical footer (scripts/nav/footer.mjs) on every page that has one.
+  const pageUrl = urlPath.startsWith('/insights/') && file.includes(`${path.sep}templates${path.sep}`)
+    ? '/insights/' : urlPath.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
+  html = html.replace(/<footer class="footer[^"]*"[^>]*>[\s\S]*?<\/footer>/, () => renderFooter(pageUrl));
 
   // Stylesheet + font preload
   if (!html.includes('/assets/site-nav.css')) {

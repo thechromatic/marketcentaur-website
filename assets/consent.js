@@ -105,6 +105,7 @@
   }
 
   function addFooterLinks() {
+    if (document.querySelector('footer [data-cookie-settings]')) return; // footer already has the link
     var links = document.querySelectorAll('footer a[href="/privacy-policy"]');
     Array.prototype.forEach.call(links, function (a) {
       if (a.parentNode.querySelector('[data-cookie-settings]')) return;
