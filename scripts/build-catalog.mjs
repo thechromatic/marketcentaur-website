@@ -271,7 +271,7 @@ ${list.map(offerCard).join('\n')}
 
 // ---------- practices hub ----------
 const bundleHtml = () => `    <div class="grid g3">
-${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">Bundle · ${esc(b.timeline)}</div><h3>${esc(b.name)}</h3><p>${esc(b.tagline)}</p><ul class="mc-includes">${b.offerIds.map((id) => { const o = offers.get(id); return `<li><a href="${offerUrl(o)}">${esc(withBrand(o))}</a></li>`; }).join('')}</ul><a class="textlink bottom" href="${quoteUrl(b.id)}">Request a quote →</a></article>`).join('\n')}
+${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">Bundle · ${esc(b.timeline)}</div><h3>${esc(b.name)}</h3><p>${esc(b.tagline)}</p><ul class="mc-includes">${b.offerIds.map((id) => { const o = offers.get(id); return `<li><a href="${offerUrl(o)}">${esc(withBrand(o))}</a></li>`; }).join('')}</ul><a class="textlink bottom" href="/bundles/${b.id}">See the bundle →</a></article>`).join('\n')}
     </div>`;
 
 {
@@ -370,7 +370,7 @@ fs.writeFileSync(path.join(ROOT, 'assets', 'catalog.json'), JSON.stringify({
     offers: p.offers.map((o) => ({ id: o.id, name: o.name, brand: o.brand, type: o.type, summary: o.summary, url: offerUrl({ ...o, practice: p }) })) })),
   industries: [...existingIndustries, ...industries.map((i) => ({ name: i.name, url: `/industries/${i.slug}` }))]
     .filter((v, i, a) => a.findIndex((x) => x.url === v.url) === i),
-  bundles: bundles.map((b) => ({ id: b.id, name: b.name, tagline: b.tagline, url: `/practices/#${b.id}` })),
+  bundles: bundles.map((b) => ({ id: b.id, name: b.name, tagline: b.tagline, url: `/bundles/${b.id}` })),
 }));
 
 // ---------- blocks on hand-built pages ----------
@@ -420,7 +420,7 @@ ${GROUPS.map((g) => {
   return `<div class="mc-group">${iconHtml(GROUP_ICON[g])}<a class="mc-group-title" href="/practices/#${id}">${esc(g)} <span>${list.length}</span></a><ul>${list.map((p) => `<li><a href="${practiceUrl(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`;
 }).join('\n')}
 </div>
-<p class="mc-links"><a href="/practices/#bundles">See the bundles →</a> <a href="/how-it-works#engage">How we engage →</a></p>
+<p class="mc-links"><a href="/bundles">See the bundles →</a> <a href="/how-it-works#engage">How we engage →</a></p>
 </section>`;
 
 const engageBlock = `<section id="engage" aria-labelledby="engage-heading" class="mc-section">

@@ -33,6 +33,7 @@ export const MENU = [
       { title: 'Start here', links: [
         ['Profile glow-up', '/studio/profile-glow-up', 'Dating, LinkedIn and creator bios'],
         ['AI concierge', '/studio/ai-concierge', 'Everyday tasks handled for you'],
+        ['Bundles: order together', '/bundles#you', 'Popular combinations, one brief and one quote'],
         ['Local businesses and freelancers', '/local-business', 'Simple AI help for small operators'],
         ['Not sure? Tell us what you need', '/contact', 'We reply with the right service'],
       ] },
@@ -56,7 +57,7 @@ export const MENU = [
       ] },
       { title: 'Explore everything', links: [
         ['All 17 practices', '/practices/'],
-        ['Bundles', '/practices/#bundles'],
+        ['Bundles', '/bundles'],
         ['Full service catalog', '/services#catalog'],
         ['Market & competitor intelligence', '/services/market-competitor-intelligence'],
         ['Ongoing support', '/recurring-services'],

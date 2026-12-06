@@ -72,6 +72,8 @@ addPages(list('industries'), 'Industry', 'business');
 addPages(list('use-cases'), 'Use case', 'business');
 addPages([...list('samples'), 'sample-intelligence-brief.html'].filter(exists), 'Sample', 'business');
 addPages(list('regions'), 'Region', 'all');
+addPages(list('bundles'), 'Bundle', 'all');
+if (exists('bundles.html')) add({ n: 'All bundles', u: '/bundles', t: 'Bundles', a: 'all', d: 'Services that work better together: one brief or scoping call, one quote.', k: 'bundle package combo save together gift perk employee' });
 addPages(['how-it-works.html', 'faq.html', 'about.html', 'contact.html'].filter(exists), 'Page', 'all');
 addPages(list('insights').filter((f) => !/index\.html$/.test(f)), 'Insights article', 'all');
 
