@@ -2,6 +2,67 @@
   "_readme": "Studio collections: one landing page per life moment or audience at /studio/for/<slug>, grouping offers (ids from offers.json) with the edition and package that usually fit. Built by scripts/build-studio.mjs. These are the shared landing pages for B2C marketing: seasonal pushes and social posts link here. No prices here: pick prices come from prices.json.",
   "collections": [
     {
+      "slug": "holidays-and-new-year",
+      "name": "Holidays and New Year",
+      "tag": "Season",
+      "title": "Holiday and New Year Gifts and Greetings, Done for You",
+      "description": "Personalised holiday video greetings, storybooks, family books, year-end toasts and a fresh start for the New Year, for any festival or country. Send a brief.",
+      "h1": "Holiday greetings, gifts and a fresh start, done for you",
+      "lead": "Christmas, Hanukkah, Kwanzaa, year-end parties or the New Year: personalised video greetings, gifts made around your family, a toast for the team and a tidy start to January, in the languages you need.",
+      "short": "MarketCentaur Studio makes personalised holiday and New Year greetings and gifts for individuals and families anywhere: video greetings from your photos, children's storybooks with your child as the hero, family story books, year-end speeches and toasts, a New Year life admin reset and a CV refresh for the January job hunt. Send a short brief with your date, get an emailed quote, and a person checks everything before it reaches you.",
+      "picks": [
+        {
+          "offer": "occasion-videos",
+          "edition": "Festival greetings edition",
+          "package": "Signature",
+          "why": "A video greeting from your photos and clips, ready to share on WhatsApp, Instagram or email for any festival or the New Year."
+        },
+        {
+          "offer": "kids-storybooks",
+          "edition": "Festival edition",
+          "package": "Signature",
+          "why": "A gift with your child as the hero of a story set around your family's celebration."
+        },
+        {
+          "offer": "life-story-books",
+          "edition": "Grandparent edition",
+          "package": "Essential",
+          "why": "Give it now as a gift: the family adds stories and photos over the following weeks and the book is made from them."
+        },
+        {
+          "offer": "speeches-and-vows",
+          "edition": "Workplace edition",
+          "package": "Essential",
+          "why": "A year-end toast or thank-you speech for your team that sounds like you."
+        },
+        {
+          "offer": "life-admin-organiser",
+          "package": "Essential",
+          "why": "Start January with bills, documents and renewals in one place."
+        },
+        {
+          "offer": "career-makeover",
+          "package": "Signature",
+          "why": "A CV and LinkedIn refresh in time for the New Year job hunt, in the format your target country expects."
+        }
+      ],
+      "bundle": "Sending greetings to the whole family? Ask for the video greeting and a storybook together in one brief: one quote and one shared style.",
+      "faq": [
+        [
+          "Which holidays and festivals can you make greetings for?",
+          "Any you celebrate: Christmas, Hanukkah, Kwanzaa, the New Year, Lunar New Year and others. Tell us the occasion, the languages and the people in the brief."
+        ],
+        [
+          "Can it be ready before a specific date?",
+          "Put your date in the brief. The quote says whether we can make it in time, and Express delivery is available when the team can confirm the date."
+        ],
+        [
+          "Can I send it as a gift to someone in another country?",
+          "Yes. Everything is delivered digitally, so you can share it anywhere, and we can make versions in more than one language."
+        ]
+      ]
+    },
+    {
       "slug": "weddings-and-celebrations",
       "name": "Weddings and celebrations",
       "tag": "Life moments",
