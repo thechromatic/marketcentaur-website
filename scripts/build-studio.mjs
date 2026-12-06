@@ -40,11 +40,20 @@ for (const c of collections) for (const k of c.picks) {
   if (k.edition && !o.editions.some((e) => e.name === k.edition)) fail(`collection "${c.slug}" names unknown edition "${k.edition}" for "${k.offer}"`);
 }
 
+// Brand names (content/names.json): shown beside the descriptive name. Ids, form values and
+// Prices sheet Offer IDs stay unchanged. A missing name only warns.
+const NAMES = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/names.json'), 'utf8'));
+for (const o of offers) {
+  o.brand = NAMES.studio[o.id] || '';
+  if (!o.brand) console.warn(`build-studio: no brand name for Studio offer ${o.id} in content/names.json`);
+}
+const brandHtml = (x) => (x.brand ? `<span class="mc-brand">${esc(x.brand)}</span> ` : '');
+
 // Business twins: an offer's "forTeams" lists catalog service ids (content/catalog/) for teams and employers.
 const CATALOG = new Map();
 for (const f of ['practices-1.json', 'practices-2.json']) {
   for (const p of JSON.parse(fs.readFileSync(path.join(ROOT, 'content/catalog', f), 'utf8'))) {
-    for (const s of p.offers) CATALOG.set(s.id, { ...s, url: `/practices/${p.slug}#${s.id}`, practice: p.name });
+    for (const s of p.offers) CATALOG.set(s.id, { ...s, brand: NAMES.services[s.id] || '', url: `/practices/${p.slug}#${s.id}`, practice: p.name });
   }
 }
 for (const o of offers) for (const id of o.forTeams || []) if (!CATALOG.has(id)) { console.error(`build-studio: unknown catalog service "${id}" in offer "${o.id}"`); process.exit(1); }
@@ -155,7 +164,7 @@ function teamsSection(o) {
   <section aria-labelledby="teams-heading">
     <div class="sectionhead"><div class="eyebrow">For teams and employers</div><h2 id="teams-heading">Need this for your team, clients or staff?</h2>
       <p>The same work, scoped for organisations. Each business service starts with a short scoping call and a fixed quote.</p></div>
-    <div class="grid g3">${list.map((x) => `<article class="card"><div class="tag">For business · ${esc(x.practice)}</div><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
+    <div class="grid g3">${list.map((x) => `<article class="card"><div class="tag">For business · ${esc(x.practice)}</div><h3>${brandHtml(x)}${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
   </section>
 `;
 }
@@ -225,7 +234,7 @@ function briefForm(o) {
 function offerPage(o) {
   const url = `/studio/${o.id}`;
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Service', name: o.name, description: o.description, url: SITE + url, serviceType: o.name, audience: { '@type': 'PeopleAudience', audienceType: 'Individuals and families' }, areaServed: 'Worldwide', provider: { '@id': `${SITE}/#organization` },
+    { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur Studio ${o.brand}` } : {}), description: o.description, url: SITE + url, serviceType: o.name, audience: { '@type': 'PeopleAudience', audienceType: 'Individuals and families' }, areaServed: 'Worldwide', provider: { '@id': `${SITE}/#organization` },
       hasOfferCatalog: { '@type': 'OfferCatalog', name: `${o.name} packages`, itemListElement: o.packages.map((p) => ({ '@type': 'Offer', name: `${o.name}: ${p.name}`, description: `${p.bestFor}. Includes: ${p.includes.join('; ')}. Usual delivery: ${p.delivery}.`, url: `${SITE}${url}#packages` })) } },
     crumbs([['Home', '/'], ['Studio', '/studio'], [o.short, url]]),
     faqLd(o.faq),
@@ -234,7 +243,7 @@ function offerPage(o) {
   return `${head({ title: o.title, description: o.description, url, ogName: `studio-${o.id}`, ld })}
 <main id="main"><div class="wrap">
   <header class="hero">
-    <div class="eyebrow">MarketCentaur Studio · ${esc(o.tag)}</div>
+    <div class="eyebrow">MarketCentaur Studio · ${o.brand ? `${esc(o.brand)} · ` : ''}${esc(o.tag)}</div>
     <h1>${esc(o.headline)}</h1>
     <p class="lead">${esc(o.lead)}</p>
     <div class="actions">
@@ -245,7 +254,7 @@ function offerPage(o) {
 
   <section aria-labelledby="gets-heading">
     <div class="grid g2">
-      <div><div class="eyebrow">What you get</div><h2 id="gets-heading" style="margin:0 0 16px">${esc(o.name)}, done for you</h2>
+      <div><div class="eyebrow">What you get</div><h2 id="gets-heading" style="margin:0 0 16px">${o.brand ? `${esc(o.brand)}: ${esc(lc(o.name))}` : esc(o.name)}, done for you</h2>
         <ul class="list">${o.gets.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>
       <div><div class="eyebrow">Good for</div><h2 style="margin:0 0 16px">Who it's for</h2>
         <ul class="list">${o.goodFor.map((g) => `<li>${esc(g)}</li>`).join('')}</ul></div>
@@ -277,7 +286,7 @@ ${packagesSection(o)}${editionsSection(o)}
 ${teamsSection(o)}
   <section aria-labelledby="more-heading">
     <div class="sectionhead"><div class="eyebrow">More from Studio</div><h2 id="more-heading">You might also like</h2></div>
-    <div class="grid g3">${others.map((x) => `<article class="card"><div class="tag">${esc(x.tag)}</div><h3>${esc(x.name)}</h3><p>${esc(x.card)}</p><a class="textlink bottom" href="/studio/${x.id}">See ${esc(lc(x.short))} →</a></article>`).join('')}</div>
+    <div class="grid g3">${others.map((x) => `<article class="card"><div class="tag">${esc(x.tag)}</div><h3>${brandHtml(x)}${esc(x.name)}</h3><p>${esc(x.card)}</p><a class="textlink bottom" href="/studio/${x.id}">See ${esc(lc(x.short))} →</a></article>`).join('')}</div>
   </section>
 </div></main>
 
@@ -314,7 +323,7 @@ function collectionPage(c) {
   <section id="picks" aria-labelledby="picks-heading">
     <div class="sectionhead"><div class="eyebrow">Our picks</div><h2 id="picks-heading">What can Studio do for ${esc(lc(c.name))}?</h2>
       <p>Each pick shows the edition and package that usually fit. You can change both in the brief, and every order gets its own quote by email.</p></div>
-    <div class="grid g2">${picks.map((k) => `<article class="card pick"><div class="tag">${esc(k.o.tag)}</div><h3>${esc(k.o.name)}</h3><p class="meta">${k.edition ? `${esc(k.edition)} · ` : ''}${esc(k.package)} package</p><p>${esc(k.why)}</p><div class="actions" style="margin-top:auto"><a class="btn" href="${href(k)}">Send a brief</a><a class="textlink" href="/studio/${k.offer}#packages">Compare packages →</a></div></article>`).join('')}</div>
+    <div class="grid g2">${picks.map((k) => `<article class="card pick"><div class="tag">${esc(k.o.tag)}</div><h3>${brandHtml(k.o)}${esc(k.o.name)}</h3><p class="meta">${k.edition ? `${esc(k.edition)} · ` : ''}${esc(k.package)} package</p><p>${esc(k.why)}</p><div class="actions" style="margin-top:auto"><a class="btn" href="${href(k)}">Send a brief</a><a class="textlink" href="/studio/${k.offer}#packages">Compare packages →</a></div></article>`).join('')}</div>
     <p style="color:var(--muted);margin-top:22px"><strong style="color:var(--text)">Ordering more than one?</strong> ${esc(c.bundle)}</p>
   </section>
 
@@ -378,7 +387,7 @@ function hubPage() {
   <section id="services" aria-labelledby="services-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="services-heading">What can Studio make for you?</h2>
       <p>${cap(count(offers.length))} services for individuals and families. Each one starts with a short brief and an emailed quote.</p></div>
-    <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${esc(o.name)}</h3><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
+    <div class="grid g3">${offers.map((o) => `<article class="card"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.card)}</p><a class="btn bottom" href="/studio/${o.id}">See ${esc(lc(o.short))}</a></article>`).join('')}</div>
   </section>
 
   <section id="moments" aria-labelledby="moments-heading">
@@ -409,7 +418,7 @@ function hubPage() {
   <section aria-labelledby="employers-heading">
     <div class="sectionhead"><div class="eyebrow">For employers and businesses</div><h2 id="employers-heading">Can a company order Studio services?</h2>
       <p>Yes. HR teams and businesses can buy the same help for staff, clients or their own teams, scoped and quoted after a short call.</p></div>
-    <div class="grid g3">${['employee-ai-perk', 'team-occasion-videos', 'career-transition-support', 'executive-ai-assistant-setup', 'branded-channel-launch', 'lead-magnet-micro-course'].map((id) => CATALOG.get(id)).map((x) => `<article class="card"><div class="tag">For business</div><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
+    <div class="grid g3">${['employee-ai-perk', 'team-occasion-videos', 'career-transition-support', 'executive-ai-assistant-setup', 'branded-channel-launch', 'lead-magnet-micro-course'].map((id) => CATALOG.get(id)).map((x) => `<article class="card"><div class="tag">For business</div><h3>${brandHtml(x)}${esc(x.name)}</h3><p>${esc(x.summary)}</p><a class="textlink bottom" href="${x.url}">See what's included →</a></article>`).join('')}</div>
   </section>
 
   <section aria-labelledby="faq-heading">
@@ -449,7 +458,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Customers send a brief and receive a quote by email with payment options (cards via Stripe, PayPal or bank transfer anywhere; UPI, cards and netbanking via Razorpay in India). Prices are not published. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${PKG.tiers.join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.
@@ -462,7 +471,7 @@ between('index.html', '<!-- studio-home:start -->', '<!-- studio-home:end -->',
       <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Send a short brief, get a quote by email, and a person checks every piece before it reaches you.</p>
     </div>
     <div class="grid g3">
-${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${esc(o.name)}</h3><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
+${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
     </div>
     <p style="margin-top:18px"><a class="btn" href="/studio">See all ${count(offers.length)} Studio services</a></p>
   </section>`,

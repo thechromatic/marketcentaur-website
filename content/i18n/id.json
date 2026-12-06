@@ -29,7 +29,12 @@
       "life-admin-organiser": ["Rapikan urusan rumah tangga", "Dokumen tertata, pengingat tagihan dan perpanjangan, anggaran, dan kalender keluarga."],
       "event-planning-kit": ["Kit perencanaan acara", "Timeline, anggaran, daftar tamu, vendor, pesan undangan, dan RSVP untuk acara Anda."],
       "freelancer-client-kit": ["Kit dapat klien untuk freelancer", "Profil Upwork, Fiverr, dan LinkedIn, template proposal, dan studi kasus portofolio."],
-      "gig-worker-money-kit": ["Kit catatan penghasilan pekerja gig", "Pendapatan dan biaya dari semua aplikasi dalam satu sheet, catatan siap untuk SPT Tahunan."]
+      "gig-worker-money-kit": ["Kit catatan penghasilan pekerja gig", "Pendapatan dan biaya dari semua aplikasi dalam satu sheet, catatan siap untuk SPT Tahunan."],
+      "speeches-and-vows": ["Pidato, toast, dan janji pernikahan", "Pidato pernikahan, janji, toast, eulogi, dan pidato perpisahan dari cerita Anda, dengan gaya dan bahasa Anda."],
+      "trip-plans": ["Rencana perjalanan pribadi", "Itinerary harian untuk tujuan mana pun: tempat, makanan, transportasi, perkiraan anggaran, dan daftar pemesanan."],
+      "study-abroad-applications": ["Bantuan aplikasi kuliah ke luar negeri", "Pendampingan motivation letter dan personal statement, daftar kampus, CV akademik, catatan untuk pemberi rekomendasi, dan esai beasiswa."],
+      "life-story-books": ["Buku kisah hidup", "Pertanyaan mingguan dijawab lewat pesan suara atau telepon, disunting menjadi memoar dengan foto: file siap cetak dan e-book."],
+      "kids-storybooks": ["Buku cerita anak personal", "Cerita bergambar dengan anak Anda sebagai tokoh utama, dalam bahasa Anda: buku siap cetak, e-book, dan video dongeng opsional."]
     }
   },
   "local": {

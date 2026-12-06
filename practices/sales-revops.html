@@ -65,6 +65,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "CRM Health Check",
+       "alternateName": "MarketCentaur Stride CRM Check",
        "description": "Review your CRM setup and usage to identify data, process and reporting improvements.",
        "url": "https://marketcentaur.com/practices/sales-revops#crm-health-check"
       }
@@ -74,6 +75,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "CRM Setup or Migration (HubSpot, Zoho, Salesforce, Dynamics 365)",
+       "alternateName": "MarketCentaur Stride CRM Build",
        "description": "Configure or migrate a CRM around your sales process, data structure and reporting needs.",
        "url": "https://marketcentaur.com/practices/sales-revops#crm-setup-migration"
       }
@@ -83,6 +85,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "Outbound Engine Setup",
+       "alternateName": "MarketCentaur Stride Outbound Setup",
        "description": "The workflows, messaging and tracking needed to run a focused outbound programme.",
        "url": "https://marketcentaur.com/practices/sales-revops#outbound-engine-setup"
       }
@@ -92,6 +95,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "LinkedIn Profile & Page Makeover",
+       "alternateName": "MarketCentaur Stride Profile",
        "description": "Key professional and company profiles that communicate a clear, credible proposition.",
        "url": "https://marketcentaur.com/practices/sales-revops#linkedin-makeover"
       }
@@ -101,6 +105,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "Sales Enablement Kit (decks, battlecards, proposals)",
+       "alternateName": "MarketCentaur Stride Sales Kit",
        "description": "Consistent materials for explaining value and handling buyer questions.",
        "url": "https://marketcentaur.com/practices/sales-revops#sales-enablement-kit"
       }
@@ -110,6 +115,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "Outbound Engine",
+       "alternateName": "MarketCentaur Stride Outbound",
        "description": "Operate and refine an outbound programme with thoughtful research, messaging and follow-up.",
        "url": "https://marketcentaur.com/practices/sales-revops#outbound-engine"
       }
@@ -119,6 +125,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "Lead Intelligence",
+       "alternateName": "MarketCentaur Stride Lead Desk",
        "description": "Relevant account and contact insights to focus your team's sales conversations.",
        "url": "https://marketcentaur.com/practices/sales-revops#lead-intelligence"
       }
@@ -128,6 +135,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "LinkedIn Content & Outreach Management",
+       "alternateName": "MarketCentaur Stride LinkedIn",
        "description": "A consistent LinkedIn presence and considered outreach aligned with your expertise.",
        "url": "https://marketcentaur.com/practices/sales-revops#linkedin-content-outreach"
       }
@@ -137,8 +145,19 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       "itemOffered": {
        "@type": "Service",
        "name": "Fractional Marketing Ops & CRM Admin",
+       "alternateName": "MarketCentaur Stride Ops",
        "description": "Continuing support for marketing systems, data and cross-team processes.",
        "url": "https://marketcentaur.com/practices/sales-revops#fractional-marketing-ops"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Lead Reactivation Campaign",
+       "alternateName": "MarketCentaur Stride Reawaken",
+       "description": "Re-engage past enquiries and customers already in your CRM or inbox with personalised, permission-aware follow-ups and booking links.",
+       "url": "https://marketcentaur.com/practices/sales-revops#lead-reactivation-campaign"
       }
      }
     ]
@@ -212,7 +231,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 
 <main id="main"><div class="wrap">
   <header class="hero">
-    <div class="eyebrow">Growth &amp; Sales · Practice 6 of 17</div>
+    <div class="eyebrow">Growth &amp; Sales · Practice 6 of 17 · The Stride family</div>
     <h1>Give your sales process the structure to move forward.</h1>
     <p class="lead">Sales activity becomes hard to manage when customer data, follow-up and team materials live in separate places. Unclear stages and inconsistent processes make forecasting and hand-offs harder than they need to be. We set up a practical operating foundation that supports better conversations and reliable execution.</p>
     <div class="actions"><a class="btn primary" href="/contact?service=sales-revops">Request a quote</a><a class="textlink" href="/ai-readiness-score">Free AI Readiness Score →</a></div>
@@ -230,27 +249,28 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="crm-health-check"><div class="tag">Diagnose · 1–2 weeks</div><h3>CRM Health Check</h3><p>Review your CRM setup and usage to identify data, process and reporting improvements.</p><ul class="mc-includes"><li>Configuration and workflow review</li><li>Data quality and lifecycle-stage assessment</li><li>Pipeline and reporting review</li><li>Prioritised remediation plan</li></ul><a class="textlink bottom" href="/contact?service=crm-health-check">Request a quote →</a></article>
+      <article class="card mc-offer" id="crm-health-check"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Stride CRM Check</span> CRM Health Check</h3><p>Review your CRM setup and usage to identify data, process and reporting improvements.</p><ul class="mc-includes"><li>Configuration and workflow review</li><li>Data quality and lifecycle-stage assessment</li><li>Pipeline and reporting review</li><li>Prioritised remediation plan</li></ul><a class="textlink bottom" href="/contact?service=crm-health-check">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="crm-setup-migration"><div class="tag">Build · 3–8 weeks</div><h3>CRM Setup or Migration (HubSpot, Zoho, Salesforce, Dynamics 365)</h3><p>Configure or migrate a CRM around your sales process, data structure and reporting needs.</p><ul class="mc-includes"><li>Requirements and process mapping</li><li>Data model and field configuration</li><li>Migration mapping and validation</li><li>Pipeline, automation and reporting setup</li></ul><a class="textlink bottom" href="/contact?service=crm-setup-migration">Request a quote →</a></article>
-      <article class="card mc-offer" id="outbound-engine-setup"><div class="tag">Build · 2–4 weeks</div><h3>Outbound Engine Setup</h3><p>The workflows, messaging and tracking needed to run a focused outbound programme.</p><ul class="mc-includes"><li>Target and qualification criteria</li><li>Prospecting and research workflow</li><li>Message framework and sequences</li><li>CRM tracking and follow-up configuration</li></ul><a class="textlink bottom" href="/contact?service=outbound-engine-setup">Request a quote →</a></article>
-      <article class="card mc-offer" id="linkedin-makeover"><div class="tag">Build · 1–2 weeks</div><h3>LinkedIn Profile &amp; Page Makeover</h3><p>Key professional and company profiles that communicate a clear, credible proposition.</p><ul class="mc-includes"><li>Profile and company page review</li><li>Positioning recommendations</li><li>Headline, summary and page copy</li><li>Content and visual guidance</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/career-makeover">Studio career makeover →</a></p><a class="textlink bottom" href="/contact?service=linkedin-makeover">Request a quote →</a></article>
-      <article class="card mc-offer" id="sales-enablement-kit"><div class="tag">Build · 2–4 weeks</div><h3>Sales Enablement Kit (decks, battlecards, proposals)</h3><p>Consistent materials for explaining value and handling buyer questions.</p><ul class="mc-includes"><li>Buyer-question discovery</li><li>Core messaging and proof points</li><li>Deck, battlecard or proposal templates</li><li>Objection-handling guidance</li></ul><a class="textlink bottom" href="/contact?service=sales-enablement-kit">Request a quote →</a></article>
+      <article class="card mc-offer" id="crm-setup-migration"><div class="tag">Build · 3–8 weeks</div><h3><span class="mc-brand">Stride CRM Build</span> CRM Setup or Migration (HubSpot, Zoho, Salesforce, Dynamics 365)</h3><p>Configure or migrate a CRM around your sales process, data structure and reporting needs.</p><ul class="mc-includes"><li>Requirements and process mapping</li><li>Data model and field configuration</li><li>Migration mapping and validation</li><li>Pipeline, automation and reporting setup</li></ul><a class="textlink bottom" href="/contact?service=crm-setup-migration">Request a quote →</a></article>
+      <article class="card mc-offer" id="outbound-engine-setup"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Stride Outbound Setup</span> Outbound Engine Setup</h3><p>The workflows, messaging and tracking needed to run a focused outbound programme.</p><ul class="mc-includes"><li>Target and qualification criteria</li><li>Prospecting and research workflow</li><li>Message framework and sequences</li><li>CRM tracking and follow-up configuration</li></ul><a class="textlink bottom" href="/contact?service=outbound-engine-setup">Request a quote →</a></article>
+      <article class="card mc-offer" id="linkedin-makeover"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Stride Profile</span> LinkedIn Profile &amp; Page Makeover</h3><p>Key professional and company profiles that communicate a clear, credible proposition.</p><ul class="mc-includes"><li>Profile and company page review</li><li>Positioning recommendations</li><li>Headline, summary and page copy</li><li>Content and visual guidance</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/career-makeover">Studio Career Reboot: career makeover →</a></p><a class="textlink bottom" href="/contact?service=linkedin-makeover">Request a quote →</a></article>
+      <article class="card mc-offer" id="sales-enablement-kit"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Stride Sales Kit</span> Sales Enablement Kit (decks, battlecards, proposals)</h3><p>Consistent materials for explaining value and handling buyer questions.</p><ul class="mc-includes"><li>Buyer-question discovery</li><li>Core messaging and proof points</li><li>Deck, battlecard or proposal templates</li><li>Objection-handling guidance</li></ul><a class="textlink bottom" href="/contact?service=sales-enablement-kit">Request a quote →</a></article>
+      <article class="card mc-offer" id="lead-reactivation-campaign"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Stride Reawaken</span> Lead Reactivation Campaign</h3><p>Re-engage past enquiries and customers already in your CRM or inbox with personalised, permission-aware follow-ups and booking links.</p><ul class="mc-includes"><li>List clean-up and a consent check: who you may contact, and on which channel</li><li>Segments by last contact, interest and value</li><li>Personalised email, SMS or WhatsApp follow-ups with a booking link</li><li>Reply handling rules, hand-off to your team and a results summary</li></ul><a class="textlink bottom" href="/contact?service=lead-reactivation-campaign">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="run" aria-labelledby="run-heading">
     <div class="sectionhead"><div class="eyebrow">Run</div><h2 id="run-heading">We keep it running</h2><p>An ongoing plan that monitors, maintains and improves what we built, or runs a capability for you.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="outbound-engine"><div class="tag">Run · Ongoing, monthly</div><h3>Outbound Engine</h3><p>Operate and refine an outbound programme with thoughtful research, messaging and follow-up.</p><ul class="mc-includes"><li>Campaign and audience planning</li><li>Account research and contact preparation</li><li>Message and sequence refinement</li><li>Regular learning and pipeline review</li></ul><a class="textlink bottom" href="/contact?service=outbound-engine">Talk to us →</a></article>
-      <article class="card mc-offer" id="lead-intelligence"><div class="tag">Run · Ongoing, monthly</div><h3>Lead Intelligence</h3><p>Relevant account and contact insights to focus your team's sales conversations.</p><ul class="mc-includes"><li>Agreed account and role criteria</li><li>Research and signal monitoring</li><li>Prioritised insight summaries</li><li>Regular refresh and feedback review</li></ul><a class="textlink bottom" href="/contact?service=lead-intelligence">Talk to us →</a></article>
-      <article class="card mc-offer" id="linkedin-content-outreach"><div class="tag">Run · Ongoing, monthly</div><h3>LinkedIn Content &amp; Outreach Management</h3><p>A consistent LinkedIn presence and considered outreach aligned with your expertise.</p><ul class="mc-includes"><li>Content themes and publishing plan</li><li>Drafting and editing of posts</li><li>Outreach message and follow-up support</li><li>Engagement review</li></ul><a class="textlink bottom" href="/contact?service=linkedin-content-outreach">Talk to us →</a></article>
-      <article class="card mc-offer" id="fractional-marketing-ops"><div class="tag">Run · Ongoing, monthly</div><h3>Fractional Marketing Ops &amp; CRM Admin</h3><p>Continuing support for marketing systems, data and cross-team processes.</p><ul class="mc-includes"><li>CRM and marketing-system administration</li><li>Workflow and data-quality maintenance</li><li>Campaign operations support</li><li>Reporting and measurement assistance</li></ul><a class="textlink bottom" href="/contact?service=fractional-marketing-ops">Talk to us →</a></article>
+      <article class="card mc-offer" id="outbound-engine"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Stride Outbound</span> Outbound Engine</h3><p>Operate and refine an outbound programme with thoughtful research, messaging and follow-up.</p><ul class="mc-includes"><li>Campaign and audience planning</li><li>Account research and contact preparation</li><li>Message and sequence refinement</li><li>Regular learning and pipeline review</li></ul><a class="textlink bottom" href="/contact?service=outbound-engine">Talk to us →</a></article>
+      <article class="card mc-offer" id="lead-intelligence"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Stride Lead Desk</span> Lead Intelligence</h3><p>Relevant account and contact insights to focus your team's sales conversations.</p><ul class="mc-includes"><li>Agreed account and role criteria</li><li>Research and signal monitoring</li><li>Prioritised insight summaries</li><li>Regular refresh and feedback review</li><li>Lead scoring and routing rules so the hottest enquiries reach the right person first</li></ul><a class="textlink bottom" href="/contact?service=lead-intelligence">Talk to us →</a></article>
+      <article class="card mc-offer" id="linkedin-content-outreach"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Stride LinkedIn</span> LinkedIn Content &amp; Outreach Management</h3><p>A consistent LinkedIn presence and considered outreach aligned with your expertise.</p><ul class="mc-includes"><li>Content themes and publishing plan</li><li>Drafting and editing of posts</li><li>Outreach message and follow-up support</li><li>Engagement review</li></ul><a class="textlink bottom" href="/contact?service=linkedin-content-outreach">Talk to us →</a></article>
+      <article class="card mc-offer" id="fractional-marketing-ops"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Stride Ops</span> Fractional Marketing Ops &amp; CRM Admin</h3><p>Continuing support for marketing systems, data and cross-team processes.</p><ul class="mc-includes"><li>CRM and marketing-system administration</li><li>Workflow and data-quality maintenance</li><li>Campaign operations support</li><li>Reporting and measurement assistance</li></ul><a class="textlink bottom" href="/contact?service=fractional-marketing-ops">Talk to us →</a></article>
     </div>
   </section>
 

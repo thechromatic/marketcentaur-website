@@ -29,7 +29,12 @@
       "life-admin-organiser": ["Organizador de trámites del hogar", "Documentos ordenados, recordatorios de pagos y vencimientos, presupuesto y calendario familiar."],
       "event-planning-kit": ["Kit para organizar eventos", "Cronograma, presupuesto, lista de invitados, proveedores, mensajes y confirmaciones para tu evento."],
       "freelancer-client-kit": ["Kit para conseguir clientes freelance", "Perfiles en Upwork, Fiverr y LinkedIn, plantillas de propuestas y casos de portafolio."],
-      "gig-worker-money-kit": ["Kit de ingresos para trabajadores de apps", "Tus ganancias y gastos de todas las apps en una hoja, y tus registros listos para la declaración anual."]
+      "gig-worker-money-kit": ["Kit de ingresos para trabajadores de apps", "Tus ganancias y gastos de todas las apps en una hoja, y tus registros listos para la declaración anual."],
+      "speeches-and-vows": ["Discursos, brindis y votos", "Discursos de boda, votos, brindis, elogios y despedidas escritos a partir de tus historias, con tu voz y en tu idioma."],
+      "trip-plans": ["Planes de viaje personales", "Itinerarios día a día para cualquier destino: lugares, comida, transporte, presupuesto estimado y lista de reservas."],
+      "study-abroad-applications": ["Apoyo para estudiar en el extranjero", "Asesoría para tu carta de motivación, lista de universidades, CV académico, guía para tus recomendadores y ensayos de becas."],
+      "life-story-books": ["Libros de historia de vida", "Preguntas semanales respondidas por nota de voz o llamada, editadas en unas memorias con fotos: archivo listo para imprimir y libro digital."],
+      "kids-storybooks": ["Cuentos infantiles personalizados", "Cuentos ilustrados protagonizados por tu hijo o hija, en tu idioma: libro listo para imprimir, libro digital y video narrado opcional."]
     }
   },
   "local": {

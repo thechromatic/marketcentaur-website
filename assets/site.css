@@ -220,3 +220,5 @@ sup a{color:var(--accent);font-weight:700}
 .short-answer{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 22px;margin:0 0 28px;max-width:760px}
 .short-answer .tag{margin-bottom:6px}
 .short-answer p{margin:0;font-size:17px;line-height:1.65;color:var(--text)}
+/* Service brand names (content/names.json), shown above the descriptive name in card headings */
+.mc-brand{display:block;font-size:.68em;font-weight:850;letter-spacing:.03em;color:var(--accent,#19D3FF);margin-bottom:4px}

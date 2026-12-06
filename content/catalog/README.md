@@ -27,3 +27,24 @@ Never add prices. The script stops with an error if it finds a currency amount o
 - **Lead copies to Make.com:** paste a webhook URL into `MAKE_WEBHOOK_URL` in `assets/forms.js`.
 - **AI answers in the assistant:** add `ANTHROPIC_API_KEY` under Cloudflare Pages → Settings →
   Environment variables. Without it the assistant matches questions to the catalog in the browser.
+
+## Brand names
+
+Every service has a brand name in `content/names.json` (December 2026), shown above the
+descriptive name in card headings, in JSON-LD (`alternateName`), in `assets/catalog.json` and in
+llms.txt. The descriptive name stays the main name for search, and ids, URLs, form values and the
+Prices sheet keys never change.
+
+- **B2B:** each practice has a family name and every service in it is "Family + plain word":
+  Compass (AI strategy), Workhorse (automation and agents), Frontline (customer experience),
+  Inkwell (marketing, content, video), Wayfinder (search, web, ecommerce), Stride (sales and
+  RevOps), Marquee (events), Keystone (strategy advisory), Sightline (intelligence), Gauge (data),
+  Folio (knowledge and documents), Scaffold (web and apps), Groundwork (cloud and workplace),
+  Rampart (security and privacy), Uplift (people and training), Charter (governance and ESG),
+  Backbone (operations and finance). Example: Compass Scan = AI Readiness Scan.
+- **Studio:** a short two-word name per offer, e.g. Reel Moments = personalised occasion videos.
+- **Flagship pages** (services.html sprints and managed AI services) are named by hand from the
+  `flagship` list.
+
+A new service needs a name here too (the build warns if one is missing). Keep names plain (no
+hype words), unique, and check a new name against well-known products in the same field.
