@@ -42,6 +42,8 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
 - Never invent clients, results, testimonials or statistics. Cite sources.
 - Never claim to be a person; replies are "prepared with AI assistance and reviewed by the team".
 - This repository is public: never commit customer or lead details, prices, or private notes.
+- Global first: examples, news, markets, sources and platforms come from every region (North and
+  Latin America, Europe, the Middle East, Africa, Asia-Pacific). India is one market among many.
 
 ## Where things live
 - Ops memory: "MarketCentaur Ops Log.md" and "MarketCentaur CEO Review <date>.md" in the

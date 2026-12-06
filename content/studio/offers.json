@@ -211,7 +211,7 @@
           "name": "target_countries",
           "label": "Countries you're applying in",
           "type": "text",
-          "placeholder": "e.g. India, UAE, UK"
+          "placeholder": "e.g. UK, Canada, UAE"
         },
         {
           "name": "experience",
@@ -367,8 +367,8 @@
           "Yes, as long as they know about it and agree. We write from the details you share and the final text should be checked by them."
         ],
         [
-          "Can you write in Indian languages?",
-          "Yes. Tell us the language in the brief and we'll confirm in the quote."
+          "Can you write in languages other than English?",
+          "Yes, including Spanish, French, Arabic, Portuguese, Hindi and many others. Tell us the language in the brief and we'll confirm in the quote."
         ],
         [
           "Will you write anything untrue?",
@@ -1307,7 +1307,7 @@
             "Scam calls and messages",
             "Fake voice or video calls",
             "Hacked email or WhatsApp",
-            "Online banking and UPI safety",
+            "Online banking and payment app safety",
             "Children's privacy and social media",
             "Weak or reused passwords"
           ]

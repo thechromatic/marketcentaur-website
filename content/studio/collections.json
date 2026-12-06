@@ -13,13 +13,13 @@
       "picks": [
         {
           "offer": "occasion-videos",
-          "edition": "Indian wedding edition",
+          "edition": "Multicultural wedding edition",
           "package": "Signature",
           "why": "A video invite or save-the-date your guests can open on WhatsApp or Instagram."
         },
         {
           "offer": "event-planning-kit",
-          "edition": "Indian wedding edition",
+          "edition": "Multicultural wedding edition",
           "package": "Complete",
           "why": "One shared plan for timeline, budget, guests, vendors and the day itself."
         },
@@ -37,7 +37,7 @@
         },
         {
           "offer": "speeches-and-vows",
-          "edition": "Indian wedding edition",
+          "edition": "Multicultural wedding edition",
           "package": "Signature",
           "why": "A speech or vows that sound like you, with cue cards and a practice audio."
         },
@@ -123,7 +123,7 @@
       "description": "Exam study plans and revision packs for SAT, GCSE, A-level, IB, CBSE and more, university comparison reports and honest AI coaching for students.",
       "h1": "Study plans, exam prep and university choices, sorted",
       "lead": "Day-by-day plans and revision packs for the exam you're facing, sourced reports to compare universities, and coaching to use AI honestly and well.",
-      "short": "MarketCentaur Studio helps students and parents with day-by-day study plans, revision notes and practice sets for school and entrance exams in the US, UK, India and IB schools. We also research and compare universities or courses with every fact linked to its source, and coach students to use AI within their school's rules.",
+      "short": "MarketCentaur Studio helps students and parents with day-by-day study plans, revision notes and practice sets for school and entrance exams in the US, UK, India, IB and international schools. We also research and compare universities or courses with every fact linked to its source, and coach students to use AI within their school's rules.",
       "picks": [
         {
           "offer": "study-packs",
@@ -375,7 +375,7 @@
       "bundle": "Going freelance full time? Ask for the client-winning kit and the earnings and records kit in one brief: one quote, and your profiles, invoices and tracker use the same details.",
       "faq": [
         [
-          "Do you work with freelancers outside India?",
+          "Do you work with freelancers in any country?",
           "Yes. Everything is delivered online, and the record pack follows the published guidance of the country you name."
         ],
         [

@@ -50,7 +50,7 @@ Often not. A true e-invoice is structured data, so a system can read it directly
 
 - **European Union.** The VAT in the Digital Age package was [adopted on 11 March 2025](https://taxation-customs.ec.europa.eu/news/adoption-vat-digital-age-package-2025-03-11_en). It lets member states introduce mandatory e-invoicing under specific conditions and brings digital reporting for cross-border B2B transactions from 1 July 2030.
 - **Germany.** According to the [European Commission's eInvoicing country page for Germany](https://ec.europa.eu/digital-building-blocks/sites/display/DIGITAL/eInvoicing%2Bin%2BGermany), businesses must be able to receive e-invoices that meet the EN 16931 standard from 1 January 2025. Issuing becomes mandatory in stages, for larger businesses from 2027 and for the rest from 2028. Accepted formats include XRechnung, ZUGFeRD and Peppol BIS Billing 3.0.
-- **India and elsewhere.** Many countries already require e-invoices for some or all B2B sales. Check the rules for each market you invoice in.
+- **Other countries.** Mexico, Brazil, India, Italy, Saudi Arabia and many others already require e-invoices for some or all B2B sales. Check the rules for each market you invoice in.
 
 The opinion here is ours: if a growing share of your invoices arrives as structured files, spend effort on reading those files properly first, and use AI for the paper, PDF and email attachments that remain. A plain PDF is not the same as a structured e-invoice, even when it looks identical.
 

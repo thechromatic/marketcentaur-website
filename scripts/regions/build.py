@@ -151,6 +151,78 @@ REGIONS = [
   faq=[('Does the Australian automated decision rule apply to small businesses?', 'It applies to APP entities under the Privacy Act. Many small businesses are exempt, but not all. Your counsel can confirm whether it applies to you.'),
        ('Where is your team based?', 'Our team works from India and serves clients worldwide. Australian and New Zealand afternoons overlap our working day.'),
        ('Is this legal advice?', 'No. It is practical readiness work: decision maps, draft policy wording and workflows. Your own counsel confirms how the law applies to you.')]),
+ dict(slug='canada', name='Canada', places=[('Country', 'Canada')],
+  card='Privacy-ready automation, bilingual content and AI search visibility for Canadian businesses.',
+  h1='AI-led transformation for businesses in Canada',
+  lead='For Canadian small and mid-sized businesses that want to automate routine work, serve customers in English and French, and be found in AI answers.',
+  short='We help Canadian businesses automate routine work with human checkpoints, publish English and French content, and get named when buyers ask AI assistants for recommendations, while keeping privacy duties such as Quebec’s Law 25 in view. Every engagement starts with a free scoping call and a fixed quote. Calls are booked in your morning.',
+  dates=[
+   ('Quebec: the Law 25 right to data portability applies, so businesses must be able to return personal information a person provided in a structured, commonly used format', 'In force since 22 September 2024', 'https://www.blakes.com/insights/new-data-portability-right-in-force-in-quebec/', 'Blakes'),
+  ],
+  priorities=[
+   ('Map the personal data you hold', 'Know where customer and staff data sits so you can answer access and portability requests and update your privacy notice.', '/practices/cyber-privacy#data-privacy-readiness', 'Data Privacy Readiness'),
+   ('Serve customers in English and French', 'Websites, product pages and customer messages adapted into Canadian French with a human review step.', '/services/ai-localization', 'AI Localization'),
+   ('Be recommended by AI assistants', 'Test the questions Canadian buyers ask ChatGPT, Gemini and Perplexity, see who gets named, and fix what you control.', '/services/ai-search-visibility', 'AI Search Visibility'),
+  ],
+  working=working('Our evening overlaps your morning, so calls are usually booked early in your day and written updates are ready when you start work.', 'We work in English. French versions of customer-facing content are available through AI Localization with human review.'),
+  faq=[('Do you work with Canadian companies outside Quebec?', 'Yes. We work remotely with businesses in every province and territory. Scope, deliverables and timeline are agreed in writing after a free scoping call.'),
+       ('Where is your team based?', 'Our team works remotely and serves clients worldwide. For Canadian clients, calls are booked in your morning and most work runs in writing between calls.'),
+       ('Is your privacy work legal advice?', 'No. It is practical readiness work: data maps, request processes and draft notices. Your own counsel confirms how federal and provincial rules apply to you.')]),
+
+ dict(slug='latin-america', in_name='Latin America', name='Latin America', places=[('Country', 'Brazil'), ('Country', 'Mexico'), ('Country', 'Colombia'), ('Country', 'Chile'), ('Country', 'Argentina'), ('Country', 'Peru')],
+  card='Spanish and Portuguese content, WhatsApp-ready customer service and LGPD-aware automation for Latin American businesses.',
+  h1='AI-led transformation for businesses in Latin America',
+  lead='For businesses in Brazil, Mexico, Colombia, Chile and across the region that sell in Spanish and Portuguese and want AI to handle more of the routine work.',
+  short='We help Latin American businesses answer customers faster on chat and messaging, publish Spanish and Portuguese content that AI assistants can find, and automate routine work with human checkpoints. In Brazil we keep LGPD duties in view. Every engagement starts with a free scoping call and a fixed quote, booked in your morning.',
+  dates=[
+   ('Brazil: AI bill PL 2338/2023 approved by the Senate and under review in the Chamber of Deputies; the ANPD would coordinate the proposed national AI governance system', 'Status as of February 2026', 'https://cms.law/en/int/expert-guides/ai-regulation-scanner/brazil', 'CMS'),
+  ],
+  priorities=[
+   ('Answer every customer message', 'A website and messaging assistant that answers common questions in Spanish or Portuguese and hands anything sensitive to your team.', '/practices/conversational-ai#website-chat-assistant', 'Website Chat Assistant'),
+   ('Be found in your language', 'See how AI assistants answer buyers searching in Spanish or Portuguese, and fix the gaps you control.', '/practices/search-web-ecommerce#local-language-ai-visibility-audit', 'Local-Language AI Visibility Audit'),
+   ('Keep personal data in order', 'Map customer data, review notices and set up request handling with the LGPD and other national laws in mind.', '/practices/cyber-privacy#data-privacy-readiness', 'Data Privacy Readiness'),
+  ],
+  working=working('Our evening overlaps your morning, so calls are usually booked early in your day and written updates are waiting when you start work.', 'We work in English. Spanish and Portuguese content, including our localized pages for Latin America and Brazil, is produced with AI Localization and human review.'),
+  faq=[('Which countries in Latin America do you work with?', 'Any. Our work is remote, so businesses in Brazil, Mexico, Colombia, Chile, Argentina, Peru and the rest of the region are all in scope.'),
+       ('Can deliverables be in Spanish or Portuguese?', 'Customer-facing content can be. Working documents are in English by default; tell us in the scoping call if you need them translated.'),
+       ('Is your LGPD work legal advice?', 'No. It is practical readiness work: data maps, notices and request processes. Your own counsel confirms how the law applies to you.')]),
+
+ dict(slug='africa', in_name='Africa', name='Africa', places=[('Country', 'Nigeria'), ('Country', 'Kenya'), ('Country', 'South Africa'), ('Country', 'Ghana'), ('Country', 'Egypt'), ('Country', 'Morocco')],
+  card='Data protection readiness, mobile-first customer service and AI search visibility for African businesses.',
+  h1='AI-led transformation for businesses in Africa',
+  lead='For businesses in Nigeria, Kenya, South Africa, Egypt and across Africa that want AI to answer customers, automate routine work and meet data protection duties.',
+  short='We help African businesses answer customers on chat and messaging, automate routine work with human checkpoints, get found in AI answers, and prepare for data protection duties such as Nigeria’s GAID. Every engagement starts with a free scoping call and a fixed quote. Most African working hours overlap ours for much of the day.',
+  dates=[
+   ('Nigeria: the NDPA General Application and Implementation Directive (GAID) takes effect, covering DPO certification, compliance audit returns, impact assessments and checks before deploying AI', 'In force since 19 September 2025', 'https://www.afriwise.com/blog/www-afriwise-com-blog-the-nigeria-data-protection-act-general-application-and-implementation-directive-2025-becomes-effective-today', 'Afriwise'),
+  ],
+  priorities=[
+   ('Get data protection in order', 'Map personal data, review notices and prepare the records and assessments regulators ask for, for Nigeria’s NDPA, South Africa’s POPIA, Kenya’s Data Protection Act and others.', '/practices/cyber-privacy#data-privacy-readiness', 'Data Privacy Readiness'),
+   ('Answer customers on chat', 'A website and messaging assistant that answers routine questions and hands anything sensitive to a person.', '/practices/conversational-ai#website-chat-assistant', 'Website Chat Assistant'),
+   ('Automate a first workflow', 'Pick one repetitive process, automate it with human approvals, and measure the time it saves.', '/services/ai-automation', 'AI &amp; Workflow Automation'),
+  ],
+  working=working('Lagos is four and a half hours behind us, Johannesburg three and a half and Nairobi two and a half, so most of the working day overlaps and calls are easy to book.', 'We work in English. French, Arabic, Portuguese and other languages for customer-facing content are available through AI Localization with human review.'),
+  faq=[('Which African countries do you work with?', 'Any. Our work is remote, so businesses anywhere on the continent are in scope.'),
+       ('Do you help before deploying AI under Nigeria’s GAID?', 'Yes, with practical readiness work: listing the AI tools you plan to use, the personal data involved and the assessment the directive expects. Your own counsel confirms what applies.'),
+       ('Is this legal advice?', 'No. It is practical readiness work. Your own counsel confirms how each country’s law applies to you.')]),
+
+ dict(slug='india-south-asia', in_name='India and South Asia', name='India and South Asia', places=[('Country', 'India'), ('Country', 'Sri Lanka'), ('Country', 'Bangladesh'), ('Country', 'Nepal')],
+  card='DPDP readiness, e-invoicing preparation and multilingual content for businesses in India and South Asia.',
+  h1='AI-led transformation for businesses in India and South Asia',
+  lead='For businesses in India, Sri Lanka, Bangladesh and Nepal preparing for new data protection and e-invoicing duties, and serving customers in several languages.',
+  short='We help businesses in India and South Asia prepare for India’s DPDP duties and e-invoicing changes, publish content in English and regional languages that AI assistants can find, and automate routine work with human checkpoints. Every engagement starts with a free scoping call and a fixed quote.',
+  dates=[
+   ('India: e-invoicing extended to exports, reverse-charge supplies and imports of services', '1 January 2027', 'https://www.caclubindia.com/news/cgst-rules-2026-amended-e-invoicing-scope-expanded-from-1st-january-2027-26904.asp', 'CAclubindia'),
+   ('India: main DPDP duties on notice, consent, security, breach reporting and data principal rights begin', '13 May 2027', 'https://www.azbpartners.com/bank/update-indias-digital-personal-data-protection-framework-comes-into-effect/', 'AZB &amp; Partners'),
+  ],
+  priorities=[
+   ('Finish DPDP readiness', 'A data map, notices, consent and vendor review, worked through month by month before May 2027.', '/use-cases/dpdp-readiness-small-businesses', 'DPDP readiness'),
+   ('Prepare billing for e-invoicing', 'Check which entities and supplies the new scope covers and get billing data ready.', '/use-cases/e-invoicing-deadlines-finance-teams', 'E-invoicing readiness'),
+   ('Be found in every language you sell in', 'See how AI assistants answer buyers in English, Hindi, Bengali and other languages, and fix the gaps you control.', '/practices/search-web-ecommerce#local-language-ai-visibility-audit', 'Local-Language AI Visibility Audit'),
+  ],
+  working=working('We work in Indian Standard Time, so calls across South Asia are easy to book in your working day.', 'We work in English. Hindi, Bengali, Urdu, Tamil and other languages for customer-facing content are available through AI Localization with human review.'),
+  faq=[('Does DPDP apply to businesses outside India?', 'It can, if you process personal data in connection with offering goods or services to people in India. Your counsel can confirm.'),
+       ('Do you work across South Asia?', 'Yes. Our work is remote, so businesses in Sri Lanka, Bangladesh, Nepal and elsewhere in the region are in scope.'),
+       ('Is this legal or tax advice?', 'No. It is practical readiness work. Your own counsel and tax adviser confirm how the rules apply to you.')]),
 ]
 
 CSS = '''.reg-dates td:nth-child(2){white-space:nowrap}
@@ -241,7 +313,7 @@ def build_page(r):
 
 def build_hub():
     url = '/regions'
-    desc = 'We serve businesses worldwide, remotely. Guides for the US, UK, EU, GCC, Singapore, Australia and NZ: key dates, where to start, time zones.'
+    desc = 'We serve businesses worldwide, remotely. Guides for North and Latin America, Europe, the Gulf, Africa and Asia-Pacific: key dates, where to start, time zones.'
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': f'{SITE}/regions#collection', 'name': 'Regions we serve', 'description': desc, 'url': f'{SITE}{url}',
          'publisher': {'@id': f'{SITE}/#organization'}, 'hasPart': [{'@id': f"{SITE}/regions/{r['slug']}"} for r in REGIONS]},
@@ -264,7 +336,7 @@ def build_hub():
   <section aria-labelledby="list-heading" style="border-top:0">
     <div class="sectionhead"><div class="eyebrow">Region guides</div><h2 id="list-heading">Choose your region</h2></div>
     <div class="grid g3">{cards}</div>
-    <p class="muted small" style="margin-top:14px">Working in India or South Asia? See our guides to {a('/use-cases/dpdp-readiness-small-businesses', 'DPDP readiness')} and {a('/use-cases/e-invoicing-deadlines-finance-teams', 'e-invoicing deadlines')}. Elsewhere, the same services apply; {a('/contact', 'tell us where you are')}.</p>
+    <p class="muted small" style="margin-top:14px">Not listed? The same services apply in every country; {a('/contact', 'tell us where you are')}, or see our {a('/languages', 'localized pages in 12 languages')}.</p>
     <p class="muted small" style="margin-top:8px">Ordering for yourself or your family? {a('/studio', 'MarketCentaur Studio')} delivers done-for-you AI services to individuals in any country, fully online.</p>
   </section>
   <section aria-labelledby="work-heading">
@@ -291,8 +363,8 @@ def build_hub():
     return url
 
 HUB_FAQ = [
-    ('Do you work with businesses outside India?', 'Yes. Most of our work is remote and suits any market. Our team works from India and serves clients worldwide, with calls booked in your business hours.'),
-    ('How do international clients pay?', 'Your quote lists the payment options available for your country: card through Stripe or PayPal, or bank transfer. In India, UPI, cards and netbanking through Razorpay are also available.'),
+    ('Which countries do you work with?', 'Any. Our work is fully remote and suits any market, from North and Latin America to Europe, the Middle East, Africa and Asia-Pacific. Calls are booked in your business hours.'),
+    ('How do international clients pay?', 'Your quote lists the payment options available for your country: card through Stripe or PayPal, or bank transfer, plus local methods where available (for example UPI and netbanking in India through Razorpay).'),
     ('Can you work in my language?', 'Deliverables are written in English. Customer-facing content such as websites, campaigns and product pages can be produced in other languages through AI Localization, with a review step for each language.'),
 ]
 
