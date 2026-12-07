@@ -53,8 +53,12 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
 - Ops memory: "MarketCentaur Ops Log.md" and "MarketCentaur CEO Review <date>.md" in the
   business Microsoft 365 OneDrive. Read them first in a new session.
 - Leads: "MarketCentaur Leads.xlsx". Studio orders and prices: "MarketCentaur Studio.xlsx".
-- Scheduled tasks: daily operations (08:47 IST), afternoon urgent check (15:23), weekly CEO review
-  (Mon 09:37), weekly diversification plan (Mon 11:23), weekly social (Mon, schedules Buffer posts),
-  trend pulse (every 2 days, schedules Buffer posts), weekly SEO content PR (Fri), monthly SEO check (1st).
+- Scheduled tasks: daily operations (08:47 IST), afternoon urgent check (15:23), weekly social
+  (Wed 06:47, schedules Buffer posts), weekly CEO review (Wed 11:53), weekly UX/CRO audit (Wed 13:16),
+  weekly diversification plan (Thu 13:23), weekly SEO content PR (Fri 10:47), trend pulse (every 2 days,
+  schedules Buffer posts), fortnightly growth plan (8th and 22nd), monthly SEO check (1st).
+- Usage budget: the Claude weekly limit resets Wednesday 06:30 IST. Heavy weekly jobs run Wed–Fri, right
+  after the reset; Saturday to Tuesday keeps headroom for daily operations and the owner's own sessions.
+  Keep heavy jobs at least 5 hours apart so they don't share one 5-hour window.
 - Site build: `content/catalog/README.md`, `content/insights/README.md`, `content/studio/README.md`,
   `scripts/seo/README.md`. Run `node scripts/seo/audit.mjs` before opening a pull request.

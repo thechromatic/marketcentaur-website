@@ -42,8 +42,9 @@ jobs:
           merged=0
           gh pr list --repo "$REPO" --state open --base main --limit 100 \
             --json number,headRefName,labels,title,isDraft,isCrossRepository \
-            --jq '.[] | [.number, .headRefName, ([.labels[].name] | join(",")), .isDraft, .isCrossRepository, .title] | @tsv' > prs.tsv
-          while IFS=$'\t' read -r num ref labels draft fork title; do
+            --jq '.[] | [.number, .headRefName, ([.labels[].name] | join(",")), .isDraft, .isCrossRepository, .title] | map(tostring) | join("\u001f")' > prs.tsv
+          # Unit separator, not tab: read collapses empty tab-separated fields (no labels), shifting the rest.
+          while IFS=$'\x1f' read -r num ref labels draft fork title; do
             case "$ref" in
               trend-brief-*)
                 date="${ref#trend-brief-}"
