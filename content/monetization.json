@@ -1,7 +1,7 @@
 {
   "_readme": "Website monetization settings (decided 9 Dec 2026). Built by scripts/monetization/build.mjs into /tools-we-use, _redirects (/go/<id> links), assets/ads.js settings and ads.txt. Rules: ads only on Insights articles, only after the visitor accepts advertising cookies, never on Studio, service, contact, quote or free-tool pages. Affiliate links only for tools we actually use, always labelled, always rel=sponsored. affiliateUrl stays empty until the owner joins that program; links then fall back to the plain site. Commission terms are noted for planning only and are never shown on the site.",
   "adsense": {
-    "client": "",
+    "client": "ca-pub-1971452302392142",
     "slot": "",
     "_note": "client = ca-pub-XXXXXXXXXXXXXXXX from AdSense (Account > Account information). slot = the ID of one 'In-article' or 'Display' ad unit. Ads stay off while either is empty."
   },
