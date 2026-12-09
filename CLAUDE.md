@@ -8,8 +8,11 @@ When priorities compete, choose the action closest to money coming in:
 
 1. Answer and follow up live enquiries, quotes and paid orders (speed to lead wins deals).
 2. Convert existing traffic and leads: contact flow, Studio brief → quote → payment, follow-ups.
-3. Market what already exists (108 services, Studio, free tools) before building anything new.
-4. New offers only when they have a short path to first revenue, low setup cost and high automation.
+3. Market and diversify in parallel (owner decision, 9 Dec 2026): keep marketing what already
+   exists (the catalog services, Studio, free tools) while adding and marketing new services,
+   industries, markets and revenue lines at the same time. Neither waits for the other: every
+   week's content and plans carry both existing offers and newer lines.
+4. New offers still favour a short path to first revenue, low setup cost and high automation.
 5. Brand, SEO polish and housekeeping come after the above, unless something is broken.
 
 Judge ideas by time to first revenue, then setup cost, then how much AI can automate.
