@@ -145,6 +145,16 @@
           "name": "Graduate and first-job edition",
           "for": "Students and recent graduates",
           "changes": "Projects, internships, volunteering and coursework turned into evidence, with a short LinkedIn profile to match."
+        },
+        {
+          "name": "Career gap and return-to-work edition",
+          "for": "People coming back after caregiving, health, study, a move or a visa wait",
+          "changes": "A short, honest explanation of the gap for your resume, LinkedIn and interviews, with what you did during the break shown as evidence. For visa or immigration forms we draft the wording only; your adviser confirms what to submit."
+        },
+        {
+          "name": "Career change roadmap edition",
+          "for": "People moving into a new field, including roles that now use AI",
+          "changes": "A one-page pivot roadmap with target roles, the skills that carry over, the gaps to close and courses to close them, plus a resume aimed at the new field."
         }
       ]
     },
@@ -378,6 +388,11 @@
           "name": "Moving abroad edition",
           "for": "People relocating to a new country",
           "changes": "Help with translation, forms, local services and settling-in checklists for your new city."
+        },
+        {
+          "name": "Solo business edition",
+          "for": "Freelancers, consultants and one-person businesses",
+          "changes": "Your assistant set up to sort the inbox, turn meetings into notes and follow-ups, remind clients about unpaid invoices and confirm bookings, using tools you already have."
         }
       ]
     },
@@ -443,6 +458,11 @@
           "name": "Local shop edition",
           "for": "Shops, cafes, salons and repair services serving one neighbourhood",
           "changes": "Google profile in your local languages, WhatsApp catalogue, opening hours and offers posts."
+        },
+        {
+          "name": "Online seller edition",
+          "for": "Sellers on Etsy, eBay, Amazon, Shopify, Mercado Libre, Shopee, Jumia and similar marketplaces",
+          "changes": "Product titles, descriptions and tags written for marketplace search, your product photos cleaned up on plain backgrounds, and a shop banner and About section."
         }
       ]
     },
@@ -562,6 +582,11 @@
           "name": "Adult learner edition",
           "for": "Professional certificates and language exams such as IELTS",
           "changes": "Short daily sessions that fit around work, with practice in the exam's format."
+        },
+        {
+          "name": "Teacher and tutor edition",
+          "for": "Teachers, tutors and homeschooling parents",
+          "changes": "Lesson plans, quizzes with answer keys and worksheets at two or three levels for one unit or course, matched to your curriculum."
         }
       ]
     },
@@ -687,6 +712,11 @@
           "name": "Big purchase edition",
           "for": "Cars, laptops, phones and appliances",
           "changes": "Specs, running costs and reliability sources compared against how you will use it."
+        },
+        {
+          "name": "Side business idea check edition",
+          "for": "Anyone testing a side business, product or freelance idea",
+          "changes": "Who already sells it, the price ranges they charge, signs of demand from public sources, and the cheapest first test to run before you spend money."
         }
       ]
     },
@@ -795,6 +825,16 @@
           "name": "Caring for a parent edition",
           "for": "Adult children helping an older parent",
           "changes": "Medical, insurance and pension paperwork organised, with shared access you control."
+        },
+        {
+          "name": "Small landlord edition",
+          "for": "People letting one to twenty homes or rooms",
+          "changes": "A rent and expenses tracker, lease and safety-check renewal reminders, tenant message templates and a folder for each property. We flag local rules for you to check; this is not legal or tax advice."
+        },
+        {
+          "name": "Household money edition",
+          "for": "Households that want a clear view of bills and savings",
+          "changes": "A monthly budget, a bills calendar, a list of subscriptions to keep or cancel, and a savings goal tracker. This is organisation, not financial advice."
         }
       ]
     },
