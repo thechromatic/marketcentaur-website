@@ -12,7 +12,7 @@
  *   "How MarketCentaur helps" block, the FAQ and the call to action.
  */
 (function () {
-  var CONFIG = {"client":"","slot":""}; // generated from content/monetization.json
+  var CONFIG = {"client":"ca-pub-1971452302392142","slot":""}; // generated from content/monetization.json
   var MAX_AGE = 15724800000; // 182 days in ms; keep in sync with assets/consent.js
   if (!CONFIG.client || !CONFIG.slot) return;
   if (!/^\/insights\/[^/]+/.test(location.pathname)) return;
