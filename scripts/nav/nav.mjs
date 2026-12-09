@@ -29,6 +29,8 @@ export const MENU = [
         ['Creators and side businesses', '/studio/for/creators-and-side-businesses'],
         ['Moving or living abroad', '/studio/for/moving-abroad'],
         ['Freelancers and gig workers', '/studio/for/freelancers-and-gig-workers'],
+        ['Sports fans, players and fitness', '/studio/for/sports-and-fitness'],
+        ['Music, film, gaming and creators', '/studio/for/music-film-and-gaming'],
       ] },
       { title: 'Start here', links: [
         ['Profile glow-up', '/studio/profile-glow-up', 'Dating, LinkedIn and creator bios'],
@@ -81,6 +83,8 @@ export const MENU = [
         ['Education & training', '/industries/education-training'],
         ['Ecommerce', '/industries/ecommerce'],
         ['Consumer brands', '/industries/consumer-brands'],
+        ['Sports, fitness & esports', '/industries/sports-fitness'],
+        ['Events & live entertainment', '/industries/events-live-entertainment'],
       ] },
       { title: 'B2B & industrial', links: [
         ['Manufacturing & export', '/industries/manufacturing-distribution'],
@@ -96,7 +100,7 @@ export const MENU = [
         ['SaaS & IT', '/industries/saas-technology'],
         ['Accounting & financial', '/industries/financial-services'],
         ['Legal services', '/industries/legal-services'],
-        ['Media & entertainment', '/industries/media-entertainment'],
+        ['Media, music & gaming', '/industries/media-entertainment'],
         ['Government & public sector', '/industries/government-public-sector'],
         ['Nonprofits', '/industries/nonprofits'],
       ], more: ['All industries', '/industries'] },

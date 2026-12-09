@@ -75,6 +75,11 @@
           "name": "Tribute and memorial edition",
           "for": "Funerals, remembrance and retirement or farewell films",
           "changes": "A calm pace, gentle music and careful wording, with extra time for family review."
+        },
+        {
+          "name": "Sports team and fan edition",
+          "for": "Clubs, teams, supporters' groups and sports-mad friends",
+          "changes": "An end-of-season or birthday video in your team's spirit from your own photos and clips, with no club logos or broadcast footage unless you own the rights."
         }
       ]
     },
@@ -205,6 +210,16 @@
           "name": "Matrimonial biodata edition",
           "for": "Families and individuals using matrimonial sites or biodata, including South Asian, Middle Eastern and diaspora communities",
           "changes": "A biodata designed in a traditional or modern style, with family details laid out the way families expect to read them."
+        },
+        {
+          "name": "Athlete and coach edition",
+          "for": "Student athletes, coaches, personal trainers and players looking for a club, scholarship or sponsor",
+          "changes": "A sports CV and short profile with your positions, results and video links, plus bios for recruiting platforms, Instagram and LinkedIn."
+        },
+        {
+          "name": "Musician, artist and streamer edition",
+          "for": "Musicians, DJs, actors, artists, streamers and esports players",
+          "changes": "An artist or streamer bio in three lengths, a one-page press kit text and matching profile copy for Spotify, Twitch, YouTube or Instagram."
         }
       ]
     },
@@ -317,6 +332,11 @@
           "name": "Kids and family edition",
           "for": "Family, learning and craft channels",
           "changes": "Content planned around platform rules for children's content, with no personal details of children on screen."
+        },
+        {
+          "name": "Gaming and streaming edition",
+          "for": "Gamers and streamers on YouTube, Twitch or TikTok",
+          "changes": "Channel set-up, a highlight and Shorts workflow from your own gameplay, titles and thumbnails, with each video checked by a person."
         }
       ]
     },
@@ -627,6 +647,11 @@
           "name": "Freelancer and gig worker edition",
           "for": "Freelancers and gig workers who want to save admin time",
           "changes": "Lessons on writing bids, replying to clients, invoicing and tracking income with AI."
+        },
+        {
+          "name": "Fitness and sport edition",
+          "for": "Gym-goers, runners, amateur players and coaches",
+          "changes": "Learn to use AI to organise training logs, meal planning and team admin. General guidance, not medical advice."
         }
       ]
     },
@@ -858,6 +883,11 @@
           "name": "Religious and cultural edition",
           "for": "Pujas, naming ceremonies, bar and bat mitzvahs, Eid and Christmas gatherings",
           "changes": "Timings and checklists that follow the occasion's customs, which you confirm."
+        },
+        {
+          "name": "Watch party and fantasy league edition",
+          "for": "Match-day and final watch parties, season openers and fantasy leagues among friends",
+          "changes": "A watch-party plan with timings and food, or a fantasy league pack: rules, draft-night plan and weekly recap templates. No betting tips."
         }
       ]
     },
@@ -1043,6 +1073,11 @@
           "name": "Workplace edition",
           "for": "Retirement, farewell and award speeches",
           "changes": "A speech that balances work stories and personal thanks, timed for the event."
+        },
+        {
+          "name": "Team and awards night edition",
+          "for": "Club captains, coaches and organisers of awards nights and end-of-season dinners",
+          "changes": "A speech or toast that thanks players, volunteers and supporters, timed for the evening."
         }
       ]
     },
@@ -1109,6 +1144,11 @@
           "name": "First trip abroad edition",
           "for": "First international trips",
           "changes": "Airport steps, money, SIM cards and local etiquette explained simply, with official entry links."
+        },
+        {
+          "name": "Match, concert and festival trip edition",
+          "for": "Travelling to a big game, tournament, concert or festival",
+          "changes": "Day-by-day plan around the event, with transport to the venue, where to stay and what to do between matches or shows."
         }
       ]
     },
@@ -1296,6 +1336,11 @@
           "name": "Bilingual edition",
           "for": "Families raising children in two languages",
           "changes": "Every page in two languages side by side."
+        },
+        {
+          "name": "Sport and hobby edition",
+          "for": "Children who love a sport, dance, music or games",
+          "changes": "A story where your child is the hero of their own match, recital or game day, with no licensed characters."
         }
       ]
     }

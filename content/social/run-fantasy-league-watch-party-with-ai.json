@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Everyday AI · Sport",
+  "title": "Fantasy league or watch party?",
+  "subtitle": "Let AI do the admin",
+  "slides": [
+    { "eyebrow": "Fantasy league", "title": "Set up in one evening", "style": "numbered", "items": ["Write the rules once", "Decide prizes before anyone joins", "Send one clear invite", "Plan the draft night", "Use a weekly recap template"] },
+    { "eyebrow": "Watch party", "title": "The checklist", "items": ["Start time in your time zone", "Screen tested the day before", "Food in phases", "Invite, reminder, thank-you", "A guide for non-fans"] },
+    { "eyebrow": "Keep out of AI chats", "title": "Mask first", "style": "cross", "items": ["Friends' phone numbers", "Addresses", "Payment details", "Live scores and injury news: check official sources"] }
+  ],
+  "cta": { "eyebrow": "Read the full guide", "title": "Plan, table and FAQ" }
+}

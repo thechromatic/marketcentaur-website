@@ -448,6 +448,135 @@
           "No. It organises your records; an accountant or your tax authority confirms what applies to you."
         ]
       ]
+    },
+    {
+      "slug": "sports-and-fitness",
+      "name": "Sports fans, players and fitness",
+      "tag": "Interests",
+      "title": "AI Help for Sports Fans, Players, Coaches and Fitness Lovers",
+      "description": "Team videos, athlete profiles, watch parties, fantasy leagues, match trips and awards-night speeches, done for you with AI and checked by a person.",
+      "h1": "Sport, fandom and fitness, with the admin done for you",
+      "lead": "Whether you play, coach, support a team or run a fantasy league with friends: team videos, recruiting profiles, watch parties, match trips and speeches, for any sport and any country.",
+      "short": "MarketCentaur Studio helps sports fans, amateur and student athletes, coaches and fitness lovers anywhere. We make end-of-season and birthday videos from your own photos, write athlete and coach profiles for clubs, scholarships and sponsors, plan watch parties and fantasy leagues, plan trips around big games and write awards-night speeches. Send a short brief, get an emailed quote, and a person checks everything before it reaches you.",
+      "picks": [
+        {
+          "offer": "occasion-videos",
+          "edition": "Sports team and fan edition",
+          "package": "Signature",
+          "why": "An end-of-season, farewell or birthday video for a team or a sports-mad friend, from your own photos and clips."
+        },
+        {
+          "offer": "profile-glow-up",
+          "edition": "Athlete and coach edition",
+          "package": "Signature",
+          "why": "A sports CV and profile that clubs, scholarship programmes, sponsors and clients can scan in a minute."
+        },
+        {
+          "offer": "event-planning-kit",
+          "edition": "Watch party and fantasy league edition",
+          "package": "Essential",
+          "why": "A final-night watch party or a season-long fantasy league among friends, planned with rules and templates."
+        },
+        {
+          "offer": "trip-plans",
+          "edition": "Match, concert and festival trip edition",
+          "package": "Signature",
+          "why": "A day-by-day plan around the game or tournament, with transport, stays and things to do between matches."
+        },
+        {
+          "offer": "speeches-and-vows",
+          "edition": "Team and awards night edition",
+          "package": "Essential",
+          "why": "Words for the captain's toast or the end-of-season dinner that thank players and volunteers."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Fitness and sport edition",
+          "package": "Essential",
+          "why": "Learn to keep training logs, meal plans and team admin organised with AI tools you already have."
+        }
+      ],
+      "bundle": "Organising a season for a club or team? Ask for the end-of-season video, the awards-night speech and the event plan in one brief: one quote, and everything uses the same names, photos and dates.",
+      "faq": [
+        [
+          "Can you use club logos, broadcast clips or league footage?",
+          "Only material you own or have permission to use. We build videos from your own photos and clips, and we never use broadcast footage or licensed logos without the rights."
+        ],
+        [
+          "Do you give betting or fantasy picks?",
+          "No. The fantasy league pack covers rules, the draft night and weekly recap templates for leagues among friends. We don't give betting tips or picks."
+        ],
+        [
+          "Is the fitness coaching medical or training advice?",
+          "No. It teaches you to organise your own training and admin with AI. A doctor, physio or qualified coach confirms what is right for your body."
+        ],
+        [
+          "Which sports and countries do you cover?",
+          "Any. Football, cricket, basketball, American football, rugby, tennis, running, esports and more, for fans and players anywhere; tell us your sport, league and language in the brief."
+        ]
+      ]
+    },
+    {
+      "slug": "music-film-and-gaming",
+      "name": "Music, film, gaming and creators",
+      "tag": "Interests",
+      "title": "AI Help for Musicians, Gamers, Streamers and Fans",
+      "description": "Artist and streamer bios, gaming channels, concert and festival trips, fan birthday videos and hobby storybooks, done for you with AI and checked by a person.",
+      "h1": "For people who make, play and love music, film and games",
+      "lead": "Musicians, streamers, gamers, actors and fans: profiles and press-kit text, a gaming channel that runs on a schedule, trips around concerts and festivals, and gifts built around what you love.",
+      "short": "MarketCentaur Studio helps musicians, DJs, actors, streamers, gamers and fans anywhere. We write artist and streamer bios and press-kit text, set up gaming and streaming channels with a highlight workflow from your own footage, plan trips around concerts and festivals, make birthday videos for fans and storybooks with your child as the hero of their hobby. Send a short brief, get an emailed quote, and a person checks everything before it reaches you.",
+      "picks": [
+        {
+          "offer": "profile-glow-up",
+          "edition": "Musician, artist and streamer edition",
+          "package": "Signature",
+          "why": "A bio in three lengths, press-kit text and profile copy for Spotify, Twitch, YouTube or Instagram."
+        },
+        {
+          "offer": "creator-channels",
+          "edition": "Gaming and streaming edition",
+          "package": "Signature",
+          "why": "A gaming or streaming channel with a highlight and Shorts workflow from your own gameplay."
+        },
+        {
+          "offer": "trip-plans",
+          "edition": "Match, concert and festival trip edition",
+          "package": "Essential",
+          "why": "A plan for the concert, festival or premiere weekend: getting there, where to stay and what else to see."
+        },
+        {
+          "offer": "occasion-videos",
+          "edition": "Sports team and fan edition",
+          "package": "Essential",
+          "why": "A birthday or thank-you video for a fan friend, in the spirit of the band, film or game they love, from your own photos."
+        },
+        {
+          "offer": "kids-storybooks",
+          "edition": "Sport and hobby edition",
+          "package": "Signature",
+          "why": "Your child as the hero of their own recital, gig or game day, with no licensed characters."
+        },
+        {
+          "offer": "digital-products",
+          "package": "Signature",
+          "why": "Turn what you know about your instrument, game or craft into a template pack or mini-course you can sell."
+        }
+      ],
+      "bundle": "Launching as an artist or streamer? Ask for the profile glow-up and the channel set-up in one brief: one quote, and your bios, thumbnails and channel pages match.",
+      "faq": [
+        [
+          "Can you use songs, film clips or game characters?",
+          "Only what you own or have the rights to. We work from your own recordings, gameplay and photos, and we avoid licensed characters and copyrighted music unless you hold the licence."
+        ],
+        [
+          "Will you post or stream for me?",
+          "No. You keep control of every account. We set things up, write the copy and hand over the workflow; you publish."
+        ],
+        [
+          "Do you work with artists and creators in any country and language?",
+          "Yes. Everything is delivered online, and copy can be written in the languages your audience uses, checked by a person."
+        ]
+      ]
     }
   ]
 }

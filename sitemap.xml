@@ -103,6 +103,8 @@
   <url><loc>https://marketcentaur.com/industries/government-public-sector</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://marketcentaur.com/industries/agriculture-food</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://marketcentaur.com/industries/automotive-mobility</loc><lastmod>2026-11-06</lastmod></url>
+  <url><loc>https://marketcentaur.com/industries/sports-fitness</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/industries/events-live-entertainment</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://marketcentaur.com/ai-readiness-score</loc><lastmod>2026-11-06</lastmod></url>
   <!-- catalog:end -->
   <url><loc>https://marketcentaur.com/use-cases</loc><lastmod>2026-11-11</lastmod></url>
@@ -131,36 +133,38 @@
   <url><loc>https://marketcentaur.com/use-cases/dpdp-readiness-small-businesses</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://marketcentaur.com/use-cases/study-abroad-immigration-advisers</loc><lastmod>2026-11-12</lastmod></url>
 <!-- studio:start -->
-  <url><loc>https://marketcentaur.com/studio</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/occasion-videos</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/career-makeover</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/profile-glow-up</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/astrology-reports</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/creator-channels</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/ai-concierge</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/starter-kits</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/digital-products</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/study-packs</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/ai-coaching</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/research-reports</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/family-digital-safety</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/life-admin-organiser</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/event-planning-kit</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/freelancer-client-kit</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/gig-worker-money-kit</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/speeches-and-vows</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/trip-plans</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/study-abroad-applications</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/life-story-books</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/kids-storybooks</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/holidays-and-new-year</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/weddings-and-celebrations</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/job-seekers</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/students-and-parents</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/families-and-home</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/creators-and-side-businesses</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/moving-abroad</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://marketcentaur.com/studio/for/freelancers-and-gig-workers</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/occasion-videos</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/career-makeover</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/profile-glow-up</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/astrology-reports</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/creator-channels</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/ai-concierge</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/starter-kits</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/digital-products</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/study-packs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/ai-coaching</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/research-reports</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/family-digital-safety</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/life-admin-organiser</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/event-planning-kit</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/freelancer-client-kit</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/gig-worker-money-kit</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/speeches-and-vows</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/trip-plans</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/study-abroad-applications</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/life-story-books</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/kids-storybooks</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/holidays-and-new-year</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/weddings-and-celebrations</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/job-seekers</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/students-and-parents</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/families-and-home</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/creators-and-side-businesses</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/moving-abroad</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/freelancers-and-gig-workers</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/sports-and-fitness</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://marketcentaur.com/studio/for/music-film-and-gaming</loc><lastmod>2026-12-09</lastmod></url>
 <!-- studio:end -->
   <url><loc>https://marketcentaur.com/regions</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://marketcentaur.com/regions/united-states</loc><lastmod>2026-12-04</lastmod></url>

@@ -158,7 +158,7 @@
    "slug": "media-entertainment",
    "name": "Media & Entertainment",
    "headline": "Get more from every piece of content you make.",
-   "lead": "For publishers, studios, creators, podcasters and event producers. We support production workflows, repurposing, discoverability and audience growth while your editors keep control.",
+   "lead": "For publishers, studios, music labels and artists, gaming studios, streamers, creators and talent agencies, podcasters and event producers. We support production workflows, repurposing, discoverability and audience growth while your editors keep control.",
    "pains": [
     "Good material needs adapting for many formats and platforms",
     "Audiences struggle to find relevant content in search and AI answers",
@@ -356,6 +356,94 @@
     {
      "q": "Can you integrate with our dealer or fleet tools?",
      "a": "We assess available integrations and data access during scoping before recommending an approach."
+    }
+   ]
+  },
+  {
+   "slug": "sports-fitness",
+   "name": "Sports, Fitness & Esports",
+   "titleName": "Sports Clubs, Gyms & Esports",
+   "headline": "More members, fans and sponsors, with less admin for your staff and volunteers.",
+   "lead": "For sports clubs, leagues, academies, gyms and fitness studios, esports teams and sports brands. We answer member and fan questions around the clock, keep content flowing through the season, follow up trial sign-ups and research sponsors, while your coaches and staff keep control.",
+   "pains": [
+    "Membership, trial and booking questions arrive after hours and go unanswered",
+    "Match-day, results and training content is hard to keep up through a long season",
+    "Trial sessions and open days don't turn into paying members",
+    "Sponsor and partner research is done by volunteers in spare time",
+    "Fans and parents can't find fixtures, prices or answers in search and AI assistants"
+   ],
+   "offerIds": [
+    "website-chat-assistant",
+    "ai-voice-front-desk",
+    "content-engine",
+    "ai-short-form-ad-pack",
+    "email-retention-flows",
+    "lead-reactivation-campaign",
+    "supplier-partner-scan",
+    "ai-search-visibility-audit",
+    "local-listings-review-care",
+    "team-occasion-videos"
+   ],
+   "faqs": [
+    {
+     "q": "Can AI answer member and parent questions for a club or gym?",
+     "a": "Yes. An assistant on your website, chat or phone answers questions about memberships, sessions, fixtures and bookings from your approved information, and hands anything else to your staff."
+    },
+    {
+     "q": "Can you keep our social content going through the season?",
+     "a": "Yes. We turn results, training photos and clips you own into posts and short videos on a schedule, and your team approves before anything goes out."
+    },
+    {
+     "q": "Can you help us find sponsors?",
+     "a": "Yes. We research local and regional businesses that fit your audience, with sourced reasons and a short pitch angle for each; your team makes the approach."
+    },
+    {
+     "q": "Do you work with esports teams and leagues?",
+     "a": "Yes. The same services cover esports organisations: fan content from your own footage, community assistants and partner research."
+    }
+   ]
+  },
+  {
+   "slug": "events-live-entertainment",
+   "name": "Events, Venues & Live Entertainment",
+   "titleName": "Events, Venues & Live Shows",
+   "headline": "Sell more tickets and answer every attendee without growing the team.",
+   "lead": "For event organisers, festivals, concert and comedy promoters, venues, ticketed attractions and talent and creator agencies. We plan and promote events, answer ticket and access questions, follow up attendees and exhibitors, and research partners and sponsors, with a person reviewing everything.",
+   "pains": [
+    "Ticket, access and timing questions spike before every event",
+    "Promotion needs fresh posts, videos and emails for each date and city",
+    "Attendees, exhibitors and leads go cold once the event ends",
+    "Sponsor, partner and talent research takes weeks",
+    "Event pages don't show up in search and AI answers when people look for things to do"
+   ],
+   "offerIds": [
+    "event-strategy-calendar",
+    "webinar-virtual-event-production",
+    "trade-show-field-event-kit",
+    "event-lead-follow-up",
+    "website-chat-assistant",
+    "customer-support-automation",
+    "ai-short-form-ad-pack",
+    "email-newsletter-programs",
+    "supplier-partner-scan",
+    "ai-search-visibility-audit"
+   ],
+   "faqs": [
+    {
+     "q": "Can AI answer ticket and venue questions?",
+     "a": "Yes. An assistant answers questions about tickets, timings, access and policies from your approved information, in several languages, and hands refunds and exceptions to your team."
+    },
+    {
+     "q": "Can you promote each event date and city?",
+     "a": "Yes. We produce posts, short videos and emails per date and market from your line-up and assets, and you approve before anything is published."
+    },
+    {
+     "q": "What happens after the event?",
+     "a": "We follow up attendees, exhibitors and leads with tailored messages and feedback requests, so the next event starts with a warm list."
+    },
+    {
+     "q": "Do you work with talent and creator agencies?",
+     "a": "Yes. We help agencies with roster bios and press kits, brand partner research and repeatable content workflows, with the agency approving every piece."
     }
    ]
   }
