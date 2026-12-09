@@ -6,7 +6,7 @@
 //
 //   node scripts/build-studio.mjs
 //
-// Package prices come only from content/studio/prices.json (USD list price, INR for India); offers.json
+// Package prices come only from content/studio/prices.json (the global USD list price is the only price shown; the inr field is kept for quotes only, never rendered); offers.json
 // and collections.json stay price-free. Each offer page has a brief form; forms.js sends it by email,
 // to the leads workbook, and to the Studio quotes scenario in Make.com, which emails a quote with
 // payment links (see content/studio/README.md).
@@ -57,7 +57,6 @@ for (const o of offers) {
   o.fromLocal = Math.min(...o.packages.map((p) => p.localPrice));
 }
 const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
-const inr = (n) => `${PRICES.local.symbol}${n.toLocaleString('en-IN')}`;
 const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
 const fromText = (o) => `From ${usd(o.fromList)}`;
 // Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
@@ -199,7 +198,7 @@ function packagesSection(o) {
   <section id="packages" aria-labelledby="packages-heading">
     <div class="sectionhead"><div class="eyebrow">Packages</div><h2 id="packages-heading">Which ${esc(lc(o.short))} package fits?</h2>
       <p>Three fixed-scope packages at fixed prices. Pick one in the brief, or ask us to suggest one. We confirm the total and delivery date by email before you pay; delivery times count from payment and receiving your materials.</p></div>
-    <div class="grid g3 pkgs">${o.packages.map((p, i) => `<article class="card${i === 1 ? ' mid' : ''}"><div class="tag">${i === 1 ? 'Our usual pick' : 'Package'}</div><h3>${esc(p.name)}</h3><p class="price">${priceOf(p)}<span class="loc">${p.monthly ? 'From ' : ''}${inr(p.localPrice)}${p.monthly ? ' a month' : ''} in India</span></p><p class="best">${esc(p.bestFor)}</p><ul class="list">${p.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="when">Usual delivery: ${esc(p.delivery)}</p><a class="btn bottom" href="?package=${encodeURIComponent(p.name)}#brief" data-pick-package="${esc(p.name)}">Choose ${esc(p.name)}</a></article>`).join('')}</div>
+    <div class="grid g3 pkgs">${o.packages.map((p, i) => `<article class="card${i === 1 ? ' mid' : ''}"><div class="tag">${i === 1 ? 'Our usual pick' : 'Package'}</div><h3>${esc(p.name)}</h3><p class="price">${priceOf(p)}</p><p class="best">${esc(p.bestFor)}</p><ul class="list">${p.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="when">Usual delivery: ${esc(p.delivery)}</p><a class="btn bottom" href="?package=${encodeURIComponent(p.name)}#brief" data-pick-package="${esc(p.name)}">Choose ${esc(p.name)}</a></article>`).join('')}</div>
     <p class="pricenote">${esc(PRICE_NOTE)}</p>
   </section>
 `;
@@ -272,7 +271,7 @@ function offerPage(o) {
     <div class="eyebrow">MarketCentaur Studio · ${o.brand ? `${esc(o.brand)} · ` : ''}${esc(o.tag)}</div>
     <h1>${esc(o.headline)}</h1>
     <p class="lead">${esc(o.lead)}</p>
-    <p class="from">${fromText(o)} · ${inr(o.fromLocal)} in India · <a class="textlink" href="#packages">See packages</a></p>
+    <p class="from">${fromText(o)} · <a class="textlink" href="#packages">See packages</a></p>
     <div class="actions">
       <a class="btn primary" href="#brief">Send a brief</a>
       <a class="textlink" href="/studio">All Studio services →</a>
@@ -487,7 +486,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (US dollars, with rupee prices for India). Customers send a brief and receive a confirmation by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (one global price in US dollars). Customers send a brief and receive a confirmation by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.

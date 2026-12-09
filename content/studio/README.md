@@ -22,8 +22,9 @@ node scripts/seo/audit.mjs
 
 Studio is the one place the site shows prices (owner decision, 6 Dec 2026; B2B work still says
 "fixed quote after a scoping call"). `prices.json` holds a US dollar list price and an India rupee
-price for every offer and package, plus the express-delivery and multi-service rules. The build shows
-them on package cards ("From" on hub and home cards), in the Offer JSON-LD and in llms.txt, and stops
+price for every offer and package, plus the express-delivery and multi-service rules. The site shows
+only the global US dollar price (owner decision, 9 Dec 2026: no separate India or INR prices in any
+content); the rupee price is kept for quotes only. The build shows the USD price on package cards ("From" on hub and home cards), in the Offer JSON-LD and in llms.txt, and stops
 if any package lacks a price. Never type prices into `offers.json`, `packages.json` or
 `collections.json`: the script stops on a currency amount or a "% off" there.
 
