@@ -93,6 +93,7 @@ def build_local():
     <div class="eyebrow">Local businesses · Small businesses · Freelancers · Gig workers</div>
     <h1>AI help for local shops, small businesses, freelancers and gig workers</h1>
     <p class="lead">Practical, right-sized AI work for people and businesses without a big team: be found by nearby customers, answer every enquiry, win better clients and spend less time on admin.</p>
+    <div class="actions"><a class="btn primary" href="/contact?service=local-business-pack">Book a free scoping call</a> <a class="btn" href="/studio/for/freelancers-and-gig-workers">Freelancer or gig worker? Start here</a></div>
   </header>
   <div class="short-answer"><div class="tag">Short answer</div><p>{LB_SHORT}</p></div>
 
@@ -422,6 +423,7 @@ def build_lang(l):
     <div class="eyebrow">{l['eyebrow']}</div>
     <h1>{l['h1']}</h1>
     <p class="lead">{l['lead']}</p>
+    <div class="actions"><a class="btn primary" href="/contact?lang={l['code']}">{l['btn']}</a> <a class="btn" href="/studio">{l['btn2']}</a></div>
   </header>
   <div class="short-answer"><div class="tag">{l['short_label']}</div><p>{l['short']}</p></div>
   <section aria-labelledby="need-heading" style="border-top:0">

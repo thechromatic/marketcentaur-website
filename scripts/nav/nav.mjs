@@ -22,6 +22,7 @@ export const MENU = [
         ['Kids\' storybooks', '/studio/kids-storybooks', 'Your child as the hero'],
       ], more: ['All 21 Studio services', '/studio#services'] },
       { title: 'Find help for', links: [
+        ['Holidays and New Year', '/studio/for/holidays-and-new-year'],
         ['Weddings and celebrations', '/studio/for/weddings-and-celebrations'],
         ['Job seekers and career changers', '/studio/for/job-seekers'],
         ['Students and parents', '/studio/for/students-and-parents'],

@@ -167,8 +167,8 @@
   var btn = document.querySelector(".mc-search-btn");
   if (!btn) return;
   var index = null, loading = null, dlg, input, list, status, active = -1, results = [], lastFocus;
-  var SYN = { cv: "resume career", resume: "cv career", job: "career resume", wedding: "occasion invite celebration", invite: "invitation occasion video", invitation: "invite occasion video", birthday: "occasion celebration", chatbot: "chat conversational assistant front desk", whatsapp: "front desk chat", seo: "search visibility", geo: "ai search visibility", website: "web site conversion", translate: "localization language", translation: "localization language", leads: "lead generation sales enquiries", bookkeeping: "finance invoices", invoice: "finance document", student: "study students", exam: "study packs students", travel: "trip", holiday: "trip travel", kids: "children storybook family", linkedin: "profile career", dating: "profile", youtube: "creator channel video", logo: "brand creative", speech: "speeches vows toast", visa: "abroad", abroad: "study abroad moving" };
-  var STOP = {}; "a an and the for of to in on my our me we i need want help with get some please who can do you your is are how what best service services ai".split(" ").forEach(function (w) { STOP[w] = 1; });
+  var SYN = { cv: "resume career", resume: "cv career", job: "career resume", wedding: "occasion invite celebration", invite: "invitation occasion video", invitation: "invite occasion video", birthday: "occasion celebration", whatsapp: "front desk chat", seo: "search visibility", geo: "ai search visibility", website: "web site conversion", translate: "localization language", translation: "localization language", leads: "lead generation sales enquiries", bookkeeping: "finance invoices", invoice: "finance document", student: "study students", exam: "study packs students", travel: "trip", holiday: "trip travel", kids: "children storybook family", linkedin: "profile career", dating: "profile", youtube: "creator channel video", logo: "brand creative", speech: "speeches vows toast", visa: "abroad", abroad: "study abroad moving", christmas: "holiday new year festive greeting", card: "greeting holiday", cards: "greeting holiday", festive: "holiday new year", holidays: "holiday new year", diwali: "festival greeting holiday", eid: "festival greeting holiday", resolution: "new year", gift: "occasion storybook life story personalised", present: "gift occasion storybook", grandmother: "life story family", grandfather: "life story family", grandparent: "life story family", memoir: "life story", toast: "speeches vows", bio: "profile", instagram: "profile creator", tiktok: "creator channel", dental: "clinic healthcare front desk", dentist: "clinic healthcare front desk", clinic: "front desk healthcare clinics", doctor: "clinic healthcare", restaurant: "hospitality local", hotel: "hospitality", shop: "local business ecommerce", chatbot: "chat conversational assistant front desk", receptionist: "front desk", calls: "front desk voice", itinerary: "trip", honeymoon: "trip wedding", sop: "study abroad statement", essay: "study abroad", homework: "study", tutor: "study coaching" };
+  var STOP = {}; "a an and the for of to in on my our me we i need want help with get some please who can do you your is are how what best service services ai write writing make making create someone looking idea ideas".split(" ").forEach(function (w) { STOP[w] = 1; });
   var POPULAR = [
     ["For you", [["Occasion videos", "/studio/occasion-videos"], ["Career makeover", "/studio/career-makeover"], ["Speeches and vows", "/studio/speeches-and-vows"], ["Trip plans", "/studio/trip-plans"], ["All Studio services", "/studio#services"]]],
     ["For your business", [["AI Front Desk", "/services/ai-front-desk"], ["AI Search Visibility", "/services/ai-search-visibility"], ["Website Conversion Sprint", "/services#conversion-sprint"], ["Free AI visibility check", "/ai-visibility-check"], ["All 17 practices", "/practices/"]]]
@@ -191,22 +191,26 @@
   function search(q) {
     var words = norm(q).split(" ").filter(function (w) { return (w.length > 1 || /\d/.test(w)) && !STOP[w]; }).map(stem);
     if (!words.length) return [];
-    var out = [];
+    var out = [], best = 0;
     index.forEach(function (it) {
-      var score = 0, ok = true;
+      var score = 0, hits = 0;
       words.forEach(function (w) {
         var s = 0, re = new RegExp("(^| )" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-        if (re.test(it._n)) s = 8; else if (it._n.indexOf(w) > -1) s = 5;
+        if (re.test(it._n)) s = 8; else if (it._n.indexOf(w) > -1) s = 3;
         else if (re.test(it._k)) s = 3; else if (it._d.indexOf(w) > -1 || it._k.indexOf(w) > -1) s = 2;
         var syn = SYN[w] || SYN[w + "s"];
         if (!s && syn) syn.split(" ").forEach(function (x) { if (!s && (it._n.indexOf(x) > -1 || it._k.indexOf(x) > -1)) s = 2; });
-        if (!s) ok = false; score += s;
+        if (s) hits++; score += s;
       });
-      if (!ok) return;
-      if (/^Studio service|^Business service$|^Practice$/.test(it.t)) score += 1.5;
+      if (!hits) return;
+      if (/^Studio service|^Business service$|^Practice$|^Studio: life moment$/.test(it.t)) score += 1.5;
       if (it.t === "Insights article") score -= 1;
-      out.push([score, it]);
+      if (hits > best) best = hits;
+      out.push([score + hits * 20, it, hits]);
     });
+    // Every word should match; when nothing matches them all, show the closest partial matches.
+    var need = best === words.length ? best : Math.max(1, Math.ceil(words.length / 2));
+    out = out.filter(function (x) { return x[2] >= need; });
     out.sort(function (a, b) { return b[0] - a[0]; });
     return out.slice(0, 8).map(function (x) { return x[1]; });
   }
