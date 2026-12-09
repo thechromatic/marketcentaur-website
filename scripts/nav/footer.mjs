@@ -44,6 +44,7 @@ const LEGAL = [
   ['#cookie-settings', 'Cookie settings', ' data-cookie-settings'],
   ['/terms-of-service', 'Terms'],
   ['/refund-policy', 'Refunds'],
+  ['/affiliate-disclosure', 'Affiliate disclosure'],
 ];
 
 const SOCIAL = [
