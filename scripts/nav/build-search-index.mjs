@@ -72,6 +72,12 @@ addPages(list('industries'), 'Industry', 'business');
 addPages(list('use-cases'), 'Use case', 'business');
 addPages([...list('samples'), 'sample-intelligence-brief.html'].filter(exists), 'Sample', 'business');
 addPages(list('regions'), 'Region', 'all');
+// Bundle names are brand words ("Stage Ready"); show what each one is for.
+if (exists('content/bundles.json')) {
+  for (const b of JSON.parse(read('content/bundles.json')).bundles || []) {
+    add({ n: `${b.name} bundle: ${b.tag}`, u: `/bundles/${b.id}`, t: b.kind === 'you' ? 'Studio bundle' : 'Business bundle', a: b.kind === 'you' ? 'you' : 'business', d: b.headline || '', k: [b.for, b.why].join(' ') });
+  }
+}
 addPages(list('bundles'), 'Bundle', 'all');
 if (exists('bundles.html')) add({ n: 'All bundles', u: '/bundles', t: 'Bundles', a: 'all', d: 'Services that work better together: one brief or scoping call, one quote.', k: 'bundle package combo save together gift perk employee' });
 addPages(['how-it-works.html', 'faq.html', 'about.html', 'contact.html'].filter(exists), 'Page', 'all');
