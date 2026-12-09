@@ -126,6 +126,7 @@ MarketCentaur offers 132 services across 17 practices. Every engagement is scope
 <!-- insights:start -->
 ## Insights
 - [Insights hub](https://marketcentaur.com/insights/): Practical guides on competitive intelligence, B2B growth, AI and automation.
+- [What a Competitor's Job Postings Tell You About Their Strategy](https://marketcentaur.com/insights/competitor-job-postings-strategy): Job ads are one of the most honest public signals a company sends. Here's how to read them for clues about a competitor's next markets, products and priorities.
 - [AI Receptionist Setup: What the Service Includes and How It Works](https://marketcentaur.com/insights/ai-receptionist-setup-what-the-service-includes): What an AI receptionist setup service should include, how a two-week launch runs, what to ask a provider, and the disclosure rules to check first.
 - [How to Tailor Your CV for Each Job With AI (Without It Sounding Like AI)](https://marketcentaur.com/insights/tailor-cv-for-each-job-with-ai): A step-by-step way to tailor your CV and cover letter to each job with AI tools, keep it truthful, and avoid the generic phrasing recruiters skip.
 - [AI Search Readiness of 489 Listed Indian SME Websites: What We Found](https://marketcentaur.com/insights/ai-search-readiness-listed-sme-websites): We checked robots.txt, llms.txt, schema and sitemaps on 489 NSE Emerge company websites. Only 6% block AI crawlers; the real gap is structured data.
