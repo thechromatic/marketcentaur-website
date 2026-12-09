@@ -137,8 +137,20 @@
     "slides": 1,
     "type": "card"
   },
+  "card-2026-12-14-practical": {
+    "hash": "dc75e7b3a069066f",
+    "template": "a9489520571b164a",
+    "slides": 1,
+    "type": "card"
+  },
   "card-2026-12-14-quote": {
     "hash": "ba3e7165400c4bc3",
+    "template": "a9489520571b164a",
+    "slides": 1,
+    "type": "card"
+  },
+  "card-2026-12-22-signal": {
+    "hash": "9fcca15d49a34394",
     "template": "a9489520571b164a",
     "slides": 1,
     "type": "card"
