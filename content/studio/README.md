@@ -80,3 +80,19 @@ exists (sum of the package prices less its `bundle.percent`). Business and "both
 Studio bundle briefs reach the Studio quotes scenario with Offer ID `bundle-<id>` and Package "Bundle";
 keep a Prices sheet row per Studio bundle. Every bundle needs a two-word brand name that doesn't clash with
 `content/names.json` (the build checks). The 7 catalog bundles in `content/catalog/extras.json` also have pages here.
+
+## Free kits (lead magnets)
+
+`free-kits.json` holds one free, email-gated kit per life-moment collection (prompt pack + checklist PDF,
+most with a CSV sheet). Each kit nudges to ONE Studio offer. `node scripts/build-free-kits.mjs` (run after
+`build-bundles.mjs`; the nightly Build Insights workflow runs it) builds `/free-kits`, `/free-kits/<slug>` and
+the noindex `/free-kits/<slug>/download` pages, writes the CSVs, and adds an inline form to the matching
+`/studio/for/<collection>` page, a pointer on the offer page and a strip on the Studio hub (between
+`free-kits:start/end` markers). After changing a kit's sections, re-render its PDF with
+`node scripts/free-kits/render-pdfs.mjs [slug]`. The form posts as `free-kit` with `request_type`
+"Free kit: <name>", `kit`, `nudge_offer` and an unticked `nurture_opt_in`; only people who tick it get the
+three follow-up emails (copy kept in project files, not in this public repo). No prices in the JSON.
+Follow-up emails: `content/studio/free-kit-emails.md` → `node scripts/free-kits/build-emails.mjs` → `free-kits/emails.json`.
+The Make "MarketCentaur website leads" scenario reads that file for opted-in sign-ups, sends email 1 through Brevo
+and schedules emails 2 and 3 (day 1 and day 3; Brevo schedules at most 72 hours ahead). `/unsubscribe` (noindex)
+posts as form `unsubscribe`, and the same scenario blocks the contact in Brevo and cancels scheduled emails.
