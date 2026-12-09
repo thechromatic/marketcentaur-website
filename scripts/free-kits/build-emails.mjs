@@ -3,7 +3,7 @@
 // content/studio/free-kits.json), three emails with subject, HTML and plain text. The "MarketCentaur website
 // leads" scenario in Make.com reads this file when someone downloads a kit and ticks the opt-in box, then sends
 // email 1 at once and schedules emails 2 and 3 (day 1 and day 3) through Brevo.
-// Placeholders left for Make to fill: [[FIRST]] (first name or "there") and [[UNSUB]] (unsubscribe link).
+// Placeholders left for Make to fill: [[FIRST]] (first name or "there") and https://marketcentaur.com/unsubscribe?e=[[EMAIL]] (unsubscribe link).
 //   node scripts/free-kits/build-emails.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,7 +32,7 @@ sections.forEach((sec, i) => {
     if (!m) fail(`bad email header in section ${i + 1}`);
     const lines = m[4].trim().split('\n').map((l) => l.trim()).filter(Boolean)
       .map((l) => l.replace('{first_name}', '[[FIRST]]').replace('{kit_url}', `${SITE}/free-kits/${k.slug}/download`));
-    const text = [...lines, 'The MarketCentaur Studio team', '', FOOT, 'Unsubscribe: [[UNSUB]]'].join('\n')
+    const text = [...lines, 'The MarketCentaur Studio team', '', FOOT, 'Unsubscribe: https://marketcentaur.com/unsubscribe?e=[[EMAIL]]'].join('\n')
       .replace(/https:\/\/marketcentaur\.com[^\s)]*/g, (u) => tag(u.replace(/[.,]$/, '')) + (/[.,]$/.test(u) ? u.slice(-1) : ''));
     const para = (l) => `<p style="margin:0 0 14px">${esc(l).replace(/https:\/\/marketcentaur\.com[^\s)<]*/g, (u) => { const trail = /[.,]$/.test(u) ? u.slice(-1) : ''; const clean = trail ? u.slice(0, -1) : u; return `<a href="${tag(clean.replace(/&amp;/g, '&')).replace(/&/g, '&amp;')}" style="color:#2F7BFF">${clean.replace(/^https:\/\//, '')}</a>${trail}`; }).replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" style="color:#2F7BFF">$1</a>').replace(/\{\{FIRST\}\}/g, '[[FIRST]]')}</p>`;
     const html = `<!doctype html><html><body style="margin:0;background:#f3f6fb;font-family:Arial,Helvetica,sans-serif;color:#0b1733">
@@ -41,7 +41,7 @@ sections.forEach((sec, i) => {
 <div style="background:#ffffff;border-radius:0 0 10px 10px;padding:24px 22px;font-size:15px;line-height:1.6">
 ${lines.map(para).join('\n')}
 <p style="margin:0">The MarketCentaur Studio team</p></div>
-<p style="font-size:11px;color:#6a7a99;line-height:1.5;margin:14px 4px">${esc(FOOT)} <a href="[[UNSUB]]" style="color:#6a7a99">Unsubscribe</a>.</p>
+<p style="font-size:11px;color:#6a7a99;line-height:1.5;margin:14px 4px">${esc(FOOT)} <a href="https://marketcentaur.com/unsubscribe?e=[[EMAIL]]" style="color:#6a7a99">Unsubscribe</a>.</p>
 </div></body></html>`;
     return { subject: m[3].trim(), htmlContent: html, textContent: text };
   });
