@@ -18,6 +18,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const SITE = 'https://marketcentaur.com';
 const SKIP = new Set(['.git', 'node_modules', 'scripts', 'content', 'assets', '.github']);
 const NOINDEX_OK = new Set(['contact-success.html', 'toolkit/download.html']);
+const NOINDEX_OK_RE = /^free-kits\/[a-z0-9-]+\/download\.html$/;
 
 function* walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -70,7 +71,7 @@ for (const file of [...walk(ROOT)].sort()) {
   err.push(...linkErr); warn.push(...linkWarn);
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(s);
   if (noindex) {
-    if (!NOINDEX_OK.has(rel)) warn.push('page is noindex');
+    if (!NOINDEX_OK.has(rel) && !NOINDEX_OK_RE.test(rel)) warn.push('page is noindex');
     errors += err.length; warnings += warn.length;
     if (err.length || warn.length) report.push(`${rel}\n${err.map((e) => `  ERROR  ${e}`).concat(warn.map((w) => `  warn   ${w}`)).join('\n')}`);
     continue;

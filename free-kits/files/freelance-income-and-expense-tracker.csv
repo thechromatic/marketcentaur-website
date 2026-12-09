@@ -1,0 +1,2 @@
+Date,Type (income or expense),Client or supplier,Platform,Description,Currency,Gross amount,Fees,Net amount,Invoice number,Paid?,Notes
+,Income,,,,USD,,,,,,Net = gross minus fees
