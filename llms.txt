@@ -27,6 +27,7 @@ AI agents, a competitive intelligence platform, vertical AI systems and industry
 - [Growth checks](https://marketcentaur.com/growth-check): 2-minute self-assessments for local businesses, ecommerce stores and traditional businesses.
 - [Website inquiry readiness check](https://marketcentaur.com/website-enquiry-readiness)
 - [Free growth toolkit](https://marketcentaur.com/toolkit): Six templates from client work: competitor signal tracker, account fit scorecard, automation candidate scorecard, website conversion checklist, AI visibility question set and scoping call question list.
+- [Tools we use](https://marketcentaur.com/tools-we-use): The video, design, social, automation and AI tools behind our work, what we use each for, and the done-for-you Studio or business service for each. Affiliate links, when present, are labelled.
 - [Automation payback calculator](https://marketcentaur.com/automation-payback-calculator): Free in-browser estimate of the hours and cost a workflow automation could save each year, and its payback period.
 - [Briefings](https://marketcentaur.com/briefings): Free monthly sector email with five sourced market signals, what they mean and one action. Sectors include B2B SaaS, construction, renewable energy, manufacturing and healthcare.
 

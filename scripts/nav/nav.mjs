@@ -124,6 +124,7 @@ export const MENU = [
         ['Growth checks', '/growth-check', 'Local, ecommerce and modernization'],
         ['Free toolkit', '/toolkit', 'Six templates to download'],
         ['Automation payback calculator', '/automation-payback-calculator', 'Is a task worth automating?'],
+        ['Tools we use', '/tools-we-use', 'The AI tools behind our work'],
       ] },
     ],
   },
@@ -137,7 +138,7 @@ export function sectionFor(urlPath) {
   if (/^\/(studio|local-business)/.test(p)) return 'studio';
   if (/^\/(services(\.html|\/|$)|practices\/|recurring-services|labs|partners|academy|white-label)/.test(p)) return 'services';
   if (/^\/industries/.test(p)) return 'industries';
-  if (/^\/(use-cases|samples|sample-intelligence-brief|how-it-works|editorial-standards|briefings|faq|ai-visibility-check|ai-readiness-score|growth-check|website-enquiry-readiness|toolkit|automation-payback-calculator)/.test(p)) return 'resources';
+  if (/^\/(use-cases|samples|sample-intelligence-brief|how-it-works|editorial-standards|briefings|faq|ai-visibility-check|ai-readiness-score|growth-check|website-enquiry-readiness|toolkit|tools-we-use|automation-payback-calculator)/.test(p)) return 'resources';
   if (/^\/insights\//.test(p)) return 'insights';
   if (/^\/(about|contact)/.test(p)) return 'about';
   return '';

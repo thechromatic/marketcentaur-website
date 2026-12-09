@@ -19,3 +19,7 @@
 # Internal operating notes, not a page (functions/CLAUDE.md.js also returns 404 for it).
 /CLAUDE.md
   X-Robots-Tag: noindex, nofollow
+
+# Outbound tool links (/go/<id>, see _redirects) are redirects, not pages.
+/go/*
+  X-Robots-Tag: noindex, nofollow

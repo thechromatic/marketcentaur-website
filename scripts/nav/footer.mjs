@@ -25,6 +25,7 @@ export const COLUMNS = [
     ['/growth-check', 'Growth checks'],
     ['/automation-payback-calculator', 'Automation payback calculator'],
     ['/toolkit', 'Free toolkit'],
+    ['/tools-we-use', 'Tools we use'],
     ['/briefings', 'Briefings'],
     ['/insights/', 'Insights'],
   ]],
@@ -43,6 +44,7 @@ const LEGAL = [
   ['#cookie-settings', 'Cookie settings', ' data-cookie-settings'],
   ['/terms-of-service', 'Terms'],
   ['/refund-policy', 'Refunds'],
+  ['/affiliate-disclosure', 'Affiliate disclosure'],
 ];
 
 const SOCIAL = [

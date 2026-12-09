@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /scripts/
 Disallow: /content/
+Disallow: /go/
 
 # AI search and assistant crawlers, named so the permission is explicit.
 User-agent: OAI-SearchBot
@@ -23,5 +24,6 @@ User-agent: CCBot
 Allow: /
 Disallow: /scripts/
 Disallow: /content/
+Disallow: /go/
 
 Sitemap: https://marketcentaur.com/sitemap.xml
