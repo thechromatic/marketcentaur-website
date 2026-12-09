@@ -1,0 +1,130 @@
+{
+  "_readme": "Website monetization settings (decided 9 Dec 2026). Built by scripts/monetization/build.mjs into /tools-we-use, _redirects (/go/<id> links), assets/ads.js settings and ads.txt. Rules: ads only on Insights articles, only after the visitor accepts advertising cookies, never on Studio, service, contact, quote or free-tool pages. Affiliate links only for tools we actually use, always labelled, always rel=sponsored. affiliateUrl stays empty until the owner joins that program; links then fall back to the plain site. Commission terms are noted for planning only and are never shown on the site.",
+  "adsense": {
+    "client": "",
+    "slot": "",
+    "_note": "client = ca-pub-XXXXXXXXXXXXXXXX from AdSense (Account > Account information). slot = the ID of one 'In-article' or 'Display' ad unit. Ads stay off while either is empty."
+  },
+  "tools": [
+    {
+      "id": "invideo",
+      "name": "InVideo AI",
+      "group": "create",
+      "tag": "Video",
+      "url": "https://invideo.io/",
+      "affiliateUrl": "",
+      "program": "Impact: 15% of first monthly payment or 10% of first annual payment (checked 9 Dec 2026)",
+      "use": "We script, cut and voice short videos with it: occasion invites, explainer clips and our own social videos. A person reviews every cut before it goes out.",
+      "goodFor": "Anyone who needs a finished video from a script or an idea, fast.",
+      "offer": [
+        "/studio/occasion-videos",
+        "Occasion videos"
+      ]
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "group": "create",
+      "tag": "AI footage",
+      "url": "https://higgsfield.ai/",
+      "affiliateUrl": "",
+      "program": "Own program: up to 25% for up to 12 months (checked 9 Dec 2026)",
+      "use": "We use it for the few cinematic shots that stock footage can't give us, such as a product moving through a scene.",
+      "goodFor": "Creators who want short AI-generated shots with camera motion.",
+      "offer": [
+        "/studio/creator-channels",
+        "Creator channels"
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "group": "create",
+      "tag": "Design",
+      "url": "https://www.canva.com/",
+      "affiliateUrl": "",
+      "program": "Canvassador/affiliate program closed to new applications (checked 9 Dec 2026)",
+      "use": "Our brand colours and templates live here. We use it for quick social cards, covers and printables.",
+      "goodFor": "Anyone who needs on-brand graphics without design software. There is a free plan.",
+      "offer": [
+        "/studio/digital-products",
+        "Digital products"
+      ]
+    },
+    {
+      "id": "adobe-express",
+      "name": "Adobe Express",
+      "group": "create",
+      "tag": "Design",
+      "url": "https://www.adobe.com/express/",
+      "affiliateUrl": "",
+      "program": "Adobe affiliate program (Partnerize); apply and check current terms",
+      "use": "We use it for photo clean-up, background removal and resizing one design into many formats.",
+      "goodFor": "Fast edits and resizes when you already have the image.",
+      "offer": [
+        "/studio/profile-glow-up",
+        "Profile glow-up"
+      ]
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "group": "grow",
+      "tag": "Social scheduling",
+      "url": "https://buffer.com/",
+      "affiliateUrl": "",
+      "program": "No public affiliate program found (checked 9 Dec 2026)",
+      "use": "Every post we publish on LinkedIn, X and Instagram is queued here, a week or two ahead.",
+      "goodFor": "Solo owners and small teams posting to a few channels. There is a free plan.",
+      "offer": [
+        "/studio/creator-channels",
+        "Creator channels"
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "group": "run",
+      "tag": "Automation",
+      "url": "https://www.make.com/",
+      "affiliateUrl": "",
+      "program": "Own program: 35% for 12 months from sign-up, paid by Wise after US$100 and 3 paying users (checked 9 Dec 2026)",
+      "use": "It moves every website enquiry into our leads sheet and prepares quote emails from a brief, with no copy and paste.",
+      "goodFor": "Connecting the apps you already use so routine admin runs on its own. There is a free plan.",
+      "offer": [
+        "/services/ai-automation",
+        "AI automation"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "group": "run",
+      "tag": "AI assistant",
+      "url": "https://claude.ai/",
+      "affiliateUrl": "",
+      "program": "No affiliate program",
+      "use": "Our main AI assistant for research, first drafts and code. Its drafts are checked by a person before anything is published or delivered.",
+      "goodFor": "Research, writing and analysis you will check yourself.",
+      "offer": [
+        "/studio/ai-concierge",
+        "AI concierge"
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Pages",
+      "group": "run",
+      "tag": "Website hosting",
+      "url": "https://pages.cloudflare.com/",
+      "affiliateUrl": "",
+      "program": "No affiliate program",
+      "use": "This website is a static site served from Cloudflare's network, so it loads quickly worldwide.",
+      "goodFor": "Fast, secure hosting for simple websites. There is a free plan.",
+      "offer": [
+        "/services/digital-presence",
+        "Digital presence"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,7 @@ export const COLUMNS = [
     ['/growth-check', 'Growth checks'],
     ['/automation-payback-calculator', 'Automation payback calculator'],
     ['/toolkit', 'Free toolkit'],
+    ['/tools-we-use', 'Tools we use'],
     ['/briefings', 'Briefings'],
     ['/insights/', 'Insights'],
   ]],

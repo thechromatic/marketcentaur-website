@@ -29,6 +29,8 @@ function* walk(dir) {
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 const ASSET = /\.(css|js|mjs|png|jpe?g|gif|svg|webp|ico|xml|txt|pdf|json|zip|woff2?|csv|md|mp4)$/i;
+// Source paths in _redirects (e.g. /go/<tool> outbound links from scripts/monetization/build.mjs) are valid link targets.
+const REDIRECTS = new Set(fs.existsSync(path.join(ROOT, '_redirects')) ? fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => l.split(/\s+/)[0]) : []);
 const POSTS = new Set(fs.readdirSync(path.join(ROOT, 'content', 'insights')).map((f) => (f.match(/^\d{4}-\d{2}-\d{2}-(.+)\.md$/) || [])[1]).filter(Boolean));
 // Returns [errors, warnings]. A link to an Insights post that exists in content/insights/ but is not
 // built yet (future-dated, or dated today before the daily build) is a warning, not an error.
@@ -41,6 +43,7 @@ function linkIssues(rel, s) {
     u = u.split('#')[0].split('?')[0];
     if (!u) continue;
     if (!u.startsWith('/')) u = path.posix.join('/', path.posix.dirname(rel), u) + (u.endsWith('/') ? '/' : '');
+    if (REDIRECTS.has(u)) continue;
     if (ASSET.test(u)) { if (!fs.existsSync(path.join(ROOT, u))) out.add(`broken link (404): ${m[1]}`); continue; }
     if (u.endsWith('.html')) { out.add(`link ends in .html; use ${u.replace(/(?:index)?\.html$/, '')} (${m[1]})`); continue; }
     const ok = u.endsWith('/') ? fs.existsSync(path.join(ROOT, u, 'index.html'))
