@@ -114,8 +114,8 @@ const jsonld = {
 };
 
 const disclosure = anyAffiliate
-  ? '<strong>Disclosure:</strong> some links on this page are affiliate links, labelled "Affiliate link". If you sign up or buy through one, the tool may pay us a commission at no extra cost to you. We list only tools we use, and a commission never changes what we say about them.'
-  : '<strong>Disclosure:</strong> we list only tools we use in our own work. None of the links below earn us money today. If one becomes an affiliate link, it will be labelled here, and a commission will never change what we say about a tool.';
+  ? '<strong>Disclosure:</strong> some links on this page are affiliate links, labelled "Affiliate link". If you sign up or buy through one, the tool may pay us a commission at no extra cost to you. We list only tools we use, and a commission never changes what we say about them. <a href="/affiliate-disclosure">Full disclosure</a>'
+  : '<strong>Disclosure:</strong> we list only tools we use in our own work. None of the links below earn us money today. If one becomes an affiliate link, it will be labelled here, and a commission will never change what we say about a tool. <a href="/affiliate-disclosure">Full disclosure</a>';
 
 const main = `<main id="main"><div class="wrap">
   <header class="hero">
@@ -156,6 +156,7 @@ const STYLE = `<style>
 .tool-links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .aff-label{display:inline-block;padding:2px 8px;border:1px solid #2F7BFF;border-radius:999px;font-size:12px;color:#cbd5e1}
 .tool-dfy{font-size:14px;color:#cbd5e1}
+.tool-disclosure a{color:#19D3FF;text-decoration:underline}
 .tool-dfy a{color:#19D3FF;text-decoration:underline}
 </style>`;
 

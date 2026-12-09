@@ -34,6 +34,7 @@
     });
     if (heads.length < 4) return;
     done = true;
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
     var box = document.createElement('aside');
     box.className = 'mc-ad';
     box.setAttribute('aria-label', 'Advertisement');

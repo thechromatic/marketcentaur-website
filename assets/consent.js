@@ -6,23 +6,30 @@
  * - stores the choice in localStorage under "mc-consent",
  * - loads Google Analytics on accept (window.mcLoadGa, defined in the GA4 block),
  * - on reject, sets analytics consent to denied and deletes any _ga cookies,
+ * - when ADS_ON (set by scripts/monetization/build.mjs once AdSense is configured), also asks about
+ *   advertising cookies for Insights articles: Reject all / Analytics only / Accept all. A stored
+ *   choice without an ads answer is asked again. The choice is announced with a "mc-consent-change"
+ *   event, which assets/ads.js listens for.
  * - adds a "Cookie settings" link after the footer's Privacy link, and reopens the banner from
  *   any element with a data-cookie-settings attribute.
  */
 (function () {
   var KEY = 'mc-consent';
-  var MAX_AGE = 15724800000; // 182 days in ms; keep in sync with scripts/seo/ga4.mjs
+  var MAX_AGE = 15724800000; // 182 days in ms; keep in sync with scripts/seo/ga4.mjs and assets/ads.js
+  var ADS_ON = false;
 
   function read() {
     try {
       var o = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (o && o.v === 1 && (o.analytics === 'granted' || o.analytics === 'denied') && Date.now() - o.t < MAX_AGE) return o;
+      if (o && o.v === 1 && (o.analytics === 'granted' || o.analytics === 'denied') && Date.now() - o.t < MAX_AGE && (!ADS_ON || o.ads === 'granted' || o.ads === 'denied')) return o;
     } catch (e) {}
     return null;
   }
 
-  function save(value) {
-    try { localStorage.setItem(KEY, JSON.stringify({ v: 1, analytics: value, t: Date.now() })); } catch (e) {}
+  function save(value, ads) {
+    var o = { v: 1, analytics: value, t: Date.now() };
+    if (ADS_ON) o.ads = ads;
+    try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {}
   }
 
   function clearGaCookies() {
@@ -35,6 +42,14 @@
         document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
       });
     });
+  }
+
+  function applyAds(ads) {
+    if (typeof window.gtag === 'function') {
+      var v = ads === 'granted' ? 'granted' : 'denied';
+      window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v });
+    }
+    try { window.dispatchEvent(new Event('mc-consent-change')); } catch (e) {}
   }
 
   function apply(value) {
@@ -82,7 +97,16 @@
     el.className = 'mcc';
     el.setAttribute('role', 'region');
     el.setAttribute('aria-labelledby', 'mcc-title');
-    el.innerHTML =
+    el.innerHTML = ADS_ON ?
+      '<h2 id="mcc-title">Cookies on this site</h2>' +
+      '<p>We’d like to use Google Analytics cookies to improve the site and, on Insights articles only, ' +
+      'Google advertising cookies to show ads. Both stay off unless you accept. ' +
+      '<a href="/privacy-policy#cookies">Privacy policy</a></p>' +
+      '<div class="mcc-actions">' +
+      '<button type="button" data-mcc="denied" data-ads="denied">Reject all</button>' +
+      '<button type="button" data-mcc="granted" data-ads="denied">Analytics only</button>' +
+      '<button type="button" data-mcc="granted" data-ads="granted">Accept all</button>' +
+      '</div>' :
       '<h2 id="mcc-title">Cookies on this site</h2>' +
       '<p>We’d like to use Google Analytics cookies to see which pages are useful and improve the site. ' +
       'They stay off unless you accept, and we never use them for advertising. ' +
@@ -95,8 +119,10 @@
       var b = e.target.closest ? e.target.closest('button[data-mcc]') : null;
       if (!b) return;
       var value = b.getAttribute('data-mcc');
-      save(value);
+      var ads = b.getAttribute('data-ads') || 'denied';
+      save(value, ads);
       apply(value);
+      if (ADS_ON) applyAds(ads);
       close(el, opener);
     });
     el.addEventListener('keydown', function (e) {
