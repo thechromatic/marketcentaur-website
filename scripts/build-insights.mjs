@@ -62,6 +62,10 @@ const TOOLS = {
 const STUDIO_NOTE = 'Studio services are quoted after a short brief, before any work starts.';
 const B2B_NOTE = 'You get a fixed quote after a short scoping call. AI does most of the work and a person on our team reviews it before it reaches you.';
 
+// Posts that link a tool through /go/<id> (content/monetization.json) open with this note, so the
+// disclosure sits before the first possible affiliate link (FTC / ASA practice).
+const TOOL_NOTE = '<p class="mc-aff-note"><em>This article links to tools we use. Some of those links may be affiliate links: if you sign up through one, the tool may pay us a commission at no extra cost to you. It never changes what we recommend. <a href="/tools-we-use#disclosure">How we choose tools</a>.</em></p>\n';
+
 function resolveOffer(ref, file) {
   if (!ref) return null;
   let m = ref.match(/^studio\/([a-z0-9-]+)$/);
@@ -150,7 +154,7 @@ function loadPosts() {
       slug,
       url: `${SITE}/insights/${slug}`,
       path: `/insights/${slug}`,
-      html: marked.parse(body),
+      html: (/\]\(\/go\/[a-z0-9-]+\)/.test(body) ? TOOL_NOTE : '') + marked.parse(body),
       offer: resolveOffer(meta.helps_offer, file),
       faqs: extractFaqs(body),
       wordCount: words,
