@@ -66,6 +66,7 @@ const STYLE = `<style>
 .capture{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:start}
 .capture h2{margin:0 0 10px}.capture p{color:var(--muted)}.capture ul{color:var(--muted);line-height:1.7;padding-left:18px;margin:12px 0 0}
 .leadform .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);line-height:1.5}.leadform .check input{width:auto;margin-top:3px}
+.sent{display:none;padding:16px 18px;border:1px solid var(--accent);border-radius:12px;font-size:15px;line-height:1.6}
 .fk-sec{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
 .fk-sec h3{margin:0 0 10px;font-size:18px}.fk-sec ol,.fk-sec ul{margin:0;padding-left:20px;color:var(--muted);line-height:1.65;font-size:14px}.fk-sec li{margin:0 0 8px}
 .fk-offer{background:var(--surface);border:1px solid var(--accent);border-radius:16px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
@@ -263,6 +264,33 @@ function hubPage() {
 ${TAIL}`;
 }
 
+function unsubscribePage() {
+  const url = '/unsubscribe';
+  return `${head({ title: 'Unsubscribe from MarketCentaur emails', description: 'Stop the follow-up emails you asked for when you downloaded a MarketCentaur free kit.', url, ogName: 'free-kits', noindex: true })}
+<main id="main"><div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Email preferences</div>
+    <h1>Unsubscribe</h1>
+    <p class="lead">Confirm your email address and we will stop the follow-up emails, including any already scheduled. It can take a few minutes to take effect.</p>
+  </header>
+  <section aria-label="Unsubscribe form" style="border-top:0;padding-top:0">
+    <div class="capture" style="grid-template-columns:1fr">
+      <form class="leadform" id="unsub" data-mc-form="unsubscribe" data-mc-inline action="https://formsubmit.co/hello@marketcentaur.com" method="POST">
+        <input type="hidden" name="_subject" value="Unsubscribe from free kit emails">
+        <input type="hidden" name="request_type" value="Unsubscribe">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <label class="small" for="un-email">Email *</label>
+        <input id="un-email" type="email" name="email" required autocomplete="email">
+        <button class="btn primary" type="submit">Unsubscribe me</button>
+      </form>
+      <p id="unsub-done" class="sent" role="status">Done. You won't get any more follow-up emails from us. If you change your mind, download a kit again and tick the box.</p>
+    </div>
+  </section>
+</div></main>
+<script>(function(){var e=new URLSearchParams(location.search).get('e');if(e)document.getElementById('un-email').value=e;document.addEventListener('mc:sent',function(){document.getElementById('unsub').style.display='none';document.getElementById('unsub-done').style.display='block';});})();</script>
+${TAIL}`;
+}
+
 // ---------- write pages and CSVs ----------
 const DIR = path.join(ROOT, 'free-kits');
 fs.mkdirSync(path.join(DIR, 'files'), { recursive: true });
@@ -271,6 +299,7 @@ for (const f of fs.readdirSync(DIR)) {
   if (f.endsWith('.html') && !slugs.has(f.replace(/\.html$/, ''))) fs.unlinkSync(path.join(DIR, f));
 }
 fs.writeFileSync(path.join(ROOT, 'free-kits.html'), hubPage());
+fs.writeFileSync(path.join(ROOT, 'unsubscribe.html'), unsubscribePage());
 const csvCell = (v) => (/[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
 for (const k of kits) {
   fs.writeFileSync(path.join(DIR, `${k.slug}.html`), kitPage(k));

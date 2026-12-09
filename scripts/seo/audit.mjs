@@ -17,7 +17,7 @@ import { GA4_BLOCK } from './ga4.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE = 'https://marketcentaur.com';
 const SKIP = new Set(['.git', 'node_modules', 'scripts', 'content', 'assets', '.github']);
-const NOINDEX_OK = new Set(['contact-success.html', 'toolkit/download.html']);
+const NOINDEX_OK = new Set(['contact-success.html', 'toolkit/download.html', 'unsubscribe.html']);
 const NOINDEX_OK_RE = /^free-kits\/[a-z0-9-]+\/download\.html$/;
 
 function* walk(dir) {

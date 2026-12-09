@@ -81,6 +81,7 @@ jobs:
         run: |
           export BUILD_DATE="$(date +%F)"
           node scripts/build-free-kits.mjs
+          node scripts/free-kits/build-emails.mjs
 
       - name: Rebuild the "Find a service" search index
         run: node scripts/nav/build-search-index.mjs

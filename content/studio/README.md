@@ -92,3 +92,7 @@ the noindex `/free-kits/<slug>/download` pages, writes the CSVs, and adds an inl
 `node scripts/free-kits/render-pdfs.mjs [slug]`. The form posts as `free-kit` with `request_type`
 "Free kit: <name>", `kit`, `nudge_offer` and an unticked `nurture_opt_in`; only people who tick it get the
 three follow-up emails (copy kept in project files, not in this public repo). No prices in the JSON.
+Follow-up emails: `content/studio/free-kit-emails.md` → `node scripts/free-kits/build-emails.mjs` → `free-kits/emails.json`.
+The Make "MarketCentaur website leads" scenario reads that file for opted-in sign-ups, sends email 1 through Brevo
+and schedules emails 2 and 3 (day 1 and day 3; Brevo schedules at most 72 hours ahead). `/unsubscribe` (noindex)
+posts as form `unsubscribe`, and the same scenario blocks the contact in Brevo and cancels scheduled emails.
