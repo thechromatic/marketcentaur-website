@@ -68,6 +68,7 @@ AI agents, a competitive intelligence platform, vertical AI systems and industry
 - [About](https://marketcentaur.com/about)
 - [Editorial standards](https://marketcentaur.com/editorial-standards): How content is researched, sourced, reviewed by a person and corrected, and how AI is used.
 - [FAQs](https://marketcentaur.com/faq)
+- [MarketCentaur app](https://marketcentaur.com/app): Free app (Android, installable on iPhone) to order Studio personal services and AI services for consumer-facing businesses, local and online.
 - [Contact](https://marketcentaur.com/contact): Replies within one business day.
 
 ## Regions

@@ -27,7 +27,7 @@
 # Studio app (PWA): the service worker must always be revalidated so updates reach installed copies.
 /studio-sw.js
   Cache-Control: no-cache
-  Service-Worker-Allowed: /studio
+  Service-Worker-Allowed: /
 /studio.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
