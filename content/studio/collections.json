@@ -448,6 +448,74 @@
           "No. It organises your records; an accountant or your tax authority confirms what applies to you."
         ]
       ]
+    },
+    {
+      "slug": "at-work",
+      "name": "At work",
+      "tag": "Your career",
+      "title": "Help for Employees: AI Work Kits, Reviews, Promotions and Courses",
+      "description": "AI work kits for your industry, promotion and review help, AI coaching and exam prep for employees anywhere, priced for your own pocket.",
+      "h1": "Grow in your job, even when there's no training budget",
+      "lead": "For employees in any industry: an AI kit set up for your role, help with your review, promotion case or pay rise, coaching and exam prep. Priced so you can pay yourself, with a request note if you'd like your employer to pay.",
+      "short": "MarketCentaur Studio helps employees in any industry and country grow in their current job. We build AI work kits for your role and industry, write self-assessments, promotion cases and pay rise scripts from your own results, and run 1:1 AI coaching and exam-prep plans. Prices are fixed and shown upfront; every quote can include a request note for your employer, and a person checks the work before it reaches you.",
+      "picks": [
+        {
+          "offer": "work-ai-kit",
+          "edition": "Healthcare and wellness edition",
+          "package": "Signature",
+          "why": "Prompts and workflows for your role, set up in the AI tool your employer allows."
+        },
+        {
+          "offer": "promotion-pack",
+          "edition": "Promotion case edition",
+          "package": "Signature",
+          "why": "A promotion case and pay script built from your own results."
+        },
+        {
+          "offer": "promotion-pack",
+          "edition": "Annual review edition",
+          "package": "Essential",
+          "why": "A self-assessment that says what you did and what it changed."
+        },
+        {
+          "offer": "ai-coaching",
+          "edition": "Job role edition",
+          "package": "Signature",
+          "why": "Three live sessions on your own work tasks, to build the habit."
+        },
+        {
+          "offer": "study-packs",
+          "edition": "Adult learner edition",
+          "package": "Signature",
+          "why": "A study plan for a professional certificate that fits around your shifts."
+        },
+        {
+          "offer": "profile-glow-up",
+          "edition": "Professional bio edition",
+          "package": "Essential",
+          "why": "A LinkedIn profile that matches the job you do now."
+        }
+      ],
+      "bundle": "Going for a promotion? The Career Climb bundle pairs the promotion pack, an AI work kit and a LinkedIn refresh in one brief, with one quote and the multi-service saving.",
+      "faq": [
+        [
+          "My employer won't pay for training. Is this for me?",
+          "Yes. These services are priced for individuals, and the price is shown before you order. If you'd still like to ask your employer, choose that option in the brief and we include a short request note with your quote."
+        ],
+        [
+          "Do I need my employer's permission?",
+          "Not to order. For the AI work kit, we follow your employer's AI rules and never ask for confidential, client or patient data."
+        ],
+        [
+          "Which industries and countries do you cover?",
+          "Any. Our kits have editions for healthcare, finance, legal, education, property, construction, operations, retail, hospitality, technology, media, public sector and professional services, and pay data is matched to the country you work in."
+        ],
+        [
+          "How do I pay?",
+          "Your emailed quote includes a secure payment link. You get an itemised receipt once it's paid."
+        ]
+      ]
     }
+
   ]
 }
