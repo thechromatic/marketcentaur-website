@@ -2,7 +2,7 @@
   {
     "slug": "data-analytics",
     "name": "Data, Analytics & BI",
-    "group": "Operations & Data",
+    "group": "Streamline technology",
     "short": "Build trustworthy data foundations, dashboards and forecasts people can use.",
     "headline": "Replace scattered reporting with a clearer view of performance.",
     "problem": "When information is inconsistent, duplicated or hard to reach, decisions rely on manual work and conflicting reports. A dashboard alone cannot fix unclear definitions or unreliable inputs. We help establish sound data foundations, useful measures and repeatable analysis.",
@@ -25,7 +25,7 @@
   {
     "slug": "knowledge-document-ai",
     "name": "Knowledge, Document AI & Localization",
-    "group": "Operations & Data",
+    "group": "Automate operations",
     "short": "Make organisational knowledge, document-heavy work and multilingual content easier to manage.",
     "headline": "Help people find trusted answers and move documents through work.",
     "problem": "Useful knowledge is often buried across files, systems and individual expertise. Manual document handling creates delays, inconsistent outputs and difficult hand-offs. We design practical workflows that make information easier to find, process, translate and maintain.",
@@ -50,7 +50,7 @@
   {
     "slug": "web-apps-no-code",
     "name": "Web, Apps & No-code Products",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Design and launch websites, portals, internal tools and MVPs without unnecessary complexity.",
     "headline": "Create digital products that solve a real user need.",
     "problem": "A weak web experience makes it hard for visitors to understand what you offer or take the next step. Internal teams also lose time when everyday work relies on disconnected tools and spreadsheets. We shape, build and maintain digital solutions around clear user needs.",
@@ -75,7 +75,7 @@
   {
     "slug": "cloud-workplace-it",
     "name": "Cloud, Workplace & IT Modernization",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Make everyday tools, cloud services and IT support work together reliably.",
     "headline": "A dependable digital workplace starts with the right foundations.",
     "problem": "Disconnected tools, unclear access and ageing systems make routine work harder and create avoidable risk. We help you choose, configure and maintain practical workplace and cloud services, with a clear plan for adoption and support.",
@@ -101,7 +101,7 @@
   {
     "slug": "cyber-privacy",
     "name": "Cybersecurity & Data Privacy Readiness",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Improve security and privacy practices with clear, actionable readiness work.",
     "headline": "Build confidence in how your organisation protects information.",
     "problem": "Security expectations evolve while systems, suppliers and data practices change. Gaps in ownership or documentation make it hard to respond with confidence. We map practical priorities, strengthen everyday controls and prepare clear evidence, without presenting readiness work as a certified audit.",
@@ -127,7 +127,7 @@
   {
     "slug": "ai-training-change",
     "name": "People, HR & Change",
-    "group": "Tech, Risk & People",
+    "group": "Grow your business",
     "short": "Help people build confidence, capability and good habits around AI and change.",
     "headline": "Tools don't transform organisations. People do.",
     "problem": "New tools and processes deliver little when people are unsure how to use them or what good practice looks like. Leaders need practical ways to guide adoption, build capability and respond to concerns. We provide role-relevant learning and change support grounded in real work.",
@@ -156,7 +156,7 @@
   {
     "slug": "ai-governance",
     "name": "Governance, Risk, ESG & Compliance",
-    "group": "Tech, Risk & People",
+    "group": "Grow your business",
     "short": "Create practical oversight for AI, continuity and responsible business commitments.",
     "headline": "Make responsible governance a foundation for progress.",
     "problem": "AI use and business commitments can grow faster than policies, ownership and review processes. Without a clear register and workable controls, teams struggle to explain decisions or respond to new expectations such as the EU AI Act. We establish practical readiness and reporting routines, not legal advice.",
@@ -183,7 +183,7 @@
   {
     "slug": "operations-finance",
     "name": "Operations, Finance & Supply Chain",
-    "group": "Operations & Data",
+    "group": "Automate operations",
     "short": "Make back-office, finance and supply-chain workflows clearer, connected and easier to manage.",
     "headline": "Reliable operations turn everyday information into better decisions.",
     "problem": "Manual hand-offs, scattered records and delayed reporting make it hard to see what needs attention. Finance and supply-chain work often depends on repetitive coordination that can be streamlined without losing oversight. We map the work, improve the flow and build useful visibility around it.",

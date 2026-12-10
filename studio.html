@@ -44,6 +44,10 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 <link rel="alternate" hreflang="x-default" href="https://marketcentaur.com/studio">
 <!-- hreflang:end -->
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
+<link rel="manifest" href="/studio.webmanifest">
+<link rel="apple-touch-icon" href="/assets/pwa/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Studio">
+<script src="/assets/pwa/register.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MarketCentaur Studio">
 <meta property="og:title" content="MarketCentaur Studio: Done-for-You AI Services for Individuals">
@@ -128,14 +132,6 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     </div>
   </section>
 
-<!-- bundles:start -->
-  <section id="bundles" aria-labelledby="bundles-heading">
-    <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">Ordering more than one? Bundle it</h2>
-      <p>Popular combinations planned from one brief, with one quote and 10 percent off the packages.</p></div>
-    <div class="grid g3"><article class="card"><div class="tag">For you · Job hunt · US$165</div><h3><span class="mc-brand">Offer Ready</span> Everything a job search needs, written and polished in one go</h3><div class="bn-chips"><span>Career Reboot</span><span>Profile Polish</span><span>Prompt Coach</span></div><a class="textlink bottom" href="/bundles/offer-ready">See the Offer Ready bundle →</a></article><article class="card"><div class="tag">For you · Weddings · US$159</div><h3><span class="mc-brand">Forever Plan</span> Wedding plan, video invite and speech, made to match</h3><div class="bn-chips"><span>Big Day Plan</span><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/forever-plan">See the Forever Plan bundle →</a></article><article class="card"><div class="tag">For you · Celebrations · US$106</div><h3><span class="mc-brand">Milestone Toast</span> A video and a speech for a big birthday, anniversary or retirement</h3><div class="bn-chips"><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/milestone-toast">See the Milestone Toast bundle →</a></article><article class="card"><div class="tag">For you · Family legacy · US$240</div><h3><span class="mc-brand">Grand Tribute</span> A life story book, tribute film and speech for someone you love</h3><div class="bn-chips"><span>Life Chapters</span><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/grand-tribute">See the Grand Tribute bundle →</a></article><article class="card"><div class="tag">For you · Family gifts · US$183</div><h3><span class="mc-brand">Keepsake Trio</span> Three family keepsakes: a storybook, a short life story and a video greeting</h3><div class="bn-chips"><span>Bedtime Hero</span><span>Life Chapters</span><span>Reel Moments</span></div><a class="textlink bottom" href="/bundles/keepsake-trio">See the Keepsake Trio bundle →</a></article><article class="card"><div class="tag">For you · Study abroad · US$393</div><h3><span class="mc-brand">Campus Abroad</span> From shortlist and applications to your first weeks in a new country</h3><div class="bn-chips"><span>Abroad Bound</span><span>Trip Sketch</span><span>All Sorted</span></div><a class="textlink bottom" href="/bundles/campus-abroad">See the Campus Abroad bundle →</a></article></div>
-    <p style="margin-top:16px"><a class="textlink" href="/bundles">All 45 bundles, including for employers and businesses →</a></p>
-  </section>
-<!-- bundles:end -->
 <!-- free-kits:start -->
   <section id="free-kits" aria-labelledby="free-kits-heading">
     <div class="sectionhead"><div class="eyebrow">Free kits</div><h2 id="free-kits-heading">Free kits to get started on your own</h2>
@@ -144,6 +140,14 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <p style="margin-top:16px"><a class="textlink" href="/free-kits">All 8 free kits →</a></p>
   </section>
 <!-- free-kits:end -->
+<!-- bundles:start -->
+  <section id="bundles" aria-labelledby="bundles-heading">
+    <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">Ordering more than one? Bundle it</h2>
+      <p>Popular combinations planned from one brief, with one quote and 10 percent off the packages.</p></div>
+    <div class="grid g3"><article class="card"><div class="tag">For you · Job hunt · US$165</div><h3><span class="mc-brand">Offer Ready</span> Everything a job search needs, written and polished in one go</h3><div class="bn-chips"><span>Career Reboot</span><span>Profile Polish</span><span>Prompt Coach</span></div><a class="textlink bottom" href="/bundles/offer-ready">See the Offer Ready bundle →</a></article><article class="card"><div class="tag">For you · Weddings · US$159</div><h3><span class="mc-brand">Forever Plan</span> Wedding plan, video invite and speech, made to match</h3><div class="bn-chips"><span>Big Day Plan</span><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/forever-plan">See the Forever Plan bundle →</a></article><article class="card"><div class="tag">For you · Celebrations · US$106</div><h3><span class="mc-brand">Milestone Toast</span> A video and a speech for a big birthday, anniversary or retirement</h3><div class="bn-chips"><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/milestone-toast">See the Milestone Toast bundle →</a></article><article class="card"><div class="tag">For you · Family legacy · US$240</div><h3><span class="mc-brand">Grand Tribute</span> A life story book, tribute film and speech for someone you love</h3><div class="bn-chips"><span>Life Chapters</span><span>Reel Moments</span><span>Well Said</span></div><a class="textlink bottom" href="/bundles/grand-tribute">See the Grand Tribute bundle →</a></article><article class="card"><div class="tag">For you · Family gifts · US$183</div><h3><span class="mc-brand">Keepsake Trio</span> Three family keepsakes: a storybook, a short life story and a video greeting</h3><div class="bn-chips"><span>Bedtime Hero</span><span>Life Chapters</span><span>Reel Moments</span></div><a class="textlink bottom" href="/bundles/keepsake-trio">See the Keepsake Trio bundle →</a></article><article class="card"><div class="tag">For you · Study abroad · US$393</div><h3><span class="mc-brand">Campus Abroad</span> From shortlist and applications to your first weeks in a new country</h3><div class="bn-chips"><span>Abroad Bound</span><span>Trip Sketch</span><span>All Sorted</span></div><a class="textlink bottom" href="/bundles/campus-abroad">See the Campus Abroad bundle →</a></article></div>
+    <p style="margin-top:16px"><a class="textlink" href="/bundles">All 45 bundles, including for employers and businesses →</a></p>
+  </section>
+<!-- bundles:end -->
   <section aria-labelledby="employers-heading">
     <div class="sectionhead"><div class="eyebrow">For employers and businesses</div><h2 id="employers-heading">Can a company order Studio services?</h2>
       <p>Yes. HR teams and businesses can buy the same help for staff, clients or their own teams, scoped and quoted after a short call.</p></div>

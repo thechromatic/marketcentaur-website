@@ -36,7 +36,18 @@ for (const p of practices) {
   }
 }
 
-const GROUPS = ['Strategy & AI', 'Growth & Sales', 'Operations & Data', 'Tech, Risk & People'];
+// The four pillars of "AI-led transformation under one roof" (Aditya, 10 Dec 2026). Every practice
+// sits in one pillar. `legacy` keeps the old /practices/#<id> anchors working.
+const GROUPS = ['Streamline technology', 'Automate operations', 'Speed up marketing & sales', 'Grow your business'];
+const PILLAR = {
+  'Streamline technology': { id: 'streamline-technology', legacy: 'tech-risk-people', line: 'Modern, secure, well-connected systems: data and dashboards, web and apps, cloud and workplace tools, security and privacy.' },
+  'Automate operations': { id: 'automate-operations', legacy: 'operations-data', line: 'Take repetitive work off your team: AI agents, workflow automation, documents and knowledge, finance and supply chain.' },
+  'Speed up marketing & sales': { id: 'marketing-sales', legacy: 'growth-sales', line: 'Reach, win and serve more customers: content and video, search and AI visibility, lead generation, events and customer service.' },
+  'Grow your business': { id: 'grow-your-business', legacy: 'strategy-ai', line: 'Decide where to grow and bring your people with you: AI strategy, market intelligence, growth advisory, training and governance.' },
+};
+const gid = (g) => PILLAR[g].id;
+const legacyAnchor = (g) => `<span id="${PILLAR[g].legacy}" aria-hidden="true"></span>`;
+const UMBRELLA = 'AI-led transformation under one roof';
 const TYPES = [
   ['diagnose', 'Diagnose', 'Find where AI fits', 'A short, fixed-scope review that ends with a written recommendation.'],
   ['build', 'Build', 'Ship a working change', 'A scoped project that puts something real into use, human-reviewed and handed over.'],
@@ -276,17 +287,17 @@ ${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">
 
 {
   const body = [`  <header class="hero">
-    <div class="eyebrow">Practices</div>
+    <div class="eyebrow">${UMBRELLA}</div>
     <h1>17 practices. ${offers.size} ways to put AI to work.</h1>
-    <p class="lead">Strategy, automation, agents, customer experience, marketing, sales, events, data, documents, web, IT, security, people, governance and operations. Every engagement follows the same Centaur Method: a certified strategist scopes and reviews, and AI researches, builds and tests. For any business, team or organisation, of any size, anywhere.</p>
+    <p class="lead">Four pillars, one team: streamline technology, automate operations, speed up marketing and sales, and grow your business. Strategy, automation, agents, customer experience, marketing, sales, events, data, documents, web, IT, security, people, governance and operations. Every engagement follows the same Centaur Method: a certified strategist scopes and reviews, and AI researches, builds and tests. For any business, team or organisation, of any size, anywhere.</p>
     <div class="actions"><a class="btn primary" href="/ai-readiness-score">Find your starting point</a><a class="textlink" href="/how-it-works#engage">How we engage →</a></div>
   </header>`];
-  body.push(`  <nav class="mc-subnav" aria-label="On this page">${GROUPS.map((g) => `<a href="#${g.toLowerCase().replace(/[^a-z]+/g, '-')}">${esc(g)}</a>`).join('')}<a href="#bundles">Bundles</a></nav>`);
+  body.push(`  <nav class="mc-subnav" aria-label="On this page">${GROUPS.map((g) => `<a href="#${gid(g)}">${esc(g)}</a>`).join('')}<a href="#bundles">Bundles</a></nav>`);
   for (const g of GROUPS) {
     const list = practices.filter((p) => p.group === g);
-    const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-    body.push(`  <section id="${id}" aria-labelledby="${id}-heading">
-    <div class="sectionhead"><div class="eyebrow">${list.length} practices</div><h2 id="${id}-heading">${esc(g)}</h2></div>
+    const id = gid(g);
+    body.push(`  <section id="${id}" aria-labelledby="${id}-heading">${legacyAnchor(g)}
+    <div class="sectionhead"><div class="eyebrow">Pillar ${GROUPS.indexOf(g) + 1} of 4 · ${list.length} practices</div><h2 id="${id}-heading">${esc(g)}</h2><p>${esc(PILLAR[g].line)}</p></div>
     <div class="grid g3">
 ${list.map((p) => `      <article class="card"><div class="tag">${p.offers.length} services${p.family ? ` · ${esc(p.family)}` : ''}</div><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><a class="textlink bottom" href="${practiceUrl(p)}">Explore →</a></article>`).join('\n')}
     </div>
@@ -396,28 +407,27 @@ function ensureHead(rel, tag) {
 // Homepage: the 4 practice groups with every practice listed (the full grid lives on /practices/ and /services).
 const homeBlock = `<section id="practices" aria-labelledby="practices-heading" class="mc-section mc-strip">
 <div class="eyebrow">What we do</div>
-<h2 id="practices-heading">AI across your whole organization: 17 practices, ${offers.size} services.</h2>
-<p class="mc-intro">Strategy, operations, finance, data, customer service, IT and security, people and growth. Start anywhere; every engagement is scoped and quoted in writing.</p>
+<h2 id="practices-heading">${UMBRELLA}.</h2>
+<p class="mc-intro">Streamline technology, automate operations, speed up marketing and sales, and grow your business, with one team. 17 practices and ${offers.size} services in four pillars. Start anywhere; every business engagement is scoped and quoted in writing.</p>
 <div class="mc-cats">
 ${GROUPS.map((g) => {
   const list = practices.filter((p) => p.group === g);
-  const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-  return `<a class="mc-cat" href="/practices/#${id}">${iconHtml(GROUP_ICON[g])}<span class="mc-cat-count">${list.length} practices</span><strong>${esc(g)}</strong><span class="mc-cat-eg">${list.map((p) => esc(p.name)).join(' · ')}</span></a>`;
+  return `<a class="mc-cat" href="/practices/#${gid(g)}">${iconHtml(GROUP_ICON[g])}<span class="mc-cat-count">${list.length} practices</span><strong>${esc(g)}</strong><span class="mc-cat-line">${esc(PILLAR[g].line)}</span><span class="mc-cat-eg">${list.map((p) => esc(p.name)).join(' · ')}</span></a>`;
 }).join('\n')}
 </div>
-<p class="mc-links"><a href="/practices/">Browse all practices →</a> <a href="/services#catalog">Full service catalog →</a> <a href="/ai-readiness-score">Free AI Readiness Score →</a></p>
+<p class="mc-links"><a href="/practices/">Browse all practices →</a> <a href="/services#sprints">Start with a sprint →</a> <a href="/bundles">Bundles →</a> <a href="/studio">For individuals: MarketCentaur Studio →</a> <a href="/ai-readiness-score">Free AI Readiness Score →</a></p>
 </section>`;
 
 // Services page: all 17 practices as grouped links (descriptions live on each practice page).
 const servicesBlock = `<section id="practices" aria-labelledby="practices-heading" class="mc-section mc-strip">
-<div class="eyebrow">All practices</div>
-<h2 id="practices-heading">17 practices, ${offers.size} services, one way of working.</h2>
-<p class="mc-intro">Every practice offers Diagnose, Build and Run engagements, each scoped and quoted in writing.</p>
+<div class="eyebrow">${UMBRELLA}</div>
+<h2 id="practices-heading">Four pillars, 17 practices, ${offers.size} services, one way of working.</h2>
+<p class="mc-intro">Streamline technology, automate operations, speed up marketing and sales, and grow your business. Every practice offers Diagnose, Build and Run engagements, each scoped and quoted in writing. For personal projects, see <a class="textlink" href="/studio">MarketCentaur Studio</a>.</p>
 <div class="mc-groups">
 ${GROUPS.map((g) => {
   const list = practices.filter((p) => p.group === g);
-  const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-  return `<div class="mc-group">${iconHtml(GROUP_ICON[g])}<a class="mc-group-title" href="/practices/#${id}">${esc(g)} <span>${list.length}</span></a><ul>${list.map((p) => `<li><a href="${practiceUrl(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`;
+  const id = gid(g);
+  return `<div class="mc-group">${iconHtml(GROUP_ICON[g])}<a class="mc-group-title" href="/practices/#${id}">${esc(g)} <span>${list.length}</span></a><p class="mc-group-line">${esc(PILLAR[g].line)}</p><ul>${list.map((p) => `<li><a href="${practiceUrl(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`;
 }).join('\n')}
 </div>
 <p class="mc-links"><a href="/bundles">See the bundles →</a> <a href="/how-it-works#engage">How we engage →</a></p>

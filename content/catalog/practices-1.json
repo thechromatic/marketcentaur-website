@@ -2,7 +2,7 @@
   {
     "slug": "ai-strategy",
     "name": "AI Strategy & Readiness",
-    "group": "Strategy & AI",
+    "group": "Grow your business",
     "short": "Find where AI can strengthen your work and turn the best opportunities into a practical plan.",
     "headline": "Make your next AI move with clarity and confidence.",
     "problem": "AI opportunities can be hard to separate from passing trends, especially when teams are already testing disconnected tools. Without a shared view of readiness, priorities and risk, promising ideas stall or create extra complexity. We help you make informed choices and set a direction your organisation can act on.",
@@ -25,7 +25,7 @@
   {
     "slug": "automation-ai-agents",
     "name": "Automation & AI Agents",
-    "group": "Strategy & AI",
+    "group": "Automate operations",
     "short": "Reduce repetitive work with dependable automations and carefully governed AI agents.",
     "headline": "Make everyday workflows work harder for your team.",
     "problem": "Repeated data entry, hand-offs and routine queries take attention away from valuable work. Automation can help, but poorly designed flows break down, while an agent without clear boundaries can create avoidable risk. We map the right workflows, build with appropriate checks and support reliable operation.",
@@ -51,7 +51,7 @@
   {
     "slug": "conversational-ai",
     "name": "Customer Experience & Conversational AI",
-    "group": "Growth & Sales",
+    "group": "Speed up marketing & sales",
     "short": "Make customer conversations more helpful across calls, chat, WhatsApp and service journeys.",
     "headline": "Give every customer conversation a clearer next step.",
     "problem": "Customers expect useful answers and smooth hand-offs, yet teams often face repeated questions across disconnected channels. A conversational assistant helps when it is grounded in accurate information and knows when to involve a person. We design customer experiences around clarity, trust and practical service needs.",
@@ -75,7 +75,7 @@
   {
     "slug": "marketing-content-video",
     "name": "Marketing, Content & Video",
-    "group": "Growth & Sales",
+    "group": "Speed up marketing & sales",
     "short": "Build a consistent content programme that gives your expertise a clear, useful voice.",
     "headline": "Turn your expertise into content people want to follow.",
     "problem": "Marketing teams often have useful ideas but lack the structure or production rhythm to publish consistently. Disconnected assets and unclear messaging make it harder for audiences to understand what you offer. We shape a coherent content approach and turn it into well-crafted, reusable work.",
@@ -104,7 +104,7 @@
   {
     "slug": "search-web-ecommerce",
     "name": "Search, Web & Ecommerce Growth",
-    "group": "Growth & Sales",
+    "group": "Speed up marketing & sales",
     "short": "Improve discoverability, conversion and retention across search, AI answers, your website and online stores.",
     "headline": "Help the right people find you, and make the next step easier.",
     "problem": "A strong digital presence depends on more than traffic: people need to find relevant information, trust what they see and move smoothly towards action. Search changes, unclear analytics and leaky journeys hide what is working. We connect discovery, measurement and conversion into one practical growth programme.",
@@ -138,7 +138,7 @@
   {
     "slug": "sales-revops",
     "name": "Sales, Lead Generation & RevOps",
-    "group": "Growth & Sales",
+    "group": "Speed up marketing & sales",
     "short": "Build a dependable sales operation with clean CRM data, stronger outreach and useful enablement.",
     "headline": "Give your sales process the structure to move forward.",
     "problem": "Sales activity becomes hard to manage when customer data, follow-up and team materials live in separate places. Unclear stages and inconsistent processes make forecasting and hand-offs harder than they need to be. We set up a practical operating foundation that supports better conversations and reliable execution.",
@@ -166,7 +166,7 @@
   {
     "slug": "events-field-marketing",
     "name": "Events & Field Marketing",
-    "group": "Growth & Sales",
+    "group": "Speed up marketing & sales",
     "short": "Turn events, webinars and trade shows into coordinated experiences with fast, useful follow-up.",
     "headline": "Make every event easier to plan, deliver and learn from.",
     "problem": "Events consume significant time while leaving teams unsure which activities moved conversations forward. Disconnected planning, inconsistent attendee experiences and slow follow-up weaken the value of the work. We bring strategy, production and practical automation together.",
@@ -190,7 +190,7 @@
   {
     "slug": "strategy-growth-advisory",
     "name": "Strategy & Growth Advisory",
-    "group": "Strategy & AI",
+    "group": "Grow your business",
     "short": "Make clearer growth decisions with evidence, focus and an actionable plan.",
     "headline": "Choose the next growth move with confidence.",
     "problem": "Growth decisions get harder when market signals, sales activity and internal priorities point in different directions. Teams can spend months on plans that lack clear ownership or a route to execution. We bring structured analysis and experienced guidance to the decisions that matter: where to sell, what to offer, how to package it and what to do first.",
@@ -215,7 +215,7 @@
   {
     "slug": "market-intelligence",
     "name": "Market, Competitive & Deal Intelligence",
-    "group": "Strategy & AI",
+    "group": "Grow your business",
     "short": "Turn changing market, competitor and deal signals into timely, useful decisions.",
     "headline": "See the landscape clearly before you make your move.",
     "problem": "Important market changes are easy to miss when research is scattered across sources and teams. Outdated competitor assumptions and untested partner or deal ideas lead to avoidable surprises. We organise relevant evidence into concise, sourced intelligence that supports action.",

@@ -23,3 +23,11 @@
 # Outbound tool links (/go/<id>, see _redirects) are redirects, not pages.
 /go/*
   X-Robots-Tag: noindex, nofollow
+
+# Studio app (PWA): the service worker must always be revalidated so updates reach installed copies.
+/studio-sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /studio
+/studio.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=3600
