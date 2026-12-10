@@ -34,7 +34,9 @@
       "trip-plans": ["Rencana perjalanan pribadi", "Itinerary harian untuk tujuan mana pun: tempat, makanan, transportasi, perkiraan anggaran, dan daftar pemesanan."],
       "study-abroad-applications": ["Bantuan aplikasi kuliah ke luar negeri", "Pendampingan motivation letter dan personal statement, daftar kampus, CV akademik, catatan untuk pemberi rekomendasi, dan esai beasiswa."],
       "life-story-books": ["Buku kisah hidup", "Pertanyaan mingguan dijawab lewat pesan suara atau telepon, disunting menjadi memoar dengan foto: file siap cetak dan e-book."],
-      "kids-storybooks": ["Buku cerita anak personal", "Cerita bergambar dengan anak Anda sebagai tokoh utama, dalam bahasa Anda: buku siap cetak, e-book, dan video dongeng opsional."]
+      "kids-storybooks": ["Buku cerita anak personal", "Cerita bergambar dengan anak Anda sebagai tokoh utama, dalam bahasa Anda: buku siap cetak, e-book, dan video dongeng opsional."],
+      "work-ai-kit": ["Kit AI untuk pekerjaan Anda", "Prompt, alur kerja langkah demi langkah, dan panduan penggunaan aman untuk peran dan industri Anda, disiapkan di alat AI yang diizinkan perusahaan."],
+      "promotion-pack": ["Paket promosi dan penilaian kinerja", "Penilaian diri, berkas promosi, dan naskah meminta kenaikan gaji, disusun dari hasil kerja nyata Anda dan data gaji publik."]
     }
   },
   "local": {

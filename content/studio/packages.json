@@ -1338,6 +1338,186 @@
           "changes": "Every page in two languages side by side."
         }
       ]
+    },
+    "work-ai-kit": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A ready kit for your industry and role",
+          "includes": [
+            "Prompt library for your industry and role",
+            "Two step-by-step workflows",
+            "One-page safe-use sheet",
+            "Setup guide for your AI tool"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A kit built around your own tasks",
+          "includes": [
+            "Everything in Essential, personalised to the tasks in your brief",
+            "Five step-by-step workflows",
+            "Set up for you as a custom GPT, Claude Project, Gemini Gem or Copilot notebook where your plan allows",
+            "Employer request note if you want one",
+            "One round of changes after you try it"
+          ],
+          "delivery": "4 to 6 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Making AI a daily habit in your job",
+          "includes": [
+            "Everything in Signature",
+            "Two workflows built end to end with templates you can reuse",
+            "One 45-minute online walkthrough on your own tasks",
+            "Email questions for 30 days"
+          ],
+          "delivery": "6 to 8 working days, walkthrough booked with you"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Healthcare and wellness edition",
+          "for": "Nurses, allied health, clinic admin and care staff",
+          "changes": "Handover notes, patient letters in plain language, rota and audit admin, with no patient data ever used and no clinical decisions."
+        },
+        {
+          "name": "Finance, banking and insurance edition",
+          "for": "Accountants, analysts, claims and operations staff",
+          "changes": "Variance commentary, reconciliations, policy summaries and client emails, with checks on every figure."
+        },
+        {
+          "name": "Legal edition",
+          "for": "Paralegals, legal assistants, associates and in-house teams",
+          "changes": "Document summaries, chronologies, first-draft letters and research checklists, with citation checks and confidentiality rules."
+        },
+        {
+          "name": "Education and training edition",
+          "for": "Teachers, lecturers, trainers and school staff",
+          "changes": "Lesson plans, differentiated worksheets, marking rubrics, parent emails and reports, matched to your curriculum."
+        },
+        {
+          "name": "Real estate and property edition",
+          "for": "Agents, property managers and leasing staff",
+          "changes": "Listing copy, viewing follow-ups, tenant emails, inspection notes and market summaries."
+        },
+        {
+          "name": "Construction, engineering and trades edition",
+          "for": "Site engineers, project coordinators, estimators and technicians",
+          "changes": "Daily site reports, RFIs, method statement drafts, quote write-ups and safety toolbox talks."
+        },
+        {
+          "name": "Operations, manufacturing and logistics edition",
+          "for": "Supply chain, warehouse, production, energy and fleet staff",
+          "changes": "Supplier emails, shift reports, SOP drafts, incident summaries and spreadsheet formulas."
+        },
+        {
+          "name": "Retail, ecommerce and consumer brands edition",
+          "for": "Store managers, merchandisers and ecommerce teams",
+          "changes": "Product descriptions, customer replies, promotion plans, stock notes and weekly reports."
+        },
+        {
+          "name": "Hospitality and travel edition",
+          "for": "Hotel, restaurant, events and travel staff",
+          "changes": "Guest replies, review responses, menu and event copy, rota notes and itineraries."
+        },
+        {
+          "name": "Technology and SaaS edition",
+          "for": "Product, support, sales, success and engineering staff",
+          "changes": "Ticket replies, release notes, specs, account plans and meeting summaries."
+        },
+        {
+          "name": "Media, marketing and creative edition",
+          "for": "Marketers, producers, writers and creative teams",
+          "changes": "Briefs, content calendars, scripts, campaign reports and repurposing workflows."
+        },
+        {
+          "name": "Public sector and nonprofit edition",
+          "for": "Civil servants, council staff, charity and NGO teams",
+          "changes": "Briefing notes, plain-language letters, grant reports and consultation summaries, inside public-sector AI guidance."
+        },
+        {
+          "name": "Professional services edition",
+          "for": "Consultants, HR, recruiters and agency staff",
+          "changes": "Proposals, interview notes, client updates, research summaries and slide outlines."
+        }
+      ]
+    },
+    "promotion-pack": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "One review or one conversation, done well",
+          "includes": [
+            "Achievement log turned into impact statements",
+            "Self-assessment or one-page promotion summary",
+            "Talking points for the meeting"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A full promotion or pay rise case",
+          "includes": [
+            "Everything in Essential",
+            "Promotion case mapped to the next level's criteria",
+            "Pay conversation script with cited public salary ranges",
+            "Answers to the questions your manager is likely to ask",
+            "Employer request note if you want one",
+            "One round of changes"
+          ],
+          "delivery": "4 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Review, promotion and the first months in the new role",
+          "includes": [
+            "Everything in Signature",
+            "A 45-minute online practice conversation with written feedback",
+            "30-60-90 day plan for the new role",
+            "Updated LinkedIn headline and About section"
+          ],
+          "delivery": "5 to 7 working days, practice call booked with you"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Annual review edition",
+          "for": "Anyone with a mid-year or annual review coming up",
+          "changes": "Self-assessment in your company's format, goals for next year and talking points."
+        },
+        {
+          "name": "Promotion case edition",
+          "for": "Employees going for the next level",
+          "changes": "A case built against the next level's criteria, with evidence for each one."
+        },
+        {
+          "name": "Pay rise edition",
+          "for": "Employees asking for a raise in their current role",
+          "changes": "Public pay ranges for your role and country, a request email and a conversation script."
+        },
+        {
+          "name": "New manager edition",
+          "for": "People newly promoted into managing a team",
+          "changes": "A 30-60-90 day plan, first one-to-one agendas and a team kick-off outline."
+        },
+        {
+          "name": "Internal move edition",
+          "for": "Employees applying for another role in the same organisation",
+          "changes": "An internal application, a short CV and talking points for the hiring manager."
+        },
+        {
+          "name": "Grades and pay scales edition",
+          "for": "Healthcare, teaching, public sector and other graded roles",
+          "changes": "Applications and evidence written against the published framework for the next grade or band."
+        },
+        {
+          "name": "Return to work edition",
+          "for": "People back from parental leave, illness or a career break",
+          "changes": "A return conversation plan, an update on your skills and a request for flexible work if you need it."
+        }
+      ]
     }
   }
 }

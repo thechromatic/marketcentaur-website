@@ -1006,6 +1006,29 @@
           "service": "review-reputation-monitoring"
         }
       ]
+    },
+    {
+      "id": "career-climb",
+      "name": "Career Climb",
+      "kind": "you",
+      "tag": "At work",
+      "headline": "Promotion case, AI work kit and LinkedIn refresh, from one brief",
+      "for": "Employees going for a promotion, a raise or a bigger role",
+      "why": "Your promotion case says what you've achieved; the AI kit shows how you work now; the LinkedIn refresh makes both visible. One brief keeps the story consistent.",
+      "items": [
+        {
+          "studio": "promotion-pack",
+          "package": "Signature"
+        },
+        {
+          "studio": "work-ai-kit",
+          "package": "Signature"
+        },
+        {
+          "studio": "profile-glow-up",
+          "package": "Essential"
+        }
+      ]
     }
   ]
 }
