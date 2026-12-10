@@ -1,4 +1,9 @@
 {
+  "2027-promotions-calendar-shops-restaurants-salons": {
+    "hash": "170748ca1550b04f",
+    "template": "a9489520571b164a",
+    "slides": 5
+  },
   "ai-chat-voice-assistants-what-to-handle": {
     "hash": "88db8f6f88214bd9",
     "template": "a9489520571b164a",
@@ -229,6 +234,16 @@
     "hash": "54dc91ae37f04eaf",
     "template": "a9489520571b164a",
     "slides": 6
+  },
+  "reduce-no-shows-salon-clinic-restaurant": {
+    "hash": "09e276732514845c",
+    "template": "a9489520571b164a",
+    "slides": 5
+  },
+  "sell-on-whatsapp-instagram-tiktok-local-business": {
+    "hash": "9dac02c31342ec13",
+    "template": "a9489520571b164a",
+    "slides": 5
   },
   "smart-glasses-business-2030": {
     "hash": "01d01ce236c610d1",
