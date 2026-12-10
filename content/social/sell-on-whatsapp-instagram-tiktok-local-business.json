@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Ecommerce",
+  "title": "Sell where your customers already chat",
+  "subtitle": "WhatsApp, Instagram, TikTok and LINE for local businesses",
+  "slides": [
+    { "eyebrow": "Step 1", "title": "Pick one or two apps", "items": ["Where do enquiries arrive today?", "WhatsApp in much of the world", "LINE in Japan, Thailand, Taiwan", "Check TikTok Shop runs in your country"] },
+    { "eyebrow": "Step 2", "title": "A catalogue like a shop window", "style": "numbered", "items": ["Best sellers first", "Clear photos, specific descriptions", "Prices and availability shown"] },
+    { "eyebrow": "Step 3", "title": "One order flow, every time", "items": ["Quick replies for daily questions", "Payment link or pay on collection", "Every order logged in one place"] }
+  ],
+  "cta": { "eyebrow": "Read the step-by-step guide", "title": "marketcentaur.com/insights" }
+}

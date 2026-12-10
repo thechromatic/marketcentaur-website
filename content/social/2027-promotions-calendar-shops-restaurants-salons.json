@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Marketing",
+  "title": "Your 2027 promotions calendar",
+  "subtitle": "A global guide for shops, restaurants and salons",
+  "slides": [
+    { "eyebrow": "First half", "title": "January to May", "items": ["6 Feb: Lunar New Year", "About 8 Feb to 9 Mar: Ramadan and Eid al-Fitr", "14 Feb: Valentine's Day", "28 Mar: Easter · 9 May: Mother's Day (US and others)"] },
+    { "eyebrow": "Second half", "title": "August to December", "items": ["Aug to Sep: back-to-school (north)", "29 Oct: Diwali", "11 Nov: Singles' Day", "26 Nov: Black Friday · December holidays"] },
+    { "eyebrow": "Plan backwards", "title": "Six weeks out, every time", "style": "numbered", "items": ["6 weeks: choose the offer", "4 weeks: prepare posts and signage", "2 weeks: announce and open bookings", "Week after: thank, review, note what sold"] }
+  ],
+  "cta": { "eyebrow": "See every date by region", "title": "marketcentaur.com/insights" }
+}
