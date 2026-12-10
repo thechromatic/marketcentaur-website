@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.marketcentaur.studio",
+      "sha256_cert_fingerprints": [
+        "75:09:0A:C1:32:09:75:98:1F:BF:14:20:C2:16:32:3F:84:98:94:0A:63:50:A7:E7:A6:59:AF:35:6D:30:DA:F7"
+      ]
+    }
+  }
+]

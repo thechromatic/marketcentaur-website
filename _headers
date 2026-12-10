@@ -31,3 +31,8 @@
 /studio.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
+
+# Android app (Google Play) link verification for com.marketcentaur.studio.
+/.well-known/assetlinks.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
