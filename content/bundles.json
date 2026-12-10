@@ -1006,6 +1006,75 @@
           "service": "review-reputation-monitoring"
         }
       ]
+    },
+    {
+      "id": "full-house",
+      "name": "Full House",
+      "kind": "business",
+      "tag": "Restaurants and cafés",
+      "headline": "For restaurants, cafés and food businesses: take bookings around the clock, cut no-shows, refresh menus everywhere and bring guests back",
+      "for": "Restaurants, cafés, bakeries, bars and cloud kitchens",
+      "why": "Empty tables, outdated menus and one-time guests usually share one cause: too little time. We fix bookings, menus, app listings and repeat visits together, so each part feeds the next.",
+      "items": [
+        {
+          "service": "booking-no-show-reducer"
+        },
+        {
+          "service": "menu-catalogue-refresh"
+        },
+        {
+          "service": "delivery-booking-app-listings"
+        },
+        {
+          "service": "loyalty-winback-program"
+        }
+      ]
+    },
+    {
+      "id": "fully-booked",
+      "name": "Fully Booked",
+      "kind": "business",
+      "tag": "Appointment businesses",
+      "headline": "For salons, spas, clinics, pet care and studios: answer every call and message, fill cancelled slots and sell memberships",
+      "for": "Salons, spas, clinics, vets, groomers and studios",
+      "why": "Appointment businesses lose money in empty slots. Answering fast, reminding well and selling packages keeps the diary full in quiet weeks too.",
+      "items": [
+        {
+          "service": "ai-voice-front-desk"
+        },
+        {
+          "service": "booking-no-show-reducer"
+        },
+        {
+          "service": "membership-subscription-setup"
+        },
+        {
+          "service": "review-reputation-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "shop-window",
+      "name": "Shop Window",
+      "kind": "business",
+      "tag": "Independent retail",
+      "headline": "For independent shops and boutiques: be found locally, sell on WhatsApp and Instagram, plan seasonal promotions and watch stock daily",
+      "for": "Independent shops, boutiques and specialist retailers",
+      "why": "Shoppers look online before they walk in. We put your products where they search and chat, plan each season ahead and give you a daily view of what sells.",
+      "items": [
+        {
+          "service": "local-listings-review-care"
+        },
+        {
+          "service": "social-commerce-setup"
+        },
+        {
+          "service": "seasonal-promotions-engine"
+        },
+        {
+          "service": "store-daily-numbers"
+        }
+      ]
     }
   ]
 }

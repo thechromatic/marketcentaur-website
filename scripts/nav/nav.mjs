@@ -63,6 +63,7 @@ export const MENU = [
         ['Ongoing support', '/recurring-services'],
         ['Academy workshops', '/academy'],
         ['Labs', '/labs'],
+        ['Consumer-facing businesses', '/consumer-businesses'],
         ['Local businesses, freelancers & gig workers', '/local-business'],
         ['White-label desk for agencies', '/white-label'],
         ['Partner program', '/partners'],
@@ -73,6 +74,9 @@ export const MENU = [
     id: 'industries', label: 'Industries', href: '/industries',
     panel: [
       { title: 'Local & consumer', links: [
+        ['Restaurants & cafés', '/industries/restaurants-cafes'],
+        ['Salons, spas & beauty', '/industries/beauty-salons-spas'],
+        ['Independent retail & shops', '/industries/retail-shops'],
         ['Clinics & wellness', '/industries/healthcare-wellness'],
         ['Hospitality & tourism', '/industries/hospitality-tourism'],
         ['Real estate', '/industries/real-estate'],
@@ -81,7 +85,7 @@ export const MENU = [
         ['Education & training', '/industries/education-training'],
         ['Ecommerce', '/industries/ecommerce'],
         ['Consumer brands', '/industries/consumer-brands'],
-      ] },
+      ], more: ['All consumer-facing businesses', '/consumer-businesses'] },
       { title: 'B2B & industrial', links: [
         ['Manufacturing & export', '/industries/manufacturing-distribution'],
         ['Logistics & supply chain', '/industries/logistics-supply-chain'],
@@ -137,7 +141,7 @@ export function sectionFor(urlPath) {
   const p = urlPath.replace(/index\.html$/, '');
   if (/^\/(studio|local-business)/.test(p)) return 'studio';
   if (/^\/(services(\.html|\/|$)|practices\/|recurring-services|labs|partners|academy|white-label)/.test(p)) return 'services';
-  if (/^\/industries/.test(p)) return 'industries';
+  if (/^\/(industries|consumer-businesses)/.test(p)) return 'industries';
   if (/^\/(use-cases|samples|sample-intelligence-brief|how-it-works|editorial-standards|briefings|faq|ai-visibility-check|ai-readiness-score|growth-check|website-enquiry-readiness|toolkit|tools-we-use|automation-payback-calculator)/.test(p)) return 'resources';
   if (/^\/insights\//.test(p)) return 'insights';
   if (/^\/(about|contact)/.test(p)) return 'about';
