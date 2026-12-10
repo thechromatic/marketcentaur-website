@@ -34,7 +34,8 @@
       "trip-plans": ["Planes de viaje personales", "Itinerarios día a día para cualquier destino: lugares, comida, transporte, presupuesto estimado y lista de reservas."],
       "study-abroad-applications": ["Apoyo para estudiar en el extranjero", "Asesoría para tu carta de motivación, lista de universidades, CV académico, guía para tus recomendadores y ensayos de becas."],
       "life-story-books": ["Libros de historia de vida", "Preguntas semanales respondidas por nota de voz o llamada, editadas en unas memorias con fotos: archivo listo para imprimir y libro digital."],
-      "kids-storybooks": ["Cuentos infantiles personalizados", "Cuentos ilustrados protagonizados por tu hijo o hija, en tu idioma: libro listo para imprimir, libro digital y video narrado opcional."]
+      "kids-storybooks": ["Cuentos infantiles personalizados", "Cuentos ilustrados protagonizados por tu hijo o hija, en tu idioma: libro listo para imprimir, libro digital y video narrado opcional."],
+      "ai-headshots": ["Fotos de perfil profesionales con IA", "Fotos de estudio para LinkedIn, tu CV y tu web, hechas a partir de tus propias fotos y revisadas por una persona."]
     }
   },
   "local": {
