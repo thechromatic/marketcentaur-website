@@ -177,7 +177,7 @@ function faqFor(b, price) {
     [`What is in the ${b.name} bundle?`, `${names.join(', ')}. Each service keeps its full scope; we plan them together from one brief.`],
     [`How do I order the ${b.name} bundle?`, 'Send one brief on this page. We email one quote with the price, delivery dates and secure payment options. Work starts once you have paid, and a person reviews everything before it reaches you.'],
     ['Can I change a package or add a service?', 'Yes. Say so in the brief and your quote reflects it. You can also order any of the services on its own.'],
-    [price ? `How much does the ${b.name} bundle cost?` : 'Why order a bundle instead of separate services?', price ? `${fmt(price.usdB, price.sym)} (${fmt(price.inrB, price.lsym)} for customers in ${price.country}), which is ${price.pct} percent less than the same packages ordered one by one. Your quote confirms the final price.` : 'You send one brief, answer our questions once, and the pieces are planned together so names, dates, tone and details match. You get one quote and one payment.'],
+    [price ? `How much does the ${b.name} bundle cost?` : 'Why order a bundle instead of separate services?', price ? `${fmt(price.usdB, price.sym)}, which is ${price.pct} percent less than the same packages ordered one by one. Your quote confirms the final price.` : 'You send one brief, answer our questions once, and the pieces are planned together so names, dates, tone and details match. You get one quote and one payment.'],
   ];
   return [
     [`What is in the ${b.name} bundle?`, `${names.join(', ')}. We plan and deliver them as one engagement with one point of contact.`],
@@ -243,7 +243,7 @@ function businessForm(b) {
 function priceBox(b, price) {
   if (b.kind !== 'you') return `<div class="bn-price"><div class="big">Fixed quote after a scoping call</div><p>One scope, one quote and one team for every part of the bundle. Shared discovery and setup make it cheaper than buying the services separately.</p></div>`;
   if (!price) return `<div class="bn-price"><div class="big">One brief, one quote, one payment</div><p>Your quote covers every service in the bundle, with delivery dates and secure payment options.</p></div>`;
-  return `<div class="bn-price"><div class="big">${fmt(price.usdB, price.sym)}<s>${fmt(price.usd, price.sym)}</s></div><p>${fmt(price.inrB, price.lsym)} instead of ${fmt(price.inr, price.lsym)} for customers in ${esc(price.country)}. You save ${price.pct} percent compared with ordering these packages one by one. Your quote confirms the price and delivery dates.</p></div>`;
+  return `<div class="bn-price"><div class="big">${fmt(price.usdB, price.sym)}<s>${fmt(price.usd, price.sym)}</s></div><p>You save ${price.pct} percent compared with ordering these packages one by one. Your quote confirms the price and delivery dates.</p></div>`;
 }
 
 function bundleCard(b, extra = '') {

@@ -1,0 +1,337 @@
+{
+  "_readme": "Free email-gated kits (lead magnets), one per Studio life-moment collection. Built by scripts/build-free-kits.mjs into /free-kits, /free-kits/<slug> (landing + form) and /free-kits/<slug>/download (noindex thank-you page), plus a capture block on /studio/for/<collection> and on the matching Studio offer page. Files live in free-kits/files/ (PDFs rendered by scripts/free-kits/render-pdfs.mjs from this file; CSVs written by the build). No prices here: the build pulls 'from' prices from prices.json. Each kit nudges to ONE Studio offer (offer). The follow-up email copy is private and lives in project files, not here.",
+  "kits": [
+    {
+      "slug": "holiday-greetings-and-new-year-reset-kit",
+      "collection": "holidays-and-new-year",
+      "offer": "occasion-videos",
+      "name": "Holiday greetings and New Year reset kit",
+      "tag": "Holidays",
+      "title": "Free Holiday Greetings Prompts and New Year Reset Checklist",
+      "description": "Free kit: AI prompts for holiday and New Year messages in any language, gift ideas, and a one-page New Year life admin reset checklist. PDF, instant download.",
+      "h1": "Free holiday greetings and New Year reset kit",
+      "lead": "Prompts that write warm holiday and New Year messages in any language, a gift-idea helper, and a one-page checklist to start January with your paperwork, passwords and plans in order.",
+      "short": "This free kit gives you copy-and-paste AI prompts for holiday and New Year greetings (Christmas, Hanukkah, Kwanzaa, Lunar New Year, Diwali or any festival, in any language), a prompt that suggests personal gift ideas, and a one-page New Year life admin reset checklist. Enter your email and download the PDF straight away.",
+      "sections": [
+        { "h": "Greetings for every festival", "kind": "prompts", "items": [
+          "Write a warm holiday message for [who: family / team / clients] for [festival]. Under 50 words. Mention [one thing from this year]. Then give a version in [language].",
+          "Write three short New Year wishes for a group chat: one funny, one heartfelt, one simple. No clichés.",
+          "Turn these notes about our year into a short family newsletter of under 200 words: [paste notes].",
+          "Write the on-screen text for a 30-second holiday video made from our photos: 6 short lines, the last one a wish for [year]."
+        ] },
+        { "h": "Gifts that feel personal", "kind": "prompts", "items": [
+          "Suggest 10 gift ideas for [person, age, interests] under [budget] that can be delivered digitally or made from photos. Explain why each fits.",
+          "Write a short gift card note for [person] that mentions [shared memory]. Under 40 words."
+        ] },
+        { "h": "New Year life admin reset", "kind": "checklist", "items": [
+          "List every subscription and cancel the ones you no longer use",
+          "Update passwords on email and banking; turn on two-step sign-in",
+          "Gather last year's tax, salary and receipt documents in one folder",
+          "Check passport, visa and ID expiry dates",
+          "Review insurance renewals and emergency contacts",
+          "Back up phone photos to two places",
+          "Set three goals for the year and one first step for each",
+          "Book the year's important dates: birthdays, renewals, check-ups"
+        ] }
+      ],
+      "csv": null,
+      "faq": [
+        ["Is the kit really free?", "Yes. Enter your email and the download page opens straight away. There is nothing to buy."],
+        ["Which festivals does it cover?", "Any. The prompts ask you to name the festival and the language, so they work for Christmas, Hanukkah, Kwanzaa, Lunar New Year, Diwali, Eid, Nowruz or a plain New Year."],
+        ["Can you make the greeting for me?", "Yes. Our Reel Moments service turns your photos into a personalised holiday or New Year video greeting, and a person reviews it before it reaches you."]
+      ]
+    },
+    {
+      "slug": "wedding-planning-starter-kit",
+      "collection": "weddings-and-celebrations",
+      "offer": "occasion-videos",
+      "name": "Wedding planning starter kit",
+      "tag": "Weddings",
+      "title": "Free Wedding Planning Kit: Checklist, Guest Messages, Budget",
+      "description": "Free wedding kit: AI prompts for save-the-dates, invites, reminders and thank-yous in any language, a 12-month checklist and a guest and budget sheet.",
+      "h1": "Free wedding planning starter kit",
+      "lead": "Guest message prompts for every stage, from save-the-date to thank-you, a month-by-month planning checklist and a simple guest list and budget sheet you can open in Excel or Google Sheets.",
+      "short": "This free kit gives couples and families copy-and-paste AI prompts for save-the-dates, invitations, reminders and thank-you messages in any language, a 12-month wedding planning checklist and a guest list and budget sheet (CSV for Excel, Google Sheets or Numbers). Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Save-the-date and invite", "kind": "prompts", "items": [
+          "Write a warm WhatsApp save-the-date for [names] getting married on [date] in [city]. Under 50 words. Then give a version in [language].",
+          "Write an invitation message for [event] on [date] at [time], [venue], with RSVP by [date] to [contact]. Formal / friendly tone."
+        ] },
+        { "h": "Reminders and logistics", "kind": "prompts", "items": [
+          "Write a reminder message for guests one week before [event] with dress code [x], parking [x] and timings [x].",
+          "Write a short message telling out-of-town guests about hotel options and transport: [details]."
+        ] },
+        { "h": "Thank-you", "kind": "prompts", "items": [
+          "Write a heartfelt thank-you message to guests after our wedding. Under 60 words. Mention [one shared moment].",
+          "Write a personal thank-you note to [name] for [gift or help]."
+        ] },
+        { "h": "12-month planning checklist", "kind": "checklist", "items": [
+          "12 months: set the budget, guest count and date range",
+          "10 months: book the venue and the officiant",
+          "9 months: book photographer, caterer and music",
+          "8 months: send save-the-dates (a video save-the-date works well on WhatsApp)",
+          "6 months: outfits, rings, travel and rooms for guests",
+          "4 months: send invitations and set the RSVP date",
+          "2 months: finalise menu, seating and the run of the day",
+          "1 month: confirm every vendor in writing; write speeches and vows",
+          "1 week: send guest reminders; pack an emergency kit",
+          "After: thank-you messages within a month"
+        ] }
+      ],
+      "csv": { "file": "wedding-guest-and-budget-sheet.csv", "header": ["Sheet", "Name or item", "Side or category", "Phone or email", "RSVP or status", "Number attending", "Estimate", "Actual", "Paid", "Notes"], "rows": [
+        ["Guests", "", "", "", "Invited", "", "", "", "", ""],
+        ["Budget", "Venue", "Venue", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Catering", "Food and drink", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Photography and video", "Photo", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Invitations and save-the-dates", "Stationery", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Outfits", "Outfits", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Music", "Entertainment", "", "Quote", "", "", "", "", ""],
+        ["Budget", "Contingency (about one tenth)", "Other", "", "", "", "", "", "", ""]
+      ] },
+      "faq": [
+        ["Is the wedding kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Does it work for multi-event or multi-language weddings?", "Yes. Each prompt asks for the event and the language, so you can make versions for every function and every side of the family."],
+        ["Can you make our video invite?", "Yes. Our Reel Moments service turns your photos into a video save-the-date or invite, in the languages you need, and a person reviews it before it reaches you."]
+      ]
+    },
+    {
+      "slug": "job-hunt-kit",
+      "collection": "job-seekers",
+      "offer": "career-makeover",
+      "name": "Job hunt kit",
+      "tag": "Careers",
+      "title": "Free Job Hunt Kit: AI Prompts for CVs, Interviews, Tracker",
+      "description": "Free job hunt kit: AI prompts to tailor your CV, write cover letters, practise interviews and follow up, plus an application tracker for Excel or Sheets.",
+      "h1": "Free job hunt kit",
+      "lead": "Prompts that tailor your CV to each job ad without inventing anything, draft cover letters, run a practice interview and write follow-ups, plus an application tracker so nothing slips.",
+      "short": "This free kit gives job seekers anywhere copy-and-paste AI prompts to tailor a CV or resume to each job ad, write short cover letters, practise interviews with STAR answers and send follow-ups, plus an application tracker (CSV for Excel, Google Sheets or Numbers). Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Tailor your CV or resume", "kind": "prompts", "items": [
+          "Here is a job ad: [paste]. Here is my resume: [paste]. List the 8 skills and keywords the ad asks for most, and show which ones my resume already proves and which are missing. Do not invent experience.",
+          "Rewrite these 3 resume bullet points so each starts with an action verb and ends with a result. Keep every fact true: [paste bullets].",
+          "I am applying in [country]. What resume format, length and personal details do employers there usually expect?"
+        ] },
+        { "h": "Cover letters", "kind": "prompts", "items": [
+          "Write a cover letter of under 250 words for [role] at [company], using these two achievements: [paste]. Plain, confident tone, no clichés.",
+          "Make this cover letter shorter and more specific to the job ad: [paste both]."
+        ] },
+        { "h": "Interviews", "kind": "prompts", "items": [
+          "Act as an interviewer for [role]. Ask me one question at a time, wait for my answer, then give me feedback on structure and evidence.",
+          "Turn this story into a STAR answer of under 2 minutes spoken: [paste].",
+          "What are 5 likely questions for [role] in [industry], and what would a strong answer show?"
+        ] },
+        { "h": "Follow-up", "kind": "prompts", "items": [
+          "Write a short thank-you email after my interview with [name] for [role]. Mention [one topic we discussed].",
+          "Write a polite follow-up email: I applied for [role] on [date] and have not heard back."
+        ] }
+      ],
+      "csv": { "file": "job-application-tracker.csv", "header": ["Company", "Role", "Location or remote", "Link to job ad", "Date applied", "Stage", "Contact", "Next step", "Next step date", "Notes"], "rows": [
+        ["Example Co (replace)", "Role title", "Remote", "https://", "", "Applied", "", "Follow up", "", "Stages: Saved, Applied, Interview, Offer, Closed"]
+      ] },
+      "faq": [
+        ["Is the job hunt kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Will the prompts make things up on my CV?", "They are written to stop that: each one tells the AI to keep every fact true. Always read the answer and keep only what is true for you."],
+        ["Can you rewrite my CV for me?", "Yes. Our Career Reboot service tailors your CV, cover letter and profile to the roles you want, and a person reviews every document."]
+      ]
+    },
+    {
+      "slug": "exam-study-kit",
+      "collection": "students-and-parents",
+      "offer": "study-packs",
+      "name": "Exam study kit",
+      "tag": "Students",
+      "title": "Free Exam Study Kit: AI Study Prompts and Weekly Planner",
+      "description": "Free exam study kit: AI prompts to understand topics, practise questions and make flashcards, plus a weekly revision planner for Excel or Google Sheets.",
+      "h1": "Free exam study kit",
+      "lead": "Prompts that explain hard topics, quiz you one question at a time and turn notes into flashcards, plus a weekly revision planner that puts weak topics first.",
+      "short": "This free kit gives students and parents copy-and-paste AI prompts to understand a topic, practise exam-style questions, make flashcards and build a revision plan, plus a weekly study planner (CSV for Excel, Google Sheets or Numbers). It works for any exam board or country. Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Understand a topic", "kind": "prompts", "items": [
+          "Explain [topic] to me as if I am in [year/grade], in 5 short steps, then give me one example.",
+          "I do not understand this part of my notes: [paste]. Explain it a different way and ask me a question to check I got it."
+        ] },
+        { "h": "Practise", "kind": "prompts", "items": [
+          "Give me 10 practice questions on [topic] in the style of [exam board/exam], one at a time. Wait for my answer, then mark it and explain.",
+          "Make 15 flashcards (question on one side, answer on the other) from these notes: [paste].",
+          "What are the most common mistakes students make on [topic]?"
+        ] },
+        { "h": "Plan", "kind": "prompts", "items": [
+          "My exams: [list with dates]. I can study [hours] a day. Make a weekly revision plan that covers weak topics first: [list].",
+          "I have [days] left before [exam]. What should I prioritise, and what can I skip safely?"
+        ] },
+        { "h": "Good habits", "kind": "checklist", "items": [
+          "Use AI to understand and practise, never to do graded work for you",
+          "Follow your school or exam board rules on AI",
+          "Check answers against your textbook or teacher's notes",
+          "Study in 25 to 50 minute blocks with short breaks",
+          "Revisit each topic a few days later, then a week later"
+        ] }
+      ],
+      "csv": { "file": "weekly-study-planner.csv", "header": ["Day", "Block 1", "Block 2", "Block 3", "Block 4", "Break or rest", "Done?"], "rows": [
+        ["Monday", "", "", "", "", "", ""], ["Tuesday", "", "", "", "", "", ""], ["Wednesday", "", "", "", "", "", ""], ["Thursday", "", "", "", "", "", ""], ["Friday", "", "", "", "", "", ""], ["Saturday", "", "", "", "", "", ""], ["Sunday", "Rest or light review", "", "", "", "", ""]
+      ] },
+      "faq": [
+        ["Is the study kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Is using AI to study allowed?", "Rules differ by school and exam board, so check yours. The prompts are for understanding and practice, not for doing graded work."],
+        ["Can you make a study pack for a specific exam?", "Yes. Our Exam Ready service builds a study plan, summaries, flashcards and practice questions for your syllabus and dates, reviewed by a person."]
+      ]
+    },
+    {
+      "slug": "family-digital-safety-kit",
+      "collection": "families-and-home",
+      "offer": "family-digital-safety",
+      "name": "Family digital safety kit",
+      "tag": "Families",
+      "title": "Free Family Digital Safety Checklist and AI Scam Guide",
+      "description": "Free family digital safety kit: a checklist for passwords, two-step sign-in, kids' devices and voice clone scams, plus AI prompts to explain it to family.",
+      "h1": "Free family digital safety kit",
+      "lead": "A one-page checklist to protect the whole family's accounts and devices, a plan against AI voice clone and fake-message scams, and prompts that explain it all to parents and children.",
+      "short": "This free kit gives families a one-page digital safety checklist (passwords, two-step sign-in, phone and app settings, children's devices, backups) and a simple plan against AI voice clone and fake-message scams, plus AI prompts that explain each step to older parents and children. Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Family safety checklist", "kind": "checklist", "items": [
+          "Use a password manager and a different password for every important account",
+          "Turn on two-step sign-in for email, banking and social accounts",
+          "Agree a family safe word to check any urgent call or voice note asking for money",
+          "Hang up and call back on a saved number if someone 'from the bank' calls",
+          "Update phones, tablets and computers automatically",
+          "Set age-appropriate controls on children's devices and app stores",
+          "Review what each family member shares publicly on social media",
+          "Back up photos and documents to two places",
+          "Write down who to call if an account is hacked"
+        ] },
+        { "h": "Explain it to the family", "kind": "prompts", "items": [
+          "Explain what a voice clone scam is to my [parent / grandparent] in simple words, with one example and three things to do if it happens. Under 120 words.",
+          "Write a friendly family group message introducing our new safe word rule. Don't include the word itself.",
+          "Explain to a [age]-year-old why we don't share our address, school or location online, in 5 short sentences."
+        ] },
+        { "h": "Check a suspicious message", "kind": "prompts", "items": [
+          "Here is a message I received: [paste, with personal details removed]. What signs suggest it could be a scam, and what should I do next? Do not click any link."
+        ] }
+      ],
+      "csv": null,
+      "faq": [
+        ["Is the safety kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["What is a family safe word?", "A word only your family knows. If someone calls or sends a voice note in a relative's voice asking for money, ask for the word. Scammers using a cloned voice won't know it."],
+        ["Can you check our family's setup for us?", "Yes. Our Safe Circle service walks through each family member's accounts and devices with you and leaves a written plan, reviewed by a person."]
+      ]
+    },
+    {
+      "slug": "30-day-content-starter-kit",
+      "collection": "creators-and-side-businesses",
+      "offer": "creator-channels",
+      "name": "30-day content starter kit",
+      "tag": "Creators",
+      "title": "Free 30-Day Content Starter Kit: AI Prompts and Calendar",
+      "description": "Free creator kit: AI prompts for content ideas, hooks, scripts and captions, plus a 30-day content calendar for Excel or Google Sheets. Instant download.",
+      "h1": "Free 30-day content starter kit",
+      "lead": "Prompts that find your content pillars, write hooks and short video scripts, and repurpose one idea into five posts, plus a 30-day calendar to keep you posting.",
+      "short": "This free kit gives creators and side businesses copy-and-paste AI prompts to choose content pillars, brainstorm 30 post ideas, write hooks, short video scripts and captions, and repurpose one idea across platforms, plus a 30-day content calendar (CSV for Excel, Google Sheets or Numbers). Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Find your angle", "kind": "prompts", "items": [
+          "I want to post about [topic] for [audience]. Suggest 4 content pillars and 5 post ideas for each. Mark which ideas need me on camera.",
+          "What questions do [audience] ask most about [topic]? List 20, grouped by beginner, intermediate and advanced."
+        ] },
+        { "h": "Write it", "kind": "prompts", "items": [
+          "Write 10 opening hooks (under 12 words) for a short video about [idea]. No clickbait, no false claims.",
+          "Write a 30-second vertical video script about [idea]: hook, 3 points, one call to action. Include on-screen text.",
+          "Write an Instagram caption (60 to 120 words) and 5 relevant hashtags for this post: [paste idea]."
+        ] },
+        { "h": "Repurpose", "kind": "prompts", "items": [
+          "Turn this video script into a LinkedIn post, an X post under 270 characters, a carousel outline of 6 slides and a newsletter paragraph: [paste]."
+        ] },
+        { "h": "Before you post", "kind": "checklist", "items": [
+          "Use only music, images and clips you have the rights to",
+          "Label sponsored posts and affiliate links clearly",
+          "Fact-check any number or claim",
+          "Post at a steady rhythm you can keep for 30 days"
+        ] }
+      ],
+      "csv": { "file": "30-day-content-calendar.csv", "header": ["Day", "Date", "Platform", "Pillar", "Idea", "Hook", "Format", "Status", "Link once posted"], "rows": [
+        ["1", "", "", "", "", "", "Short video", "Idea", ""], ["2", "", "", "", "", "", "Carousel", "Idea", ""], ["3", "", "", "", "", "", "Text post", "Idea", ""], ["4", "", "", "", "", "", "", "", ""], ["5", "", "", "", "", "", "", "", ""], ["6", "", "", "", "", "", "", "", ""], ["7", "Review week 1", "", "", "", "", "", "", ""], ["8", "", "", "", "", "", "", "", ""], ["9", "", "", "", "", "", "", "", ""], ["10", "", "", "", "", "", "", "", ""], ["11", "", "", "", "", "", "", "", ""], ["12", "", "", "", "", "", "", "", ""], ["13", "", "", "", "", "", "", "", ""], ["14", "Review week 2", "", "", "", "", "", "", ""], ["15", "", "", "", "", "", "", "", ""], ["16", "", "", "", "", "", "", "", ""], ["17", "", "", "", "", "", "", "", ""], ["18", "", "", "", "", "", "", "", ""], ["19", "", "", "", "", "", "", "", ""], ["20", "", "", "", "", "", "", "", ""], ["21", "Review week 3", "", "", "", "", "", "", ""], ["22", "", "", "", "", "", "", "", ""], ["23", "", "", "", "", "", "", "", ""], ["24", "", "", "", "", "", "", "", ""], ["25", "", "", "", "", "", "", "", ""], ["26", "", "", "", "", "", "", "", ""], ["27", "", "", "", "", "", "", "", ""], ["28", "Review week 4", "", "", "", "", "", "", ""], ["29", "", "", "", "", "", "", "", ""], ["30", "Plan next month", "", "", "", "", "", "", ""]
+      ] },
+      "faq": [
+        ["Is the content kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Which platforms does it cover?", "Any: Instagram, TikTok, YouTube Shorts, LinkedIn, X, Pinterest or a newsletter. The repurposing prompt turns one idea into several formats."],
+        ["Can you set up and run the channel for me?", "Yes. Our Creator Start service sets up your channel, content plan and first posts, and a person reviews everything."]
+      ]
+    },
+    {
+      "slug": "moving-abroad-checklist-kit",
+      "collection": "moving-abroad",
+      "offer": "research-reports",
+      "name": "Moving abroad checklist kit",
+      "tag": "Moving abroad",
+      "title": "Free Moving Abroad Checklist and AI Research Prompts",
+      "description": "Free moving abroad kit: a 90-day relocation checklist and AI prompts to compare cities, costs, visas, schools and healthcare for any country. PDF download.",
+      "h1": "Free moving abroad checklist kit",
+      "lead": "A 90-day relocation checklist and research prompts to compare cities, living costs, visas, schools and healthcare, with a reminder to check every answer against official sources.",
+      "short": "This free kit gives anyone moving or living abroad a 90-day relocation checklist (documents, money, housing, health, school and the first week) and AI research prompts to compare cities, living costs, visa routes, schools and healthcare for any country, plus a move tracker (CSV). Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Research prompts", "kind": "prompts", "items": [
+          "Compare [city A] and [city B] for a [single person / family with children aged x] working as [job]: rent, transport, safety, schools and climate. Say where the information comes from and what I should verify.",
+          "What visa or residence routes might fit a [nationality] citizen moving to [country] to [work / study / join family]? List official government pages I should read. This is not legal advice.",
+          "Make a monthly budget for living in [city] on [income], with rent, utilities, food, transport and health insurance. Mark which numbers are estimates.",
+          "What should a newcomer to [country] know about opening a bank account, getting a phone number and registering with a doctor?"
+        ] },
+        { "h": "90-day relocation checklist", "kind": "checklist", "items": [
+          "90 days: check passport validity and the visa or permit you need on official sites",
+          "90 days: collect birth, marriage, degree and medical records; get translations if needed",
+          "60 days: give notice on your home, utilities and contracts",
+          "60 days: research neighbourhoods and short-term housing",
+          "45 days: arrange international money transfer and tell your bank",
+          "30 days: book flights and shipping; check pet and customs rules",
+          "30 days: get health insurance that starts on arrival",
+          "14 days: back up and scan every important document",
+          "Week 1 there: register your address, get a local SIM, open a bank account",
+          "Month 1 there: register with a doctor and, if needed, schools"
+        ] }
+      ],
+      "csv": { "file": "moving-abroad-tracker.csv", "header": ["Task", "Category", "Due date", "Official link or source", "Status", "Cost", "Notes"], "rows": [
+        ["Check visa or permit route", "Documents", "", "", "To do", "", ""], ["Passport validity", "Documents", "", "", "To do", "", ""], ["Housing for first month", "Housing", "", "", "To do", "", ""], ["Health insurance", "Health", "", "", "To do", "", ""], ["Money transfer set-up", "Money", "", "", "To do", "", ""], ["Flights and shipping", "Travel", "", "", "To do", "", ""]
+      ] },
+      "faq": [
+        ["Is the moving abroad kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Is this immigration advice?", "No. The prompts help you research and prepare questions. Always check visa and residence rules on official government sites or with a licensed adviser."],
+        ["Can you research our move for us?", "Yes. Our Deep Dive service writes a personal research report comparing cities, costs, schools and practical steps, with sources, reviewed by a person."]
+      ]
+    },
+    {
+      "slug": "freelancer-client-and-money-kit",
+      "collection": "freelancers-and-gig-workers",
+      "offer": "freelancer-client-kit",
+      "name": "Freelancer client and money kit",
+      "tag": "Freelancers",
+      "title": "Free Freelancer Kit: Proposal Prompts and Income Tracker",
+      "description": "Free freelancer kit: AI prompts for profiles, proposals, rate conversations and late-payment emails, plus an income and expense tracker for any currency.",
+      "h1": "Free freelancer client and money kit",
+      "lead": "Prompts for a sharper profile, proposals that win, polite rate and late-payment emails, plus an income and expense tracker that works in any currency.",
+      "short": "This free kit gives freelancers and gig workers anywhere copy-and-paste AI prompts to write a profile, tailor proposals to each job post, discuss rates and chase late payments politely, plus an income and expense tracker (CSV for Excel, Google Sheets or Numbers) that works in any currency. Enter your email and download it straight away.",
+      "sections": [
+        { "h": "Win clients", "kind": "prompts", "items": [
+          "Rewrite my freelancer profile for [platform] so the first two lines say who I help and the result I deliver. Keep every fact true: [paste profile].",
+          "Here is a job post: [paste]. Write a proposal of under 150 words that opens with their problem, shows one relevant example of my work and ends with one question.",
+          "Suggest three fixed-scope packages for my [service], with what each includes and the delivery time. Leave the prices blank for me to set."
+        ] },
+        { "h": "Money conversations", "kind": "prompts", "items": [
+          "Write a friendly message telling a regular client my rate changes from [date], with one sentence on why.",
+          "Write a polite payment reminder for invoice [number], due [date]. Then a firmer second reminder for 14 days later."
+        ] },
+        { "h": "Money habits", "kind": "checklist", "items": [
+          "Log every payment the day it arrives, with the platform fee",
+          "Keep receipts for work expenses in one folder",
+          "Set aside a share of each payment for tax, following your country's rules",
+          "Send invoices the day work is approved",
+          "Review income and expenses every month"
+        ] }
+      ],
+      "csv": { "file": "freelance-income-and-expense-tracker.csv", "header": ["Date", "Type (income or expense)", "Client or supplier", "Platform", "Description", "Currency", "Gross amount", "Fees", "Net amount", "Invoice number", "Paid?", "Notes"], "rows": [
+        ["", "Income", "", "", "", "USD", "", "", "", "", "", "Net = gross minus fees"]
+      ] },
+      "faq": [
+        ["Is the freelancer kit free?", "Yes. Enter your email and the download page opens straight away."],
+        ["Does it work on any platform?", "Yes. The prompts work for Upwork, Fiverr, Freelancer, Toptal, local platforms or direct clients, in any currency."],
+        ["Can you build my profile and proposals for me?", "Yes. Our Client Ready service writes your profile, packages and proposal templates, reviewed by a person."]
+      ]
+    }
+  ]
+}

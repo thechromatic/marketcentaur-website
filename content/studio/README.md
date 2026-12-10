@@ -22,8 +22,9 @@ node scripts/seo/audit.mjs
 
 Studio is the one place the site shows prices (owner decision, 6 Dec 2026; B2B work still says
 "fixed quote after a scoping call"). `prices.json` holds a US dollar list price and an India rupee
-price for every offer and package, plus the express-delivery and multi-service rules. The build shows
-them on package cards ("From" on hub and home cards), in the Offer JSON-LD and in llms.txt, and stops
+price for every offer and package, plus the express-delivery and multi-service rules. The site shows
+only the global US dollar price (owner decision, 9 Dec 2026: no separate India or INR prices in any
+content); the rupee price is kept for quotes only. The build shows the USD price on package cards ("From" on hub and home cards), in the Offer JSON-LD and in llms.txt, and stops
 if any package lacks a price. Never type prices into `offers.json`, `packages.json` or
 `collections.json`: the script stops on a currency amount or a "% off" there.
 
@@ -80,3 +81,19 @@ exists (sum of the package prices less its `bundle.percent`). Business and "both
 Studio bundle briefs reach the Studio quotes scenario with Offer ID `bundle-<id>` and Package "Bundle";
 keep a Prices sheet row per Studio bundle. Every bundle needs a two-word brand name that doesn't clash with
 `content/names.json` (the build checks). The 7 catalog bundles in `content/catalog/extras.json` also have pages here.
+
+## Free kits (lead magnets)
+
+`free-kits.json` holds one free, email-gated kit per life-moment collection (prompt pack + checklist PDF,
+most with a CSV sheet). Each kit nudges to ONE Studio offer. `node scripts/build-free-kits.mjs` (run after
+`build-bundles.mjs`; the nightly Build Insights workflow runs it) builds `/free-kits`, `/free-kits/<slug>` and
+the noindex `/free-kits/<slug>/download` pages, writes the CSVs, and adds an inline form to the matching
+`/studio/for/<collection>` page, a pointer on the offer page and a strip on the Studio hub (between
+`free-kits:start/end` markers). After changing a kit's sections, re-render its PDF with
+`node scripts/free-kits/render-pdfs.mjs [slug]`. The form posts as `free-kit` with `request_type`
+"Free kit: <name>", `kit`, `nudge_offer` and an unticked `nurture_opt_in`; only people who tick it get the
+three follow-up emails (copy kept in project files, not in this public repo). No prices in the JSON.
+Follow-up emails: `content/studio/free-kit-emails.md` → `node scripts/free-kits/build-emails.mjs` → `free-kits/emails.json`.
+The Make "MarketCentaur website leads" scenario reads that file for opted-in sign-ups, sends email 1 through Brevo
+and schedules emails 2 and 3 (day 1 and day 3; Brevo schedules at most 72 hours ahead). `/unsubscribe` (noindex)
+posts as form `unsubscribe`, and the same scenario blocks the contact in Brevo and cancels scheduled emails.
