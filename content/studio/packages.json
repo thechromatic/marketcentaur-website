@@ -1339,6 +1339,72 @@
         }
       ]
     },
+    "ai-headshots": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A fresh LinkedIn and CV photo",
+          "includes": [
+            "20 reviewed headshots in one style",
+            "Two background choices",
+            "Sizes for LinkedIn, CV and email signature",
+            "One free redo of the set"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Job seekers and freelancers who need a few looks",
+          "includes": [
+            "50 reviewed headshots",
+            "Four outfit and background combinations",
+            "Two favourites hand-retouched",
+            "A LinkedIn banner to match",
+            "One free redo of the set"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Founders, consultants, speakers and authors",
+          "includes": [
+            "100 reviewed headshots",
+            "Eight looks, from corporate to creative",
+            "Five favourites hand-retouched",
+            "Versions for website, speaker bio and social profiles",
+            "One free redo of the set"
+          ],
+          "delivery": "4 to 5 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "LinkedIn and job search edition",
+          "for": "Job seekers and anyone updating LinkedIn",
+          "changes": "Corporate and smart-casual looks that suit your industry and target country, cropped for LinkedIn and CVs."
+        },
+        {
+          "name": "Founder and consultant edition",
+          "for": "Freelancers, consultants and small business owners",
+          "changes": "Approachable looks for your website, proposals and pitch decks, with a wide crop that leaves room for text."
+        },
+        {
+          "name": "Speaker and author edition",
+          "for": "Speakers, authors, coaches and podcast hosts",
+          "changes": "Bio-ready portraits in portrait and landscape crops for event pages, book jackets and show art."
+        },
+        {
+          "name": "Graduate edition",
+          "for": "Students and recent graduates",
+          "changes": "A clean, simple look for your first LinkedIn profile, CV and graduate scheme applications."
+        },
+        {
+          "name": "Creative edition",
+          "for": "Designers, creators and people in creative fields",
+          "changes": "Colour backdrops and relaxed styling that still look professional on LinkedIn and portfolio sites."
+        }
+      ]
+    },
     "work-ai-kit": {
       "packages": [
         {
