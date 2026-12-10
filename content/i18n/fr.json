@@ -35,7 +35,9 @@
       "study-abroad-applications": ["Accompagnement pour étudier à l'étranger", "Coaching pour la lettre de motivation, sélection d'universités, CV académique, notes pour vos recommandants et dossiers de bourse."],
       "life-story-books": ["Livres de souvenirs de vie", "Des questions chaque semaine, répondues par message vocal ou appel, mises en forme en mémoires avec photos : fichier prêt à imprimer et e-book."],
       "kids-storybooks": ["Livres pour enfants personnalisés", "Des histoires illustrées dont votre enfant est le héros, dans votre langue : livre prêt à imprimer, e-book et vidéo lue en option."],
-      "ai-headshots": ["Portraits professionnels par IA", "Des portraits de studio pour LinkedIn, votre CV et votre site, créés à partir de vos propres photos et vérifiés par une personne."]
+      "ai-headshots": ["Portraits professionnels par IA", "Des portraits de studio pour LinkedIn, votre CV et votre site, créés à partir de vos propres photos et vérifiés par une personne."],
+      "work-ai-kit": ["Kit IA pour votre métier", "Prompts, méthodes pas à pas et fiche d'usage sûr pour votre poste et votre secteur, configurés dans l'outil d'IA autorisé par votre employeur."],
+      "promotion-pack": ["Pack promotion et entretien annuel", "Auto-évaluation, dossier de promotion et script pour demander une augmentation, fondés sur vos vrais résultats et des données salariales publiques."]
     }
   },
   "local": {

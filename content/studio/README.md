@@ -97,3 +97,11 @@ Follow-up emails: `content/studio/free-kit-emails.md` → `node scripts/free-kit
 The Make "MarketCentaur website leads" scenario reads that file for opted-in sign-ups, sends email 1 through Brevo
 and schedules emails 2 and 3 (day 1 and day 3; Brevo schedules at most 72 hours ahead). `/unsubscribe` (noindex)
 posts as form `unsubscribe`, and the same scenario blocks the contact in Brevo and cancels scheduled emails.
+
+## Employee offers (At work)
+
+`work-ai-kit` (Role Ready) and `promotion-pack` (Next Rung) are for employees paying from their own pocket, with an
+optional request note for their employer. `/studio/for/at-work` groups them with AI coaching and certificate study
+plans; the `career-climb` bundle pairs them. `at-work.json` maps each industry page to a work-kit edition, and
+`scripts/build-bundles.mjs` adds a "For people who work here" block to every `industries/<slug>.html` (between
+`at-work:start/end` markers). A new industry page gets the general links until it is added to `at-work.json`.
