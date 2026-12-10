@@ -26,6 +26,7 @@
     "trip-plans": { "Essential": [39, 1299], "Signature": [99, 3499], "Complete": [199, 6999] },
     "study-abroad-applications": { "Essential": [149, 4999], "Signature": [349, 11999], "Complete": [699, 23999] },
     "life-story-books": { "Essential": [149, 4999], "Signature": [399, 13999], "Complete": [899, 29999] },
-    "kids-storybooks": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] }
+    "kids-storybooks": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] },
+    "ai-headshots": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] }
   }
 }

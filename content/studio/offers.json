@@ -2299,6 +2299,121 @@
           "Stories are written for ages 2 to 9. Tell us your child's age and reading level and we pitch the words to fit."
         ]
       ]
+    },
+    {
+      "id": "ai-headshots",
+      "name": "AI headshots",
+      "short": "AI headshots",
+      "tag": "Profiles",
+      "headline": "Professional headshots made from your own photos, checked by a person",
+      "title": "AI Headshots From Your Own Photos, Reviewed by a Person",
+      "description": "Professional AI headshots for LinkedIn, CVs, websites and speaker bios, made from your own photos and checked by a person before delivery. Send a brief for a quote.",
+      "lead": "Send 10 to 15 recent photos of yourself. We make studio-style headshots in the outfits and backgrounds you choose, a person removes any that don't look like you, and you get a set sized for LinkedIn, your CV, your website and email signature.",
+      "card": "Studio-style headshots for LinkedIn, CVs and websites, made from your own photos and checked by a person.",
+      "gets": [
+        "Professional headshots in the outfits and backgrounds you choose",
+        "Every image checked by a person; any that don't look like you are left out",
+        "Sizes ready for LinkedIn, CVs, websites, email signatures and speaker bios",
+        "Hand-retouched favourites on Signature and Complete",
+        "A free redo of the first set if it isn't right",
+        "Optional: a matching LinkedIn headline and About section from our career makeover"
+      ],
+      "goodFor": [
+        "Job seekers and anyone updating LinkedIn or a CV",
+        "Freelancers, consultants and founders who need a website or proposal photo",
+        "Speakers, authors and coaches who need a bio photo",
+        "Remote workers who can't get to a photographer"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us where the photos will be used and the look you want, and share 10 to 15 recent photos in a folder."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery time and secure payment options."
+        ],
+        [
+          "Choose your favourites",
+          "We send a reviewed set, you pick your favourites, and we deliver the final sizes."
+        ]
+      ],
+      "needs": "10 to 15 recent photos of only you (different angles and lighting, no sunglasses or heavy filters), where you'll use the headshots, and the style you like. You must be 18 or over and the person in the photos.",
+      "fields": [
+        {
+          "name": "headshot_use",
+          "label": "Where will you use them?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "LinkedIn",
+            "CV or resume",
+            "Website or proposals",
+            "Speaker or author bio",
+            "Social media",
+            "Team or company page"
+          ]
+        },
+        {
+          "name": "headshot_style",
+          "label": "Style",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Corporate (suit or blazer, plain background)",
+            "Smart casual (office or outdoor background)",
+            "Creative (colour backdrop)",
+            "A mix, please suggest"
+          ]
+        },
+        {
+          "name": "headshot_consent",
+          "label": "Whose photos are these?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Mine, and I am 18 or over"
+          ]
+        },
+        {
+          "name": "media_link",
+          "label": "Link to 10 to 15 photos",
+          "type": "url",
+          "required": true,
+          "placeholder": "Google Drive, OneDrive, Dropbox or iCloud link"
+        },
+        {
+          "name": "headshot_notes",
+          "label": "Anything we should know?",
+          "type": "textarea",
+          "placeholder": "e.g. glasses on, keep my natural hair, avoid red, industry dress code"
+        }
+      ],
+      "faq": [
+        [
+          "Will the headshots look like me?",
+          "We work from your own recent photos and change the outfit, background and lighting, not your face. A person checks every image and leaves out any that don't look like you, and the first set gets a free redo if it isn't right."
+        ],
+        [
+          "Can I order headshots for someone else?",
+          "No. To protect people's likeness we only make headshots of the person who sends the photos, and only for adults."
+        ],
+        [
+          "Can I use AI headshots on dating apps or for official documents?",
+          "Not for documents: passports, visas and ID cards need real photos taken to their rules. Some dating and casting sites also ask for unedited photos, so check their rules first. For LinkedIn, CVs, websites and bios they work well."
+        ],
+        [
+          "What happens to my photos?",
+          "We use them only to make your headshots, as set out in our privacy policy."
+        ],
+        [
+          "Can you do headshots for a whole team?",
+          "Yes. Teams get matching backgrounds and outfits so the company page looks consistent. Send a brief through our contact page and we'll quote after a short call."
+        ]
+      ],
+      "forTeams": [
+        "linkedin-makeover"
+      ]
     }
   ]
 }
