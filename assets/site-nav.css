@@ -117,7 +117,6 @@ html body footer.footer.mc-footer{display:grid;grid-template-columns:minmax(220p
 .mc-search-btn:hover{border-color:var(--accent,#19D3FF);color:var(--accent,#19D3FF)}
 .mc-search-btn:focus-visible{outline:2px solid var(--accent,#19D3FF);outline-offset:2px}
 .mc-search-label{display:none}
-@media (min-width:1280px){.mc-search-label{display:inline}}
 .mcs{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-start;justify-content:center;padding:9vh 16px 16px;background:rgba(2,12,36,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .mcs[hidden]{display:none}
 .mcs-panel{display:flex;flex-direction:column;width:min(680px,100%);max-height:80vh;max-height:80dvh;background:var(--surface,#071A45);border:1px solid var(--line,#1B3368);border-radius:16px;box-shadow:0 24px 64px rgba(0,0,0,.5);overflow:hidden}
@@ -147,7 +146,33 @@ body.mcs-lock{overflow:hidden}
   .mc-burger{margin-left:0}
   .mc-menu{order:3}
 }
-@media (max-width:999px) and (min-width:400px){.mc-search-label{display:inline}.mc-search-label::after{content:""}}
+@media (max-width:999px) and (min-width:440px){.mc-search-label{display:inline}.mc-search-label::after{content:""}}
+
+/* Header copy of the footer language menu (cloned by language-selector.js, so both list the same languages) */
+.mc-lang{order:3;align-self:center;flex:0 0 auto;margin:0 0 0 8px}
+.mc-lang summary{height:42px;padding:0 12px;border-radius:10px;background:transparent;font-size:14px}
+.mc-lang summary:hover{border-color:var(--accent,#19D3FF);color:var(--accent,#19D3FF)}
+.mc-lang-label{display:none}
+.mc-lang .mcf-lang-panel{z-index:70;top:calc(100% + 8px);bottom:auto;left:auto;right:0;inset-inline-start:auto;inset-inline-end:0;text-align:start}
+.mc-lang .mcf-mt-note{margin:6px 0 0;font-size:12px;color:var(--muted,#A9B6D3)}
+/* Desktop: logo, menu, call-to-action, search and language must fit on one row. The search and
+   language buttons are icons here, and narrower desktops tighten the spacing. */
+@media (min-width:1000px) and (max-width:1199px){
+  .mc-nav{gap:12px}
+  .mc-logo img{width:112px}
+  .mc-menu{gap:12px}
+  .mc-items{gap:0}
+  .mc-top{padding:8px 6px}
+  .mc-cta{padding:11px 12px}
+  .mc-search-btn{margin-left:4px}
+  .mc-lang summary{padding:0 8px}
+}
+@media (max-width:999px){
+  .mc-lang{order:0;position:static;margin:0 8px 0 0}
+  .mc-lang summary{justify-content:center;width:44px;height:44px;padding:0}
+  .mc-lang summary::after{display:none}
+  .mc-lang .mcf-lang-panel{top:64px;left:0;right:0;inset-inline-start:0;inset-inline-end:0;width:auto;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto}
+}
 @media (max-width:560px){.mcs{padding:0}.mcs-panel{width:100%;max-height:100vh;max-height:100dvh;height:100%;border-radius:0;border:0}}
 
 @media (prefers-reduced-motion:reduce){.mc-top,.mc-cta,.mc-caret::before,.mc-burger span,.mca-btn{transition:none}}
