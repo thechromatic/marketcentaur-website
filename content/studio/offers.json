@@ -2301,6 +2301,349 @@
           "Stories are written for ages 2 to 9. Tell us your child's age and reading level and we pitch the words to fit."
         ]
       ]
+    },
+    {
+      "id": "ai-headshots",
+      "name": "AI headshots",
+      "short": "AI headshots",
+      "tag": "Profiles",
+      "headline": "Professional headshots made from your own photos, checked by a person",
+      "title": "AI Headshots From Your Own Photos, Reviewed by a Person",
+      "description": "Professional AI headshots for LinkedIn, CVs, websites and speaker bios, made from your own photos and checked by a person before delivery. Send a brief for a quote.",
+      "lead": "Send 10 to 15 recent photos of yourself. We make studio-style headshots in the outfits and backgrounds you choose, a person removes any that don't look like you, and you get a set sized for LinkedIn, your CV, your website and email signature.",
+      "card": "Studio-style headshots for LinkedIn, CVs and websites, made from your own photos and checked by a person.",
+      "gets": [
+        "Professional headshots in the outfits and backgrounds you choose",
+        "Every image checked by a person; any that don't look like you are left out",
+        "Sizes ready for LinkedIn, CVs, websites, email signatures and speaker bios",
+        "Hand-retouched favourites on Signature and Complete",
+        "A free redo of the first set if it isn't right",
+        "Optional: a matching LinkedIn headline and About section from our career makeover"
+      ],
+      "goodFor": [
+        "Job seekers and anyone updating LinkedIn or a CV",
+        "Freelancers, consultants and founders who need a website or proposal photo",
+        "Speakers, authors and coaches who need a bio photo",
+        "Remote workers who can't get to a photographer"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us where the photos will be used and the look you want, and share 10 to 15 recent photos in a folder."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery time and secure payment options."
+        ],
+        [
+          "Choose your favourites",
+          "We send a reviewed set, you pick your favourites, and we deliver the final sizes."
+        ]
+      ],
+      "needs": "10 to 15 recent photos of only you (different angles and lighting, no sunglasses or heavy filters), where you'll use the headshots, and the style you like. You must be 18 or over and the person in the photos.",
+      "fields": [
+        {
+          "name": "headshot_use",
+          "label": "Where will you use them?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "LinkedIn",
+            "CV or resume",
+            "Website or proposals",
+            "Speaker or author bio",
+            "Social media",
+            "Team or company page"
+          ]
+        },
+        {
+          "name": "headshot_style",
+          "label": "Style",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Corporate (suit or blazer, plain background)",
+            "Smart casual (office or outdoor background)",
+            "Creative (colour backdrop)",
+            "A mix, please suggest"
+          ]
+        },
+        {
+          "name": "headshot_consent",
+          "label": "Whose photos are these?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Mine, and I am 18 or over"
+          ]
+        },
+        {
+          "name": "media_link",
+          "label": "Link to 10 to 15 photos",
+          "type": "url",
+          "required": true,
+          "placeholder": "Google Drive, OneDrive, Dropbox or iCloud link"
+        },
+        {
+          "name": "headshot_notes",
+          "label": "Anything we should know?",
+          "type": "textarea",
+          "placeholder": "e.g. glasses on, keep my natural hair, avoid red, industry dress code"
+        }
+      ],
+      "faq": [
+        [
+          "Will the headshots look like me?",
+          "We work from your own recent photos and change the outfit, background and lighting, not your face. A person checks every image and leaves out any that don't look like you, and the first set gets a free redo if it isn't right."
+        ],
+        [
+          "Can I order headshots for someone else?",
+          "No. To protect people's likeness we only make headshots of the person who sends the photos, and only for adults."
+        ],
+        [
+          "Can I use AI headshots on dating apps or for official documents?",
+          "Not for documents: passports, visas and ID cards need real photos taken to their rules. Some dating and casting sites also ask for unedited photos, so check their rules first. For LinkedIn, CVs, websites and bios they work well."
+        ],
+        [
+          "What happens to my photos?",
+          "We use them only to make your headshots, as set out in our privacy policy."
+        ],
+        [
+          "Can you do headshots for a whole team?",
+          "Yes. Teams get matching backgrounds and outfits so the company page looks consistent. Send a brief through our contact page and we'll quote after a short call."
+        ]
+      ],
+      "forTeams": [
+        "linkedin-makeover"
+      ]
+    },
+    {
+      "id": "work-ai-kit",
+      "name": "AI work kit for your job",
+      "short": "AI work kit",
+      "tag": "At work",
+      "headline": "AI set up for your real job, in your industry, inside the rules your employer sets",
+      "title": "AI Work Kit for Your Job: Industry Prompts and Workflows",
+      "description": "A personal AI kit for your role and industry: tested prompts, step-by-step workflows and a safe-use sheet, set up in ChatGPT, Claude, Gemini or Copilot.",
+      "lead": "The AI work kit is a prompt library and set of workflows built for your role and industry, from nursing and accounting to logistics, law and teaching. We set it up in the AI tool you are allowed to use, add a one-page sheet on what never to paste in, and show you how to check the answers. Pay yourself, or forward our request note to your employer.",
+      "card": "Prompts, workflows and a safe-use sheet for your role and industry, set up in the AI tool your employer allows.",
+      "gets": [
+        "A prompt library for the tasks in your role, such as reports, emails, handovers, summaries, checklists and meeting notes",
+        "Step-by-step workflows for your three to five most time-consuming tasks",
+        "A one-page safe-use sheet: what never to paste into AI, how to remove names and numbers, how to check answers",
+        "Setup in your tool: a custom GPT, Claude Project, Gemini Gem or Copilot notebook, where your plan allows it",
+        "Examples from your industry and market, written with names and figures made up",
+        "Optional: a request note you can forward to your manager or learning team if you want your employer to pay"
+      ],
+      "goodFor": [
+        "Employees whose company has no AI training budget, or said no",
+        "Nurses, accountants, teachers, paralegals, engineers, agents and operations staff who want hours back each week",
+        "Anyone whose employer allows ChatGPT, Copilot or Gemini but gave no guidance",
+        "People who want to show AI skills at their next review or interview"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your role, industry, the AI tools you're allowed to use and the tasks that take most of your week."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price and delivery date, with payment options and, if you ask, a request note for your employer."
+        ],
+        [
+          "Use it at work",
+          "We send your kit, set up in your tool, and make one round of changes after you have tried it."
+        ]
+      ],
+      "needs": "Your job title and industry, the AI tools your employer allows, any AI policy they have, and three to five tasks you would like to do faster. Never send confidential company, client or patient data: describe the task instead.",
+      "fields": [
+        {
+          "name": "job_title",
+          "label": "Your job title",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Staff nurse, accounts payable lead, site engineer"
+        },
+        {
+          "name": "tools",
+          "label": "AI tools you're allowed to use at work",
+          "type": "checkboxes",
+          "options": [
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Microsoft Copilot",
+            "None yet",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "ai_policy",
+          "label": "Does your employer have an AI policy?",
+          "type": "select",
+          "options": [
+            "Yes, I can share the rules",
+            "No policy",
+            "Not sure"
+          ]
+        },
+        {
+          "name": "tasks",
+          "label": "Tasks you'd like AI to help with",
+          "type": "textarea",
+          "required": true,
+          "placeholder": "e.g. shift handover notes, supplier emails, monthly variance commentary, lesson plans"
+        },
+        {
+          "name": "who_pays",
+          "label": "Who is paying?",
+          "type": "select",
+          "options": [
+            "I'm paying myself",
+            "My employer might, please include a request note",
+            "Not sure yet"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Can my employer pay instead of me?",
+          "Yes. Choose that option in the brief and your quote comes with a short request note explaining what the kit covers, which you can forward to your manager or learning team. You get an itemised receipt once it is paid, whoever pays."
+        ],
+        [
+          "Is it safe to use AI with work information?",
+          "Your kit follows your employer's AI rules where they exist. It never needs confidential, client or patient data: the safe-use sheet shows how to describe a task or remove names and numbers before using AI, and what to keep out of AI altogether."
+        ],
+        [
+          "How is this different from 1:1 AI coaching?",
+          "The kit is a ready set of prompts and workflows for your job, delivered as files and set up in your tool. Coaching is live online lessons. The Complete package adds one live walkthrough; for a longer series, see 1:1 AI coaching."
+        ],
+        [
+          "Which industries do you cover?",
+          "Healthcare, finance, legal, education, real estate, construction and trades, manufacturing and logistics, retail and ecommerce, hospitality, technology, media and marketing, public sector and nonprofits, and professional services. If yours isn't listed, tell us in the brief."
+        ],
+        [
+          "Will AI give answers I can rely on?",
+          "Not without checks. Every workflow ends with a checking step, and the kit is built to speed up drafts and admin, not to make clinical, legal or financial decisions for you."
+        ]
+      ],
+      "forTeams": [
+        "employee-ai-perk",
+        "team-ai-bootcamp"
+      ]
+    },
+    {
+      "id": "promotion-pack",
+      "name": "Promotion and review pack",
+      "short": "Promotion pack",
+      "tag": "At work",
+      "headline": "Your review, promotion case or pay rise request, written around your real results",
+      "title": "Promotion and Review Help: Self-Assessment and Pay Rise Script",
+      "description": "Self-assessments, promotion cases and pay rise scripts for employees in any industry, built from your own results and public pay data. Send a brief for a quote.",
+      "lead": "The promotion and review pack turns what you did this year into a clear self-assessment, promotion case or pay rise request. We work from your notes, goals and feedback, measure your results where you can, and add a conversation script with public pay ranges for your role and country. You stay in charge of every word.",
+      "card": "Self-assessment, promotion case and pay rise script, built from your own results and public pay data.",
+      "gets": [
+        "An achievement log turned into clear impact statements, using your own figures",
+        "A self-assessment or performance review write-up in your company's format",
+        "A one-to-two page promotion case mapped to the next level's expectations",
+        "A pay conversation script with public salary ranges for your role and country, with sources",
+        "Talking points for your one-to-one with your manager, including how to answer the likely questions",
+        "Optional: a 30-60-90 day plan for the new role and an updated LinkedIn headline and About section"
+      ],
+      "goodFor": [
+        "Employees with an annual review, promotion round or pay discussion coming up",
+        "People who do good work but find it hard to write about themselves",
+        "Nurses, teachers and public servants applying for the next grade or band",
+        "New managers who want a clear plan for their first 90 days"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your role, level, the review or promotion you're preparing for, and your deadline."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price and delivery date, with payment options and, if you ask, a request note for your employer."
+        ],
+        [
+          "Walk in prepared",
+          "We send your documents and script, make one round of changes, and you take it from there."
+        ]
+      ],
+      "needs": "Your job title, level and country, the review form or promotion criteria if you have them, your notes or goals for the year, any feedback you've received, and your deadline. Remove confidential company and client details first.",
+      "fields": [
+        {
+          "name": "job_title",
+          "label": "Your job title and level",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Senior analyst, band 6 nurse, grade 7 teacher"
+        },
+        {
+          "name": "goal",
+          "label": "What are you preparing for?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Annual or mid-year review",
+            "Promotion case",
+            "Pay rise conversation",
+            "New manager plan",
+            "Internal move",
+            "Grade or band application"
+          ]
+        },
+        {
+          "name": "country",
+          "label": "Country you work in",
+          "type": "text",
+          "placeholder": "e.g. Germany, Brazil, Singapore"
+        },
+        {
+          "name": "criteria_link",
+          "label": "Link to your review form or promotion criteria (optional)",
+          "type": "url",
+          "placeholder": "Remove anything confidential first"
+        },
+        {
+          "name": "who_pays",
+          "label": "Who is paying?",
+          "type": "select",
+          "options": [
+            "I'm paying myself",
+            "My employer might, please include a request note",
+            "Not sure yet"
+          ]
+        },
+        {
+          "name": "needed_by",
+          "label": "Review or meeting date (optional)",
+          "type": "date"
+        }
+      ],
+      "faq": [
+        [
+          "Do you write things I haven't done?",
+          "No. Everything comes from your own notes, results and feedback. We help you describe it clearly and measure it where you can, and you approve every line."
+        ],
+        [
+          "Where do the pay ranges come from?",
+          "From public salary data and published pay scales for your role and country, cited in your script so you can check them. Where reliable data isn't available we say so."
+        ],
+        [
+          "Will my manager know AI helped?",
+          "The documents are written in your voice and you edit them before use. Many employers ask staff to say when AI helped; follow your company's rules."
+        ],
+        [
+          "Is what I send kept private?",
+          "Yes. We use it only for your order and you can ask us to delete it after delivery. See our privacy policy for details."
+        ]
+      ],
+      "forTeams": [
+        "career-transition-support",
+        "employee-ai-perk"
+      ]
     }
+
   ]
 }

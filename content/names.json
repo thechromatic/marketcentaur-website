@@ -154,7 +154,18 @@
   "procurement-supplier-automation": "Backbone Procurement",
   "inventory-logistics-dashboards": "Backbone Stock & Logistics",
   "ops-care": "Backbone Care",
-  "e-invoicing-readiness-review": "Backbone E-invoicing Check"
+  "e-invoicing-readiness-review": "Backbone E-invoicing Check",
+  "booking-no-show-reducer": "Frontline Bookings",
+  "customer-feedback-mystery-shop": "Frontline Pulse",
+  "loyalty-winback-program": "Stride Loyalty",
+  "membership-subscription-setup": "Stride Members",
+  "social-commerce-setup": "Wayfinder Social Shop",
+  "delivery-booking-app-listings": "Wayfinder Apps",
+  "menu-catalogue-refresh": "Inkwell Menu",
+  "seasonal-promotions-engine": "Inkwell Seasons",
+  "frontline-staff-ai-training": "Uplift Floor",
+  "consumer-rules-check": "Charter Consumer",
+  "store-daily-numbers": "Backbone Counter"
  },
  "studio": {
   "occasion-videos": "Reel Moments",
@@ -177,7 +188,10 @@
   "trip-plans": "Trip Sketch",
   "study-abroad-applications": "Abroad Bound",
   "life-story-books": "Life Chapters",
-  "kids-storybooks": "Bedtime Hero"
+  "kids-storybooks": "Bedtime Hero",
+  "ai-headshots": "Fresh Frame",
+  "work-ai-kit": "Role Ready",
+  "promotion-pack": "Next Rung"
  },
  "flagship": {
   "_note": "Hand-written pages (services.html sprints and managed AI services); edit those headings by hand.",

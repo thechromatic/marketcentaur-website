@@ -438,6 +438,36 @@ for (const p of PRACTICES) {
 ` : '');
 }
 
+// Industry pages: a "For people who work here" block pointing employees to the Studio offers they
+// can pay for themselves (AI work kit in the matching edition, promotion pack, the At work collection).
+const AT_WORK = fs.existsSync(path.join(ROOT, 'content/studio/at-work.json')) ? read('content/studio/at-work.json').industries : null;
+if (AT_WORK && STUDIO.has('work-ai-kit') && STUDIO.has('promotion-pack')) {
+  const kitEditions = new Set((PKG.offers['work-ai-kit']?.editions || []).map((e) => e.name));
+  for (const [slug, ed] of Object.entries(AT_WORK)) if (!kitEditions.has(ed)) fail(`at-work.json: ${slug} names unknown edition "${ed}"`);
+  const from = (id) => (PRICES?.offers?.[id]?.Essential ? ` · From ${fmt(PRICES.offers[id].Essential[0], PRICES.currency.symbol)}` : '');
+  const kit = STUDIO.get('work-ai-kit'), promo = STUDIO.get('promotion-pack');
+  const AT_MARK = (h) => `<!-- at-work:start -->${h}<!-- at-work:end -->`;
+  for (const f of fs.readdirSync(path.join(ROOT, 'industries')).filter((x) => x.endsWith('.html'))) {
+    const rel = `industries/${f}`, slug = f.replace(/\.html$/, '');
+    const file = path.join(ROOT, rel);
+    let t = fs.readFileSync(file, 'utf8').replace(/<!-- at-work:start -->[\s\S]*?<!-- at-work:end -->\n?/g, '');
+    const anchor = '  <section aria-labelledby="next-step-heading"';
+    const i = t.indexOf(anchor);
+    if (i < 0) { console.warn(`build-bundles: at-work anchor not found in ${rel}`); continue; }
+    const ed = AT_WORK[slug];
+    const kitUrl = `/studio/work-ai-kit${ed ? `?package=Signature&edition=${encodeURIComponent(ed)}` : ''}#brief`;
+    const block = `
+  <section id="at-work" aria-labelledby="at-work-heading">
+    <div class="sectionhead"><div class="eyebrow">For people who work here</div><h2 id="at-work-heading">Work in this sector? Help you can pay for yourself</h2>
+      <p>No training budget at your company? These Studio services are priced for individuals, and every quote can include a request note for your employer.</p></div>
+    <div class="grid g3"><article class="card"><div class="tag">Studio · At work${from('work-ai-kit')}</div><h3><span class="mc-brand">${esc(kit.brand)}</span> ${esc(kit.name)}${ed ? `: ${esc(lc(ed))}` : ''}</h3><p>${esc(kit.card)}</p><a class="textlink bottom" href="${kitUrl}">Get your kit →</a></article><article class="card"><div class="tag">Studio · At work${from('promotion-pack')}</div><h3><span class="mc-brand">${esc(promo.brand)}</span> ${esc(promo.name)}</h3><p>${esc(promo.card)}</p><a class="textlink bottom" href="/studio/promotion-pack#brief">Prepare your case →</a></article><article class="card"><div class="tag">Studio collection</div><h3>Everything for employees</h3><p>AI work kits, review and promotion help, 1:1 AI coaching and certificate study plans in one place.</p><a class="textlink bottom" href="/studio/for/at-work">See the At work collection →</a></article></div>
+  </section>
+`;
+    t = t.slice(0, i) + AT_MARK(block) + '\n' + t.slice(i);
+    fs.writeFileSync(file, t);
+  }
+}
+
 // ---------- sitemap and llms.txt ----------
 function between(rel, start, end, body, anchor) {
   const file = path.join(ROOT, rel);

@@ -23,7 +23,7 @@ const today = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const practices = [...read('content/catalog/practices-1.json'), ...read('content/catalog/practices-2.json')];
-const { bundles, industries } = read('content/catalog/extras.json');
+const { bundles, industries, consumerHub } = read('content/catalog/extras.json');
 // Brand names (content/names.json): shown beside the descriptive name, never instead of it.
 // Ids, URLs, form values and Prices sheet keys stay unchanged. A service without a name only warns.
 const NAMES = read('content/names.json');
@@ -36,7 +36,18 @@ for (const p of practices) {
   }
 }
 
-const GROUPS = ['Strategy & AI', 'Growth & Sales', 'Operations & Data', 'Tech, Risk & People'];
+// The four pillars of "AI-led transformation under one roof" (Aditya, 10 Dec 2026). Every practice
+// sits in one pillar. `legacy` keeps the old /practices/#<id> anchors working.
+const GROUPS = ['Streamline technology', 'Automate operations', 'Speed up marketing & sales', 'Grow your business'];
+const PILLAR = {
+  'Streamline technology': { id: 'streamline-technology', legacy: 'tech-risk-people', line: 'Modern, secure, well-connected systems: data and dashboards, web and apps, cloud and workplace tools, security and privacy.' },
+  'Automate operations': { id: 'automate-operations', legacy: 'operations-data', line: 'Take repetitive work off your team: AI agents, workflow automation, documents and knowledge, finance and supply chain.' },
+  'Speed up marketing & sales': { id: 'marketing-sales', legacy: 'growth-sales', line: 'Reach, win and serve more customers: content and video, search and AI visibility, lead generation, events and customer service.' },
+  'Grow your business': { id: 'grow-your-business', legacy: 'strategy-ai', line: 'Decide where to grow and bring your people with you: AI strategy, market intelligence, growth advisory, training and governance.' },
+};
+const gid = (g) => PILLAR[g].id;
+const legacyAnchor = (g) => `<span id="${PILLAR[g].legacy}" aria-hidden="true"></span>`;
+const UMBRELLA = 'AI-led transformation under one roof';
 const TYPES = [
   ['diagnose', 'Diagnose', 'Find where AI fits', 'A short, fixed-scope review that ends with a written recommendation.'],
   ['build', 'Build', 'Ship a working change', 'A scoped project that puts something real into use, human-reviewed and handed over.'],
@@ -55,7 +66,7 @@ for (const p of practices) {
 }
 const slugs = new Set(practices.map((p) => p.slug));
 for (const p of practices) for (const r of p.related) if (!slugs.has(r)) throw new Error(`${p.slug}: unknown related practice ${r}`);
-for (const x of [...bundles, ...industries]) for (const id of x.offerIds) if (!offers.has(id)) throw new Error(`${x.slug || x.id}: unknown offer ${id}`);
+for (const x of [...bundles, ...industries, ...(consumerHub ? consumerHub.journey : [])]) for (const id of x.offerIds) if (!offers.has(id)) throw new Error(`${x.slug || x.id}: unknown offer ${id}`);
 const priceCheck = JSON.stringify([practices, bundles, industries]);
 const priceHit = priceCheck.match(/[$€£₹]\s?\d|\bUSD\b|\bINR\b|\d+\s?% off/);
 if (priceHit) throw new Error(`Catalog contains a price ("${priceHit[0]}"). Prices are never published.`);
@@ -276,17 +287,17 @@ ${bundles.map((b) => `      <article class="card" id="${b.id}"><div class="tag">
 
 {
   const body = [`  <header class="hero">
-    <div class="eyebrow">Practices</div>
+    <div class="eyebrow">${UMBRELLA}</div>
     <h1>17 practices. ${offers.size} ways to put AI to work.</h1>
-    <p class="lead">Strategy, automation, agents, customer experience, marketing, sales, events, data, documents, web, IT, security, people, governance and operations. Every engagement follows the same Centaur Method: a certified strategist scopes and reviews, and AI researches, builds and tests. For any business, team or organisation, of any size, anywhere.</p>
+    <p class="lead">Four pillars, one team: streamline technology, automate operations, speed up marketing and sales, and grow your business. Strategy, automation, agents, customer experience, marketing, sales, events, data, documents, web, IT, security, people, governance and operations. Every engagement follows the same Centaur Method: a certified strategist scopes and reviews, and AI researches, builds and tests. For any business, team or organisation, of any size, anywhere.</p>
     <div class="actions"><a class="btn primary" href="/ai-readiness-score">Find your starting point</a><a class="textlink" href="/how-it-works#engage">How we engage →</a></div>
   </header>`];
-  body.push(`  <nav class="mc-subnav" aria-label="On this page">${GROUPS.map((g) => `<a href="#${g.toLowerCase().replace(/[^a-z]+/g, '-')}">${esc(g)}</a>`).join('')}<a href="#bundles">Bundles</a></nav>`);
+  body.push(`  <nav class="mc-subnav" aria-label="On this page">${GROUPS.map((g) => `<a href="#${gid(g)}">${esc(g)}</a>`).join('')}<a href="#bundles">Bundles</a></nav>`);
   for (const g of GROUPS) {
     const list = practices.filter((p) => p.group === g);
-    const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-    body.push(`  <section id="${id}" aria-labelledby="${id}-heading">
-    <div class="sectionhead"><div class="eyebrow">${list.length} practices</div><h2 id="${id}-heading">${esc(g)}</h2></div>
+    const id = gid(g);
+    body.push(`  <section id="${id}" aria-labelledby="${id}-heading">${legacyAnchor(g)}
+    <div class="sectionhead"><div class="eyebrow">Pillar ${GROUPS.indexOf(g) + 1} of 4 · ${list.length} practices</div><h2 id="${id}-heading">${esc(g)}</h2><p>${esc(PILLAR[g].line)}</p></div>
     <div class="grid g3">
 ${list.map((p) => `      <article class="card"><div class="tag">${p.offers.length} services${p.family ? ` · ${esc(p.family)}` : ''}</div><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><a class="textlink bottom" href="${practiceUrl(p)}">Explore →</a></article>`).join('\n')}
     </div>
@@ -338,7 +349,7 @@ ${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><
 
   <section id="more" aria-labelledby="more-heading">
     <div class="sectionhead"><div class="eyebrow">Also useful</div><h2 id="more-heading">Related practices</h2></div>
-    <div class="pills">${[...new Set(list.map((o) => o.practice))].map((p) => `<a href="${practiceUrl(p)}">${esc(p.name)}</a>`).join('')}<a href="/practices/">All 17 practices</a><a href="/industries">All industries</a></div>
+    <div class="pills">${[...new Set(list.map((o) => o.practice))].map((p) => `<a href="${practiceUrl(p)}">${esc(p.name)}</a>`).join('')}${ind.sector === 'local' ? '<a href="/consumer-businesses">All consumer-facing businesses</a>' : ''}<a href="/practices/">All 17 practices</a><a href="/industries">All industries</a></div>
   </section>`, faqHtml(ind.faqs), ctaHtml('Have a sector-specific challenge?', "Tell us what you're trying to improve. We reply within one business day with a suggested starting point.", quoteUrl(ind.slug), 'Talk to us')];
   const ld = {
     '@context': 'https://schema.org',
@@ -350,6 +361,90 @@ ${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><
   };
   write(`industries/${ind.slug}.html`, page({
     url, title: `${ind.titleName || ind.name}: AI & Growth | MarketCentaur`, description: `${ind.headline} AI, automation and growth support for ${(ind.titleName || ind.name).toLowerCase()}.`, ogName: `industries-${ind.slug}`, ogAlt: ind.headline, ld, nav: 'industries', body: body.join('\n\n'),
+  }));
+}
+
+// ---------- consumer-facing businesses hub (/consumer-businesses) ----------
+// Services for B2C businesses, local and online, grouped by the customer journey (Aditya, 10 Dec 2026).
+// Business rules apply: no prices, fixed quote after a scoping call.
+if (consumerHub) {
+  const url = '/consumer-businesses';
+  const fileFor = (href) => path.join(ROOT, `${href.replace(/^\//, '')}.html`);
+  const sectorCard = (href) => {
+    if (!fs.existsSync(fileFor(href))) return '';
+    const ind = industries.find((i) => `/industries/${i.slug}` === href);
+    const html = fs.readFileSync(fileFor(href), 'utf8');
+    const dec = (x) => x.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    const h1 = ind ? ind.headline : dec(((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '').replace(/<[^>]+>/g, '').trim());
+    const menuName = (MENU.find((m) => m.id === 'industries').panel.flatMap((c) => c.links).find(([, h]) => h === href) || [])[0];
+    const name = ind ? ind.name : (menuName || pageTitle(href).replace(/:.*$/, '').replace(/\s*\|.*$/, ''));
+    return `      <article class="card"><div class="tag">Industry</div><h3>${esc(name)}</h3><p>${esc(h1)}</p><a class="textlink bottom" href="${href}">Explore →</a></article>`;
+  };
+  const sectors = (list) => list.map(sectorCard).filter(Boolean).join('\n');
+  const hubBundles = consumerHub.bundles.map((id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content/bundles.json'), 'utf8')).bundles.find((b) => b.id === id)).filter(Boolean);
+  const faqs = [
+    { q: 'What does MarketCentaur do for consumer-facing businesses?', a: 'We help businesses that sell to the public get found in maps, apps and AI assistants, take bookings and orders at any hour, bring customers back and run the place with less admin. AI does most of the work and a person reviews it.' },
+    { q: 'Which kinds of business do you work with?', a: 'Restaurants and cafés, salons and spas, shops, clinics, gyms and studios, pet care, home and personal services, tutoring and childcare centres, hotels and tours, ecommerce stores and consumer brands, from one location to multi-site and online-only businesses, in any country.' },
+    { q: 'How much does it cost?', a: 'Business services are quoted after a short scoping call, with a fixed price in writing before work starts. Sole traders who want something simpler can order through MarketCentaur Studio.' },
+    { q: 'Do you work in our customers\' languages?', a: 'Yes. Menus, listings, messages and assistants can be made in the languages your customers use, reviewed by a person.' },
+    { q: 'Do we need new software?', a: 'Usually not. We start with the booking, payment, POS and messaging tools you already use and suggest a change only when they cannot do the job.' },
+  ];
+  const body = [`  <header class="hero">
+    <div class="eyebrow">${UMBRELLA} · For consumer-facing businesses</div>
+    <h1>AI help for businesses that serve the public, on the high street and online.</h1>
+    <p class="lead">Restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, online stores and consumer brands, in any country. We help you get found, get booked and bought, bring customers back and run the place with less admin. AI does the heavy lifting and a person reviews every piece of work.</p>
+    <div class="actions"><a class="btn primary" href="${quoteUrl('consumer-businesses')}">Discuss your business</a><a class="textlink" href="/growth-check">Free growth check →</a></div>
+  </header>
+  <aside class="short-answer" aria-label="Short answer"><div class="tag">Short answer</div><p>MarketCentaur helps consumer-facing businesses, local or online, with AI that brings in and keeps customers: maps, app and AI search listings, online booking with fewer no-shows, an AI front desk, social and messaging shops, loyalty and memberships, seasonal promotions and daily numbers. Each service is quoted in writing after a short call.</p></aside>
+  <nav class="mc-subnav" aria-label="On this page"><a href="#local">Local businesses</a><a href="#online">Online and multi-market</a>${consumerHub.journey.map((j) => `<a href="#${j.id}">${esc(j.title)}</a>`).join('')}<a href="#cb-bundles">Bundles</a></nav>
+
+  <section id="local" aria-labelledby="local-heading">
+    <div class="sectionhead"><div class="eyebrow">Find your business</div><h2 id="local-heading">Local and walk-in businesses</h2><p>Places customers visit, call or book: one site, a small group or a franchise.</p></div>
+    <div class="grid g3">
+${sectors(consumerHub.local)}
+    </div>
+  </section>
+
+  <section id="online" aria-labelledby="online-heading">
+    <div class="sectionhead"><div class="eyebrow">Find your business</div><h2 id="online-heading">Online and multi-market consumer businesses</h2><p>Stores, brands, courses and media that sell to consumers across borders.</p></div>
+    <div class="grid g3">
+${sectors(consumerHub.online)}
+    </div>
+  </section>`];
+  for (const j of consumerHub.journey) {
+    body.push(`  <section id="${j.id}" aria-labelledby="${j.id}-heading">
+    <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="${j.id}-heading">${esc(j.title)}</h2><p>${esc(j.line)}</p></div>
+    <div class="grid g3">
+${j.offerIds.map((id) => offers.get(id)).map((o) => `      <article class="card"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
+    </div>
+  </section>`);
+  }
+  body.push(`  <section id="cb-bundles" aria-labelledby="cb-bundles-heading">
+    <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="cb-bundles-heading">Popular combinations for consumer businesses</h2><p>Several services planned together, with one scoping call and one fixed quote.</p></div>
+    <div class="grid g3">
+${hubBundles.map((b) => `      <article class="card"><div class="tag">Bundle · ${esc(b.tag)}</div><h3>${esc(b.name)}</h3><p>${esc(b.why)}</p><a class="textlink bottom" href="/bundles/${b.id}">See the bundle →</a></article>`).join('\n')}
+    </div>
+  </section>
+
+  <section id="small" aria-labelledby="small-heading">
+    <div class="sectionhead"><div class="eyebrow">Smaller or just starting?</div><h2 id="small-heading">Sole traders, freelancers and side businesses</h2><p>If you work on your own, simpler help with a fixed price is available. <a class="textlink" href="/local-business">AI for local businesses, freelancers and gig workers →</a> <a class="textlink" href="/studio/for/creators-and-side-businesses">Studio for side businesses →</a></p></div>
+  </section>`);
+  body.push(faqHtml(faqs));
+  body.push(ctaHtml('Tell us about your business.', 'Where you are, what you sell and what you want more of. We reply within one business day with a suggested starting point and a written quote.', quoteUrl('consumer-businesses'), 'Talk to us'));
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'CollectionPage', '@id': `${SITE}${url}`, name: 'AI services for consumer-facing businesses', url: `${SITE}${url}`, isPartOf: { '@id': `${SITE}/#website` }, publisher: { '@id': `${SITE}/#organization` } },
+      { '@type': 'Service', '@id': `${SITE}${url}#service`, name: 'AI services for consumer-facing (B2C) businesses', serviceType: 'AI consulting and done-for-you AI services', provider: { '@id': `${SITE}/#organization` }, areaServed: 'Worldwide', audience: { '@type': 'BusinessAudience', name: 'Consumer-facing businesses: restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, ecommerce and consumer brands' },
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Services for consumer-facing businesses', itemListElement: consumerHub.journey.flatMap((j) => j.offerIds).map((id) => offers.get(id)).map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${offerUrl(o)}` } })) } },
+      faqLd(faqs),
+      crumbs([['Home', '/'], ['Industries', '/industries'], ['Consumer-facing businesses', url]]),
+    ],
+  };
+  write('consumer-businesses.html', page({
+    url, title: 'AI for Consumer Businesses: Local & Online | MarketCentaur',
+    description: 'AI services for restaurants, salons, shops, clinics, gyms, pet care, home services, hotels and online stores: get found, booked, bought and chosen again.',
+    ogName: 'consumer-businesses', ogAlt: 'AI help for businesses that serve the public, on the high street and online.', ld, nav: 'industries', body: body.join('\n\n'),
   }));
 }
 
@@ -396,28 +491,27 @@ function ensureHead(rel, tag) {
 // Homepage: the 4 practice groups with every practice listed (the full grid lives on /practices/ and /services).
 const homeBlock = `<section id="practices" aria-labelledby="practices-heading" class="mc-section mc-strip">
 <div class="eyebrow">What we do</div>
-<h2 id="practices-heading">AI across your whole organization: 17 practices, ${offers.size} services.</h2>
-<p class="mc-intro">Strategy, operations, finance, data, customer service, IT and security, people and growth. Start anywhere; every engagement is scoped and quoted in writing.</p>
+<h2 id="practices-heading">${UMBRELLA}.</h2>
+<p class="mc-intro">Streamline technology, automate operations, speed up marketing and sales, and grow your business, with one team. 17 practices and ${offers.size} services in four pillars. Start anywhere; every business engagement is scoped and quoted in writing.</p>
 <div class="mc-cats">
 ${GROUPS.map((g) => {
   const list = practices.filter((p) => p.group === g);
-  const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-  return `<a class="mc-cat" href="/practices/#${id}">${iconHtml(GROUP_ICON[g])}<span class="mc-cat-count">${list.length} practices</span><strong>${esc(g)}</strong><span class="mc-cat-eg">${list.map((p) => esc(p.name)).join(' · ')}</span></a>`;
+  return `<a class="mc-cat" href="/practices/#${gid(g)}">${iconHtml(GROUP_ICON[g])}<span class="mc-cat-count">${list.length} practices</span><strong>${esc(g)}</strong><span class="mc-cat-line">${esc(PILLAR[g].line)}</span><span class="mc-cat-eg">${list.map((p) => esc(p.name)).join(' · ')}</span></a>`;
 }).join('\n')}
 </div>
-<p class="mc-links"><a href="/practices/">Browse all practices →</a> <a href="/services#catalog">Full service catalog →</a> <a href="/ai-readiness-score">Free AI Readiness Score →</a></p>
+<p class="mc-links"><a href="/practices/">Browse all practices →</a> <a href="/services#sprints">Start with a sprint →</a> <a href="/bundles">Bundles →</a> <a href="/studio">For individuals: MarketCentaur Studio →</a> <a href="/ai-readiness-score">Free AI Readiness Score →</a></p>
 </section>`;
 
 // Services page: all 17 practices as grouped links (descriptions live on each practice page).
 const servicesBlock = `<section id="practices" aria-labelledby="practices-heading" class="mc-section mc-strip">
-<div class="eyebrow">All practices</div>
-<h2 id="practices-heading">17 practices, ${offers.size} services, one way of working.</h2>
-<p class="mc-intro">Every practice offers Diagnose, Build and Run engagements, each scoped and quoted in writing.</p>
+<div class="eyebrow">${UMBRELLA}</div>
+<h2 id="practices-heading">Four pillars, 17 practices, ${offers.size} services, one way of working.</h2>
+<p class="mc-intro">Streamline technology, automate operations, speed up marketing and sales, and grow your business. Every practice offers Diagnose, Build and Run engagements, each scoped and quoted in writing. For personal projects, see <a class="textlink" href="/studio">MarketCentaur Studio</a>.</p>
 <div class="mc-groups">
 ${GROUPS.map((g) => {
   const list = practices.filter((p) => p.group === g);
-  const id = g.toLowerCase().replace(/[^a-z]+/g, '-');
-  return `<div class="mc-group">${iconHtml(GROUP_ICON[g])}<a class="mc-group-title" href="/practices/#${id}">${esc(g)} <span>${list.length}</span></a><ul>${list.map((p) => `<li><a href="${practiceUrl(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`;
+  const id = gid(g);
+  return `<div class="mc-group">${iconHtml(GROUP_ICON[g])}<a class="mc-group-title" href="/practices/#${id}">${esc(g)} <span>${list.length}</span></a><p class="mc-group-line">${esc(PILLAR[g].line)}</p><ul>${list.map((p) => `<li><a href="${practiceUrl(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`;
 }).join('\n')}
 </div>
 <p class="mc-links"><a href="/bundles">See the bundles →</a> <a href="/how-it-works#engage">How we engage →</a></p>
@@ -442,7 +536,7 @@ const SECTOR_GROUP = {};
 MENU.find((m) => m.id === 'industries').panel.forEach((col, i) => col.links.forEach(([, href]) => { SECTOR_GROUP[href] = ['local', 'b2b', 'pro'][i]; }));
 const SECTOR_LABEL = { local: 'Local &amp; consumer', b2b: 'B2B &amp; industrial', pro: 'Professional &amp; public' };
 const sectorGroup = (slug) => {
-  const g = SECTOR_GROUP[`/industries/${slug}`];
+  const g = SECTOR_GROUP[`/industries/${slug}`] || (industries.find((i) => i.slug === slug) || {}).sector;
   if (!g) throw new Error(`industries/${slug}.html is missing from the Industries menu in scripts/nav/nav.mjs`);
   return g;
 };
@@ -452,11 +546,23 @@ updateBetweenMarkers('index.html', 'home', homeBlock, '<section id="sectors"');
 updateBetweenMarkers('services.html', 'services', servicesBlock, '<section id="sprints"');
 updateBetweenMarkers('how-it-works.html', 'engage', engageBlock, '<section><div class="cta"><div><h2>Start with the decis');
 updateBetweenMarkers('industries.html', 'industries', industryCards, '    </div>\n  </section>\n\n  <section id="across"');
+// Keep the sector filter counts on industries.html in step with the cards.
+{
+  const file = path.join(ROOT, 'industries.html');
+  let t = fs.readFileSync(file, 'utf8');
+  const grid = t.slice(t.indexOf('id="sector-grid"'), t.indexOf('id="across"'));
+  const count = (g) => (grid.match(new RegExp(`<article class="card" data-group="${g}"`, 'g')) || []).length;
+  const n = { local: count('local'), b2b: count('b2b'), pro: count('pro') };
+  n.all = n.local + n.b2b + n.pro;
+  for (const [g, c] of Object.entries(n)) t = t.replace(new RegExp(`(data-filter="${g}" aria-pressed="(?:true|false)">[^<]*<span>)\\d+(</span>)`), `$1${c}$2`);
+  fs.writeFileSync(file, t);
+}
 for (const rel of ['index.html', 'services.html', 'how-it-works.html']) ensureHead(rel, '<link rel="stylesheet" href="/assets/catalog.css">');
 
 const sitemapUrls = [`  <url><loc>${SITE}/practices/</loc><lastmod>${today}</lastmod></url>`,
   ...practices.map((p) => `  <url><loc>${SITE}${practiceUrl(p)}</loc><lastmod>${today}</lastmod></url>`),
   ...industries.map((i) => `  <url><loc>${SITE}/industries/${i.slug}</loc><lastmod>${today}</lastmod></url>`),
+  ...(consumerHub ? [`  <url><loc>${SITE}/consumer-businesses</loc><lastmod>${today}</lastmod></url>`] : []),
   `  <url><loc>${SITE}/ai-readiness-score</loc><lastmod>${today}</lastmod></url>`];
 // Keep lastmod stable when nothing changed, so rebuilding doesn't churn the sitemap.
 {
@@ -486,6 +592,7 @@ const smFile = path.join(ROOT, 'sitemap.xml');
     `- [All practices and bundles](${SITE}/practices/)`,
     ...practices.map((p) => `- [${p.name}](${SITE}${practiceUrl(p)}): ${p.short} ${p.family ? `Service family: ${p.family}. ` : ''}Services: ${p.offers.map(withBrand).join('; ')}.`),
     `- [AI Readiness Score](${SITE}/ai-readiness-score): free 10-question self-assessment across strategy, data, processes, people and governance.`,
+    ...(consumerHub ? [`- [Consumer-facing businesses](${SITE}/consumer-businesses): AI services for restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, ecommerce and consumer brands, local and online.`] : []),
     '', '## More industries', ...industries.map((i) => `- [${i.name}](${SITE}/industries/${i.slug}): ${i.headline}`)].join('\n');
   const block = `${start}\n${inner}\n${end}`;
   const s = t.indexOf(start), e = t.indexOf(end);

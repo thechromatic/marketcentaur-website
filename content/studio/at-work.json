@@ -1,0 +1,27 @@
+{
+  "_readme": "Industry pages -> AI work kit (work-ai-kit) edition. scripts/build-bundles.mjs adds a 'For people who work here' block to every industries/<slug>.html page (between at-work:start/end markers), linking to the employee offers. Industries not listed get the general links. Editions must exist in content/studio/packages.json.",
+  "industries": {
+    "healthcare-wellness": "Healthcare and wellness edition",
+    "financial-services": "Finance, banking and insurance edition",
+    "legal-services": "Legal edition",
+    "education-training": "Education and training edition",
+    "real-estate": "Real estate and property edition",
+    "construction-engineering-architecture": "Construction, engineering and trades edition",
+    "trades-field-services": "Construction, engineering and trades edition",
+    "manufacturing-distribution": "Operations, manufacturing and logistics edition",
+    "logistics-supply-chain": "Operations, manufacturing and logistics edition",
+    "automotive-mobility": "Operations, manufacturing and logistics edition",
+    "energy-environment": "Operations, manufacturing and logistics edition",
+    "agriculture-food": "Operations, manufacturing and logistics edition",
+    "telecom-infrastructure": "Operations, manufacturing and logistics edition",
+    "ecommerce": "Retail, ecommerce and consumer brands edition",
+    "consumer-brands": "Retail, ecommerce and consumer brands edition",
+    "multi-location-businesses": "Retail, ecommerce and consumer brands edition",
+    "hospitality-tourism": "Hospitality and travel edition",
+    "saas-technology": "Technology and SaaS edition",
+    "media-entertainment": "Media, marketing and creative edition",
+    "government-public-sector": "Public sector and nonprofit edition",
+    "nonprofits": "Public sector and nonprofit edition",
+    "professional-services": "Professional services edition"
+  }
+}

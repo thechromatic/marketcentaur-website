@@ -51,7 +51,10 @@
       "trip-plans": ["Persönliche Reisepläne", "Tag-für-Tag-Reisepläne für jedes Ziel: Orte, Essen, Verkehrsmittel, Budgetschätzung und Buchungs-Checkliste."],
       "study-abroad-applications": ["Unterstützung fürs Auslandsstudium", "Coaching für Motivationsschreiben, Hochschul-Shortlist, akademischer Lebenslauf, Hinweise für Gutachter und Stipendienessays."],
       "life-story-books": ["Lebensgeschichte als Buch", "Wöchentliche Fragen per Sprachnachricht oder Anruf beantwortet und zu Memoiren mit Fotos bearbeitet: druckfertige Datei und E-Book."],
-      "kids-storybooks": ["Personalisierte Kinderbücher", "Illustrierte Geschichten mit Ihrem Kind als Held, in Ihrer Sprache: druckfertiges Buch, E-Book und optionales Vorlesevideo."]
+      "kids-storybooks": ["Personalisierte Kinderbücher", "Illustrierte Geschichten mit Ihrem Kind als Held, in Ihrer Sprache: druckfertiges Buch, E-Book und optionales Vorlesevideo."],
+      "ai-headshots": ["KI-Bewerbungs- und Porträtfotos", "Professionelle Porträts für LinkedIn, Lebenslauf und Website, aus Ihren eigenen Fotos erstellt und von einem Menschen geprüft."],
+      "work-ai-kit": ["KI-Arbeitskit für deinen Job", "Prompts, Arbeitsabläufe und ein Merkblatt zur sicheren Nutzung für deine Rolle und Branche, eingerichtet in dem KI-Tool, das dein Arbeitgeber erlaubt."],
+      "promotion-pack": ["Paket für Beförderung und Mitarbeitergespräch", "Selbsteinschätzung, Beförderungsantrag und Gesprächsleitfaden für die Gehaltserhöhung, aufgebaut auf deinen echten Ergebnissen und öffentlichen Gehaltsdaten."]
     }
   },
   "local": {

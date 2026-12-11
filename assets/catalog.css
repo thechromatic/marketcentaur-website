@@ -51,6 +51,7 @@ a.mc-tile:hover,a.mc-tile:focus-visible{border-color:var(--accent,#19D3FF);trans
 .mc-group{padding:18px;border:1px solid var(--line,#1B3368);border-radius:14px;background:var(--surface,#071A45)}
 .mc-group-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;color:var(--accent,#19D3FF);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 .mc-group-title span{padding:2px 8px;border-radius:999px;background:var(--accent2,#0E2A66);color:var(--text,#f5f7fa);letter-spacing:0}
+.mc-group-line{margin:0 0 10px;font-size:13px;line-height:1.5;color:var(--muted,#9fb0d0)}
 .mc-group ul{margin:0;padding:0;list-style:none}
 .mc-group li a{display:block;padding:7px 0;border-top:1px solid var(--line,#1B3368);color:var(--text,#f5f7fa);font-size:14px;font-weight:600;line-height:1.4;text-decoration:none}
 .mc-group li:first-child a{border-top:0}
