@@ -63,7 +63,7 @@ for (const p of catalog.practices || []) {
   for (const o of p.offers || []) add({ n: o.brand && o.brand !== o.name ? `${o.name} (${o.brand})` : o.name, u: o.url, t: 'Business service', a: 'business', d: o.summary || '', k: [o.type, p.name, p.group].join(' ') });
 }
 for (const b of catalog.bundles || []) add({ n: `${b.name} bundle`, u: b.url, t: 'Bundle', a: 'business', d: b.tagline || '', k: '' });
-addPages(['recurring-services.html', 'academy.html', 'white-label.html', 'partners.html', 'labs.html'].filter(exists), 'Business service', 'business');
+addPages(['recurring-services.html', 'academy.html', 'white-label.html', 'partners.html', 'labs.html', 'solutions.html'].filter(exists), 'Business service', 'business');
 
 // 3. Free tools, proof and guides.
 addPages(['ai-visibility-check.html', 'ai-readiness-score.html', 'growth-check.html', 'website-enquiry-readiness.html',
