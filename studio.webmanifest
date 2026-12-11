@@ -1,23 +1,24 @@
 {
-  "id": "/studio",
-  "name": "MarketCentaur Studio",
-  "short_name": "Studio",
-  "description": "Done-for-you AI services for you and your family: occasion videos, CVs, speeches, trip plans, study packs and more, checked by a person.",
-  "start_url": "/studio?utm_source=pwa&utm_medium=app&utm_campaign=studio-app",
-  "scope": "/studio",
+  "id": "/app",
+  "name": "MarketCentaur: AI services for you and your business",
+  "short_name": "MarketCentaur",
+  "description": "Done-for-you AI services for individuals (MarketCentaur Studio) and for businesses that serve the public, local and online. Made with AI, checked by a person.",
+  "start_url": "/app?utm_source=pwa&utm_medium=app&utm_campaign=app",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#020C24",
   "theme_color": "#020C24",
   "lang": "en",
-  "categories": ["lifestyle", "productivity", "education"],
+  "categories": ["lifestyle", "business", "productivity"],
   "icons": [
     { "src": "/assets/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "/assets/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Occasion videos", "url": "/studio/occasion-videos", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Career makeover", "url": "/studio/career-makeover", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
-    { "name": "All Studio services", "url": "/studio#services", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] }
+    { "name": "For you: Studio services", "short_name": "For you", "url": "/studio", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "For your business", "short_name": "Business", "url": "/consumer-businesses", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Occasion videos", "short_name": "Videos", "url": "/studio/occasion-videos", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tell us what you need", "short_name": "Contact", "url": "/contact", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] }
   ]
 }
