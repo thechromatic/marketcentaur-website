@@ -438,6 +438,12 @@ function hubPage() {
     </div>
   </section>
 
+  <!-- Pilot offer: owner-approved 11 Dec 2026. Remove this section once the 3 places are taken. -->
+  <section id="pilot" aria-labelledby="pilot-heading">
+    <div class="sectionhead"><div class="eyebrow">Pilot offer</div><h2 id="pilot-heading">Can I get a pilot order at a lower price?</h2>
+      <p>Yes, while places last. We're taking 3 pilot orders at 50% off any service's Essential package to build our first case studies. In return, we write up your order as a short case study (with your OK, and without your full name) and ask for your honest feedback. A review is welcome but never required. Write "Pilot" at the start of your brief, and we confirm whether a place is still free before you pay.</p></div>
+  </section>
+
   <section aria-labelledby="pay-heading">
     <div class="grid g2">
       <div><div class="eyebrow">Paying</div><h2 id="pay-heading" style="margin:0 0 12px">How can I pay?</h2>
