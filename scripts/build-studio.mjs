@@ -44,6 +44,7 @@ for (const c of collections) for (const k of c.picks) {
 
 // Public package prices (content/studio/prices.json). Every offer needs all three packages priced.
 const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/prices.json'), 'utf8'));
+const PAY = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/payments.json'), 'utf8'));
 for (const id of Object.keys(PRICES.offers)) if (!offers.some((o) => o.id === id)) fail(`prices.json names unknown offer "${id}"`);
 for (const o of offers) {
   const pr = PRICES.offers[o.id];
@@ -62,7 +63,7 @@ const fromText = (o) => `From ${usd(o.fromList)}`;
 // Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
 const REDO = 'If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.';
 const EX = PRICES.express; const BUN = PRICES.bundle;
-const PRICE_NOTE = `Prices are in US dollars and cover the package as described. Card and PayPal payments from other countries are converted by your bank or PayPal. In India you pay the rupee price shown, by UPI, card or netbanking. Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Free first-draft redo: ${REDO} Order two or more services in one brief and save ${BUN.percent}% on the total.`;
+const PRICE_NOTE = `Prices are in US dollars and cover the package as described. ${PAY.conversion} Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Free first-draft redo: ${REDO} Order two or more services in one brief and save ${BUN.percent}% on the total.`;
 
 // Brand names (content/names.json): shown beside the descriptive name. Ids, form values and
 // Prices sheet Offer IDs stay unchanged. A missing name only warns.
@@ -182,8 +183,9 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 const faqLd = (faq) => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const faqHtml = (faq) => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 
-const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>Cards via Stripe</span><span>PayPal</span><span>Bank transfer</span><span>Local methods where available</span></div>';
-const PAY_TEXT = 'Pay by card through Stripe or by PayPal from almost any country, or by bank transfer. Where we can, your quote also lists local methods, such as UPI and netbanking in India through Razorpay.';
+const PAY_LIVE = PAY.methods.filter((m) => m.live);
+const PAY_CHIPS = `<div class="pay" aria-label="Payment options">${PAY_LIVE.map((m) => `<span>${esc(m.label)}</span>`).join('')}</div>`;
+const PAY_TEXT = PAY.text;
 
 function teamsSection(o) {
   const list = (o.forTeams || []).map((id) => CATALOG.get(id));
@@ -490,7 +492,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (one global price in US dollars). Customers send a brief and receive a confirmation by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (one global price in US dollars). Customers send a brief and receive a confirmation by email with ${PAY.llms}. Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.
