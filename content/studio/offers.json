@@ -609,13 +609,14 @@
       "tag": "Everyday AI",
       "headline": "Your own AI assistant, set up for the way you live and work",
       "title": "AI Concierge: Personal AI Assistant Setup for Individuals",
-      "description": "We set up ChatGPT, Claude, Gemini or Copilot for you or your parents: email, calendar, reminders, travel and safe habits. Send a brief for a quote.",
+      "description": "We set up ChatGPT, Claude, Gemini or Copilot and their new personal agents for you or your parents, with safe limits on payments and sharing. Send a brief.",
       "lead": "AI assistants can save hours a week, but setting them up is fiddly. We configure the right tools on your phone and computer, connect them to your email and calendar if you want, and show you how to use them safely.",
-      "card": "AI assistants set up for you or your parents: email, calendar, reminders, travel, documents and safe habits.",
+      "card": "AI assistants and personal agents set up for you or your parents: email, calendar, bookings, price watches and safe limits.",
       "gets": [
         "A short call to understand your day and what you'd like help with",
         "Setup of one or two AI assistants on your phone and computer, with privacy settings checked",
         "Ready-made instructions and shortcuts for your common tasks (emails, planning, travel, documents, learning)",
+        "If you want a personal agent that books, shops or follows up for you: setup with approval steps for payments, messages and personal details, plus spending limits",
         "A guided session (online, screen share) and a one-page cheat sheet in your language",
         "Optional: a separate, simpler setup for parents or older family members, with safety tips on scams and deepfakes"
       ],
@@ -676,6 +677,7 @@
             "Documents and forms",
             "Learning and study",
             "Shopping and household admin",
+            "A personal AI agent that books, shops or follows up for me",
             "Staying safe from scams"
           ]
         },
