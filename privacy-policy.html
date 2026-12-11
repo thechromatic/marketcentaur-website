@@ -15,6 +15,8 @@ window.mcLoadGa = function () {
   var s = document.createElement('script'); s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W0SYHJZZX9';
   document.head.appendChild(s);
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zrh3jpc2cs');
+  window.clarity('consent');
 };
 try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c && c.v === 1 && c.analytics === 'granted' && Date.now() - c.t < 15724800000) window.mcLoadGa(); } catch (e) {}
 </script>
@@ -49,7 +51,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
    "@type": "WebPage",
    "name": "Privacy Policy",
    "url": "https://marketcentaur.com/privacy-policy",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-11",
    "publisher": {
     "@id": "https://marketcentaur.com/#organization"
    }
@@ -89,7 +91,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <div class="eyebrow">Privacy</div>
     <h1>Privacy Policy</h1>
     <p class="lead">How we handle personal data when you visit marketcentaur.com, use our free tools or contact us.</p>
-    <p class="muted small">Last updated: 9 December 2026</p>
+    <p class="muted small">Last updated: 11 December 2026</p>
   </header>
   <section class="legal" aria-label="Privacy Policy" style="padding-top:36px">
     <div class="callout legal-summary"><p><b>In short:</b> We collect only what you send us and the technical data needed to run the site. We use it to reply to you and deliver what you ask for. We don’t sell it. Advertising cookies are used only on our Insights articles, and only if you accept them. Free-tool answers stay in your browser unless you ask us to email you results. You can ask us to access, correct or delete your data at any time.</p></div>
@@ -110,7 +112,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <p>When information you’ve sent us is processed with an AI tool, we use business accounts or settings that don’t allow the provider to use it to train their models wherever those options are available. We share only what is needed for the task, and you can ask us not to use AI tools on your information.</p>
     <h2 id="providers">5. Service providers and third-party services</h2>
     <p>We use trusted providers to run the website and our business. They process data on our behalf and only for the services they provide:</p>
-    <ul><li><b>Website hosting and security:</b> Cloudflare.</li><li><b>Website analytics:</b> Google Analytics and Cloudflare Web Analytics, as described in section 11.</li><li><b>Form delivery:</b> Web3Forms, which forwards form submissions to our inbox. If it is unavailable, the website offers to open your own email app so you can send your message directly.</li><li><b>Lead and order records:</b> Make.com, which copies form submissions into our lead and order records and prepares Studio quotes.</li><li><b>Email, documents and file storage:</b> Microsoft 365 (Outlook and OneDrive) and our other business productivity providers.</li><li><b>Payments:</b> Razorpay (India), Stripe and PayPal (elsewhere), when you pay a quote. You enter card, UPI or bank details on their pages, not ours, and we don’t see or store full card or account numbers.</li><li><b>AI tools:</b> AI model providers used as described in section 4, including Anthropic for the website assistant’s written answers.</li></ul>
+    <ul><li><b>Website hosting and security:</b> Cloudflare.</li><li><b>Website analytics:</b> Google Analytics, Microsoft Clarity and Cloudflare Web Analytics, as described in section 11.</li><li><b>Form delivery:</b> Web3Forms, which forwards form submissions to our inbox. If it is unavailable, the website offers to open your own email app so you can send your message directly.</li><li><b>Lead and order records:</b> Make.com, which copies form submissions into our lead and order records and prepares Studio quotes.</li><li><b>Email, documents and file storage:</b> Microsoft 365 (Outlook and OneDrive) and our other business productivity providers.</li><li><b>Payments:</b> Razorpay (India), Stripe and PayPal (elsewhere), when you pay a quote. You enter card, UPI or bank details on their pages, not ours, and we don’t see or store full card or account numbers.</li><li><b>AI tools:</b> AI model providers used as described in section 4, including Anthropic for the website assistant’s written answers.</li></ul>
     <p>Some features link to services that we don’t control, and those services’ own privacy policies apply:</p>
     <ul><li><b>Language selector:</b> choosing a language opens the page in Google Translate, which means Google receives the page address and content.</li><li><b>AI Visibility Check:</b> the “Ask” buttons open your question in ChatGPT (OpenAI), Perplexity or Google. Anything sent there is shared with that provider, not with us.</li><li><b>Social links:</b> LinkedIn, Instagram and X.</li></ul>
     <h2 id="share">6. When we share information</h2>
@@ -131,6 +133,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <h2 id="cookies">11. Cookies and similar technologies</h2>
     <p>We use Google Analytics, but only if you accept analytics cookies in the cookie banner. It helps us understand how visitors find and use our website, such as which pages are read and whether a contact form is sent. It collects information like the pages you visit, how you arrived, your approximate location, and your device and browser type. We use it only in aggregate, to improve the site, and never to identify you or for advertising.</p>
     <p>If you accept, Google Analytics sets first-party cookies (whose names start with <code>_ga</code>) that last up to two years. If you reject or don’t choose, Google Analytics doesn’t load at all, so it sets no cookies and sends nothing to Google. Google Analytics’ own advertising features stay switched off either way.</p>
+    <p>If you accept analytics cookies, we also use Microsoft Clarity to see, in aggregate, where visitors click, scroll and get stuck, so we can make pages easier to use. Clarity records page interactions with all text you type and sensitive content masked, sets first-party cookies (<code>_clck</code>, up to one year, and <code>_clsk</code>, one day) and is provided by Microsoft under its <a href="https://privacy.microsoft.com/privacystatement" rel="noopener" target="_blank">privacy statement</a>. If you reject or don’t choose, Clarity doesn’t load. If you withdraw consent, we delete these cookies too.</p>
     <h3 id="advertising">Advertising on Insights articles</h3>
     <p>We may show ads from Google AdSense on our Insights articles. We never show ads on our service, Studio, contact, quote, free-tool or legal pages. AdSense code loads only if you accept advertising cookies in the cookie banner. If you accept, Google and its partners may set cookies and use information such as the page you are reading, your device and approximate location to show and measure ads, and, where the law allows, to personalise them. You can learn how Google uses this information at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">policies.google.com/technologies/partner-sites</a> and manage ad personalisation at <a href="https://adssettings.google.com" rel="noopener" target="_blank">adssettings.google.com</a>. If you reject or don’t choose, no ad code loads and no advertising cookies are set by our site.</p>
     <h3 id="affiliate-links">Affiliate links</h3>
