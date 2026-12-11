@@ -12,6 +12,8 @@
 //   until the visitor accepts in the cookie banner (assets/consent.js).
 // - window.mcLoadGa() grants analytics_storage and loads gtag.js. It runs on accept, or straight
 //   away on later visits when a stored "granted" choice is under 6 months old.
+// - Microsoft Clarity (heatmaps, session recordings with masking on) loads inside mcLoadGa, so it
+//   follows the same analytics consent; consent.js deletes its _clck/_clsk cookies on withdrawal.
 // - Advertising storage, ad user data and ad personalisation stay denied (we run no ads).
 //
 // Conversion events (form sent, free tool completed, button clicks) are sent by assets/events.js,
@@ -22,6 +24,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const GA4_ID = 'G-W0SYHJZZX9';
+export const CLARITY_ID = 'zrh3jpc2cs';
 export const GA4_START = '<!-- GA4:start -->';
 export const GA4_END = '<!-- GA4:end -->';
 
@@ -40,6 +43,8 @@ window.mcLoadGa = function () {
   var s = document.createElement('script'); s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
   document.head.appendChild(s);
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','${CLARITY_ID}');
+  window.clarity('consent');
 };
 try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c && c.v === 1 && c.analytics === 'granted' && Date.now() - c.t < ${CONSENT_MAX_AGE}) window.mcLoadGa(); } catch (e) {}
 </script>
