@@ -135,6 +135,7 @@ MarketCentaur offers 153 services across 17 practices. Every engagement is scope
 <!-- insights:start -->
 ## Insights
 - [Insights hub](https://marketcentaur.com/insights/): Practical guides on competitive intelligence, B2B growth, AI and automation.
+- [How to Make a Personalised Video Greeting for the Holidays or New Year](https://marketcentaur.com/insights/personalised-video-greeting-holidays-new-year): Plan, gather and produce a personalised holiday, New Year or milestone video greeting with AI tools: a simple script, the right format and a checklist.
 - [Chrome's March 2027 Certificate Change: What Website Owners Should Check Now](https://marketcentaur.com/insights/chrome-p256-certificate-change-quantum-safe): Chrome plans to stop trusting ECDSA P-256 certificate authority keys on 15 March 2027. Who is affected, how to check, and the post-quantum steps to plan.
 - [What a Competitor's Job Postings Tell You About Their Strategy](https://marketcentaur.com/insights/competitor-job-postings-strategy): Job ads are one of the most honest public signals a company sends. Here's how to read them for clues about a competitor's next markets, products and priorities.
 - [AI Receptionist Setup: What the Service Includes and How It Works](https://marketcentaur.com/insights/ai-receptionist-setup-what-the-service-includes): What an AI receptionist setup service should include, how a two-week launch runs, what to ask a provider, and the disclosure rules to check first.
