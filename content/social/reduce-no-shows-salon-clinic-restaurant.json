@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Customer experience",
+  "title": "Cut no-shows without upsetting customers",
+  "subtitle": "For salons, clinics, studios and restaurants",
+  "slides": [
+    { "eyebrow": "Why people miss bookings", "title": "Three causes, three fixes", "items": ["Forgot: send reminders", "Couldn't change: one-tap rescheduling", "Never committed: deposits for peak slots"] },
+    { "eyebrow": "Reminders", "title": "Two is enough", "style": "numbered", "items": ["A day or two before, with a change link", "On the day, for short-notice bookings", "On the channel they booked with"] },
+    { "eyebrow": "Fill the gaps", "title": "Waitlist + fair deposit rules", "items": ["Offer freed slots to the waitlist", "Deposits only for long or high-value bookings", "State the rule before they book"] }
+  ],
+  "cta": { "eyebrow": "Read the full playbook", "title": "marketcentaur.com/insights" }
+}

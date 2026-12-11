@@ -358,6 +358,304 @@
      "a": "We assess available integrations and data access during scoping before recommending an approach."
     }
    ]
+  },
+  {
+   "slug": "restaurants-cafes",
+   "name": "Restaurants, Cafés & Food Service",
+   "titleName": "Restaurants & Cafés",
+   "sector": "local",
+   "headline": "Fill more tables and bring guests back, without more admin.",
+   "lead": "For restaurants, cafés, bakeries, bars, cloud kitchens and caterers, from one site to a small group, in any market. We handle bookings, menus, delivery app listings, reviews and repeat visits, and your team keeps control of the food, prices and offers.",
+   "pains": [
+    "Bookings, calls and messages arrive while the team is busy serving",
+    "No-shows and last-minute cancellations leave tables empty",
+    "Menus are out of date across the website, Google and delivery apps",
+    "Delivery apps take a large cut and bury you in search",
+    "Guests visit once and are never heard from again"
+   ],
+   "offerIds": [
+    "booking-no-show-reducer",
+    "menu-catalogue-refresh",
+    "delivery-booking-app-listings",
+    "review-reputation-monitoring",
+    "loyalty-winback-program"
+   ],
+   "faqs": [
+    {
+     "q": "Can AI take restaurant bookings and answer calls?",
+     "a": "Yes. A booking flow and an AI front desk can take reservations, answer common questions and pass anything unusual to your team. You set the rules for deposits, party sizes and special requests."
+    },
+    {
+     "q": "Will you change our prices or offers?",
+     "a": "No. You set every price and offer. We write, design and schedule the material around them."
+    },
+    {
+     "q": "Do you work with delivery apps outside the US and Europe?",
+     "a": "Yes. We pick the apps that matter in your city, whether that is Uber Eats, Deliveroo, DoorDash, Talabat, Rappi, GrabFood, Zomato or another, and set up listings to match."
+    }
+   ]
+  },
+  {
+   "slug": "beauty-salons-spas",
+   "name": "Salons, Spas & Beauty",
+   "titleName": "Salons, Spas & Beauty",
+   "sector": "local",
+   "headline": "Keep every chair and room booked, and every client coming back.",
+   "lead": "For hair and beauty salons, barbers, nail bars, spas, aesthetics and massage studios. We cut no-shows, take bookings around the clock, launch memberships and packages, and sell through Instagram and WhatsApp, while you keep your style and your client relationships.",
+   "pains": [
+    "Clients message on Instagram and WhatsApp at all hours",
+    "No-shows and late cancellations cost whole appointments",
+    "Quiet weekdays between busy weekends and seasons",
+    "Clients drift to other salons after a few visits",
+    "Before-and-after content takes time nobody has"
+   ],
+   "offerIds": [
+    "booking-no-show-reducer",
+    "ai-voice-front-desk",
+    "membership-subscription-setup",
+    "social-commerce-setup",
+    "loyalty-winback-program"
+   ],
+   "faqs": [
+    {
+     "q": "Does this work with our booking app?",
+     "a": "Usually yes. We work with the booking or payment tool you already use where it allows it, and suggest a change only if it cannot do what you need."
+    },
+    {
+     "q": "Can you help us sell memberships and packages?",
+     "a": "Yes. We shape the options with you, set them up in your tools and write the launch material. You set every price."
+    },
+    {
+     "q": "Is client data safe?",
+     "a": "We use your tools, keep data where you keep it and follow the privacy rules of your market. Consent and opt-out are set up for every message channel."
+    }
+   ]
+  },
+  {
+   "slug": "retail-shops",
+   "name": "Independent Retail & Shops",
+   "titleName": "Independent Retail & Shops",
+   "sector": "local",
+   "headline": "Get found locally, sell on social and messaging, and keep shelves moving.",
+   "lead": "For independent shops, boutiques, gift and book stores, pharmacies, grocers and specialist retailers with one or several stores. We put your products where customers search and chat, run seasonal promotions for your markets and give you a simple daily view of sales and stock.",
+   "pains": [
+    "Shoppers check Google, maps and AI assistants before they visit, and you are missing",
+    "Customers ask about stock and prices by message all day",
+    "Seasonal peaks are planned too late",
+    "Slow stock and waste are spotted after the money is gone",
+    "Online marketplaces feel like a second business to run"
+   ],
+   "offerIds": [
+    "local-listings-review-care",
+    "social-commerce-setup",
+    "seasonal-promotions-engine",
+    "store-daily-numbers",
+    "loyalty-winback-program"
+   ],
+   "faqs": [
+    {
+     "q": "Do we need a full online shop?",
+     "a": "Not always. Many shops start with a catalogue on WhatsApp, Instagram or Google and add a web shop later if demand is there."
+    },
+    {
+     "q": "Which holidays and events do you plan for?",
+     "a": "The ones that matter in your markets, for example Black Friday, Christmas, Lunar New Year, Ramadan and Eid, Diwali, back-to-school and local events."
+    },
+    {
+     "q": "Can you connect to our till or POS?",
+     "a": "Where your POS allows exports or connections, yes. Otherwise we start from a simple daily export."
+    }
+   ]
+  },
+  {
+   "slug": "pet-services",
+   "name": "Pet Care & Veterinary",
+   "titleName": "Pet Care & Veterinary",
+   "sector": "local",
+   "headline": "Answer every owner, fill appointment books and build lifelong clients.",
+   "lead": "For vet practices, groomers, pet sitters, day-care, boarding, trainers and pet shops. We take bookings and reminders off the front desk, launch wellness plans and packages, and help owners find and trust you, with clinical decisions always left to your team.",
+   "pains": [
+    "Phones ring while staff are with animals",
+    "Vaccination and check-up reminders slip",
+    "Owners compare options using reviews and AI assistants",
+    "Boarding and grooming peaks around holidays are hard to plan",
+    "Wellness plans and packages are hard to explain and sell"
+   ],
+   "offerIds": [
+    "ai-voice-front-desk",
+    "booking-no-show-reducer",
+    "membership-subscription-setup",
+    "customer-feedback-mystery-shop",
+    "review-reputation-monitoring"
+   ],
+   "faqs": [
+    {
+     "q": "Will an AI assistant give medical advice about pets?",
+     "a": "No. It answers practical questions, books appointments and passes anything clinical or urgent straight to your team."
+    },
+    {
+     "q": "Can you set up wellness plans?",
+     "a": "Yes. We help you shape plans, set them up in your tools and write the material. You set the price and what each plan covers."
+    },
+    {
+     "q": "Do you work with single-site practices?",
+     "a": "Yes. Most work starts with one site and one fix, such as reminders or after-hours calls."
+    }
+   ]
+  },
+  {
+   "slug": "personal-home-services",
+   "name": "Personal & Home Services",
+   "titleName": "Personal & Home Services",
+   "sector": "local",
+   "headline": "Turn calls and messages into booked jobs and repeat customers.",
+   "lead": "For cleaners, laundries and dry cleaners, tailors, repair shops, photographers, movers, driving schools and other service businesses customers book directly. We answer enquiries fast, publish clear price lists, keep local listings strong and remind customers to come back.",
+   "pains": [
+    "Enquiries are lost when you are on a job",
+    "Customers want a quote or price list before they call",
+    "Listings and reviews are spread across many sites",
+    "Repeat customers forget to rebook",
+    "Quiet and busy weeks are hard to predict"
+   ],
+   "offerIds": [
+    "ai-voice-front-desk",
+    "booking-no-show-reducer",
+    "menu-catalogue-refresh",
+    "local-listings-review-care",
+    "loyalty-winback-program"
+   ],
+   "faqs": [
+    {
+     "q": "Can customers get a price before they call?",
+     "a": "Yes. We write clear service and price lists from the prices you set, and an assistant can share them by chat or message."
+    },
+    {
+     "q": "Is this worth it for a one-person business?",
+     "a": "Often yes, starting small: answering missed calls or a rebooking reminder. Sole traders can also order simpler help through MarketCentaur Studio."
+    },
+    {
+     "q": "Do you work in my language?",
+     "a": "Customer-facing messages, listings and price lists can be made in the languages your customers use, reviewed by a person."
+    }
+   ]
+  },
+  {
+   "slug": "tutoring-childcare",
+   "name": "Tutoring, Coaching & Childcare Centres",
+   "titleName": "Tutoring & Childcare Centres",
+   "sector": "local",
+   "headline": "Answer parents fast, fill classes and keep families enrolled.",
+   "lead": "For tutoring and test-prep centres, language and music schools, coaching studios, nurseries and after-school clubs. We answer parent enquiries quickly, simplify trial bookings and term payments, and plan campaigns around school calendars, with safeguarding and teaching decisions kept with your staff.",
+   "pains": [
+    "Parent enquiries peak at term start and many go unanswered",
+    "Trial lessons are booked by long message threads",
+    "Term fees and packages are chased by hand",
+    "Parents compare centres with reviews and AI assistants",
+    "Each intake is marketed from scratch"
+   ],
+   "offerIds": [
+    "website-chat-assistant",
+    "booking-no-show-reducer",
+    "membership-subscription-setup",
+    "seasonal-promotions-engine",
+    "consumer-rules-check"
+   ],
+   "faqs": [
+    {
+     "q": "Is it appropriate to use AI with parents?",
+     "a": "Yes, for practical questions, bookings and reminders, with clear disclosure and a person on hand. Nothing about individual children is handled by AI without your rules and consent."
+    },
+    {
+     "q": "Can you plan around our school calendar?",
+     "a": "Yes. Campaigns follow the school terms, exam dates and holidays in each market you serve."
+    },
+    {
+     "q": "Do you help with term fees and packages?",
+     "a": "We set up packages, reminders and clear terms in your payment tools. You set the fees."
+    }
+   ]
   }
- ]
+ ],
+ "consumerHub": {
+  "local": [
+   "/industries/restaurants-cafes",
+   "/industries/beauty-salons-spas",
+   "/industries/retail-shops",
+   "/industries/healthcare-wellness",
+   "/industries/sports-fitness",
+   "/industries/pet-services",
+   "/industries/personal-home-services",
+   "/industries/tutoring-childcare",
+   "/industries/hospitality-tourism",
+   "/industries/trades-field-services",
+   "/industries/real-estate",
+   "/industries/events-live-entertainment",
+   "/industries/multi-location-businesses"
+  ],
+  "online": [
+   "/industries/ecommerce",
+   "/industries/consumer-brands",
+   "/industries/education-training",
+   "/industries/media-entertainment",
+   "/industries/automotive-mobility"
+  ],
+  "journey": [
+   {
+    "id": "found",
+    "title": "Get found",
+    "line": "Show up when people search maps, apps and AI assistants for what you sell.",
+    "offerIds": [
+     "local-listings-review-care",
+     "ai-search-starter",
+     "chatgpt-business-profile-setup",
+     "delivery-booking-app-listings",
+     "menu-catalogue-refresh"
+    ]
+   },
+   {
+    "id": "booked",
+    "title": "Get booked and bought",
+    "line": "Make it easy to book, order and pay, at any hour and in any language.",
+    "offerIds": [
+     "booking-no-show-reducer",
+     "ai-voice-front-desk",
+     "website-chat-assistant",
+     "social-commerce-setup",
+     "ecommerce-growth-sprint"
+    ]
+   },
+   {
+    "id": "back",
+    "title": "Bring them back",
+    "line": "Turn first visits into regulars with rewards, memberships and well-timed messages.",
+    "offerIds": [
+     "loyalty-winback-program",
+     "membership-subscription-setup",
+     "seasonal-promotions-engine",
+     "email-retention-flows",
+     "review-reputation-monitoring"
+    ]
+   },
+   {
+    "id": "run",
+    "title": "Run the place",
+    "line": "See the numbers daily, train the team and stay within consumer rules.",
+    "offerIds": [
+     "store-daily-numbers",
+     "frontline-staff-ai-training",
+     "customer-feedback-mystery-shop",
+     "consumer-rules-check",
+     "localization"
+    ]
+   }
+  ],
+  "bundles": [
+   "full-house",
+   "fully-booked",
+   "shop-window",
+   "local-business-pack",
+   "shelf-to-cart",
+   "always-answered"
+  ]
+ }
 }

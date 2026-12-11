@@ -2,7 +2,7 @@
   {
     "slug": "data-analytics",
     "name": "Data, Analytics & BI",
-    "group": "Operations & Data",
+    "group": "Streamline technology",
     "short": "Build trustworthy data foundations, dashboards and forecasts people can use.",
     "headline": "Replace scattered reporting with a clearer view of performance.",
     "problem": "When information is inconsistent, duplicated or hard to reach, decisions rely on manual work and conflicting reports. A dashboard alone cannot fix unclear definitions or unreliable inputs. We help establish sound data foundations, useful measures and repeatable analysis.",
@@ -25,7 +25,7 @@
   {
     "slug": "knowledge-document-ai",
     "name": "Knowledge, Document AI & Localization",
-    "group": "Operations & Data",
+    "group": "Automate operations",
     "short": "Make organisational knowledge, document-heavy work and multilingual content easier to manage.",
     "headline": "Help people find trusted answers and move documents through work.",
     "problem": "Useful knowledge is often buried across files, systems and individual expertise. Manual document handling creates delays, inconsistent outputs and difficult hand-offs. We design practical workflows that make information easier to find, process, translate and maintain.",
@@ -50,7 +50,7 @@
   {
     "slug": "web-apps-no-code",
     "name": "Web, Apps & No-code Products",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Design and launch websites, portals, internal tools and MVPs without unnecessary complexity.",
     "headline": "Create digital products that solve a real user need.",
     "problem": "A weak web experience makes it hard for visitors to understand what you offer or take the next step. Internal teams also lose time when everyday work relies on disconnected tools and spreadsheets. We shape, build and maintain digital solutions around clear user needs.",
@@ -75,7 +75,7 @@
   {
     "slug": "cloud-workplace-it",
     "name": "Cloud, Workplace & IT Modernization",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Make everyday tools, cloud services and IT support work together reliably.",
     "headline": "A dependable digital workplace starts with the right foundations.",
     "problem": "Disconnected tools, unclear access and ageing systems make routine work harder and create avoidable risk. We help you choose, configure and maintain practical workplace and cloud services, with a clear plan for adoption and support.",
@@ -101,7 +101,7 @@
   {
     "slug": "cyber-privacy",
     "name": "Cybersecurity & Data Privacy Readiness",
-    "group": "Tech, Risk & People",
+    "group": "Streamline technology",
     "short": "Improve security and privacy practices with clear, actionable readiness work.",
     "headline": "Build confidence in how your organisation protects information.",
     "problem": "Security expectations evolve while systems, suppliers and data practices change. Gaps in ownership or documentation make it hard to respond with confidence. We map practical priorities, strengthen everyday controls and prepare clear evidence, without presenting readiness work as a certified audit.",
@@ -127,7 +127,7 @@
   {
     "slug": "ai-training-change",
     "name": "People, HR & Change",
-    "group": "Tech, Risk & People",
+    "group": "Grow your business",
     "short": "Help people build confidence, capability and good habits around AI and change.",
     "headline": "Tools don't transform organisations. People do.",
     "problem": "New tools and processes deliver little when people are unsure how to use them or what good practice looks like. Leaders need practical ways to guide adoption, build capability and respond to concerns. We provide role-relevant learning and change support grounded in real work.",
@@ -143,7 +143,8 @@
       {"id": "ai-building-workshop", "name": "AI Building Workshop for Non-technical Teams", "type": "build", "timeline": "1–2 days", "summary": "A hands-on session where non-technical staff build a small internal tool or automation with an AI coding assistant, safely.", "includes": ["One small, low-risk tool chosen in advance", "Guided build with an AI coding assistant", "Rules on data, access and review", "A working tool your team owns at the end"]},
       {"id": "career-transition-support", "name": "Career Transition Support for Departing Staff", "type": "build", "timeline": "1–3 weeks", "summary": "AI-assisted outplacement support: a CV, LinkedIn profile and interview preparation for each person leaving your organisation, handled with care.", "includes": ["A private intake form and short call with each person", "A rewritten CV and LinkedIn profile aimed at their target roles", "A cover letter template and role-specific interview practice questions", "Confidential handling: the employer sees take-up, not personal documents"], "studio": "career-makeover"},
       {"id": "employee-ai-perk", "name": "Personal AI Help as an Employee Benefit", "type": "run", "timeline": "Quarterly or annual", "summary": "Offer staff personal AI help as a benefit: assistant setup for them or their parents, study packs for their children and safe-use sessions.", "includes": ["A menu of personal services chosen with HR", "Simple, private booking for each employee", "Group sessions on safe everyday AI, scams and deepfakes", "A take-up summary for HR without personal details"], "studio": "ai-concierge"},
-      {"id": "employee-recognition-gifting", "name": "Employee Recognition & Corporate Gifting Programme", "type": "run", "timeline": "Ongoing, monthly or by occasion", "summary": "A recognition and gifting programme for staff, clients and partners: occasions planned ahead, a personal note for each person, and gifts sent through established global reward platforms.", "includes": ["Occasion calendar for milestones, festivals, holidays and client moments across your markets", "Gift and reward options delivered through established platforms, matched to each country", "Personalised messages, cards or short videos for each recipient", "A simple record of who was recognised and when, with a quarterly summary for HR"], "studio": "occasion-videos"}
+      {"id": "employee-recognition-gifting", "name": "Employee Recognition & Corporate Gifting Programme", "type": "run", "timeline": "Ongoing, monthly or by occasion", "summary": "A recognition and gifting programme for staff, clients and partners: occasions planned ahead, a personal note for each person, and gifts sent through established global reward platforms.", "includes": ["Occasion calendar for milestones, festivals, holidays and client moments across your markets", "Gift and reward options delivered through established platforms, matched to each country", "Personalised messages, cards or short videos for each recipient", "A simple record of who was recognised and when, with a quarterly summary for HR"], "studio": "occasion-videos"},
+      {"id": "frontline-staff-ai-training", "name": "Frontline Staff AI Training & Shift Playbooks", "type": "build", "timeline": "2 weeks", "summary": "Short, practical training so counter, floor and front-desk staff use AI tools well and serve customers consistently.", "includes": ["Bite-size lessons for phones, in your staff's languages", "Playbooks for common customer questions, complaints and upsells", "Safe-use rules for customer data and AI tools", "Shift handover and rota templates", "Quick check that the training stuck"]}
     ],
     "faqs": [
       {"q": "Can sessions be tailored to our work?", "a": "Yes. We shape examples around the roles, workflows and tools you identify."},
@@ -156,7 +157,7 @@
   {
     "slug": "ai-governance",
     "name": "Governance, Risk, ESG & Compliance",
-    "group": "Tech, Risk & People",
+    "group": "Grow your business",
     "short": "Create practical oversight for AI, continuity and responsible business commitments.",
     "headline": "Make responsible governance a foundation for progress.",
     "problem": "AI use and business commitments can grow faster than policies, ownership and review processes. Without a clear register and workable controls, teams struggle to explain decisions or respond to new expectations such as the EU AI Act. We establish practical readiness and reporting routines, not legal advice.",
@@ -170,7 +171,8 @@
       {"id": "quarterly-governance-review", "name": "Quarterly Governance Review", "type": "run", "timeline": "Quarterly", "summary": "Keep governance records, actions and reviews current as practices evolve.", "includes": ["Register and policy updates", "Progress on agreed actions", "New use and exception discussion", "Decisions and next steps"]},
       {"id": "supplier-data-request-kit", "name": "Supplier ESG & EU Data-Request Kit", "type": "build", "timeline": "2–3 weeks", "summary": "Ready answers and evidence for the sustainability, carbon and traceability questions EU buyers send to suppliers.", "includes": ["Inventory of buyer questionnaires and data requests", "Answer library with evidence references", "Data gaps, owners and collection templates", "Review routine before each buyer submission"]},
       {"id": "law-firm-ai-billing-policy", "name": "AI Use & Billing Policy Pack for Law Firms", "type": "build", "timeline": "1–2 weeks", "summary": "Draft rules for how the firm uses AI, records AI-assisted work and explains it to clients, for your counsel to review.", "includes": ["AI-use and client disclosure policy draft", "Time-recording guidance for AI-assisted work", "Engagement letter wording options", "Staff briefing and question bank"]},
-      {"id": "compliance-deadline-watch", "name": "Compliance Deadline Watch", "type": "run", "timeline": "Monthly", "summary": "A monthly, sourced list of new rules and deadlines that affect your business in the countries you work in.", "includes": ["Agreed countries and topics", "Monthly sourced list of rules and dates", "What each change likely means for you, labelled as our view", "Early alerts for dates inside 90 days"]}
+      {"id": "compliance-deadline-watch", "name": "Compliance Deadline Watch", "type": "run", "timeline": "Monthly", "summary": "A monthly, sourced list of new rules and deadlines that affect your business in the countries you work in.", "includes": ["Agreed countries and topics", "Monthly sourced list of rules and dates", "What each change likely means for you, labelled as our view", "Early alerts for dates inside 90 days"]},
+      {"id": "consumer-rules-check", "name": "Consumer Protection & Reviews Rules Check", "type": "diagnose", "timeline": "1 week", "summary": "Check that your prices, offers, reviews, subscriptions and AI chat follow consumer rules in the markets you sell to.", "includes": ["Review of price displays, promotions, reviews and testimonials, subscriptions and cancellation, cookie consent and AI chat disclosure", "Rules mapped for your markets, for example the US FTC rule on fake reviews, the UK DMCC Act and EU consumer law", "Plain-language fix list with sources cited", "Notes for your lawyer where formal advice is needed (we do not give legal advice)"]}
     ],
     "faqs": [
       {"q": "Is this legal advice?", "a": "No. This is readiness and governance support, not legal advice. Consult qualified counsel for legal interpretation."},
@@ -183,7 +185,7 @@
   {
     "slug": "operations-finance",
     "name": "Operations, Finance & Supply Chain",
-    "group": "Operations & Data",
+    "group": "Automate operations",
     "short": "Make back-office, finance and supply-chain workflows clearer, connected and easier to manage.",
     "headline": "Reliable operations turn everyday information into better decisions.",
     "problem": "Manual hand-offs, scattered records and delayed reporting make it hard to see what needs attention. Finance and supply-chain work often depends on repetitive coordination that can be streamlined without losing oversight. We map the work, improve the flow and build useful visibility around it.",
@@ -194,7 +196,8 @@
       {"id": "procurement-supplier-automation", "name": "Procurement & Supplier Automation", "type": "build", "timeline": "3–5 weeks", "summary": "Streamline procurement or supplier processes with traceable steps and ownership.", "includes": ["Request and supplier workflow map", "Requirements and decision rules", "Configured workflow and notifications", "Testing and documentation"]},
       {"id": "inventory-logistics-dashboards", "name": "Inventory & Logistics Dashboards", "type": "build", "timeline": "3–5 weeks", "summary": "Bring inventory and logistics information into a practical operational dashboard.", "includes": ["Data sources and metric definitions", "Data quality and refresh review", "Dashboard design and build", "Walkthrough and documentation"]},
       {"id": "ops-care", "name": "Ops Care", "type": "run", "timeline": "Ongoing, monthly", "summary": "Maintain and improve selected workflows, reporting and automation over time.", "includes": ["Workflow monitoring", "Issue triage and fixes", "Small process improvements", "Monthly review and actions"]},
-      {"id": "e-invoicing-readiness-review", "name": "E-invoicing Readiness Review", "type": "diagnose", "timeline": "1–2 weeks", "summary": "Get billing processes and data ready for e-invoicing deadlines in India, the UAE, Saudi Arabia and other markets.", "includes": ["Deadlines that apply to each of your entities", "Invoice data and process gap review", "Questions for your accredited provider or ERP partner", "Cut-over and testing checklist"]}
+      {"id": "e-invoicing-readiness-review", "name": "E-invoicing Readiness Review", "type": "diagnose", "timeline": "1–2 weeks", "summary": "Get billing processes and data ready for e-invoicing deadlines in India, the UAE, Saudi Arabia and other markets.", "includes": ["Deadlines that apply to each of your entities", "Invoice data and process gap review", "Questions for your accredited provider or ERP partner", "Cut-over and testing checklist"]},
+      {"id": "store-daily-numbers", "name": "Shop & Outlet Daily Numbers", "type": "run", "timeline": "Monthly", "summary": "Daily sales, stock, waste and staffing in one simple view, with alerts before small problems become costly.", "includes": ["Connection to your POS, booking, delivery and payment tools", "Daily summary by WhatsApp or email", "Low-stock, waste and slow-day alerts", "Staffing suggestions from your own sales pattern", "Monthly review with one improvement to try"]}
     ],
     "faqs": [
       {"q": "Will automation remove human checks?", "a": "No. Approval points and exception handling keep appropriate human oversight."},

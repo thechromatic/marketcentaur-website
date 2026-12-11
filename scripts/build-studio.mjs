@@ -140,6 +140,10 @@ ${GA4_BLOCK}
 <meta name="theme-color" content="#020C24">
 <link rel="canonical" href="${SITE}${url}">${url === '/studio' ? HREFLANG : ''}
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
+<link rel="manifest" href="/studio.webmanifest">
+<link rel="apple-touch-icon" href="/assets/pwa/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Studio">
+<script src="/assets/pwa/register.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MarketCentaur Studio">
 <meta property="og:title" content="${esc(title)}">

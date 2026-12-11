@@ -105,7 +105,7 @@ jobs:
 
       - name: Commit generated pages
         run: |
-          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json assets/search-index.json practices industries index.html services.html how-it-works.html industries.html bundles bundles.html studio studio.html
+          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json assets/search-index.json practices industries index.html services.html how-it-works.html industries.html consumer-businesses.html bundles bundles.html studio studio.html
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
