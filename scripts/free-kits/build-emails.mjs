@@ -20,7 +20,7 @@ const sections = md.split(/^## \d+\. /m).slice(1);
 if (sections.length !== kits.length) fail(`${sections.length} email sections for ${kits.length} kits`);
 if (/(₹|INR)/.test(md)) fail('INR price in email copy');
 
-const FOOT = 'You\'re getting this because you asked for follow-up tips when you downloaded a free kit at marketcentaur.com. Prepared with AI assistance and reviewed by the team. MarketCentaur, online, serving customers worldwide.';
+const FOOT = 'You\'re getting this because you asked for follow-up tips when you downloaded a free kit at marketcentaur.com. MarketCentaur, online, serving customers worldwide.';
 
 const out = {};
 sections.forEach((sec, i) => {

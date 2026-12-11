@@ -17,7 +17,7 @@
   ],
   "shortcuts": [
     { "name": "For you: Studio services", "short_name": "For you", "url": "/studio", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
-    { "name": "For your business", "short_name": "Business", "url": "/local-business", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
+    { "name": "For your business", "short_name": "Business", "url": "/consumer-businesses", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
     { "name": "Occasion videos", "short_name": "Videos", "url": "/studio/occasion-videos", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] },
     { "name": "Tell us what you need", "short_name": "Contact", "url": "/contact", "icons": [{ "src": "/assets/pwa/icon-192.png", "sizes": "192x192" }] }
   ]

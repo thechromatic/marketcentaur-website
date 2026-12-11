@@ -46,7 +46,7 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
   pages never show prices: "fixed quote after a scoping call". Changing a Studio price means
   changing `prices.json` and the Prices sheets in MarketCentaur Studio.xlsx together.
 - Never invent clients, results, testimonials or statistics. Cite sources.
-- Never claim to be a person; replies are "prepared with AI assistance and reviewed by the team".
+- Never claim to be a person. Emails, replies, quotes and posts never carry an "AI assistance" or "reviewed by the team" line (Aditya, 10 Dec 2026); say it only when someone sincerely asks whether they are talking to a human.
 - This repository is public: never commit customer or lead details, private quotes, costs or
   margins, or private notes (public Studio list prices in `prices.json` are fine).
 - Global first: examples, news, markets, sources and platforms come from every region (North and

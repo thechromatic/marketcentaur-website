@@ -114,6 +114,7 @@ def build_local():
       <a href="/website-enquiry-readiness"><span>Free tool</span>Why visitors aren't enquiring</a>
       <a href="/toolkit"><span>Free download</span>Six AI templates</a>
     </div>
+    <p style="margin-top:16px">Running a restaurant, salon, shop, clinic, studio or online store with a team? <a class="textlink" href="/consumer-businesses">See services for consumer-facing businesses →</a></p>
   </section>
 
   <section id="faq" aria-labelledby="faq-heading">
