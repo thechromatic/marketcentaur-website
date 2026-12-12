@@ -1,6 +1,6 @@
 {
   "_readme": "Public Studio package prices (owner decision 6 Dec 2026: B2C prices are shown on the website; B2B stays quote-after-scoping). One entry per offer id and package in packages.json; the build stops if one is missing. usd = list price in US dollars (shown everywhere), inr = price for customers paying in India (Razorpay/UPI). monthly: true marks a 'from' price per month. Keep in step with the Prices and Package prices sheets in MarketCentaur Studio.xlsx (the Make quote scenario reads those). Research and sources: Studio pricing research doc (Dec 2026). Costs, margins and supplier notes stay private, never here.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "currency": { "code": "USD", "symbol": "US$" },
   "local": { "code": "INR", "symbol": "₹", "country": "India" },
   "express": { "percent": 50, "minUsd": 15, "minInr": 499 },
@@ -29,6 +29,14 @@
     "kids-storybooks": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] },
     "ai-headshots": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] },
     "work-ai-kit": { "Essential": [29, 999], "Signature": [69, 2499], "Complete": [139, 4999] },
-    "promotion-pack": { "Essential": [39, 1299], "Signature": [89, 2999], "Complete": [179, 5999] }
+    "promotion-pack": { "Essential": [39, 1299], "Signature": [89, 2999], "Complete": [179, 5999] },
+    "room-redesign": { "Essential": [39, 1299], "Signature": [89, 2999], "Complete": [179, 5999] },
+    "photo-restoration": { "Essential": [19, 699], "Signature": [49, 1699], "Complete": [119, 3999] },
+    "style-plan": { "Essential": [29, 999], "Signature": [69, 2499], "Complete": [129, 4499] },
+    "fitness-meal-plan": { "Essential": [29, 999], "Signature": [59, 1999], "Complete": [119, 3999] },
+    "family-history": { "Essential": [49, 1699], "Signature": [129, 4499], "Complete": [249, 8499] },
+    "visa-paperwork": { "Essential": [29, 999], "Signature": [69, 2499], "Complete": [129, 4499] },
+    "complaint-letters": { "Essential": [15, 499], "Signature": [39, 1299], "Complete": [79, 2699] },
+    "home-listing-kit": { "Essential": [29, 999], "Signature": [69, 2499], "Complete": [139, 4799] }
   }
 }

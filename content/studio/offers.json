@@ -2643,6 +2643,806 @@
         "career-transition-support",
         "employee-ai-perk"
       ]
+    },
+    {
+      "id": "room-redesign",
+      "name": "Room and garden redesign",
+      "short": "Room redesign",
+      "tag": "Home",
+      "headline": "See your room, balcony or garden redesigned before you spend a cent",
+      "title": "Online Room & Garden Redesign: Renders, Layout, Shopping List",
+      "description": "Send photos of your room, balcony or garden and get redesign images, a layout and a shopping list in your budget, for far less than a designer.",
+      "lead": "Send a few photos and measurements of the space you want to change. We create realistic redesign images of your own room, balcony or garden in the style you like, plan the layout, and give you a shopping list with links that fits your budget and is sold where you live. You buy only what you choose.",
+      "card": "Redesign images of your own room or garden, a layout plan and a shopping list that fits your budget.",
+      "gets": [
+        "Two to four redesign images of your own space in the style you choose",
+        "A simple layout plan with measurements",
+        "A shopping list with links from shops that deliver to you, within your budget",
+        "Paint, lighting and plant suggestions",
+        "Optional: a garden or balcony planting plan for your climate",
+        "Optional: a rental-friendly version with no drilling or painting"
+      ],
+      "goodFor": [
+        "Renters and owners refreshing a room on a budget",
+        "People moving into a new home",
+        "Small balconies, terraces and gardens",
+        "Anyone who finds a designer too expensive for one room"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Upload photos, rough measurements, your budget and a few styles you like."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the images, layout and shopping list, then make one round of changes."
+        ]
+      ],
+      "needs": "Three to six photos of the space in daylight, rough measurements, what stays, your budget range, your country or city, and two or three pictures of styles you like.",
+      "fields": [
+        {
+          "name": "space",
+          "label": "Which space?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Living room",
+            "Bedroom",
+            "Kitchen",
+            "Home office",
+            "Kids room",
+            "Balcony or terrace",
+            "Garden",
+            "Shop or small studio"
+          ]
+        },
+        {
+          "name": "budget",
+          "label": "Budget range for buying items",
+          "type": "text",
+          "placeholder": "e.g. 500 in your currency"
+        },
+        {
+          "name": "style",
+          "label": "Styles you like",
+          "type": "text",
+          "placeholder": "e.g. warm minimal, boho, Japandi, colourful"
+        },
+        {
+          "name": "photos_link",
+          "label": "Link to your photos (optional)",
+          "type": "url",
+          "placeholder": "Google Drive, Dropbox or WhatsApp later"
+        },
+        {
+          "name": "rental",
+          "label": "Are you renting?",
+          "type": "select",
+          "options": [
+            "Yes, keep it rental-friendly",
+            "No, I own it",
+            "Not sure"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Are the images exact?",
+          "They are realistic previews made from your photos. Sizes and colours of real products can differ slightly, so we give measurements and links so you can check before buying."
+        ],
+        [
+          "Do you buy or deliver anything?",
+          "No. You buy directly from the shops you choose, so returns and delivery stay between you and them."
+        ],
+        [
+          "Do you do structural or electrical work?",
+          "No. We suggest layouts, furniture, colour, light and plants. Building, electrical or plumbing changes need a licensed professional where you live."
+        ],
+        [
+          "Can you design a garden for my climate?",
+          "Yes. Tell us your city and how much sun the space gets, and we choose plants that suit it."
+        ]
+      ],
+      "forTeams": [
+        "virtual-staging-property-media"
+      ]
+    },
+    {
+      "id": "photo-restoration",
+      "name": "Old photo restoration and colourising",
+      "short": "Photo restoration",
+      "tag": "Family",
+      "headline": "Bring faded, torn and old family photos back to life",
+      "title": "Old Photo Restoration & Colourisation Service Online",
+      "description": "Restore faded, scratched and torn family photos, colourise black-and-white pictures and get print-ready files, checked by a person.",
+      "lead": "Scan or photograph your old prints and send them to us. We repair scratches, tears and fading, sharpen faces carefully, colourise black-and-white photos if you want, and send print-ready files. A person checks every photo so faces stay true to the people you remember.",
+      "card": "Scratches, tears and fading repaired, black-and-white photos colourised, print-ready files, checked by a person.",
+      "gets": [
+        "Repair of scratches, dust, tears, stains and fading",
+        "Careful face sharpening that keeps the person recognisable",
+        "Optional colourisation of black-and-white photos",
+        "Print-ready files at the size you need",
+        "Before-and-after pairs to share with family",
+        "Optional: a slideshow video with music or a printable album PDF"
+      ],
+      "goodFor": [
+        "Family albums before they fade further",
+        "Memorials, anniversaries and milestone birthdays",
+        "Gifts for parents and grandparents",
+        "Family historians and reunion organisers"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us how many photos, what's wrong with them and whether you want colour."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send restored files and before-and-after pairs, and redo any photo you're not happy with once."
+        ]
+      ],
+      "needs": "Clear scans or phone photos of each print (flat, in daylight, no glare), what you want fixed, and whether you want colour. A name or year for each photo helps.",
+      "fields": [
+        {
+          "name": "count",
+          "label": "How many photos?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "1 to 5",
+            "6 to 20",
+            "21 to 60",
+            "More than 60"
+          ]
+        },
+        {
+          "name": "fixes",
+          "label": "What needs fixing?",
+          "type": "checkboxes",
+          "options": [
+            "Scratches and dust",
+            "Tears or missing corners",
+            "Fading",
+            "Stains or water damage",
+            "Blurry faces",
+            "Add colour"
+          ]
+        },
+        {
+          "name": "use",
+          "label": "What are they for?",
+          "type": "text",
+          "placeholder": "e.g. memorial, anniversary gift, family album"
+        },
+        {
+          "name": "photos_link",
+          "label": "Link to your scans (optional)",
+          "type": "url",
+          "placeholder": "Google Drive, Dropbox or WhatsApp later"
+        }
+      ],
+      "faq": [
+        [
+          "Will the faces still look like my family?",
+          "Yes, that is the first thing we check. We avoid heavy face changes, and you can ask for a lighter or stronger fix on any photo."
+        ],
+        [
+          "Are the colours accurate?",
+          "Colourisation is an informed guess. Tell us known colours, such as a uniform or a sari, and we match them."
+        ],
+        [
+          "Do you need the original prints?",
+          "No. A good phone photo or scan is enough. We send a short guide to taking one."
+        ],
+        [
+          "Do you print?",
+          "We send print-ready files; you print at any local or online photo lab."
+        ]
+      ],
+      "forTeams": [
+        "team-occasion-videos"
+      ]
+    },
+    {
+      "id": "style-plan",
+      "name": "Personal style and wardrobe plan",
+      "short": "Style plan",
+      "tag": "Profiles",
+      "headline": "Outfits that suit you, mostly from clothes you already own",
+      "title": "Online Personal Stylist: Style Profile, Outfits, Shopping List",
+      "description": "Your style profile, outfits from clothes you own and a short shopping list in budget, for work, dates and events. Far less than a stylist.",
+      "lead": "Send photos of yourself and your clothes and tell us your life, budget and what you want to feel like. We work out the colours, shapes and style that suit you, build outfits from what you already own, and list the few pieces worth buying, from shops that deliver to you.",
+      "card": "Your colours and style profile, outfits from your own wardrobe and a short shopping list within budget.",
+      "gets": [
+        "Colour and style profile with examples",
+        "Outfits built from clothes you already own",
+        "A short gap list: the few pieces that add the most outfits",
+        "Shopping links within your budget and region",
+        "Looks for work, weekends, dates and occasions",
+        "Optional: a capsule wardrobe for travel or a new season"
+      ],
+      "goodFor": [
+        "People starting a new job or going back to work",
+        "Anyone with a full wardrobe and nothing to wear",
+        "Weddings, festivals and big events",
+        "Men and women who dislike shopping"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Send photos of you and your clothes, your budget and what you dress for."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send your style guide and outfits, then make one round of changes."
+        ]
+      ],
+      "needs": "Two or three full-length photos in daylight, photos of the clothes you wear most, your budget, your country, and the situations you dress for. Body measurements are optional.",
+      "fields": [
+        {
+          "name": "dress_for",
+          "label": "What do you dress for?",
+          "type": "checkboxes",
+          "required": true,
+          "options": [
+            "Office",
+            "Remote work and video calls",
+            "Weekends",
+            "Dates",
+            "Weddings and festivals",
+            "Travel",
+            "Gym and active"
+          ]
+        },
+        {
+          "name": "budget",
+          "label": "Shopping budget",
+          "type": "text",
+          "placeholder": "e.g. 200 in your currency, or none"
+        },
+        {
+          "name": "style_words",
+          "label": "Three words for how you want to look",
+          "type": "text",
+          "placeholder": "e.g. relaxed, sharp, colourful"
+        },
+        {
+          "name": "photos_link",
+          "label": "Link to your photos (optional)",
+          "type": "url",
+          "placeholder": "Google Drive, Dropbox or WhatsApp later"
+        }
+      ],
+      "faq": [
+        [
+          "Do I have to buy new clothes?",
+          "No. Most outfits come from what you own. The shopping list is optional and short."
+        ],
+        [
+          "Is this for any body type, gender and culture?",
+          "Yes. Tell us about your culture, faith or dress codes and we plan around them."
+        ],
+        [
+          "Do you keep my photos?",
+          "Only for the order. We delete them after delivery unless you ask us to keep them for a follow-up."
+        ],
+        [
+          "Can you style me for a specific event?",
+          "Yes. Choose the occasion edition and tell us the date and dress code."
+        ]
+      ],
+      "forTeams": [
+        "employee-ai-perk"
+      ]
+    },
+    {
+      "id": "fitness-meal-plan",
+      "name": "Personal fitness and meal plan",
+      "short": "Fitness and meal plan",
+      "tag": "Health and fitness",
+      "headline": "A workout and meal plan that fits your body, kitchen and schedule",
+      "title": "Personalised Workout and Meal Plan Online, Home or Gym",
+      "description": "A personalised workout plan for home or gym and a meal plan with your own cuisine, budget and diet, with progress check-ins.",
+      "lead": "Tell us your goal, schedule, equipment, food habits and any limits. We build a progressive workout plan for home, gym or outdoors and a meal plan from your own cuisine and local shops, with a grocery list and simple recipes. The plan is general fitness guidance, not medical advice, and we ask you to check with a doctor if you have a health condition.",
+      "card": "A progressive workout plan for home or gym and a meal plan from your own cuisine, with a grocery list.",
+      "gets": [
+        "A 4 to 12 week workout plan with videos of each exercise",
+        "Meals from your own cuisine, budget and diet (vegetarian, halal, kosher and others)",
+        "Weekly grocery list for local shops",
+        "Simple recipes and meal-prep steps",
+        "Progress tracker sheet",
+        "Optional: weekly check-ins that adjust the plan"
+      ],
+      "goodFor": [
+        "Beginners who don't know where to start",
+        "People training at home with little equipment",
+        "Busy parents and shift workers",
+        "Anyone preparing for a race, trek, wedding or sports season"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your goal, schedule, equipment, food habits and any health limits."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send your plan, tracker and grocery list, and adjust it after your check-ins."
+        ]
+      ],
+      "needs": "Your goal, age, height and weight (optional), days and minutes you can train, equipment, foods you eat and avoid, budget, and any injury or condition your doctor has told you about.",
+      "fields": [
+        {
+          "name": "goal",
+          "label": "Your main goal",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Lose fat",
+            "Build strength or muscle",
+            "Get fitter and healthier",
+            "Train for an event or sport",
+            "Move better and reduce stiffness"
+          ]
+        },
+        {
+          "name": "where",
+          "label": "Where will you train?",
+          "type": "checkboxes",
+          "options": [
+            "Home, no equipment",
+            "Home with some equipment",
+            "Gym",
+            "Outdoors"
+          ]
+        },
+        {
+          "name": "diet",
+          "label": "Diet and cuisine",
+          "type": "text",
+          "placeholder": "e.g. vegetarian, South Indian food; halal; Mediterranean"
+        },
+        {
+          "name": "time",
+          "label": "Days and minutes a week",
+          "type": "text",
+          "placeholder": "e.g. 3 days, 30 minutes"
+        },
+        {
+          "name": "health",
+          "label": "Injuries or conditions to plan around",
+          "type": "textarea",
+          "placeholder": "Optional. Please check with your doctor before starting if you have a condition."
+        }
+      ],
+      "faq": [
+        [
+          "Is this medical or dietitian advice?",
+          "No. It is general fitness and healthy-eating guidance. If you are pregnant, have a medical condition or take medication, check the plan with your doctor or a registered dietitian first."
+        ],
+        [
+          "Will the food be from my culture?",
+          "Yes. We plan with the dishes and ingredients you already eat and can buy nearby."
+        ],
+        [
+          "Do you promise a result?",
+          "No. We build a realistic plan and adjust it from your check-ins; results depend on your body and consistency."
+        ],
+        [
+          "Can I do it without a gym?",
+          "Yes. Many plans use bodyweight, a chair, a backpack or resistance bands."
+        ]
+      ],
+      "forTeams": [
+        "employee-ai-perk"
+      ]
+    },
+    {
+      "id": "family-history",
+      "name": "Family history research",
+      "short": "Family history",
+      "tag": "Family",
+      "headline": "Find out where your family comes from, with sources you can check",
+      "title": "Family History & Genealogy Research Service Online",
+      "description": "Family tree research from public online records with every source cited, plus a written family story, for far less than a genealogist.",
+      "lead": "Tell us what your family already knows: names, places, dates and stories. We search public online records, archives, newspapers and indexes for your countries, build your tree with every source linked, and write up what we found as a readable family story. We tell you honestly where the records run out.",
+      "card": "Your family tree from public records with every source linked, and a readable family story.",
+      "gets": [
+        "Family tree from public online records, with each source linked",
+        "A written family story with places, dates and context",
+        "Map of where your family lived and moved",
+        "List of records still worth requesting, and where",
+        "Optional: an illustrated family history book file",
+        "Optional: help reading old handwriting and translating records"
+      ],
+      "goodFor": [
+        "Milestone birthdays and family reunions",
+        "Families with migration stories across countries",
+        "People applying for heritage or citizenship records who need a starting point",
+        "Gifts for parents and grandparents"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Share the names, places and dates your family knows, and any documents."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send your tree, sources and story, then answer follow-up questions."
+        ]
+      ],
+      "needs": "Full names, birth years and places for parents and grandparents if you know them, countries and towns linked to the family, any documents, letters or photos, and family stories you want checked.",
+      "fields": [
+        {
+          "name": "start_person",
+          "label": "Who should we start from?",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. my grandfather, born about 1930 in Punjab"
+        },
+        {
+          "name": "countries",
+          "label": "Countries and towns linked to your family",
+          "type": "text",
+          "placeholder": "e.g. Ireland, Italy, Kenya, Brazil"
+        },
+        {
+          "name": "goal",
+          "label": "What do you most want to know?",
+          "type": "checkboxes",
+          "options": [
+            "Where the family came from",
+            "Earlier generations",
+            "A specific person",
+            "Migration story",
+            "Living relatives (public sources only)"
+          ]
+        },
+        {
+          "name": "docs_link",
+          "label": "Link to documents or photos (optional)",
+          "type": "url"
+        }
+      ],
+      "faq": [
+        [
+          "Can you guarantee how far back you will get?",
+          "No. It depends on which records survived and are online for your countries. We tell you what we found, what we didn't, and where to look next."
+        ],
+        [
+          "Do you visit archives?",
+          "We work from records available online. If an archive visit or a certified copy is needed, we tell you where to request it."
+        ],
+        [
+          "Is this enough for a citizenship application?",
+          "No. It can point you to the records you need, but official applications need certified documents and, often, advice from a licensed adviser."
+        ],
+        [
+          "Do you use DNA tests?",
+          "We can help you read results you already have from a DNA testing company, but we don't sell or handle tests."
+        ]
+      ],
+      "forTeams": [
+        "employee-recognition-gifting"
+      ]
+    },
+    {
+      "id": "visa-paperwork",
+      "name": "Visa paperwork organiser",
+      "short": "Visa paperwork",
+      "tag": "Travel",
+      "headline": "A complete, tidy visa file, so nothing gets missed",
+      "title": "Visa Paperwork Help: Checklist, Cover Letter, Itinerary",
+      "description": "Visit, study and work visa paperwork organised: official-source checklist, cover letter, itinerary and letters, ready for you to submit.",
+      "lead": "Visa applications are often refused for missing or messy paperwork. We build your checklist from the official government pages for your passport and destination, draft your cover letter, itinerary and supporting letters, and organise your file in the order the officer expects. You submit it yourself. For legal questions or refusals we point you to a licensed immigration adviser.",
+      "card": "Official-source checklist, cover letter, itinerary and supporting letters, organised for you to submit.",
+      "gets": [
+        "Checklist built from the official government pages, each item linked",
+        "Cover letter and travel itinerary",
+        "Drafts of invitation, sponsor or employer letters for the right people to sign",
+        "A clear summary page of your finances and ties at home, from your own documents",
+        "File organised and named in submission order",
+        "Optional: interview practice questions for your visa type"
+      ],
+      "goodFor": [
+        "Tourist and family-visit visas such as Schengen, UK, US, Canada and Australia",
+        "Students preparing a study visa file",
+        "Workers and business travellers",
+        "Families applying together"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us your passport country, destination, visa type and travel dates."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send your checklist and drafts, then review your final file before you submit."
+        ]
+      ],
+      "needs": "Passport country, destination, visa type, travel dates, purpose of the trip, who is travelling and paying, and copies of the documents you already have. Remove any numbers you don't want to share; we can work with placeholders.",
+      "fields": [
+        {
+          "name": "passport",
+          "label": "Passport country",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. India, Nigeria, Philippines"
+        },
+        {
+          "name": "destination",
+          "label": "Destination and visa type",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Schengen tourist visa (France), UK student visa"
+        },
+        {
+          "name": "dates",
+          "label": "Travel or start dates",
+          "type": "text"
+        },
+        {
+          "name": "travellers",
+          "label": "Who is applying?",
+          "type": "text",
+          "placeholder": "e.g. me, my spouse and two children"
+        },
+        {
+          "name": "refused_before",
+          "label": "Any earlier refusal?",
+          "type": "select",
+          "options": [
+            "No",
+            "Yes, for this country",
+            "Yes, for another country"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Is this immigration or legal advice?",
+          "No. We organise paperwork from official sources. We don't advise on eligibility, represent you or submit for you. In countries where visa advice is regulated, and after a refusal, use a licensed adviser or lawyer."
+        ],
+        [
+          "Can you guarantee a visa?",
+          "No one can. Officials decide. A complete, clear file avoids refusals for missing or confusing paperwork."
+        ],
+        [
+          "Do you fill in the official form?",
+          "We give you a filled-in worksheet with your answers in the order of the form, and you enter them on the official site yourself."
+        ],
+        [
+          "Do you write the sponsor or invitation letter?",
+          "We draft it for your sponsor, host or employer to check, change and sign. They must only sign what is true."
+        ]
+      ],
+      "forTeams": [
+        "localization"
+      ]
+    },
+    {
+      "id": "complaint-letters",
+      "name": "Complaint, refund and claim letters",
+      "short": "Complaint letters",
+      "tag": "Home admin",
+      "headline": "Get your money back with a clear, firm letter",
+      "title": "Complaint & Refund Letters: Airlines, Banks, Landlords, Shops",
+      "description": "Firm, polite complaint and refund letters for airlines, banks, telecoms, landlords and shops, with your consumer rights and next steps.",
+      "lead": "Delayed flight, faulty product, wrong bill, deposit not returned? Tell us what happened. We write a clear, firm letter that sets out the facts, cites the consumer rules that apply in your country from official sources, says what you want and by when, and plan the next step if they don't reply. You send it in your name. We don't act as your lawyer.",
+      "card": "Clear complaint and refund letters with your consumer rights from official sources and the escalation route.",
+      "gets": [
+        "A firm, polite letter or email with a clear ask and deadline",
+        "The consumer rules that apply, from official sources and linked",
+        "A timeline and evidence list from your documents",
+        "A follow-up letter if they don't reply",
+        "The escalation route: regulator, ombudsman, card chargeback or consumer body",
+        "Optional: a case summary to take to an adviser or small-claims process"
+      ],
+      "goodFor": [
+        "Flight delays, cancellations and lost bags",
+        "Faulty products and refused refunds",
+        "Wrong bills from banks, telecoms and utilities",
+        "Deposits not returned by landlords"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Tell us what happened, when, who it was with and what you want."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the letter and next steps; if they don't reply, we send the follow-up."
+        ]
+      ],
+      "needs": "What happened and when, the company or person, your country, order or booking numbers, what you have already tried, what you want, and copies of receipts, emails or photos.",
+      "fields": [
+        {
+          "name": "against",
+          "label": "Who is the complaint about?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Airline or travel company",
+            "Bank, card or insurer",
+            "Phone, internet or utility",
+            "Shop or online seller",
+            "Landlord or letting agent",
+            "Other business"
+          ]
+        },
+        {
+          "name": "country",
+          "label": "Your country",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "what_happened",
+          "label": "What happened, in a few lines",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "want",
+          "label": "What do you want?",
+          "type": "checkboxes",
+          "options": [
+            "Refund",
+            "Compensation",
+            "Repair or replacement",
+            "Bill corrected",
+            "Deposit returned",
+            "An apology and a fix"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Is this legal advice?",
+          "No. We write your letter from the facts you give us and the consumer rules published by official bodies. For legal advice, court claims or large amounts, see a lawyer or a free consumer advice service."
+        ],
+        [
+          "Do you contact the company for me?",
+          "No. You send the letter in your name, so the company deals with you directly."
+        ],
+        [
+          "Can you guarantee I get my money back?",
+          "No. A clear letter that cites the right rule and the right escalation route gives you the best chance."
+        ],
+        [
+          "Which countries?",
+          "Any. We cite the rules and regulators for your country, such as EU air passenger rights, UK, US, Indian, Brazilian or Australian consumer law."
+        ]
+      ],
+      "forTeams": [
+        "customer-support-automation"
+      ]
+    },
+    {
+      "id": "home-listing-kit",
+      "name": "Home sale and rental listing kit",
+      "short": "Home listing kit",
+      "tag": "Home",
+      "headline": "A home listing that gets more viewings, without an agency's fees",
+      "title": "Home Listing Kit: Virtual Staging, Listing Text, Price Check",
+      "description": "Enhanced and virtually staged photos, listing text, a price check and a video tour, for owners selling or renting their own home.",
+      "lead": "Selling or renting out your home, flat or a room yourself? Send your phone photos and details. We enhance and virtually stage the photos, clearly labelled, write the listing in up to three languages, compare your price with similar public listings, and make a short video tour for portals and social media.",
+      "card": "Enhanced and virtually staged photos, listing text, a price comparison and a short video tour.",
+      "gets": [
+        "Photo enhancement: light, colour and straight lines",
+        "Virtual staging of empty rooms, labelled as virtually staged",
+        "Listing text for portals, in up to 3 languages",
+        "Comparison with similar public listings to sense-check your price",
+        "A short video tour from your photos",
+        "Optional: a floor plan sketch and a guest guidebook for short-stay hosts"
+      ],
+      "goodFor": [
+        "Owners selling without an agent",
+        "Landlords and people renting a room",
+        "Short-stay hosts on Airbnb, Booking.com and similar sites",
+        "People moving abroad who need to let their home"
+      ],
+      "steps": [
+        [
+          "Send the brief",
+          "Upload photos, the address area, size, features and your asking price."
+        ],
+        [
+          "Get your quote",
+          "We email the confirmed price, delivery date and secure payment options."
+        ],
+        [
+          "Review and receive",
+          "We send the photos, text, price check and video, then make one round of changes."
+        ]
+      ],
+      "needs": "Photos of each room in daylight, the area (not the full address), size, rooms, features, asking price or rent, and where you plan to list it.",
+      "fields": [
+        {
+          "name": "purpose",
+          "label": "What are you listing?",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Selling a home",
+            "Renting a home",
+            "Renting a room",
+            "Short-stay or holiday let"
+          ]
+        },
+        {
+          "name": "area",
+          "label": "Town or area",
+          "type": "text",
+          "required": true,
+          "placeholder": "e.g. Lisbon, Arroios; Pune, Baner"
+        },
+        {
+          "name": "rooms",
+          "label": "Rooms and size",
+          "type": "text",
+          "placeholder": "e.g. 2 bedrooms, 75 m²"
+        },
+        {
+          "name": "photos_link",
+          "label": "Link to your photos (optional)",
+          "type": "url"
+        },
+        {
+          "name": "languages",
+          "label": "Listing languages",
+          "type": "text",
+          "placeholder": "e.g. English and Portuguese"
+        }
+      ],
+      "faq": [
+        [
+          "Is virtual staging allowed?",
+          "Usually yes, if it is clearly labelled and doesn't hide defects. We label every staged image and never remove damage or change the structure."
+        ],
+        [
+          "Is the price check a valuation?",
+          "No. It compares your price with similar public listings so you can sense-check it. For a formal valuation, use a licensed valuer or agent."
+        ],
+        [
+          "Do you list it for me?",
+          "No. You post on the portals you choose, so enquiries come straight to you."
+        ],
+        [
+          "Can you help short-stay hosts?",
+          "Yes. The Complete package includes a guest guidebook and house rules."
+        ]
+      ],
+      "forTeams": [
+        "virtual-staging-property-media"
+      ]
     }
 
   ]

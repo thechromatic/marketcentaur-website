@@ -1584,6 +1584,537 @@
           "changes": "A return conversation plan, an update on your skills and a request for flexible work if you need it."
         }
       ]
+    },
+    "room-redesign": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "One room or balcony refresh",
+          "includes": [
+            "Two redesign images of your space",
+            "Shopping list within budget",
+            "Paint and lighting suggestions"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A full room or garden plan",
+          "includes": [
+            "Everything in Essential",
+            "Four images from two angles",
+            "Layout plan with measurements",
+            "Planting or storage plan",
+            "One round of changes"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Up to three spaces planned together",
+          "includes": [
+            "Everything in Signature for up to three rooms or a room and garden",
+            "Matching colour and style across spaces",
+            "Step-by-step order of what to buy first",
+            "A 30-minute online walk-through"
+          ],
+          "delivery": "8 to 12 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Renter edition",
+          "for": "Tenants who can't drill or paint",
+          "changes": "Removable wallpaper, plug-in lights, rugs and furniture you can take with you."
+        },
+        {
+          "name": "Small balcony edition",
+          "for": "City flats with a balcony or terrace",
+          "changes": "Container plants for your climate, compact seating and lighting."
+        },
+        {
+          "name": "Garden edition",
+          "for": "Houses with a garden or yard",
+          "changes": "Planting plan for your climate, seating and paths, with a phased budget."
+        },
+        {
+          "name": "Kids room edition",
+          "for": "Parents planning a nursery or child's room",
+          "changes": "Safe furniture, storage and a room that grows with the child."
+        },
+        {
+          "name": "Home office edition",
+          "for": "People working from home",
+          "changes": "Desk, chair, light and storage for long work days and video calls."
+        },
+        {
+          "name": "Festive makeover edition",
+          "for": "Homes getting ready for a festival or wedding",
+          "changes": "Decor and lighting for Diwali, Christmas, Eid, Lunar New Year and other occasions."
+        },
+        {
+          "name": "Small shop edition",
+          "for": "Salons, cafés and small shops",
+          "changes": "Layout, display and lighting ideas that make customers stay."
+        }
+      ]
+    },
+    "photo-restoration": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A few special photos",
+          "includes": [
+            "Up to 5 photos restored",
+            "Colourisation if you want it",
+            "Print-ready files"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A family album",
+          "includes": [
+            "Up to 20 photos restored and colourised",
+            "Before-and-after pairs",
+            "One redo per photo"
+          ],
+          "delivery": "4 to 6 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A family archive",
+          "includes": [
+            "Up to 60 photos restored and colourised",
+            "A slideshow video with music",
+            "A printable album PDF with captions"
+          ],
+          "delivery": "7 to 10 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Memorial edition",
+          "for": "Funerals, remembrance and anniversaries of a death",
+          "changes": "A gentle restoration, a framed-print size and a short tribute slideshow."
+        },
+        {
+          "name": "Wedding album edition",
+          "for": "Parents' and grandparents' wedding photos",
+          "changes": "Restored wedding portraits and a then-and-now gift layout."
+        },
+        {
+          "name": "Family history edition",
+          "for": "Family historians and reunions",
+          "changes": "Captions with names and dates and files organised by branch of the family."
+        },
+        {
+          "name": "Heritage and migration edition",
+          "for": "Families with photos from another country or era",
+          "changes": "Care with traditional dress, places and documents in the photos."
+        }
+      ]
+    },
+    "style-plan": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A quick style reset",
+          "includes": [
+            "Colour and style profile",
+            "10 outfits from your wardrobe",
+            "Short gap list"
+          ],
+          "delivery": "3 to 4 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A full wardrobe plan",
+          "includes": [
+            "Everything in Essential",
+            "30 outfits for your week and events",
+            "Shopping list within budget with links",
+            "One round of changes"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Wardrobe plus occasions",
+          "includes": [
+            "Everything in Signature",
+            "A season or travel capsule",
+            "Looks for up to 3 events",
+            "A 30-minute online styling call"
+          ],
+          "delivery": "7 to 10 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "New job edition",
+          "for": "People starting a role or going back to the office",
+          "changes": "Work outfits for your dress code and a first-week plan."
+        },
+        {
+          "name": "Wedding guest edition",
+          "for": "Guests at weddings and festivals",
+          "changes": "Outfits for each function, with traditional and modern options."
+        },
+        {
+          "name": "Travel capsule edition",
+          "for": "Trips and work travel",
+          "changes": "One small bag of pieces that make many outfits for your destination's weather."
+        },
+        {
+          "name": "Modest style edition",
+          "for": "People who dress modestly for faith or preference",
+          "changes": "Coverage and layering that still feel current."
+        },
+        {
+          "name": "Men's style edition",
+          "for": "Men who want simple, reliable outfits",
+          "changes": "A small set of fits and colours that always work."
+        },
+        {
+          "name": "Over 50 edition",
+          "for": "People updating their look later in life",
+          "changes": "Comfortable, flattering choices without chasing trends."
+        }
+      ]
+    },
+    "fitness-meal-plan": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "Get started",
+          "includes": [
+            "4-week workout plan",
+            "Exercise videos and tracker",
+            "Simple eating guide"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Workouts and meals",
+          "includes": [
+            "8-week progressive workout plan",
+            "Meal plan from your cuisine and budget",
+            "Weekly grocery list and recipes",
+            "One adjustment after week 4"
+          ],
+          "delivery": "3 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A coached 12 weeks",
+          "includes": [
+            "12-week workout and meal plan",
+            "Four check-ins with plan updates",
+            "Event or sport-specific phase if needed"
+          ],
+          "delivery": "4 to 6 working days, then 12 weeks of check-ins"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Home workout edition",
+          "for": "People training at home",
+          "changes": "Bodyweight and band workouts in a small space."
+        },
+        {
+          "name": "Race and trek edition",
+          "for": "Runs, hikes, cycling events and treks",
+          "changes": "A build-up plan towards your event date."
+        },
+        {
+          "name": "Ramadan and fasting edition",
+          "for": "People training while fasting",
+          "changes": "Training times and meals around fasting hours."
+        },
+        {
+          "name": "Vegetarian and vegan edition",
+          "for": "Plant-based eaters",
+          "changes": "Protein from your usual foods, without supplements you don't need."
+        },
+        {
+          "name": "Over 50 edition",
+          "for": "Older beginners",
+          "changes": "Strength, balance and mobility at a safe pace."
+        },
+        {
+          "name": "Wedding countdown edition",
+          "for": "Couples and families before a wedding",
+          "changes": "A plan timed to the big day."
+        },
+        {
+          "name": "Team sports edition",
+          "for": "Footballers, cricketers, basketball and other players",
+          "changes": "Pre-season fitness and recovery for your sport."
+        }
+      ]
+    },
+    "family-history": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A starting tree",
+          "includes": [
+            "Three generations researched",
+            "Sources linked",
+            "Short summary of what we found"
+          ],
+          "delivery": "5 to 7 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Your family story",
+          "includes": [
+            "Four to five generations where records allow",
+            "Written family story with map",
+            "Next-records list"
+          ],
+          "delivery": "10 to 14 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A family heirloom",
+          "includes": [
+            "Everything in Signature",
+            "Two family lines researched",
+            "Illustrated family history book file",
+            "A 45-minute online walk-through"
+          ],
+          "delivery": "15 to 20 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Migration story edition",
+          "for": "Families who moved between countries",
+          "changes": "Ship, border and census records traced across countries."
+        },
+        {
+          "name": "South Asian roots edition",
+          "for": "Families from India, Pakistan, Bangladesh, Sri Lanka and Nepal",
+          "changes": "Public records, gazetteers and community sources for the region, with honest limits."
+        },
+        {
+          "name": "African and Caribbean roots edition",
+          "for": "Families tracing roots in Africa and the Caribbean",
+          "changes": "Colonial, church and civil records, with care around difficult history."
+        },
+        {
+          "name": "Irish, Scottish and British roots edition",
+          "for": "Families with roots in the UK and Ireland",
+          "changes": "Census, parish and civil registration records."
+        },
+        {
+          "name": "Latin American roots edition",
+          "for": "Families from Latin America and Spain",
+          "changes": "Church and civil records in Spanish and Portuguese."
+        },
+        {
+          "name": "Reunion gift edition",
+          "for": "Family reunions and milestone birthdays",
+          "changes": "A printable tree and story to share on the day."
+        }
+      ]
+    },
+    "visa-paperwork": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "A simple visit visa",
+          "includes": [
+            "Official-source checklist",
+            "Cover letter",
+            "Day-by-day itinerary"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A complete visit file",
+          "includes": [
+            "Everything in Essential",
+            "Supporting letter drafts",
+            "Finance and ties summary page",
+            "Final file review before you submit"
+          ],
+          "delivery": "3 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Study, work or family files",
+          "includes": [
+            "Everything in Signature",
+            "Statement of purpose or personal statement",
+            "Interview practice questions and answers",
+            "File for up to 4 family members"
+          ],
+          "delivery": "5 to 8 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Schengen visit edition",
+          "for": "Tourist and family visits to the Schengen area",
+          "changes": "Itinerary, travel insurance check and the consulate's document order."
+        },
+        {
+          "name": "UK visit edition",
+          "for": "Visitors to the United Kingdom",
+          "changes": "Ties-at-home summary and finance explanation from your own documents."
+        },
+        {
+          "name": "US and Canada visit edition",
+          "for": "Tourist and family visits to North America",
+          "changes": "Interview practice and a document folder for the appointment."
+        },
+        {
+          "name": "Student visa edition",
+          "for": "Students with an offer letter",
+          "changes": "Statement of purpose, finance summary and checklist for your university country."
+        },
+        {
+          "name": "Gulf work and visit edition",
+          "for": "Workers and families going to the Gulf states",
+          "changes": "Employer letter drafts and document attestation checklist."
+        },
+        {
+          "name": "Family group edition",
+          "for": "Parents, children and grandparents travelling together",
+          "changes": "One file per person with shared documents organised once."
+        }
+      ]
+    },
+    "complaint-letters": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "One complaint, done well",
+          "includes": [
+            "One complaint letter or email",
+            "Your rights from official sources",
+            "Escalation route"
+          ],
+          "delivery": "1 to 2 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "Complaint plus follow-up",
+          "includes": [
+            "Everything in Essential",
+            "Timeline and evidence list",
+            "Follow-up letter",
+            "Regulator, ombudsman or chargeback request draft"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "A full case pack",
+          "includes": [
+            "Everything in Signature",
+            "Case summary for an adviser or small-claims process",
+            "Up to 3 related complaints, such as airline and travel insurer"
+          ],
+          "delivery": "3 to 5 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "Flight delay edition",
+          "for": "Delayed, cancelled or overbooked flights and lost bags",
+          "changes": "Passenger-rights rules for your route and the airline's claim process."
+        },
+        {
+          "name": "Landlord deposit edition",
+          "for": "Tenants whose deposit was not returned",
+          "changes": "Check-in and check-out evidence list and the deposit scheme or court route where you live."
+        },
+        {
+          "name": "Bank and card edition",
+          "for": "Wrong charges, fraud and refused refunds",
+          "changes": "Chargeback request and the banking ombudsman route."
+        },
+        {
+          "name": "Online shopping edition",
+          "for": "Faulty, late or missing orders",
+          "changes": "Return and refund rights for online purchases and the marketplace's dispute process."
+        },
+        {
+          "name": "Telecom and utility edition",
+          "for": "Wrong bills and poor service",
+          "changes": "The regulator's complaint steps and deadlines."
+        }
+      ]
+    },
+    "home-listing-kit": {
+      "packages": [
+        {
+          "name": "Essential",
+          "bestFor": "Better photos and text",
+          "includes": [
+            "Up to 8 photos enhanced",
+            "2 rooms virtually staged",
+            "Listing text in one language"
+          ],
+          "delivery": "2 to 3 working days"
+        },
+        {
+          "name": "Signature",
+          "bestFor": "A full listing",
+          "includes": [
+            "Up to 15 photos enhanced",
+            "4 rooms virtually staged",
+            "Listing text in up to 3 languages",
+            "Price comparison with similar public listings"
+          ],
+          "delivery": "3 to 5 working days"
+        },
+        {
+          "name": "Complete",
+          "bestFor": "Listing plus video",
+          "includes": [
+            "Everything in Signature",
+            "Up to 25 photos",
+            "Short video tour",
+            "Floor plan sketch from your measurements",
+            "Guest guidebook for short-stay hosts"
+          ],
+          "delivery": "5 to 7 working days"
+        }
+      ],
+      "editions": [
+        {
+          "name": "For sale edition",
+          "for": "Owners selling their own home",
+          "changes": "Buyer-focused text and photos of the features buyers ask about."
+        },
+        {
+          "name": "Long-let edition",
+          "for": "Landlords renting a home",
+          "changes": "Tenant-focused text and a viewing checklist."
+        },
+        {
+          "name": "Room rental edition",
+          "for": "People renting a room in a shared home",
+          "changes": "House rules and a flatmate-friendly listing."
+        },
+        {
+          "name": "Short-stay host edition",
+          "for": "Airbnb, Booking.com and similar hosts",
+          "changes": "Photo order for the platform, guidebook and check-in guide."
+        },
+        {
+          "name": "Moving abroad edition",
+          "for": "People letting their home while they live overseas",
+          "changes": "Listing plus a handover pack for a local agent or friend."
+        }
+      ]
     }
   }
 }

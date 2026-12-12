@@ -37,7 +37,15 @@
       "kids-storybooks": ["Livres pour enfants personnalisés", "Des histoires illustrées dont votre enfant est le héros, dans votre langue : livre prêt à imprimer, e-book et vidéo lue en option."],
       "ai-headshots": ["Portraits professionnels par IA", "Des portraits de studio pour LinkedIn, votre CV et votre site, créés à partir de vos propres photos et vérifiés par une personne."],
       "work-ai-kit": ["Kit IA pour votre métier", "Prompts, méthodes pas à pas et fiche d'usage sûr pour votre poste et votre secteur, configurés dans l'outil d'IA autorisé par votre employeur."],
-      "promotion-pack": ["Pack promotion et entretien annuel", "Auto-évaluation, dossier de promotion et script pour demander une augmentation, fondés sur vos vrais résultats et des données salariales publiques."]
+      "promotion-pack": ["Pack promotion et entretien annuel", "Auto-évaluation, dossier de promotion et script pour demander une augmentation, fondés sur vos vrais résultats et des données salariales publiques."],
+      "room-redesign": ["Relooking de pièces et de jardins", "Des images de votre propre pièce ou jardin relookés, un plan d'aménagement et une liste d'achats adaptée à votre budget."],
+      "photo-restoration": ["Restauration et colorisation de photos anciennes", "Rayures, déchirures et décoloration réparées, photos noir et blanc colorisées, fichiers prêts à imprimer, vérifiés par une personne."],
+      "style-plan": ["Plan de style et garde-robe personnel", "Vos couleurs et votre profil de style, des tenues avec vos propres vêtements et une courte liste d'achats dans votre budget."],
+      "fitness-meal-plan": ["Programme sportif et repas personnalisé", "Un programme d'entraînement progressif à la maison ou en salle et des menus de votre propre cuisine, avec liste de courses."],
+      "family-history": ["Recherche d'histoire familiale", "Votre arbre généalogique à partir d'archives publiques, chaque source citée, et l'histoire de votre famille rédigée."],
+      "visa-paperwork": ["Dossier de visa organisé", "Liste de pièces tirée des sources officielles, lettre de motivation, itinéraire et lettres de soutien, prêts à déposer."],
+      "complaint-letters": ["Lettres de réclamation, remboursement et indemnisation", "Des lettres claires avec vos droits de consommateur tirés des sources officielles et la voie de recours."],
+      "home-listing-kit": ["Kit d'annonce pour vendre ou louer votre logement", "Photos améliorées et home staging virtuel, texte d'annonce, comparaison de prix et courte visite vidéo."]
     }
   },
   "local": {
