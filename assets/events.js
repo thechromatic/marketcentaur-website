@@ -109,3 +109,12 @@
     });
   });
 })();
+
+// Quick-path helpers (inline quick form, sticky mobile CTA, prefill, shorter Studio briefs): assets/quick-form.js.
+(function () {
+  if (document.querySelector('script[src*="/assets/quick-form.js"]')) return;
+  var s = document.createElement("script");
+  s.src = "/assets/quick-form.js?v=1"; s.defer = true;
+  function add() { document.body.appendChild(s); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+})();
