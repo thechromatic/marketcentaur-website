@@ -59,6 +59,7 @@ for (const o of offers) {
 const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
 const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
 const fromText = (o) => `From ${usd(o.fromList)}`;
+const STUDIO_FROM = `Prices from ${usd(Math.min(...offers.map((o) => o.fromList)))}`;
 // Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
 const REDO = 'If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.';
 const EX = PRICES.express; const BUN = PRICES.bundle;
@@ -408,13 +409,24 @@ function hubPage() {
 <main id="main"><div class="wrap">
   <header class="hero">
     <div class="eyebrow">MarketCentaur Studio</div>
-    <h1>Done-for-you AI services for you and your family.</h1>
-    <p class="lead">Videos for your big moments, a CV that gets interviews, a profile that sounds like you, your own channel, a study plan for exams. Tell us what you need; we make it with AI tools and a person checks every piece before it reaches you.</p>
+    <h1>Skip the prompting. We make it for you, at a fixed price.</h1>
+    <p class="lead">Wedding videos, a CV that gets interviews, a speech for Saturday, a study plan for exams. Pick a service, see the price, send a short brief and get your quote with a payment link by email. We make it with AI tools, a person checks every piece, and if the first version misses your brief, we redo it free. ${STUDIO_FROM}.</p>
     <div class="actions">
       <a class="btn primary" href="#services">Choose a service</a>
+      <a class="btn" href="#why-studio">Why not do it yourself?</a>
       <a class="textlink" href="/services">Looking for services for your business? →</a>
     </div>
   </header>
+
+  <section id="why-studio" aria-labelledby="why-studio-heading">
+    <div class="sectionhead"><div class="eyebrow">Why Studio</div><h2 id="why-studio-heading">Why order from Studio instead of doing it yourself?</h2>
+      <p>You can do most of this with a free AI tool and a free evening. Studio is for when you'd rather not.</p></div>
+    <div class="grid g3">
+      <article class="card"><div class="tag">Versus DIY with AI</div><h3>No prompting, no fixing</h3><p>We write the prompts, fix what the tools get wrong and finish the details. A person checks every piece before it reaches you.</p></article>
+      <article class="card"><div class="tag">Versus hourly freelancers</div><h3>The price before you pay</h3><p>Every package has a fixed price on this page. One brief, one quote, one payment, and no meter running while we work.</p></article>
+      <article class="card"><div class="tag">Versus hoping it works</div><h3>A free first-draft redo</h3><p>If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.</p></article>
+    </div>
+  </section>
 
   <section id="services" aria-labelledby="services-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="services-heading">What can Studio make for you?</h2>
@@ -499,8 +511,8 @@ between('index.html', '<!-- studio-home:start -->', '<!-- studio-home:end -->',
   `  <section id="studio" aria-labelledby="studio-heading">
     <div class="sectionhead">
       <div class="eyebrow">MarketCentaur Studio · For individuals and families</div>
-      <h2 id="studio-heading">Done-for-you AI for you and your family.</h2>
-      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Fixed prices on every service, a short brief, and a person checks every piece before it reaches you.</p>
+      <h2 id="studio-heading">Your project, done for you. ${STUDIO_FROM}.</h2>
+      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Fixed prices on every service, a short brief, a person checks every piece, and a free redo if the first draft misses your brief.</p>
     </div>
     <div class="grid g3">
 ${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p class="from">${fromText(o)}</p><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
