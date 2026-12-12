@@ -521,7 +521,7 @@ def link_industries():
         path = os.path.join(ROOT, 'industries', slug + '.html')
         if not os.path.exists(path): continue
         s = open(path, encoding='utf-8').read()
-        s = re.sub(re.escape(start) + r'.*?' + re.escape(end) + r'\n *', '', s, flags=re.S)
+        s = re.sub(r'[ \t]*' + re.escape(start) + r'.*?' + re.escape(end) + r'\n *', '', s, flags=re.S)
         cards = ''.join(f'''<article class="card"><div class="tag">Use case</div><h3>{u['title']}</h3><p>{u['lead']}</p><a class="textlink bottom" href="/use-cases/{u['slug']}">Read the use case →</a></article>''' for u in ucs)
         block = f'''{start}
   <section aria-labelledby="uc-heading">
@@ -529,8 +529,8 @@ def link_industries():
     <div class="grid g3">{cards}</div>
     <p class="muted small" style="margin-top:14px"><a class="textlink" href="/use-cases">All use cases →</a></p>
   </section>
-  {end}
-  '''
+{end}
+'''
         cta = s.rfind('<div class="cta">')
         at = s.rfind('<section', 0, cta) if cta != -1 else -1
         if at == -1: at = s.rfind('</div></main>')
