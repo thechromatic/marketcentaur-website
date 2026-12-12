@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "CRM Health Check",
@@ -94,6 +99,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 149,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "LinkedIn Profile & Page Makeover",
@@ -104,6 +114,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Sales Enablement Kit (decks, battlecards, proposals)",
@@ -154,6 +169,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Lead Reactivation Campaign",
@@ -164,6 +184,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Loyalty, Referral & Win-back Program",
@@ -174,6 +199,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Membership, Package & Gift Card Setup",
@@ -291,7 +321,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="crm-health-check"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Stride CRM Check</span> CRM Health Check</h3><p>Review your CRM setup and usage to identify data, process and reporting improvements.</p><ul class="mc-includes"><li>Configuration and workflow review</li><li>Data quality and lifecycle-stage assessment</li><li>Pipeline and reporting review</li><li>Prioritised remediation plan</li></ul><a class="textlink bottom" href="/contact?service=crm-health-check">Request a quote →</a></article>
+      <article class="card mc-offer" id="crm-health-check"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Stride CRM Check</span> CRM Health Check</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Review your CRM setup and usage to identify data, process and reporting improvements.</p><ul class="mc-includes"><li>Configuration and workflow review</li><li>Data quality and lifecycle-stage assessment</li><li>Pipeline and reporting review</li><li>Prioritised remediation plan</li></ul><a class="textlink bottom" href="/contact?service=crm-health-check">Request a quote →</a></article>
     </div>
   </section>
 
@@ -300,11 +330,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <div class="grid g3">
       <article class="card mc-offer" id="crm-setup-migration"><div class="tag">Build · 3–8 weeks</div><h3><span class="mc-brand">Stride CRM Build</span> CRM Setup or Migration (HubSpot, Zoho, Salesforce, Dynamics 365)</h3><p>Configure or migrate a CRM around your sales process, data structure and reporting needs.</p><ul class="mc-includes"><li>Requirements and process mapping</li><li>Data model and field configuration</li><li>Migration mapping and validation</li><li>Pipeline, automation and reporting setup</li></ul><a class="textlink bottom" href="/contact?service=crm-setup-migration">Request a quote →</a></article>
       <article class="card mc-offer" id="outbound-engine-setup"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Stride Outbound Setup</span> Outbound Engine Setup</h3><p>The workflows, messaging and tracking needed to run a focused outbound programme.</p><ul class="mc-includes"><li>Target and qualification criteria</li><li>Prospecting and research workflow</li><li>Message framework and sequences</li><li>CRM tracking and follow-up configuration</li></ul><a class="textlink bottom" href="/contact?service=outbound-engine-setup">Request a quote →</a></article>
-      <article class="card mc-offer" id="linkedin-makeover"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Stride Profile</span> LinkedIn Profile &amp; Page Makeover</h3><p>Key professional and company profiles that communicate a clear, credible proposition.</p><ul class="mc-includes"><li>Profile and company page review</li><li>Positioning recommendations</li><li>Headline, summary and page copy</li><li>Content and visual guidance</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/career-makeover">Studio Career Reboot: career makeover →</a></p><a class="textlink bottom" href="/contact?service=linkedin-makeover">Request a quote →</a></article>
-      <article class="card mc-offer" id="sales-enablement-kit"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Stride Sales Kit</span> Sales Enablement Kit (decks, battlecards, proposals)</h3><p>Consistent materials for explaining value and handling buyer questions.</p><ul class="mc-includes"><li>Buyer-question discovery</li><li>Core messaging and proof points</li><li>Deck, battlecard or proposal templates</li><li>Objection-handling guidance</li></ul><a class="textlink bottom" href="/contact?service=sales-enablement-kit">Request a quote →</a></article>
-      <article class="card mc-offer" id="lead-reactivation-campaign"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Stride Reawaken</span> Lead Reactivation Campaign</h3><p>Re-engage past enquiries and customers already in your CRM or inbox with personalised, permission-aware follow-ups and booking links.</p><ul class="mc-includes"><li>List clean-up and a consent check: who you may contact, and on which channel</li><li>Segments by last contact, interest and value</li><li>Personalised email, SMS or WhatsApp follow-ups with a booking link</li><li>Reply handling rules, hand-off to your team and a results summary</li></ul><a class="textlink bottom" href="/contact?service=lead-reactivation-campaign">Request a quote →</a></article>
-      <article class="card mc-offer" id="loyalty-winback-program"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Stride Loyalty</span> Loyalty, Referral &amp; Win-back Program</h3><p>Turn first-time customers into regulars with simple rewards, referrals and timely come-back messages.</p><ul class="mc-includes"><li>Loyalty and referral scheme designed around your margins and tools</li><li>Customer list cleaned and segmented by visit and spend</li><li>Birthday, lapsed-customer and win-back messages written and scheduled</li><li>Consent and opt-out handled for each channel and market</li><li>Monthly repeat-customer dashboard</li></ul><a class="textlink bottom" href="/contact?service=loyalty-winback-program">Request a quote →</a></article>
-      <article class="card mc-offer" id="membership-subscription-setup"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Stride Members</span> Membership, Package &amp; Gift Card Setup</h3><p>Launch memberships, prepaid packages and gift cards that bring steady income between busy seasons.</p><ul class="mc-includes"><li>Package and membership options shaped with you (you set every price)</li><li>Set-up in your existing booking, POS or payment platform</li><li>Clear terms, renewal reminders and cancellation steps</li><li>Launch page, in-store card and social posts</li><li>Uptake and renewal tracking</li></ul><a class="textlink bottom" href="/contact?service=membership-subscription-setup">Request a quote →</a></article>
+      <article class="card mc-offer" id="linkedin-makeover"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Stride Profile</span> LinkedIn Profile &amp; Page Makeover</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$149 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Key professional and company profiles that communicate a clear, credible proposition.</p><ul class="mc-includes"><li>Profile and company page review</li><li>Positioning recommendations</li><li>Headline, summary and page copy</li><li>Content and visual guidance</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/career-makeover">Studio Career Reboot: career makeover →</a></p><a class="textlink bottom" href="/contact?service=linkedin-makeover">Request a quote →</a></article>
+      <article class="card mc-offer" id="sales-enablement-kit"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Stride Sales Kit</span> Sales Enablement Kit (decks, battlecards, proposals)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Consistent materials for explaining value and handling buyer questions.</p><ul class="mc-includes"><li>Buyer-question discovery</li><li>Core messaging and proof points</li><li>Deck, battlecard or proposal templates</li><li>Objection-handling guidance</li></ul><a class="textlink bottom" href="/contact?service=sales-enablement-kit">Request a quote →</a></article>
+      <article class="card mc-offer" id="lead-reactivation-campaign"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Stride Reawaken</span> Lead Reactivation Campaign</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Re-engage past enquiries and customers already in your CRM or inbox with personalised, permission-aware follow-ups and booking links.</p><ul class="mc-includes"><li>List clean-up and a consent check: who you may contact, and on which channel</li><li>Segments by last contact, interest and value</li><li>Personalised email, SMS or WhatsApp follow-ups with a booking link</li><li>Reply handling rules, hand-off to your team and a results summary</li></ul><a class="textlink bottom" href="/contact?service=lead-reactivation-campaign">Request a quote →</a></article>
+      <article class="card mc-offer" id="loyalty-winback-program"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Stride Loyalty</span> Loyalty, Referral &amp; Win-back Program</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Turn first-time customers into regulars with simple rewards, referrals and timely come-back messages.</p><ul class="mc-includes"><li>Loyalty and referral scheme designed around your margins and tools</li><li>Customer list cleaned and segmented by visit and spend</li><li>Birthday, lapsed-customer and win-back messages written and scheduled</li><li>Consent and opt-out handled for each channel and market</li><li>Monthly repeat-customer dashboard</li></ul><a class="textlink bottom" href="/contact?service=loyalty-winback-program">Request a quote →</a></article>
+      <article class="card mc-offer" id="membership-subscription-setup"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Stride Members</span> Membership, Package &amp; Gift Card Setup</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Launch memberships, prepaid packages and gift cards that bring steady income between busy seasons.</p><ul class="mc-includes"><li>Package and membership options shaped with you (you set every price)</li><li>Set-up in your existing booking, POS or payment platform</li><li>Clear terms, renewal reminders and cancellation steps</li><li>Launch page, in-store card and social posts</li><li>Uptake and renewal tracking</li></ul><a class="textlink bottom" href="/contact?service=membership-subscription-setup">Request a quote →</a></article>
     </div>
   </section>
 

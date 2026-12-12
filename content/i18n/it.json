@@ -54,7 +54,15 @@
       "kids-storybooks": ["Libri illustrati personalizzati per bambini", "Storie illustrate con tuo figlio come protagonista, nella tua lingua: libro pronto per la stampa, e-book e video lettura facoltativo."],
       "ai-headshots": ["Ritratti professionali con l'IA", "Foto professionali per LinkedIn, CV e sito, create dalle tue foto e controllate da una persona."],
       "work-ai-kit": ["Kit IA per il tuo lavoro", "Prompt, flussi di lavoro e una guida all'uso sicuro per il tuo ruolo e settore, configurati nello strumento di IA autorizzato dal tuo datore di lavoro."],
-      "promotion-pack": ["Pacchetto promozione e colloquio di valutazione", "Autovalutazione, richiesta di promozione e scaletta per chiedere un aumento, basate sui tuoi risultati reali e su dati retributivi pubblici."]
+      "promotion-pack": ["Pacchetto promozione e colloquio di valutazione", "Autovalutazione, richiesta di promozione e scaletta per chiedere un aumento, basate sui tuoi risultati reali e su dati retributivi pubblici."],
+      "room-redesign": ["Restyling di stanze e giardini", "Immagini della tua stanza o del tuo giardino rinnovati, una pianta con la disposizione e una lista della spesa adatta al tuo budget."],
+      "photo-restoration": ["Restauro e colorazione di foto antiche", "Graffi, strappi e colori sbiaditi riparati, foto in bianco e nero colorate, file pronti per la stampa, controllati da una persona."],
+      "style-plan": ["Piano di stile e guardaroba personale", "I tuoi colori e il tuo profilo di stile, abbinamenti con i vestiti che hai già e una breve lista di acquisti nel tuo budget."],
+      "fitness-meal-plan": ["Piano personalizzato di allenamento e pasti", "Un programma di allenamento progressivo a casa o in palestra e menu con la tua cucina, con lista della spesa."],
+      "family-history": ["Ricerca sulla storia di famiglia", "Il tuo albero genealogico ricostruito da archivi pubblici, con ogni fonte citata, e la storia della tua famiglia scritta per intero."],
+      "visa-paperwork": ["Pratica per il visto in ordine", "Elenco dei documenti preso dalle fonti ufficiali, lettera di presentazione, itinerario e lettere di supporto, pronti da presentare."],
+      "complaint-letters": ["Lettere di reclamo, rimborso e risarcimento", "Lettere chiare con i tuoi diritti di consumatore presi dalle fonti ufficiali e il percorso per far valere il reclamo."],
+      "home-listing-kit": ["Kit annuncio per vendere o affittare casa", "Foto migliorate e home staging virtuale, testo dell'annuncio, confronto dei prezzi e un breve video tour."]
     }
   },
   "local": {

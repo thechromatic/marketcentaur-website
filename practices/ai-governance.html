@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "AI Policy & Use Register",
@@ -144,6 +149,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "AI Content Labelling & Disclosure Setup",
@@ -154,12 +164,32 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Consumer Protection & Reviews Rules Check",
        "alternateName": "MarketCentaur Charter Consumer",
        "description": "Check that your prices, offers, reviews, subscriptions and AI chat follow consumer rules in the markets you sell to.",
        "url": "https://marketcentaur.com/practices/ai-governance#consumer-rules-check"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 2900,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "AI Management System Readiness (ISO/IEC 42001)",
+       "alternateName": "MarketCentaur Charter AI Management",
+       "description": "Prepare an AI management system that buyers and regulators recognise: AI policy, risk and impact assessments, roles, supplier controls and records, aligned with ISO/IEC 42001 and the EU AI Act. Certification is by an accredited body.",
+       "url": "https://marketcentaur.com/practices/ai-governance#iso-42001-readiness"
       }
      }
     ]
@@ -251,9 +281,9 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="ai-policy-use-register"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Charter Register</span> AI Policy &amp; Use Register</h3><p>A practical baseline of AI use and the policies needed to guide it.</p><ul class="mc-includes"><li>AI use discovery and register</li><li>Current policy and practice review</li><li>Draft acceptable-use principles</li><li>Prioritised governance actions</li></ul><a class="textlink bottom" href="/contact?service=ai-policy-use-register">Request a quote →</a></article>
+      <article class="card mc-offer" id="ai-policy-use-register"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Charter Register</span> AI Policy &amp; Use Register</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A practical baseline of AI use and the policies needed to guide it.</p><ul class="mc-includes"><li>AI use discovery and register</li><li>Current policy and practice review</li><li>Draft acceptable-use principles</li><li>Prioritised governance actions</li></ul><a class="textlink bottom" href="/contact?service=ai-policy-use-register">Request a quote →</a></article>
       <article class="card mc-offer" id="esg-continuity-readiness"><div class="tag">Diagnose · 2 weeks</div><h3><span class="mc-brand">Charter ESG Check</span> ESG &amp; Continuity Readiness Check</h3><p>Review ESG and continuity practices and identify useful next steps.</p><ul class="mc-includes"><li>Practice and documentation review</li><li>Stakeholder and ownership map</li><li>Evidence and reporting gaps</li><li>Readiness summary and action plan</li></ul><a class="textlink bottom" href="/contact?service=esg-continuity-readiness">Request a quote →</a></article>
-      <article class="card mc-offer" id="consumer-rules-check"><div class="tag">Diagnose · 1 week</div><h3><span class="mc-brand">Charter Consumer</span> Consumer Protection &amp; Reviews Rules Check</h3><p>Check that your prices, offers, reviews, subscriptions and AI chat follow consumer rules in the markets you sell to.</p><ul class="mc-includes"><li>Review of price displays, promotions, reviews and testimonials, subscriptions and cancellation, cookie consent and AI chat disclosure</li><li>Rules mapped for your markets, for example the US FTC rule on fake reviews, the UK DMCC Act and EU consumer law</li><li>Plain-language fix list with sources cited</li><li>Notes for your lawyer where formal advice is needed (we do not give legal advice)</li></ul><a class="textlink bottom" href="/contact?service=consumer-rules-check">Request a quote →</a></article>
+      <article class="card mc-offer" id="consumer-rules-check"><div class="tag">Diagnose · 1 week</div><h3><span class="mc-brand">Charter Consumer</span> Consumer Protection &amp; Reviews Rules Check</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Check that your prices, offers, reviews, subscriptions and AI chat follow consumer rules in the markets you sell to.</p><ul class="mc-includes"><li>Review of price displays, promotions, reviews and testimonials, subscriptions and cancellation, cookie consent and AI chat disclosure</li><li>Rules mapped for your markets, for example the US FTC rule on fake reviews, the UK DMCC Act and EU consumer law</li><li>Plain-language fix list with sources cited</li><li>Notes for your lawyer where formal advice is needed (we do not give legal advice)</li></ul><a class="textlink bottom" href="/contact?service=consumer-rules-check">Request a quote →</a></article>
     </div>
   </section>
 
@@ -263,7 +293,8 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <article class="card mc-offer" id="ai-governance-eu-ai-act"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Charter AI Act</span> AI Governance &amp; EU AI Act Readiness</h3><p>An AI governance baseline and readiness plan aligned to relevant obligations.</p><ul class="mc-includes"><li>AI systems and use inventory</li><li>Preliminary risk and role assessment</li><li>Responsibilities and review cadence</li><li>Prioritised readiness roadmap</li></ul><a class="textlink bottom" href="/contact?service=ai-governance-eu-ai-act">Request a quote →</a></article>
       <article class="card mc-offer" id="supplier-data-request-kit"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Charter Supplier Kit</span> Supplier ESG &amp; EU Data-Request Kit</h3><p>Ready answers and evidence for the sustainability, carbon and traceability questions EU buyers send to suppliers.</p><ul class="mc-includes"><li>Inventory of buyer questionnaires and data requests</li><li>Answer library with evidence references</li><li>Data gaps, owners and collection templates</li><li>Review routine before each buyer submission</li></ul><a class="textlink bottom" href="/contact?service=supplier-data-request-kit">Request a quote →</a></article>
       <article class="card mc-offer" id="law-firm-ai-billing-policy"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Charter Law Firm Pack</span> AI Use &amp; Billing Policy Pack for Law Firms</h3><p>Draft rules for how the firm uses AI, records AI-assisted work and explains it to clients, for your counsel to review.</p><ul class="mc-includes"><li>AI-use and client disclosure policy draft</li><li>Time-recording guidance for AI-assisted work</li><li>Engagement letter wording options</li><li>Staff briefing and question bank</li></ul><a class="textlink bottom" href="/contact?service=law-firm-ai-billing-policy">Request a quote →</a></article>
-      <article class="card mc-offer" id="ai-content-labelling-setup"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Charter Labels</span> AI Content Labelling &amp; Disclosure Setup</h3><p>Clear rules and working steps for telling people when they talk to AI and labelling AI-generated images, video, audio and text where rules such as the EU AI Act expect it.</p><ul class="mc-includes"><li>Inventory of chatbots and AI-generated content you publish</li><li>Disclosure and label wording for each channel</li><li>Machine-readable marking options checked with your tools (for example C2PA content credentials)</li><li>Team checklist and a review routine</li></ul><a class="textlink bottom" href="/contact?service=ai-content-labelling-setup">Request a quote →</a></article>
+      <article class="card mc-offer" id="ai-content-labelling-setup"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Charter Labels</span> AI Content Labelling &amp; Disclosure Setup</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Clear rules and working steps for telling people when they talk to AI and labelling AI-generated images, video, audio and text where rules such as the EU AI Act expect it.</p><ul class="mc-includes"><li>Inventory of chatbots and AI-generated content you publish</li><li>Disclosure and label wording for each channel</li><li>Machine-readable marking options checked with your tools (for example C2PA content credentials)</li><li>Team checklist and a review routine</li></ul><a class="textlink bottom" href="/contact?service=ai-content-labelling-setup">Request a quote →</a></article>
+      <article class="card mc-offer" id="iso-42001-readiness"><div class="tag">Build · 6 to 12 weeks</div><h3><span class="mc-brand">Charter AI Management</span> AI Management System Readiness (ISO/IEC 42001)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$2,900 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Prepare an AI management system that buyers and regulators recognise: AI policy, risk and impact assessments, roles, supplier controls and records, aligned with ISO/IEC 42001 and the EU AI Act. Certification is by an accredited body.</p><ul class="mc-includes"><li>Scope and gap assessment against ISO/IEC 42001</li><li>AI policy, roles and objectives</li><li>AI risk and impact assessment method with first assessments done</li><li>Supplier and model controls</li><li>Internal audit plan and introduction to accredited certifiers</li></ul><a class="textlink bottom" href="/contact?service=iso-42001-readiness">Request a quote →</a></article>
     </div>
   </section>
 
@@ -297,7 +328,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <!-- bundles:start --><section id="bundles" aria-labelledby="bundles-heading">
     <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">Governance, Risk, ESG &amp; Compliance services in a bundle</h2>
       <p>These services work best alongside others. A bundle is scoped once and quoted as one fixed price after a short call.</p></div>
-    <div class="grid g3"><article class="card"><div class="tag">For business · Governance · Fixed quote</div><h3><span class="mc-brand">Safe AI Stack</span> AI policy, security and privacy readiness in one programme</h3><div class="bn-chips"><span>Charter Register</span><span>Rampart AI Review</span><span>Rampart Privacy</span><span>Charter AI Act</span></div><a class="textlink bottom" href="/bundles/safe-ai-stack">See the Safe AI Stack bundle →</a></article><article class="card"><div class="tag">For business · Exports · Fixed quote</div><h3><span class="mc-brand">Export Pivot Pack</span> Reach buyers in a new export market: market research, a ranked buyer list, localized content and ready answers to buyer data requests</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Sightline Persona Map</span><span>Folio Translate</span><span>Charter Supplier Kit</span><span>Sightline Tariff Brief</span></div><a class="textlink bottom" href="/bundles/export-pivot-pack">See the Export Pivot Pack bundle →</a></article></div>
+    <div class="grid g3"><article class="card"><div class="tag">For business · Governance · Fixed quote</div><h3><span class="mc-brand">Safe AI Stack</span> AI policy, security and privacy readiness in one programme</h3><div class="bn-chips"><span>Charter Register</span><span>Rampart AI Review</span><span>Rampart Privacy</span><span>Charter AI Act</span></div><a class="textlink bottom" href="/bundles/safe-ai-stack">See the Safe AI Stack bundle →</a></article><article class="card"><div class="tag">For business · Exports · Fixed quote</div><h3><span class="mc-brand">Export Pivot Pack</span> Reach buyers in a new export market: market research, a ranked buyer list, localized content and ready answers to buyer data requests</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Sightline Persona Map</span><span>Folio Translate</span><span>Charter Supplier Kit</span><span>Sightline Tariff Brief</span></div><a class="textlink bottom" href="/bundles/export-pivot-pack">See the Export Pivot Pack bundle →</a></article><article class="card"><div class="tag">For business · Certification readiness · Fixed quote</div><h3><span class="mc-brand">Trust Pack</span> Be ready for the security and AI questions big buyers ask</h3><div class="bn-chips"><span>Rampart Audit Ready</span><span>Charter AI Management</span><span>Rampart Phish Drill</span><span>Rampart Policy Pack</span></div><a class="textlink bottom" href="/bundles/trust-pack">See the Trust Pack bundle →</a></article></div>
     <p style="margin-top:16px"><a class="textlink" href="/bundles">See all bundles →</a></p>
   </section>
 <!-- bundles:end -->

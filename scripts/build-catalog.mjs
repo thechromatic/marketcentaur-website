@@ -71,6 +71,15 @@ const priceCheck = JSON.stringify([practices, bundles, industries]);
 const priceHit = priceCheck.match(/[$€£₹]\s?\d|\bUSD\b|\bINR\b|\d+\s?% off/);
 if (priceHit) throw new Error(`Catalog contains a price ("${priceHit[0]}"). Prices are never published.`);
 
+// "Starting" prices (owner decision 12 Dec 2026): only services far below the usual market rate show one,
+// from content/catalog/starting-prices.json. Everything else stays "fixed quote after a scoping call".
+const STARTING = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/catalog/starting-prices.json'), 'utf8'));
+for (const id of Object.keys(STARTING.services)) if (!offers.has(id)) throw new Error(`starting-prices.json: unknown service ${id}`);
+const startOf = (o) => STARTING.services[o.id];
+const startText = (o) => { const s = startOf(o); return s ? `Starting ${STARTING.currency.symbol}${s.usd.toLocaleString('en-US')}${s.unit ? ` ${s.unit}` : ''}` : ''; };
+const startHtml = (o) => (startOf(o) ? `<p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">${esc(startText(o))} <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p>` : '');
+const startLd = (o) => { const s = startOf(o); return s ? { priceSpecification: { '@type': s.unit ? 'UnitPriceSpecification' : 'PriceSpecification', minPrice: s.usd, priceCurrency: STARTING.currency.code, ...(s.unit ? { unitText: s.unit } : {}) } } : {}; };
+
 // ---------- helpers ----------
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const jsonLd = (o) => JSON.stringify(o, null, 1).replace(/</g, '\\u003c');
@@ -175,7 +184,7 @@ const studioLink = (o) => (o.studio ? `<p class="mc-studio">For yourself or your
 
 function offerCard(o) {
   const cta = o.type === 'run' ? 'Talk to us' : 'Request a quote';
-  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
+  return `      <article class="card mc-offer" id="${o.id}"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3>${startHtml(o)}<p>${esc(o.summary)}</p><ul class="mc-includes">${o.includes.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${studioLink(o)}<a class="textlink bottom" href="${quoteUrl(o.id)}">${cta} →</a></article>`;
 }
 
 // Tailoring block on every practice page: the same service in three scopes, shaped by industry,
@@ -268,7 +277,7 @@ ${list.map(offerCard).join('\n')}
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: `${p.name} services`,
-          itemListElement: p.offers.map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${url}#${o.id}` } })),
+          itemListElement: p.offers.map((o) => ({ '@type': 'Offer', ...startLd(o), itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${url}#${o.id}` } })),
         },
       },
       faqLd(p.faqs),
@@ -343,7 +352,7 @@ for (const ind of industries) {
   <section id="start" aria-labelledby="start-heading">
     <div class="sectionhead"><div class="eyebrow">Where to start</div><h2 id="start-heading">Five practical starting points</h2><p>Scoped to you and quoted in writing before we begin.</p></div>
     <div class="grid g3">
-${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><div class="tag">${typeLabel(o.type)} · ${esc(o.practice.name)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
+${list.map((o, i) => `      <article class="card${i === 0 ? ' featured' : ''}"><div class="tag">${typeLabel(o.type)} · ${esc(o.practice.name)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3>${startHtml(o)}<p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
     </div>
   </section>
 
@@ -416,7 +425,7 @@ ${sectors(consumerHub.online)}
     body.push(`  <section id="${j.id}" aria-labelledby="${j.id}-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="${j.id}-heading">${esc(j.title)}</h2><p>${esc(j.line)}</p></div>
     <div class="grid g3">
-${j.offerIds.map((id) => offers.get(id)).map((o) => `      <article class="card"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
+${j.offerIds.map((id) => offers.get(id)).map((o) => `      <article class="card"><div class="tag">${typeLabel(o.type)} · ${esc(o.timeline)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3>${startHtml(o)}<p>${esc(o.summary)}</p><a class="textlink bottom" href="${offerUrl(o)}">See what's included →</a></article>`).join('\n')}
     </div>
   </section>`);
   }
@@ -437,7 +446,7 @@ ${hubBundles.map((b) => `      <article class="card"><div class="tag">Bundle · 
     '@graph': [
       { '@type': 'CollectionPage', '@id': `${SITE}${url}`, name: 'AI services for consumer-facing businesses', url: `${SITE}${url}`, isPartOf: { '@id': `${SITE}/#website` }, publisher: { '@id': `${SITE}/#organization` } },
       { '@type': 'Service', '@id': `${SITE}${url}#service`, name: 'AI services for consumer-facing (B2C) businesses', serviceType: 'AI consulting and done-for-you AI services', provider: { '@id': `${SITE}/#organization` }, areaServed: 'Worldwide', audience: { '@type': 'BusinessAudience', name: 'Consumer-facing businesses: restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, ecommerce and consumer brands' },
-        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Services for consumer-facing businesses', itemListElement: consumerHub.journey.flatMap((j) => j.offerIds).map((id) => offers.get(id)).map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${offerUrl(o)}` } })) } },
+        hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Services for consumer-facing businesses', itemListElement: consumerHub.journey.flatMap((j) => j.offerIds).map((id) => offers.get(id)).map((o) => ({ '@type': 'Offer', ...startLd(o), itemOffered: { '@type': 'Service', name: o.name, ...(o.brand ? { alternateName: `MarketCentaur ${o.brand}` } : {}), description: o.summary, url: `${SITE}${offerUrl(o)}` } })) } },
       faqLd(faqs),
       crumbs([['Home', '/'], ['Industries', '/industries'], ['Consumer-facing businesses', url]]),
     ],
@@ -463,7 +472,7 @@ const existingIndustries = [...fs.readFileSync(path.join(ROOT, 'industries.html'
   .map((m) => ({ name: m[1].replace(/&amp;/g, '&'), url: m[2] }));
 fs.writeFileSync(path.join(ROOT, 'assets', 'catalog.json'), JSON.stringify({
   practices: practices.map((p) => ({ slug: p.slug, name: p.name, family: p.family, group: p.group, short: p.short, url: practiceUrl(p),
-    offers: p.offers.map((o) => ({ id: o.id, name: o.name, brand: o.brand, type: o.type, summary: o.summary, url: offerUrl({ ...o, practice: p }) })) })),
+    offers: p.offers.map((o) => ({ id: o.id, name: o.name, brand: o.brand, type: o.type, summary: o.summary, ...(startOf(o) ? { starting: startText(o) } : {}), url: offerUrl({ ...o, practice: p }) })) })),
   industries: [...existingIndustries, ...industries.map((i) => ({ name: i.name, url: `/industries/${i.slug}` }))]
     .filter((v, i, a) => a.findIndex((x) => x.url === v.url) === i),
   bundles: bundles.map((b) => ({ id: b.id, name: b.name, tagline: b.tagline, url: `/bundles/${b.id}` })),
@@ -589,9 +598,9 @@ const smFile = path.join(ROOT, 'sitemap.xml');
   const f = path.join(ROOT, 'llms.txt');
   let t = fs.readFileSync(f, 'utf8');
   const start = '<!-- catalog:start -->', end = '<!-- catalog:end -->';
-  const inner = ['## Practices', `MarketCentaur offers ${offers.size} services across 17 practices. Every engagement is scoped and quoted on request; prices are not published.`,
+  const inner = ['## Practices', `MarketCentaur offers ${offers.size} services across 17 practices. Services that cost far less than the usual market rate show a starting price in US dollars; every engagement gets a fixed written quote after a short scoping call.`,
     `- [All practices and bundles](${SITE}/practices/)`,
-    ...practices.map((p) => `- [${p.name}](${SITE}${practiceUrl(p)}): ${p.short} ${p.family ? `Service family: ${p.family}. ` : ''}Services: ${p.offers.map(withBrand).join('; ')}.`),
+    ...practices.map((p) => `- [${p.name}](${SITE}${practiceUrl(p)}): ${p.short} ${p.family ? `Service family: ${p.family}. ` : ''}Services: ${p.offers.map((o) => `${withBrand(o)}${startOf(o) ? ` (${startText(o)})` : ''}`).join('; ')}.`),
     `- [AI Readiness Score](${SITE}/ai-readiness-score): free 10-question self-assessment across strategy, data, processes, people and governance.`,
     ...(consumerHub ? [`- [Consumer-facing businesses](${SITE}/consumer-businesses): AI services for restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, ecommerce and consumer brands, local and online.`] : []),
     '', '## More industries', ...industries.map((i) => `- [${i.name}](${SITE}/industries/${i.slug}): ${i.headline}`)].join('\n');

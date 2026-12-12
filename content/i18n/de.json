@@ -54,7 +54,15 @@
       "kids-storybooks": ["Personalisierte Kinderbücher", "Illustrierte Geschichten mit Ihrem Kind als Held, in Ihrer Sprache: druckfertiges Buch, E-Book und optionales Vorlesevideo."],
       "ai-headshots": ["KI-Bewerbungs- und Porträtfotos", "Professionelle Porträts für LinkedIn, Lebenslauf und Website, aus Ihren eigenen Fotos erstellt und von einem Menschen geprüft."],
       "work-ai-kit": ["KI-Arbeitskit für deinen Job", "Prompts, Arbeitsabläufe und ein Merkblatt zur sicheren Nutzung für deine Rolle und Branche, eingerichtet in dem KI-Tool, das dein Arbeitgeber erlaubt."],
-      "promotion-pack": ["Paket für Beförderung und Mitarbeitergespräch", "Selbsteinschätzung, Beförderungsantrag und Gesprächsleitfaden für die Gehaltserhöhung, aufgebaut auf deinen echten Ergebnissen und öffentlichen Gehaltsdaten."]
+      "promotion-pack": ["Paket für Beförderung und Mitarbeitergespräch", "Selbsteinschätzung, Beförderungsantrag und Gesprächsleitfaden für die Gehaltserhöhung, aufgebaut auf deinen echten Ergebnissen und öffentlichen Gehaltsdaten."],
+      "room-redesign": ["Neugestaltung von Räumen und Gärten", "Bilder Ihres eigenen Raums oder Gartens im neuen Look, ein Grundrissplan und eine Einkaufsliste passend zu Ihrem Budget."],
+      "photo-restoration": ["Restaurierung und Kolorierung alter Fotos", "Kratzer, Risse und Verblassen repariert, Schwarzweißfotos koloriert, druckfertige Dateien, von einem Menschen geprüft."],
+      "style-plan": ["Persönlicher Stil- und Garderobenplan", "Ihre Farben und Ihr Stilprofil, Outfits aus Ihrem eigenen Kleiderschrank und eine kurze Einkaufsliste im Budget."],
+      "fitness-meal-plan": ["Persönlicher Trainings- und Ernährungsplan", "Ein aufbauender Trainingsplan für zu Hause oder das Studio und ein Essensplan mit Ihrer eigenen Küche, inklusive Einkaufsliste."],
+      "family-history": ["Familiengeschichte erforschen", "Ihr Stammbaum aus öffentlichen Quellen, jede Quelle verlinkt, und Ihre Familiengeschichte zum Lesen."],
+      "visa-paperwork": ["Visa-Unterlagen ordnen", "Checkliste aus offiziellen Quellen, Anschreiben, Reiseplan und Unterstützungsschreiben, geordnet zum Einreichen."],
+      "complaint-letters": ["Beschwerde-, Erstattungs- und Entschädigungsbriefe", "Klare Beschwerde- und Erstattungsbriefe mit Ihren Verbraucherrechten aus offiziellen Quellen und dem nächsten Schritt."],
+      "home-listing-kit": ["Inserat-Paket für Verkauf oder Vermietung", "Optimierte und virtuell eingerichtete Fotos, Inseratstext, Preisvergleich und eine kurze Video-Tour."]
     }
   },
   "local": {

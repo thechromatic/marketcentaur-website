@@ -42,8 +42,10 @@ Judge ideas by time to first revenue, then setup cost, then how much AI can auto
 - Never name the founder or any individual on our side on the website or in public or client-facing
   text. Write as "we" / "the MarketCentaur team".
 - Prices on the website: Studio (B2C) shows fixed package prices from `content/studio/prices.json`
-  (USD list, INR for India), researched against competitors (owner decision, 6 Dec 2026). B2B
-  pages never show prices: "fixed quote after a scoping call". Changing a Studio price means
+  (USD list, INR for India), researched against competitors (owner decision, 6 Dec 2026), shown as
+  "Starting US$X". B2B services that cost far less than the usual market rate show "Starting US$X"
+  from `content/catalog/starting-prices.json` (owner decision, 12 Dec 2026); every other B2B service
+  says "fixed quote after a scoping call". Changing a Studio price means
   changing `prices.json` and the Prices sheets in MarketCentaur Studio.xlsx together.
 - Never invent clients, results, testimonials or statistics. Cite sources.
 - Never claim to be a person. Emails, replies, quotes and posts never carry an "AI assistance" or "reviewed by the team" line (Aditya, 10 Dec 2026); they never say or hint that AI tools wrote them (Aditya, 11 Dec 2026). Say it only when someone sincerely asks whether they are talking to a human. Every outreach email gets a Microsoft Copilot second opinion (via the owner's Chrome) before drafting.

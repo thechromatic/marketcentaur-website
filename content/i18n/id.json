@@ -37,7 +37,15 @@
       "kids-storybooks": ["Buku cerita anak personal", "Cerita bergambar dengan anak Anda sebagai tokoh utama, dalam bahasa Anda: buku siap cetak, e-book, dan video dongeng opsional."],
       "ai-headshots": ["Foto profil profesional dengan AI", "Foto ala studio untuk LinkedIn, CV, dan situs web, dibuat dari foto Anda sendiri dan diperiksa oleh manusia."],
       "work-ai-kit": ["Kit AI untuk pekerjaan Anda", "Prompt, alur kerja langkah demi langkah, dan panduan penggunaan aman untuk peran dan industri Anda, disiapkan di alat AI yang diizinkan perusahaan."],
-      "promotion-pack": ["Paket promosi dan penilaian kinerja", "Penilaian diri, berkas promosi, dan naskah meminta kenaikan gaji, disusun dari hasil kerja nyata Anda dan data gaji publik."]
+      "promotion-pack": ["Paket promosi dan penilaian kinerja", "Penilaian diri, berkas promosi, dan naskah meminta kenaikan gaji, disusun dari hasil kerja nyata Anda dan data gaji publik."],
+      "room-redesign": ["Desain ulang ruangan dan taman", "Gambar desain baru ruangan atau taman Anda sendiri, denah tata letak, dan daftar belanja sesuai anggaran."],
+      "photo-restoration": ["Restorasi dan pewarnaan foto lama", "Goresan, sobekan, dan foto pudar diperbaiki, foto hitam putih diwarnai, file siap cetak, diperiksa oleh manusia."],
+      "style-plan": ["Rencana gaya dan lemari pakaian pribadi", "Profil warna dan gaya Anda, padu padan dari pakaian yang sudah ada, dan daftar belanja singkat sesuai anggaran."],
+      "fitness-meal-plan": ["Rencana olahraga dan makan pribadi", "Program latihan bertahap di rumah atau gym dan rencana makan dari masakan Anda sendiri, lengkap dengan daftar belanja."],
+      "family-history": ["Riset sejarah keluarga", "Pohon keluarga dari arsip publik dengan setiap sumber ditautkan, plus kisah keluarga Anda yang enak dibaca."],
+      "visa-paperwork": ["Penyusun berkas visa", "Daftar periksa dari sumber resmi, surat pengantar, itinerary, dan surat pendukung, tersusun siap Anda ajukan."],
+      "complaint-letters": ["Surat keluhan, refund, dan klaim", "Surat keluhan dan refund yang jelas, berisi hak konsumen Anda dari sumber resmi dan jalur eskalasinya."],
+      "home-listing-kit": ["Paket iklan jual atau sewa rumah", "Foto yang dipercantik dan virtual staging, teks iklan, perbandingan harga, dan video tur singkat."]
     }
   },
   "local": {

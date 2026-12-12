@@ -19,8 +19,11 @@
 2. Push. The Build Insights workflow runs the script and commits the pages. To preview
    locally: `node scripts/build-catalog.mjs`.
 
-Never add prices. The script stops with an error if it finds a currency amount or a
-"% off" anywhere in the catalog.
+Never type prices into the practice or extras JSON. The script stops with an error if it finds a
+currency amount or a "% off" there. Since 12 Dec 2026 (owner decision) services that cost far less
+than the usual market rate show "Starting US$X": add the service id to `starting-prices.json`
+(`usd`, optional `unit` such as "a month"). The build shows it on the card, in JSON-LD (minPrice),
+assets/catalog.json and llms.txt. Services not listed there stay "fixed quote after a scoping call".
 
 ## Switches
 

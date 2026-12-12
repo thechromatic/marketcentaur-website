@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Team AI Bootcamp",
@@ -74,6 +79,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Leadership AI Workshop",
@@ -174,12 +184,32 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Frontline Staff AI Training & Shift Playbooks",
        "alternateName": "MarketCentaur Uplift Floor",
        "description": "Short, practical training so counter, floor and front-desk staff use AI tools well and serve customers consistently.",
        "url": "https://marketcentaur.com/practices/ai-training-change#frontline-staff-ai-training"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Staff Training Video & e-Learning Build",
+       "alternateName": "MarketCentaur Uplift Course Build",
+       "description": "Turn manuals, SOPs and expert know-how into short training videos, quizzes and an online course, with AI presenters or voiceover in your staff's languages, at a fraction of the usual cost of a custom e-learning studio.",
+       "url": "https://marketcentaur.com/practices/ai-training-change#training-course-build"
       }
      }
     ]
@@ -271,19 +301,20 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="team-ai-bootcamp"><div class="tag">Diagnose · 90 minutes</div><h3><span class="mc-brand">Uplift Bootcamp</span> Team AI Bootcamp</h3><p>A hands-on session that helps people use AI thoughtfully on their real tasks.</p><ul class="mc-includes"><li>Live facilitated session</li><li>Exercises on agreed work scenarios</li><li>Safe-use and data-handling guidance</li><li>Prompt examples and follow-up resources</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/ai-coaching">Studio Prompt Coach: 1:1 AI coaching →</a></p><a class="textlink bottom" href="/contact?service=team-ai-bootcamp">Request a quote →</a></article>
+      <article class="card mc-offer" id="team-ai-bootcamp"><div class="tag">Diagnose · 90 minutes</div><h3><span class="mc-brand">Uplift Bootcamp</span> Team AI Bootcamp</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A hands-on session that helps people use AI thoughtfully on their real tasks.</p><ul class="mc-includes"><li>Live facilitated session</li><li>Exercises on agreed work scenarios</li><li>Safe-use and data-handling guidance</li><li>Prompt examples and follow-up resources</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/ai-coaching">Studio Prompt Coach: 1:1 AI coaching →</a></p><a class="textlink bottom" href="/contact?service=team-ai-bootcamp">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="leadership-ai-workshop"><div class="tag">Build · Half day</div><h3><span class="mc-brand">Uplift Leaders</span> Leadership AI Workshop</h3><p>Help leaders align on AI opportunities, risks and practical next steps.</p><ul class="mc-includes"><li>Pre-session discovery</li><li>AI landscape briefing</li><li>Opportunity and risk prioritisation</li><li>Written action summary</li></ul><a class="textlink bottom" href="/contact?service=leadership-ai-workshop">Request a quote →</a></article>
+      <article class="card mc-offer" id="leadership-ai-workshop"><div class="tag">Build · Half day</div><h3><span class="mc-brand">Uplift Leaders</span> Leadership AI Workshop</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Help leaders align on AI opportunities, risks and practical next steps.</p><ul class="mc-includes"><li>Pre-session discovery</li><li>AI landscape briefing</li><li>Opportunity and risk prioritisation</li><li>Written action summary</li></ul><a class="textlink bottom" href="/contact?service=leadership-ai-workshop">Request a quote →</a></article>
       <article class="card mc-offer" id="competitive-intelligence-workshop"><div class="tag">Build · Half day</div><h3><span class="mc-brand">Uplift Intelligence Workshop</span> Competitive Intelligence Workshop</h3><p>Equip a team to gather, interpret and apply competitive signals responsibly.</p><ul class="mc-includes"><li>Research questions and source criteria</li><li>Structured intelligence workflow</li><li>Hands-on analysis exercises</li><li>Reusable templates</li></ul><a class="textlink bottom" href="/contact?service=competitive-intelligence-workshop">Request a quote →</a></article>
       <article class="card mc-offer" id="hr-workflow-automation"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Uplift HR Flow</span> HR Workflow Automation (recruiting, onboarding)</h3><p>Design and implement a focused automation for a recruiting or onboarding workflow.</p><ul class="mc-includes"><li>Current workflow map</li><li>Automation design and approval points</li><li>Configured workflow and notifications</li><li>Testing, documentation and handover</li></ul><a class="textlink bottom" href="/contact?service=hr-workflow-automation">Request a quote →</a></article>
       <article class="card mc-offer" id="ai-building-workshop"><div class="tag">Build · 1–2 days</div><h3><span class="mc-brand">Uplift Builders</span> AI Building Workshop for Non-technical Teams</h3><p>A hands-on session where non-technical staff build a small internal tool or automation with an AI coding assistant, safely.</p><ul class="mc-includes"><li>One small, low-risk tool chosen in advance</li><li>Guided build with an AI coding assistant</li><li>Rules on data, access and review</li><li>A working tool your team owns at the end</li></ul><a class="textlink bottom" href="/contact?service=ai-building-workshop">Request a quote →</a></article>
       <article class="card mc-offer" id="career-transition-support"><div class="tag">Build · 1–3 weeks</div><h3><span class="mc-brand">Uplift Next Step</span> Career Transition Support for Departing Staff</h3><p>AI-assisted outplacement support: a CV, LinkedIn profile and interview preparation for each person leaving your organisation, handled with care.</p><ul class="mc-includes"><li>A private intake form and short call with each person</li><li>A rewritten CV and LinkedIn profile aimed at their target roles</li><li>A cover letter template and role-specific interview practice questions</li><li>Confidential handling: the employer sees take-up, not personal documents</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/career-makeover">Studio Career Reboot: career makeover →</a></p><a class="textlink bottom" href="/contact?service=career-transition-support">Request a quote →</a></article>
-      <article class="card mc-offer" id="frontline-staff-ai-training"><div class="tag">Build · 2 weeks</div><h3><span class="mc-brand">Uplift Floor</span> Frontline Staff AI Training &amp; Shift Playbooks</h3><p>Short, practical training so counter, floor and front-desk staff use AI tools well and serve customers consistently.</p><ul class="mc-includes"><li>Bite-size lessons for phones, in your staff's languages</li><li>Playbooks for common customer questions, complaints and upsells</li><li>Safe-use rules for customer data and AI tools</li><li>Shift handover and rota templates</li><li>Quick check that the training stuck</li></ul><a class="textlink bottom" href="/contact?service=frontline-staff-ai-training">Request a quote →</a></article>
+      <article class="card mc-offer" id="frontline-staff-ai-training"><div class="tag">Build · 2 weeks</div><h3><span class="mc-brand">Uplift Floor</span> Frontline Staff AI Training &amp; Shift Playbooks</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Short, practical training so counter, floor and front-desk staff use AI tools well and serve customers consistently.</p><ul class="mc-includes"><li>Bite-size lessons for phones, in your staff's languages</li><li>Playbooks for common customer questions, complaints and upsells</li><li>Safe-use rules for customer data and AI tools</li><li>Shift handover and rota templates</li><li>Quick check that the training stuck</li></ul><a class="textlink bottom" href="/contact?service=frontline-staff-ai-training">Request a quote →</a></article>
+      <article class="card mc-offer" id="training-course-build"><div class="tag">Build · 2 to 6 weeks</div><h3><span class="mc-brand">Uplift Course Build</span> Staff Training Video &amp; e-Learning Build</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Turn manuals, SOPs and expert know-how into short training videos, quizzes and an online course, with AI presenters or voiceover in your staff's languages, at a fraction of the usual cost of a custom e-learning studio.</p><ul class="mc-includes"><li>Course outline from your documents and a subject-expert interview</li><li>Short videos with voiceover or AI presenter</li><li>Quizzes and a completion certificate</li><li>Course loaded into your learning platform or a free one</li><li>Versions in up to 3 languages</li></ul><a class="textlink bottom" href="/contact?service=training-course-build">Request a quote →</a></article>
     </div>
   </section>
 
@@ -319,7 +350,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <!-- bundles:start --><section id="bundles" aria-labelledby="bundles-heading">
     <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">People, HR &amp; Change services in a bundle</h2>
       <p>These services work best alongside others. A bundle is scoped once and quoted as one fixed price after a short call.</p></div>
-    <div class="grid g3"><article class="card"><div class="tag">Business and people · Employee benefit · Fixed quote</div><h3><span class="mc-brand">Staff Perks</span> Personal AI help for your people, with training to start them off</h3><div class="bn-chips"><span>Uplift Perk</span><span>Uplift Bootcamp</span><span>Right Hand</span><span>Exam Ready</span><span>Safe Circle</span></div><a class="textlink bottom" href="/bundles/staff-perks">See the Staff Perks bundle →</a></article><article class="card"><div class="tag">Business and people · Outplacement · Fixed quote</div><h3><span class="mc-brand">Next Chapter</span> Practical career help for departing staff</h3><div class="bn-chips"><span>Uplift Next Step</span><span>Career Reboot</span><span>Profile Polish</span></div><a class="textlink bottom" href="/bundles/next-chapter">See the Next Chapter bundle →</a></article><article class="card"><div class="tag">Business and people · AI upskilling · Fixed quote</div><h3><span class="mc-brand">Skill Ladder</span> Team training, then one-to-one AI coaching for the people who want more</h3><div class="bn-chips"><span>Uplift Bootcamp</span><span>Uplift Academy</span><span>Prompt Coach</span></div><a class="textlink bottom" href="/bundles/skill-ladder">See the Skill Ladder bundle →</a></article><article class="card"><div class="tag">For business · AI strategy · Fixed quote</div><h3><span class="mc-brand">AI Quick Start</span> See where you stand, find quick wins and get your team using AI with confidence</h3><div class="bn-chips"><span>Compass Scan</span><span>Workhorse Audit</span><span>Uplift Bootcamp</span></div><a class="textlink bottom" href="/bundles/ai-quick-start">See the AI Quick Start bundle →</a></article><article class="card"><div class="tag">For business · Transformation · Fixed quote</div><h3><span class="mc-brand">90-Day Transformation Program</span> A roadmap, first automations, aligned leaders and senior AI leadership for a quarter</h3><div class="bn-chips"><span>Compass Roadmap</span><span>Workhorse Sprint</span><span>Uplift Leaders</span><span>Compass Officer</span></div><a class="textlink bottom" href="/bundles/90-day-transformation">See the 90-Day Transformation Program bundle →</a></article></div>
+    <div class="grid g3"><article class="card"><div class="tag">Business and people · Employee benefit · Fixed quote</div><h3><span class="mc-brand">Staff Perks</span> Personal AI help for your people, with training to start them off</h3><div class="bn-chips"><span>Uplift Perk</span><span>Uplift Bootcamp</span><span>Right Hand</span><span>Exam Ready</span><span>Safe Circle</span></div><a class="textlink bottom" href="/bundles/staff-perks">See the Staff Perks bundle →</a></article><article class="card"><div class="tag">Business and people · Outplacement · Fixed quote</div><h3><span class="mc-brand">Next Chapter</span> Practical career help for departing staff</h3><div class="bn-chips"><span>Uplift Next Step</span><span>Career Reboot</span><span>Profile Polish</span></div><a class="textlink bottom" href="/bundles/next-chapter">See the Next Chapter bundle →</a></article><article class="card"><div class="tag">Business and people · AI upskilling · Fixed quote</div><h3><span class="mc-brand">Skill Ladder</span> Team training, then one-to-one AI coaching for the people who want more</h3><div class="bn-chips"><span>Uplift Bootcamp</span><span>Uplift Academy</span><span>Prompt Coach</span></div><a class="textlink bottom" href="/bundles/skill-ladder">See the Skill Ladder bundle →</a></article><article class="card"><div class="tag">For business · AI strategy · Fixed quote</div><h3><span class="mc-brand">AI Quick Start</span> See where you stand, find quick wins and get your team using AI with confidence</h3><div class="bn-chips"><span>Compass Scan</span><span>Workhorse Audit</span><span>Uplift Bootcamp</span></div><a class="textlink bottom" href="/bundles/ai-quick-start">See the AI Quick Start bundle →</a></article><article class="card"><div class="tag">For business · Transformation · Fixed quote</div><h3><span class="mc-brand">90-Day Transformation Program</span> A roadmap, first automations, aligned leaders and senior AI leadership for a quarter</h3><div class="bn-chips"><span>Compass Roadmap</span><span>Workhorse Sprint</span><span>Uplift Leaders</span><span>Compass Officer</span></div><a class="textlink bottom" href="/bundles/90-day-transformation">See the 90-Day Transformation Program bundle →</a></article><article class="card"><div class="tag">For business · Safety and progress · Fixed quote</div><h3><span class="mc-brand">Safe Site</span> Fewer incidents and clearer progress reports on every site</h3><div class="bn-chips"><span>Backbone Safety Watch</span><span>Backbone Site Reports</span><span>Uplift Course Build</span><span>Rampart Camera Policy</span></div><a class="textlink bottom" href="/bundles/safe-site">See the Safe Site bundle →</a></article></div>
     <p style="margin-top:16px"><a class="textlink" href="/bundles">See all bundles →</a></p>
   </section>
 <!-- bundles:end -->

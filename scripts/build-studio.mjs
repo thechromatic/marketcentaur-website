@@ -58,9 +58,9 @@ for (const o of offers) {
   o.fromLocal = Math.min(...o.packages.map((p) => p.localPrice));
 }
 const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
-const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
-const fromText = (o) => `From ${usd(o.fromList)}`;
-const STUDIO_FROM = `Prices from ${usd(Math.min(...offers.map((o) => o.fromList)))}`;
+const priceOf = (p) => `${p.monthly ? 'Starting ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
+const fromText = (o) => `Starting ${usd(o.fromList)}`;
+const STUDIO_FROM = `Prices starting ${usd(Math.min(...offers.map((o) => o.fromList)))}`;
 // Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
 const REDO = 'If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.';
 const EX = PRICES.express; const BUN = PRICES.bundle;
