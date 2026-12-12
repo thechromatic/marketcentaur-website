@@ -18,6 +18,17 @@ python3 scripts/seo/og-images.py   # share images for new pages
 node scripts/seo/audit.mjs
 ```
 
+## Payment methods (`payments.json`)
+
+`payments.json` is the one source for how customers can pay: the chips and sentence on Studio offer
+pages, the hub FAQ, bundle pages and llms.txt. List only methods that work today. As of 11 Dec 2026
+that is PayPal checkout (cards and PayPal accounts, almost any country), UPI for buyers in India, and
+bank transfer for larger orders. When Razorpay (cards, netbanking, wallets in India), Stripe, Apple Pay
+or Google Pay goes live, add it there and rebuild (`node scripts/build-studio.mjs`,
+`node scripts/build-bundles.mjs`). Region guides (`scripts/regions/build.py`) and the language pages
+(`content/i18n/*.json`) carry their own short payment line; update them too. Legal pages list
+providers separately and change only with the owner.
+
 ## Prices (shown on the site since 6 Dec 2026)
 
 Studio is the one place the site shows prices (owner decision, 6 Dec 2026; B2B work still says
@@ -57,8 +68,9 @@ are private and never go in this repo. Research behind the prices: project file
    *MarketCentaur Studio.xlsx* (adi@marketcentaur.com OneDrive), looks the offer up on the
    *Prices* sheet, and then:
    - sends the quote (the confirmed package price) straight away if *Auto-send quote* is Yes and the price and a payment link
-     for the customer's region are filled in (India: INR with Razorpay and UPI; elsewhere: USD
-     with Stripe and PayPal; "Other payment" such as bank transfer is added to every quote);
+     for the customer's region are filled in (elsewhere: USD with the PayPal link, which takes cards
+     and PayPal accounts; India: UPI, and Razorpay once it is live; "Other payment" such as bank transfer is
+     added to every quote);
    - otherwise saves the quote as a **draft** in Outlook with `[ADD …]` placeholders to finish
      and send by hand.
 

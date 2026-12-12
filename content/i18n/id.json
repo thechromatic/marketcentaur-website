@@ -12,7 +12,7 @@
     "how_title": "Cara kerjanya",
     "how": [["Kirim brief", "Ceritakan kebutuhan dan tenggatnya. Formulirnya berbahasa Inggris, tapi jawabannya boleh dalam Bahasa Indonesia."], ["Terima penawaran", "Kami kirim harga, tanggal selesai, dan cara bayar dari negara Anda."], ["Terima pesanan", "Hasil sudah diperiksa, plus satu kali revisi."]],
     "faq_title": "Pertanyaan umum",
-    "faq": [["Bisa dikerjakan dalam Bahasa Indonesia?", "Bisa. Video, pesan, CV, dan rencana bisa dalam Bahasa Indonesia, atau dua bahasa dengan Inggris."], ["Bagaimana cara bayarnya?", "Penawaran mencantumkan metode di negara Anda, misalnya kartu lewat Stripe atau PayPal, atau transfer bank."]],
+    "faq": [["Bisa dikerjakan dalam Bahasa Indonesia?", "Bisa. Video, pesan, CV, dan rencana bisa dalam Bahasa Indonesia, atau dua bahasa dengan Inggris."], ["Bagaimana cara bayarnya?", "Penawaran mencantumkan metode di negara Anda, misalnya kartu atau akun PayPal lewat checkout aman PayPal, atau transfer bank untuk pesanan besar."]],
     "offers": {
       "occasion-videos": ["Video momen spesial", "Undangan pernikahan digital, ulang tahun, anniversary, dan video kenangan dari foto dan cerita Anda."],
       "career-makeover": ["Makeover karier", "CV, profil LinkedIn, surat lamaran, dan halaman portofolio untuk posisi yang Anda incar."],

@@ -12,7 +12,7 @@
     "how_title": "Cómo funciona",
     "how": [["Envía tu brief", "Cuéntanos qué necesitas y para cuándo. El formulario está en inglés, pero puedes responder en español."], ["Recibe tu cotización", "Te escribimos con el precio, la fecha de entrega y cómo pagar desde tu país."], ["Recibe tu pedido", "Te lo entregamos revisado y hacemos una ronda de cambios."]],
     "faq_title": "Preguntas frecuentes",
-    "faq": [["¿Puedo pedir el trabajo en español?", "Sí. Los videos, mensajes, currículums y planes se pueden hacer en español, o en español e inglés."], ["¿Cómo pago?", "Tu cotización muestra las opciones de tu país, por ejemplo tarjeta con Stripe o PayPal, o transferencia bancaria."]],
+    "faq": [["¿Puedo pedir el trabajo en español?", "Sí. Los videos, mensajes, currículums y planes se pueden hacer en español, o en español e inglés."], ["¿Cómo pago?", "Tu cotización muestra las opciones de tu país, por ejemplo tarjeta o cuenta PayPal en el pago seguro de PayPal, o transferencia bancaria para pedidos grandes."]],
     "offers": {
       "occasion-videos": ["Videos personalizados para ocasiones", "Invitaciones de boda, quinceañeras, cumpleaños, aniversarios y homenajes, hechos con tus fotos y tu historia."],
       "career-makeover": ["Renovación profesional", "Currículum, perfil de LinkedIn, cartas de presentación y una página de portafolio para el puesto que buscas."],

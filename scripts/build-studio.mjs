@@ -44,6 +44,7 @@ for (const c of collections) for (const k of c.picks) {
 
 // Public package prices (content/studio/prices.json). Every offer needs all three packages priced.
 const PRICES = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/prices.json'), 'utf8'));
+const PAY = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/payments.json'), 'utf8'));
 for (const id of Object.keys(PRICES.offers)) if (!offers.some((o) => o.id === id)) fail(`prices.json names unknown offer "${id}"`);
 for (const o of offers) {
   const pr = PRICES.offers[o.id];
@@ -59,10 +60,11 @@ for (const o of offers) {
 const usd = (n) => `${PRICES.currency.symbol}${n.toLocaleString('en-US')}`;
 const priceOf = (p) => `${p.monthly ? 'From ' : ''}${usd(p.listPrice)}${p.monthly ? ' a month' : ''}`;
 const fromText = (o) => `From ${usd(o.fromList)}`;
+const STUDIO_FROM = `Prices from ${usd(Math.min(...offers.map((o) => o.fromList)))}`;
 // Free first-draft redo (owner-approved 6 Dec 2026). Studio pages only; legal pages and refund terms unchanged.
 const REDO = 'If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.';
 const EX = PRICES.express; const BUN = PRICES.bundle;
-const PRICE_NOTE = `Prices are in US dollars and cover the package as described. Card and PayPal payments from other countries are converted by your bank or PayPal. In India you pay the rupee price shown, by UPI, card or netbanking. Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Free first-draft redo: ${REDO} Order two or more services in one brief and save ${BUN.percent}% on the total.`;
+const PRICE_NOTE = `Prices are in US dollars and cover the package as described. ${PAY.conversion} Optional extras are priced in your quote, and express delivery adds ${EX.percent}% (minimum ${usd(EX.minUsd)}) when we can confirm the date. Free first-draft redo: ${REDO} Order two or more services in one brief and save ${BUN.percent}% on the total.`;
 
 // Brand names (content/names.json): shown beside the descriptive name. Ids, form values and
 // Prices sheet Offer IDs stay unchanged. A missing name only warns.
@@ -182,8 +184,9 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 const faqLd = (faq) => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const faqHtml = (faq) => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 
-const PAY_CHIPS = '<div class="pay" aria-label="Payment options"><span>Cards via Stripe</span><span>PayPal</span><span>Bank transfer</span><span>Local methods where available</span></div>';
-const PAY_TEXT = 'Pay by card through Stripe or by PayPal from almost any country, or by bank transfer. Where we can, your quote also lists local methods, such as UPI and netbanking in India through Razorpay.';
+const PAY_LIVE = PAY.methods.filter((m) => m.live);
+const PAY_CHIPS = `<div class="pay" aria-label="Payment options">${PAY_LIVE.map((m) => `<span>${esc(m.label)}</span>`).join('')}</div>`;
+const PAY_TEXT = PAY.text;
 
 function teamsSection(o) {
   const list = (o.forTeams || []).map((id) => CATALOG.get(id));
@@ -390,7 +393,7 @@ const HUB_FAQ = [
   ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists its price, what is included and its usual delivery time.'],
   ['What if I want changes?', `${REDO} After that, each order includes the rounds of changes listed in its package. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.`],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
-  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, Prices are listed in US dollars, with rupee prices for India.'],
+  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages. Prices are listed in US dollars, and your bank or PayPal converts them when you pay.'],
   ['Is this for businesses too?', 'Studio is for personal orders. Most Studio services have a business version, such as occasion videos for staff and clients, executive AI assistant setup, career transition support for departing staff and personal AI help as an employee benefit. Each one is listed on its Studio page and in our services for businesses.'],
 ];
 
@@ -408,13 +411,24 @@ function hubPage() {
 <main id="main"><div class="wrap">
   <header class="hero">
     <div class="eyebrow">MarketCentaur Studio</div>
-    <h1>Done-for-you AI services for you and your family.</h1>
-    <p class="lead">Videos for your big moments, a CV that gets interviews, a profile that sounds like you, your own channel, a study plan for exams. Tell us what you need; we make it with AI tools and a person checks every piece before it reaches you.</p>
+    <h1>Done for you. Done fast. Done brilliantly.</h1>
+    <p class="lead">The easiest way to get the wedding video, the CV that lands interviews, the speech for Saturday or the exam plan you need, with zero prompting and zero learning curve. Pick a service, see the price, send a short brief and get your quote with a payment link by email. We make it with AI tools, a person checks every piece, and if the first version misses your brief, we redo it free. ${STUDIO_FROM}.</p>
     <div class="actions">
       <a class="btn primary" href="#services">Choose a service</a>
+      <a class="btn" href="#why-studio">Why not do it yourself?</a>
       <a class="textlink" href="/services">Looking for services for your business? →</a>
     </div>
   </header>
+
+  <section id="why-studio" aria-labelledby="why-studio-heading">
+    <div class="sectionhead"><div class="eyebrow">Why Studio</div><h2 id="why-studio-heading">Why spend your evening fighting AI tools?</h2>
+      <p>You could spend hours prompting, fixing and redoing. Or you could send a short brief and get the finished thing.</p></div>
+    <div class="grid g3">
+      <article class="card"><div class="tag">Versus DIY with AI</div><h3>No prompting, no fixing</h3><p>We write the prompts, fix what the tools get wrong and finish the details. A person checks every piece before it reaches you.</p></article>
+      <article class="card"><div class="tag">Versus hourly freelancers</div><h3>The price before you pay</h3><p>Every package has a fixed price on this page. One brief, one quote, one payment, and no meter running while we work.</p></article>
+      <article class="card"><div class="tag">Versus hoping it works</div><h3>A free first-draft redo</h3><p>If the first version misses what your brief asked for, we redo it once from scratch at no extra cost, before your rounds of changes begin.</p></article>
+    </div>
+  </section>
 
   <section id="services" aria-labelledby="services-heading">
     <div class="sectionhead"><div class="eyebrow">Services</div><h2 id="services-heading">What can Studio make for you?</h2>
@@ -496,7 +510,7 @@ between('sitemap.xml', '<!-- studio:start -->', '<!-- studio:end -->',
   urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n'),
   (s, b) => s.replace('</urlset>', `${b}\n</urlset>`));
 between('llms.txt', '<!-- studio:start -->', '<!-- studio:end -->',
-  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (one global price in US dollars). Customers send a brief and receive a confirmation by email with payment options (cards via Stripe, PayPal or bank transfer from almost any country, plus local methods where available, such as UPI in India via Razorpay). Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
+  `## MarketCentaur Studio (for individuals and families)\n\nDone-for-you AI services for personal orders, each made with AI tools and reviewed by a person. Each service has three fixed-price packages (one global price in US dollars). Customers send a brief and receive a confirmation by email with ${PAY.llms}. Two or more services in one brief save ${BUN.percent}%. See ${SITE}/studio\n\n${offers.map((o) => `- [${o.brand ? `${o.brand} (${o.name})` : o.name}](${SITE}/studio/${o.id}): ${o.card} Packages: ${o.packages.map((p) => `${p.name} ${priceOf(p)}`).join(', ')}.${o.editions.length ? ` Editions: ${o.editions.map((e) => e.name).join(', ')}.` : ''}`).join('\n')}\n\n### Studio by life moment\n\n${collections.map((c) => `- [${c.name}](${SITE}/studio/for/${c.slug}): ${c.lead}`).join('\n')}`,
   (s, b) => `${s.trimEnd()}\n\n${b}\n`);
 
 // Homepage Studio strip (featured offers), between studio-home markers in index.html.
@@ -505,8 +519,8 @@ between('index.html', '<!-- studio-home:start -->', '<!-- studio-home:end -->',
   `  <section id="studio" aria-labelledby="studio-heading">
     <div class="sectionhead">
       <div class="eyebrow">MarketCentaur Studio · For individuals and families</div>
-      <h2 id="studio-heading">Done-for-you AI for you and your family.</h2>
-      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Fixed prices on every service, a short brief, and a person checks every piece before it reaches you.</p>
+      <h2 id="studio-heading">Your project, done for you. ${STUDIO_FROM}.</h2>
+      <p>${cap(count(offers.length))} personal services, from occasion videos and CVs to AI coaching and family digital safety. Fixed prices on every service, a short brief, a person checks every piece, and a free redo if the first draft misses your brief.</p>
     </div>
     <div class="grid g3">
 ${HOME_FEATURED.map((id) => offers.find((o) => o.id === id)).filter(Boolean).map((o) => `      <a class="card" href="/studio/${o.id}"><div class="tag">${esc(o.tag)}</div><h3>${brandHtml(o)}${esc(o.name)}</h3><p class="from">${fromText(o)}</p><p>${esc(o.card)}</p><span class="textlink bottom">See ${esc(lc(o.short))} →</span></a>`).join('\n')}
