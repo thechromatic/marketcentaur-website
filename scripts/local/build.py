@@ -65,7 +65,7 @@ LB_FAQ = [
  ('Is AI worth it for a business my size?', 'Often the first useful step is small: answering missed calls, keeping a Google profile current or cutting one weekly admin task. We start with a free check or a short call and suggest one manageable improvement.'),
  ('Do you work with sole traders and one-person businesses?', 'Yes. Sole traders can order through ' + a('/studio', 'MarketCentaur Studio') + ' with a short brief, or book a scoping call for business services.'),
  ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site is available in ' + a('/languages', 'twelve more languages') + '.'),
- ('Where are your prices?', 'Personal services in ' + a('/studio', 'MarketCentaur Studio') + ' show fixed package prices in US dollars on each service page, with rupee prices for India. Business work gets a fixed quote after a free scoping call.'),
+ ('Where are your prices?', 'Personal services in ' + a('/studio', 'MarketCentaur Studio') + ' show fixed package prices in US dollars on each service page. Business work gets a fixed quote after a free scoping call.'),
 ]
 
 def build_local():

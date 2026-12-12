@@ -12,7 +12,7 @@
     "how_title": "Como funciona",
     "how": [["Mande o briefing", "Conte o que você precisa e para quando. O formulário está em inglês, mas você pode responder em português."], ["Receba o orçamento", "Respondemos com o valor, o prazo e como pagar a partir do seu país."], ["Receba o pedido", "Entregamos revisado e fazemos uma rodada de ajustes."]],
     "faq_title": "Perguntas frequentes",
-    "faq": [["Posso pedir o trabalho em português?", "Sim. Vídeos, mensagens, currículos e planos podem ser feitos em português, ou em português e inglês."], ["Como eu pago?", "O orçamento mostra as opções do seu país, como cartão via Stripe ou PayPal, ou transferência bancária."]],
+    "faq": [["Posso pedir o trabalho em português?", "Sim. Vídeos, mensagens, currículos e planos podem ser feitos em português, ou em português e inglês."], ["Como eu pago?", "O orçamento mostra as opções do seu país, como cartão ou conta PayPal no checkout seguro do PayPal, ou transferência bancária para pedidos maiores."]],
     "offers": {
       "occasion-videos": ["Vídeos personalizados para datas especiais", "Convites de casamento, festas de 15 anos, aniversários e homenagens, feitos com as suas fotos e a sua história."],
       "career-makeover": ["Repaginada na carreira", "Currículo, perfil no LinkedIn, cartas de apresentação e uma página de portfólio para a vaga que você quer."],

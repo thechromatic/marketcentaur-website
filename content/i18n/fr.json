@@ -12,7 +12,7 @@
     "how_title": "Comment ça marche",
     "how": [["Envoyez votre brief", "Dites-nous ce qu’il vous faut et pour quand. Le formulaire est en anglais, mais vous pouvez répondre en français."], ["Recevez votre devis", "Nous vous écrivons avec le prix, le délai et les moyens de paiement depuis votre pays."], ["Recevez votre commande", "Livrée après relecture, avec une série de retouches."]],
     "faq_title": "Questions fréquentes",
-    "faq": [["Puis-je commander en français ?", "Oui. Vidéos, messages, CV et plans peuvent être faits en français, ou en français et en anglais."], ["Comment payer ?", "Votre devis indique les moyens de paiement de votre pays, par exemple la carte via Stripe ou PayPal, ou le virement."]],
+    "faq": [["Puis-je commander en français ?", "Oui. Vidéos, messages, CV et plans peuvent être faits en français, ou en français et en anglais."], ["Comment payer ?", "Votre devis indique les moyens de paiement de votre pays, par exemple la carte ou un compte PayPal via le paiement sécurisé PayPal, ou le virement pour les commandes plus importantes."]],
     "offers": {
       "occasion-videos": ["Vidéos personnalisées pour vos occasions", "Faire-part de mariage en vidéo, anniversaires, baptêmes et hommages, à partir de vos photos et de votre histoire."],
       "career-makeover": ["Relooking de carrière", "CV, profil LinkedIn, lettres de motivation et page portfolio, pensés pour le poste que vous visez."],
