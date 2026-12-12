@@ -568,16 +568,24 @@ def build_lang_studio(l):
     out = lang_shell(l, url, '/studio', 'studio', t['title'], t['desc'], page_ld(l, url, t['h1'], t['desc'], t['faq']), lang_main(l, inner))
     return write(url, out, f'{l["code"]}/studio.html')
 
+CONSUMER_BUNDLES = [('Full House', '/bundles/full-house'), ('Fully Booked', '/bundles/fully-booked'), ('Shop Window', '/bundles/shop-window')]
 LOCAL_LINKS = ['/practices/#local-business-pack', '/services', '/studio/freelancer-client-kit', '/studio/gig-worker-money-kit']
 
 def build_lang_local(l):
     t = I18N[l['code']]['local']; url = f'/{l["code"]}/local-business'
     paths = ''.join(f'<article class="card"><h3>{a_}</h3><p>{b_}</p><a class="textlink bottom" href="{h}">{t["more"]} →</a></article>' for (a_, b_), h in zip(t['paths'], LOCAL_LINKS))
     loc = ''.join(f'<article class="card"><h3>{a_}</h3><p>{b_}</p></article>' for a_, b_ in t['loc'])
+    consumer = ''
+    if 'consumer' in t:  # consumer-facing businesses (hub and bundles are English pages)
+        c = t['consumer']
+        bundles = ''.join(f'<article class="card"><h3 lang="en">{n}</h3><p>{d}</p><a class="textlink bottom" href="{h}" hreflang="en">{t["more"]} →</a></article>'
+                          for (n, h), d in zip(CONSUMER_BUNDLES, c['bundles']))
+        consumer = (f'<section aria-labelledby="consumer-heading"><div class="sectionhead"><h2 id="consumer-heading">{c["title"]}</h2><p>{c["text"]}</p></div>'
+                    f'<div class="grid g3">{bundles}</div><p style="margin-top:18px"><a class="btn" href="/consumer-businesses" hreflang="en">{c["btn"]} →</a></p></section>')
     inner = (subnav(l, 'local-business') +
              f'<header class="hero" style="padding-bottom:28px"><div class="eyebrow">{I18N[l["code"]]["nav"]["local"]}</div><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p></header>'
              f'<div class="short-answer"><div class="tag">{l["short_label"]}</div><p>{t["short"]}</p></div>'
-             f'<section aria-labelledby="paths-heading" style="border-top:0"><div class="sectionhead"><h2 id="paths-heading">{t["paths_title"]}</h2></div><div class="cards4">{paths}</div></section>'
+             f'<section aria-labelledby="paths-heading" style="border-top:0"><div class="sectionhead"><h2 id="paths-heading">{t["paths_title"]}</h2></div><div class="cards4">{paths}</div></section>' + consumer +
              f'<section aria-labelledby="loc-heading"><div class="sectionhead"><h2 id="loc-heading">{t["loc_title"]}</h2></div><div class="cards4">{loc}</div>'
              f'<p class="muted small" style="margin-top:14px">{l["note"]} <a class="textlink" href="/local-business" hreflang="en" lang="en">English</a></p></section>'
              f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{l["faq_title"]}</h2></div><div class="faq-list">{details(t["faq"])}</div></section>'
