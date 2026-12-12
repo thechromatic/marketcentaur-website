@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Competitor Snapshot",
@@ -74,6 +79,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Account & Persona Map",
@@ -84,6 +94,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Supplier & Partner Scan",
@@ -94,6 +109,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Industry Landscape Report",
@@ -114,6 +134,12 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 99,
+       "priceCurrency": "USD",
+       "unitText": "a month"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Signal Watch",
@@ -160,6 +186,21 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
        "alternateName": "MarketCentaur Sightline Tariff Brief",
        "description": "A sourced view of how tariff and trade-policy changes affect your products, markets and buyers, with options to consider.",
        "url": "https://marketcentaur.com/practices/market-intelligence#tariff-exposure-brief"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Customer Survey & Insight Sprint",
+       "alternateName": "MarketCentaur Sightline Survey",
+       "description": "Find out why customers buy, leave or hesitate. We design the survey and interview guide, run it with your customers, and turn the answers into clear findings and actions, at a fraction of the usual cost of a research agency project.",
+       "url": "https://marketcentaur.com/practices/market-intelligence#customer-survey-insight"
       }
      }
     ]
@@ -251,16 +292,17 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="competitor-snapshot"><div class="tag">Diagnose · 5 business days</div><h3><span class="mc-brand">Sightline Snapshot</span> Competitor Snapshot</h3><p>A concise view of selected competitors, their positioning and visible activity.</p><ul class="mc-includes"><li>Agreed competitor set and questions</li><li>Public-source research with source log</li><li>Positioning and offer comparison</li><li>Key implications and discussion</li></ul><a class="textlink bottom" href="/contact?service=competitor-snapshot">Request a quote →</a></article>
-      <article class="card mc-offer" id="account-persona-map"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Sightline Persona Map</span> Account &amp; Persona Map</h3><p>A practical map of target accounts, relevant roles and likely decision needs.</p><ul class="mc-includes"><li>Account selection criteria</li><li>Account and organisation research</li><li>Role and influence mapping</li><li>Outreach angles and handover</li></ul><a class="textlink bottom" href="/contact?service=account-persona-map">Request a quote →</a></article>
+      <article class="card mc-offer" id="competitor-snapshot"><div class="tag">Diagnose · 5 business days</div><h3><span class="mc-brand">Sightline Snapshot</span> Competitor Snapshot</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A concise view of selected competitors, their positioning and visible activity.</p><ul class="mc-includes"><li>Agreed competitor set and questions</li><li>Public-source research with source log</li><li>Positioning and offer comparison</li><li>Key implications and discussion</li></ul><a class="textlink bottom" href="/contact?service=competitor-snapshot">Request a quote →</a></article>
+      <article class="card mc-offer" id="account-persona-map"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Sightline Persona Map</span> Account &amp; Persona Map</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A practical map of target accounts, relevant roles and likely decision needs.</p><ul class="mc-includes"><li>Account selection criteria</li><li>Account and organisation research</li><li>Role and influence mapping</li><li>Outreach angles and handover</li></ul><a class="textlink bottom" href="/contact?service=account-persona-map">Request a quote →</a></article>
+      <article class="card mc-offer" id="customer-survey-insight"><div class="tag">Diagnose · 2 to 4 weeks</div><h3><span class="mc-brand">Sightline Survey</span> Customer Survey &amp; Insight Sprint</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Find out why customers buy, leave or hesitate. We design the survey and interview guide, run it with your customers, and turn the answers into clear findings and actions, at a fraction of the usual cost of a research agency project.</p><ul class="mc-includes"><li>Research questions and survey design</li><li>Survey set-up in a free or low-cost tool, in your customers' languages</li><li>Short customer interview guide and up to 8 interviews</li><li>Analysis of open answers with quotes</li><li>Findings deck with 5 prioritised actions</li></ul><a class="textlink bottom" href="/contact?service=customer-survey-insight">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="supplier-partner-scan"><div class="tag">Build · 2 weeks</div><h3><span class="mc-brand">Sightline Supplier Scan</span> Supplier &amp; Partner Scan</h3><p>A structured scan to compare potential suppliers or partners against your needs.</p><ul class="mc-includes"><li>Requirements and evaluation criteria</li><li>Candidate discovery and review</li><li>Capability comparison matrix</li><li>Shortlist and diligence questions</li></ul><a class="textlink bottom" href="/contact?service=supplier-partner-scan">Request a quote →</a></article>
-      <article class="card mc-offer" id="industry-landscape-report"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Sightline Landscape</span> Industry Landscape Report</h3><p>A sourced overview of an industry, its key forces and strategic questions.</p><ul class="mc-includes"><li>Scope and research questions</li><li>Market structure and participants</li><li>Trend and signal analysis</li><li>Executive summary and briefing</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/research-reports">Studio Deep Dive: personal research reports →</a></p><a class="textlink bottom" href="/contact?service=industry-landscape-report">Request a quote →</a></article>
+      <article class="card mc-offer" id="supplier-partner-scan"><div class="tag">Build · 2 weeks</div><h3><span class="mc-brand">Sightline Supplier Scan</span> Supplier &amp; Partner Scan</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A structured scan to compare potential suppliers or partners against your needs.</p><ul class="mc-includes"><li>Requirements and evaluation criteria</li><li>Candidate discovery and review</li><li>Capability comparison matrix</li><li>Shortlist and diligence questions</li></ul><a class="textlink bottom" href="/contact?service=supplier-partner-scan">Request a quote →</a></article>
+      <article class="card mc-offer" id="industry-landscape-report"><div class="tag">Build · 3–4 weeks</div><h3><span class="mc-brand">Sightline Landscape</span> Industry Landscape Report</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A sourced overview of an industry, its key forces and strategic questions.</p><ul class="mc-includes"><li>Scope and research questions</li><li>Market structure and participants</li><li>Trend and signal analysis</li><li>Executive summary and briefing</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/research-reports">Studio Deep Dive: personal research reports →</a></p><a class="textlink bottom" href="/contact?service=industry-landscape-report">Request a quote →</a></article>
       <article class="card mc-offer" id="ma-partner-target-screening"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Sightline Targets</span> M&amp;A and Partner Target Screening</h3><p>An initial screen of potential targets or partners against agreed strategic criteria.</p><ul class="mc-includes"><li>Strategic screening criteria</li><li>Candidate longlist research</li><li>Fit and risk assessment</li><li>Priority shortlist and diligence questions</li></ul><a class="textlink bottom" href="/contact?service=ma-partner-target-screening">Request a quote →</a></article>
       <article class="card mc-offer" id="tariff-exposure-brief"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Sightline Tariff Brief</span> Tariff &amp; Trade Exposure Brief</h3><p>A sourced view of how tariff and trade-policy changes affect your products, markets and buyers, with options to consider.</p><ul class="mc-includes"><li>Products, markets and buyers in scope</li><li>Current and proposed measures, each sourced and dated</li><li>Exposure by product and market</li><li>Options such as new markets or pricing changes, labelled as recommendations</li></ul><a class="textlink bottom" href="/contact?service=tariff-exposure-brief">Request a quote →</a></article>
     </div>
@@ -269,7 +311,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="run" aria-labelledby="run-heading">
     <div class="sectionhead"><div class="eyebrow">Run</div><h2 id="run-heading">We keep it running</h2><p>An ongoing plan that monitors, maintains and improves what we built, or runs a capability for you.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="signal-watch"><div class="tag">Run · Ongoing, weekly</div><h3><span class="mc-brand">Sightline Signals</span> Signal Watch</h3><p>A curated watch for developments that could affect your priorities.</p><ul class="mc-includes"><li>Agreed topics and sources</li><li>Recurring signal monitoring</li><li>Change summaries with source links</li><li>Periodic scope review</li></ul><a class="textlink bottom" href="/contact?service=signal-watch">Talk to us →</a></article>
+      <article class="card mc-offer" id="signal-watch"><div class="tag">Run · Ongoing, weekly</div><h3><span class="mc-brand">Sightline Signals</span> Signal Watch</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$99 a month <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A curated watch for developments that could affect your priorities.</p><ul class="mc-includes"><li>Agreed topics and sources</li><li>Recurring signal monitoring</li><li>Change summaries with source links</li><li>Periodic scope review</li></ul><a class="textlink bottom" href="/contact?service=signal-watch">Talk to us →</a></article>
       <article class="card mc-offer" id="price-offer-monitor"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Sightline Offer Watch</span> Competitor Offer Monitor</h3><p>A public-source view of how selected competitors describe and change their offers.</p><ul class="mc-includes"><li>Competitor and offer scope</li><li>Public offer observations</li><li>Change log with sources</li><li>Alerts for agreed notable changes</li></ul><a class="textlink bottom" href="/contact?service=price-offer-monitor">Talk to us →</a></article>
       <article class="card mc-offer" id="deal-flow-watch"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Sightline Deal Flow</span> Deal-flow Watch</h3><p>A tailored watch for opportunities matching your partnership or transaction interests.</p><ul class="mc-includes"><li>Opportunity thesis and criteria</li><li>Relevant source monitoring</li><li>Candidate summaries and fit notes</li><li>Regular review and refinement</li></ul><a class="textlink bottom" href="/contact?service=deal-flow-watch">Talk to us →</a></article>
       <article class="card mc-offer" id="sector-tracker"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Sightline Sector Tracker</span> Sector Tracker</h3><p>A recurring, sourced digest of developments across a defined sector.</p><ul class="mc-includes"><li>Sector scope and indicators</li><li>Recurring source review</li><li>Trend summaries and implications</li><li>Review session</li></ul><a class="textlink bottom" href="/contact?service=sector-tracker">Talk to us →</a></article>

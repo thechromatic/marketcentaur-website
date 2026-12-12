@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Back-office Automation Audit",
@@ -114,6 +119,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "E-invoicing Readiness Review",
@@ -124,12 +134,109 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Shop & Outlet Daily Numbers",
        "alternateName": "MarketCentaur Backbone Counter",
        "description": "Daily sales, stock, waste and staffing in one simple view, with alerts before small problems become costly.",
        "url": "https://marketcentaur.com/practices/operations-finance#store-daily-numbers"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 690,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Number-plate & Parking Analytics Setup (with installer partners)",
+       "alternateName": "MarketCentaur Backbone Gate",
+       "description": "Number-plate recognition for car parks, residential communities, campuses, fuel stations and depots: entry and exit logs, visitor passes and overstay alerts. We specify, configure and connect the software; cameras and gates are installed by a certified local partner.",
+       "url": "https://marketcentaur.com/practices/operations-finance#parking-anpr-setup"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 690,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Workplace Safety Video Alerts (PPE, zones, spills)",
+       "alternateName": "MarketCentaur Backbone Safety Watch",
+       "description": "Alerts when people enter restricted zones, skip helmets or vests, or when a spill, fire or fall is visible on camera, for warehouses, factories, kitchens and building sites. Software set up by us; any new cameras by an installer partner. Alerts support your safety team and never replace it.",
+       "url": "https://marketcentaur.com/practices/operations-finance#workplace-safety-video"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 79,
+       "priceCurrency": "USD",
+       "unitText": "a month"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Bookkeeping Catch-up & Monthly Books",
+       "alternateName": "MarketCentaur Backbone Books",
+       "description": "Months of unsorted receipts and bank lines turned into clean books in your accounting software, then kept up to date each month with AI matching and a person's review. Tax filings and statutory accounts go to your accountant or a partner firm.",
+       "url": "https://marketcentaur.com/practices/operations-finance#bookkeeping-catch-up"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Route & Delivery Planning for Small Fleets",
+       "alternateName": "MarketCentaur Backbone Routes",
+       "description": "Faster, cheaper delivery rounds for bakeries, pharmacies, distributors, laundries and home-service teams: route planning software set up, delivery slots and customer updates by SMS or WhatsApp.",
+       "url": "https://marketcentaur.com/practices/operations-finance#route-delivery-planning"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 149,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Food Safety & Hygiene Digital Logs",
+       "alternateName": "MarketCentaur Backbone Hygiene Logs",
+       "description": "Paper temperature sheets, cleaning rotas and allergen lists moved to simple phone checklists with reminders and an inspection-ready record, for restaurants, cafés, bakeries, caterers and food producers.",
+       "url": "https://marketcentaur.com/practices/operations-finance#food-safety-digital-logs"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 99,
+       "priceCurrency": "USD",
+       "unitText": "a month"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Site Progress Photo & Video Reports",
+       "alternateName": "MarketCentaur Backbone Site Reports",
+       "description": "Phone photos, 360 captures or drone footage from site turned into dated progress reports, snag lists and client updates. Drone flights are flown by licensed local partners where needed.",
+       "url": "https://marketcentaur.com/practices/operations-finance#construction-site-progress"
       }
      }
     ]
@@ -229,8 +336,8 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="back-office-automation-audit"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Backbone Audit</span> Back-office Automation Audit</h3><p>Identify automation opportunities across selected back-office processes.</p><ul class="mc-includes"><li>Process and hand-off discovery</li><li>Repetitive task and exception map</li><li>Tool and data dependency review</li><li>Prioritised opportunities and sequence</li></ul><a class="textlink bottom" href="/contact?service=back-office-automation-audit">Request a quote →</a></article>
-      <article class="card mc-offer" id="e-invoicing-readiness-review"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Backbone E-invoicing Check</span> E-invoicing Readiness Review</h3><p>Get billing processes and data ready for e-invoicing deadlines in India, the UAE, Saudi Arabia and other markets.</p><ul class="mc-includes"><li>Deadlines that apply to each of your entities</li><li>Invoice data and process gap review</li><li>Questions for your accredited provider or ERP partner</li><li>Cut-over and testing checklist</li></ul><a class="textlink bottom" href="/contact?service=e-invoicing-readiness-review">Request a quote →</a></article>
+      <article class="card mc-offer" id="back-office-automation-audit"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Backbone Audit</span> Back-office Automation Audit</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Identify automation opportunities across selected back-office processes.</p><ul class="mc-includes"><li>Process and hand-off discovery</li><li>Repetitive task and exception map</li><li>Tool and data dependency review</li><li>Prioritised opportunities and sequence</li></ul><a class="textlink bottom" href="/contact?service=back-office-automation-audit">Request a quote →</a></article>
+      <article class="card mc-offer" id="e-invoicing-readiness-review"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Backbone E-invoicing Check</span> E-invoicing Readiness Review</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Get billing processes and data ready for e-invoicing deadlines in India, the UAE, Saudi Arabia and other markets.</p><ul class="mc-includes"><li>Deadlines that apply to each of your entities</li><li>Invoice data and process gap review</li><li>Questions for your accredited provider or ERP partner</li><li>Cut-over and testing checklist</li></ul><a class="textlink bottom" href="/contact?service=e-invoicing-readiness-review">Request a quote →</a></article>
     </div>
   </section>
 
@@ -240,6 +347,10 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <article class="card mc-offer" id="finance-ops-automation"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Backbone Finance</span> Finance Ops Automation (invoices, payables, reporting)</h3><p>Automate a defined finance workflow with clear checks and human approvals.</p><ul class="mc-includes"><li>Workflow and control mapping</li><li>Automation design and approval rules</li><li>Configured document or data workflow</li><li>Exception handling and handover</li></ul><a class="textlink bottom" href="/contact?service=finance-ops-automation">Request a quote →</a></article>
       <article class="card mc-offer" id="procurement-supplier-automation"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Backbone Procurement</span> Procurement &amp; Supplier Automation</h3><p>Streamline procurement or supplier processes with traceable steps and ownership.</p><ul class="mc-includes"><li>Request and supplier workflow map</li><li>Requirements and decision rules</li><li>Configured workflow and notifications</li><li>Testing and documentation</li></ul><a class="textlink bottom" href="/contact?service=procurement-supplier-automation">Request a quote →</a></article>
       <article class="card mc-offer" id="inventory-logistics-dashboards"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Backbone Stock &amp; Logistics</span> Inventory &amp; Logistics Dashboards</h3><p>Bring inventory and logistics information into a practical operational dashboard.</p><ul class="mc-includes"><li>Data sources and metric definitions</li><li>Data quality and refresh review</li><li>Dashboard design and build</li><li>Walkthrough and documentation</li></ul><a class="textlink bottom" href="/contact?service=inventory-logistics-dashboards">Request a quote →</a></article>
+      <article class="card mc-offer" id="parking-anpr-setup"><div class="tag">Build · 4 to 8 weeks</div><h3><span class="mc-brand">Backbone Gate</span> Number-plate &amp; Parking Analytics Setup (with installer partners)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$690 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Number-plate recognition for car parks, residential communities, campuses, fuel stations and depots: entry and exit logs, visitor passes and overstay alerts. We specify, configure and connect the software; cameras and gates are installed by a certified local partner.</p><ul class="mc-includes"><li>Site walk-through by video call and camera position plan</li><li>Software and camera specification, with partner quotes compared</li><li>Allow-list, visitor pass and overstay rules</li><li>Entry and exit dashboard and alerts to WhatsApp or email</li><li>Privacy notice, retention settings and staff guide</li></ul><a class="textlink bottom" href="/contact?service=parking-anpr-setup">Request a quote →</a></article>
+      <article class="card mc-offer" id="workplace-safety-video"><div class="tag">Build · 4 to 8 weeks</div><h3><span class="mc-brand">Backbone Safety Watch</span> Workplace Safety Video Alerts (PPE, zones, spills)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$690 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Alerts when people enter restricted zones, skip helmets or vests, or when a spill, fire or fall is visible on camera, for warehouses, factories, kitchens and building sites. Software set up by us; any new cameras by an installer partner. Alerts support your safety team and never replace it.</p><ul class="mc-includes"><li>Risk walk-through with your safety lead and use-case shortlist</li><li>Analytics software chosen and set up on existing cameras where possible</li><li>Alert routing to the right supervisor, with a weekly summary</li><li>Worker notice, consultation note and privacy settings</li><li>Monthly review of alert accuracy for the first 3 months</li></ul><a class="textlink bottom" href="/contact?service=workplace-safety-video">Request a quote →</a></article>
+      <article class="card mc-offer" id="route-delivery-planning"><div class="tag">Build · 2 to 4 weeks</div><h3><span class="mc-brand">Backbone Routes</span> Route &amp; Delivery Planning for Small Fleets</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Faster, cheaper delivery rounds for bakeries, pharmacies, distributors, laundries and home-service teams: route planning software set up, delivery slots and customer updates by SMS or WhatsApp.</p><ul class="mc-includes"><li>Current routes, stops and vehicle review</li><li>Route planning tool chosen and set up</li><li>Delivery slots and live updates to customers</li><li>Proof of delivery with photo or signature</li><li>Weekly cost-per-drop report</li></ul><a class="textlink bottom" href="/contact?service=route-delivery-planning">Request a quote →</a></article>
+      <article class="card mc-offer" id="food-safety-digital-logs"><div class="tag">Build · 1 to 3 weeks</div><h3><span class="mc-brand">Backbone Hygiene Logs</span> Food Safety &amp; Hygiene Digital Logs</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$149 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Paper temperature sheets, cleaning rotas and allergen lists moved to simple phone checklists with reminders and an inspection-ready record, for restaurants, cafés, bakeries, caterers and food producers.</p><ul class="mc-includes"><li>Checklists for temperatures, cleaning, deliveries and opening and closing</li><li>Allergen matrix linked to your menu</li><li>Reminders and missed-check alerts</li><li>Inspection-ready record export</li><li>Staff guide in your team's languages</li></ul><a class="textlink bottom" href="/contact?service=food-safety-digital-logs">Request a quote →</a></article>
     </div>
   </section>
 
@@ -247,7 +358,9 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <div class="sectionhead"><div class="eyebrow">Run</div><h2 id="run-heading">We keep it running</h2><p>An ongoing plan that monitors, maintains and improves what we built, or runs a capability for you.</p></div>
     <div class="grid g3">
       <article class="card mc-offer" id="ops-care"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Backbone Care</span> Ops Care</h3><p>Maintain and improve selected workflows, reporting and automation over time.</p><ul class="mc-includes"><li>Workflow monitoring</li><li>Issue triage and fixes</li><li>Small process improvements</li><li>Monthly review and actions</li></ul><a class="textlink bottom" href="/contact?service=ops-care">Talk to us →</a></article>
-      <article class="card mc-offer" id="store-daily-numbers"><div class="tag">Run · Monthly</div><h3><span class="mc-brand">Backbone Counter</span> Shop &amp; Outlet Daily Numbers</h3><p>Daily sales, stock, waste and staffing in one simple view, with alerts before small problems become costly.</p><ul class="mc-includes"><li>Connection to your POS, booking, delivery and payment tools</li><li>Daily summary by WhatsApp or email</li><li>Low-stock, waste and slow-day alerts</li><li>Staffing suggestions from your own sales pattern</li><li>Monthly review with one improvement to try</li></ul><a class="textlink bottom" href="/contact?service=store-daily-numbers">Talk to us →</a></article>
+      <article class="card mc-offer" id="store-daily-numbers"><div class="tag">Run · Monthly</div><h3><span class="mc-brand">Backbone Counter</span> Shop &amp; Outlet Daily Numbers</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Daily sales, stock, waste and staffing in one simple view, with alerts before small problems become costly.</p><ul class="mc-includes"><li>Connection to your POS, booking, delivery and payment tools</li><li>Daily summary by WhatsApp or email</li><li>Low-stock, waste and slow-day alerts</li><li>Staffing suggestions from your own sales pattern</li><li>Monthly review with one improvement to try</li></ul><a class="textlink bottom" href="/contact?service=store-daily-numbers">Talk to us →</a></article>
+      <article class="card mc-offer" id="bookkeeping-catch-up"><div class="tag">Run · Catch-up in 2 to 4 weeks, then monthly</div><h3><span class="mc-brand">Backbone Books</span> Bookkeeping Catch-up &amp; Monthly Books</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$79 a month <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Months of unsorted receipts and bank lines turned into clean books in your accounting software, then kept up to date each month with AI matching and a person's review. Tax filings and statutory accounts go to your accountant or a partner firm.</p><ul class="mc-includes"><li>Bank feeds, receipts and invoices collected in one place</li><li>Transactions categorised and reconciled</li><li>Monthly profit and loss, cash and receivables summary</li><li>Missing-receipt and odd-entry list</li><li>Clean handover pack for your accountant</li></ul><a class="textlink bottom" href="/contact?service=bookkeeping-catch-up">Talk to us →</a></article>
+      <article class="card mc-offer" id="construction-site-progress"><div class="tag">Run · Weekly or monthly</div><h3><span class="mc-brand">Backbone Site Reports</span> Site Progress Photo &amp; Video Reports</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$99 a month <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Phone photos, 360 captures or drone footage from site turned into dated progress reports, snag lists and client updates. Drone flights are flown by licensed local partners where needed.</p><ul class="mc-includes"><li>Capture plan for each site and stage</li><li>AI-sorted photos by area and date</li><li>Weekly progress report against the programme</li><li>Snag and safety observations list for your site lead</li><li>Client-ready update and before-and-after visuals</li></ul><a class="textlink bottom" href="/contact?service=construction-site-progress">Talk to us →</a></article>
     </div>
   </section>
 
@@ -272,7 +385,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <!-- bundles:start --><section id="bundles" aria-labelledby="bundles-heading">
     <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">Operations, Finance &amp; Supply Chain services in a bundle</h2>
       <p>These services work best alongside others. A bundle is scoped once and quoted as one fixed price after a short call.</p></div>
-    <div class="grid g3"><article class="card"><div class="tag">For business · Operations · Fixed quote</div><h3><span class="mc-brand">Back Office Reset</span> Find the manual work, automate invoices and documents, keep it running</h3><div class="bn-chips"><span>Backbone Audit</span><span>Backbone Finance</span><span>Folio Pipeline</span><span>Backbone Care</span></div><a class="textlink bottom" href="/bundles/back-office-reset">See the Back Office Reset bundle →</a></article><article class="card"><div class="tag">For business · Independent retail · Fixed quote</div><h3><span class="mc-brand">Shop Window</span> For independent shops and boutiques: be found locally, sell on WhatsApp and Instagram, plan seasonal promotions and watch stock daily</h3><div class="bn-chips"><span>Wayfinder Local</span><span>Wayfinder Social Shop</span><span>Inkwell Seasons</span><span>Backbone Counter</span></div><a class="textlink bottom" href="/bundles/shop-window">See the Shop Window bundle →</a></article></div>
+    <div class="grid g3"><article class="card"><div class="tag">For business · Operations · Fixed quote</div><h3><span class="mc-brand">Back Office Reset</span> Find the manual work, automate invoices and documents, keep it running</h3><div class="bn-chips"><span>Backbone Audit</span><span>Backbone Finance</span><span>Folio Pipeline</span><span>Backbone Care</span></div><a class="textlink bottom" href="/bundles/back-office-reset">See the Back Office Reset bundle →</a></article><article class="card"><div class="tag">For business · Independent retail · Fixed quote</div><h3><span class="mc-brand">Shop Window</span> For independent shops and boutiques: be found locally, sell on WhatsApp and Instagram, plan seasonal promotions and watch stock daily</h3><div class="bn-chips"><span>Wayfinder Local</span><span>Wayfinder Social Shop</span><span>Inkwell Seasons</span><span>Backbone Counter</span></div><a class="textlink bottom" href="/bundles/shop-window">See the Shop Window bundle →</a></article><article class="card"><div class="tag">For business · Safety and progress · Fixed quote</div><h3><span class="mc-brand">Safe Site</span> Fewer incidents and clearer progress reports on every site</h3><div class="bn-chips"><span>Backbone Safety Watch</span><span>Backbone Site Reports</span><span>Uplift Course Build</span><span>Rampart Camera Policy</span></div><a class="textlink bottom" href="/bundles/safe-site">See the Safe Site bundle →</a></article><article class="card"><div class="tag">For business · Money and admin · Fixed quote</div><h3><span class="mc-brand">Tidy Books</span> Clean books, clear contracts and no surprise renewals</h3><div class="bn-chips"><span>Backbone Books</span><span>Folio Plain Terms</span><span>Groundwork Cost Review</span><span>Backbone Counter</span></div><a class="textlink bottom" href="/bundles/tidy-books">See the Tidy Books bundle →</a></article><article class="card"><div class="tag">For business · Public sector and integrators · Fixed quote</div><h3><span class="mc-brand">City Ready</span> Plan, bid and deliver smart city and traffic analytics projects with clear outcomes</h3><div class="bn-chips"><span>Keystone City</span><span>Compass Vendor Pick</span><span>Rampart Camera Policy</span><span>Backbone Gate</span></div><a class="textlink bottom" href="/bundles/city-ready">See the City Ready bundle →</a></article></div>
     <p style="margin-top:16px"><a class="textlink" href="/bundles">See all bundles →</a></p>
   </section>
 <!-- bundles:end -->

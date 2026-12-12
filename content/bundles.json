@@ -1098,6 +1098,232 @@
           "package": "Essential"
         }
       ]
+    },
+    {
+      "id": "clear-view",
+      "name": "Clear View",
+      "kind": "business",
+      "tag": "Cameras and footfall",
+      "headline": "Make the cameras you already have count visitors, queues and busy hours, the privacy-safe way",
+      "for": "Shops, malls, clinics, campuses and venues with IP cameras",
+      "why": "Analytics without a privacy plan creates risk, and numbers nobody reads change nothing. We set up the analytics, the privacy paperwork, footage search and one dashboard your managers use.",
+      "items": [
+        {
+          "service": "camera-analytics-pilot"
+        },
+        {
+          "service": "cctv-privacy-pack"
+        },
+        {
+          "service": "footage-search-summary"
+        },
+        {
+          "service": "kpi-dashboard-build"
+        }
+      ]
+    },
+    {
+      "id": "safe-site",
+      "name": "Safe Site",
+      "kind": "business",
+      "tag": "Safety and progress",
+      "headline": "Fewer incidents and clearer progress reports on every site",
+      "for": "Construction firms, warehouses, factories and depots",
+      "why": "Safety alerts work best with trained people and a clear record of what is happening on site. We combine video alerts, progress reports and short training in your crews' languages.",
+      "items": [
+        {
+          "service": "workplace-safety-video"
+        },
+        {
+          "service": "construction-site-progress"
+        },
+        {
+          "service": "training-course-build"
+        },
+        {
+          "service": "cctv-privacy-pack"
+        }
+      ]
+    },
+    {
+      "id": "trust-pack",
+      "name": "Trust Pack",
+      "kind": "business",
+      "tag": "Certification readiness",
+      "headline": "Be ready for the security and AI questions big buyers ask",
+      "for": "Software firms, agencies and suppliers selling to larger companies",
+      "why": "Enterprise buyers ask for ISO 27001, SOC 2 and now AI governance. Preparing all three together shares policies, evidence and training, and costs less than doing them one by one.",
+      "items": [
+        {
+          "service": "iso-soc2-readiness"
+        },
+        {
+          "service": "iso-42001-readiness"
+        },
+        {
+          "service": "phishing-drill-awareness"
+        },
+        {
+          "service": "security-policy-training-pack"
+        }
+      ]
+    },
+    {
+      "id": "listing-ready",
+      "name": "Listing Ready",
+      "kind": "business",
+      "tag": "Products that sell online",
+      "headline": "Photos, brand and listings that make shoppers stop scrolling",
+      "for": "Makers, small brands and sellers starting on marketplaces and social shops",
+      "why": "A good product with weak photos and a homemade logo loses the click. We build the brand basics, shoot the catalogue with AI and publish the listings.",
+      "items": [
+        {
+          "service": "brand-identity-starter"
+        },
+        {
+          "service": "ai-product-photography"
+        },
+        {
+          "service": "marketplace-listings-setup"
+        },
+        {
+          "service": "social-commerce-setup"
+        }
+      ]
+    },
+    {
+      "id": "tidy-books",
+      "name": "Tidy Books",
+      "kind": "business",
+      "tag": "Money and admin",
+      "headline": "Clean books, clear contracts and no surprise renewals",
+      "for": "Owner-run businesses whose paperwork has piled up",
+      "why": "Most small-business money leaks come from messy books, forgotten renewals and unused subscriptions. We fix all three and keep them fixed.",
+      "items": [
+        {
+          "service": "bookkeeping-catch-up"
+        },
+        {
+          "service": "contract-lease-summaries"
+        },
+        {
+          "service": "cloud-saas-cost-review"
+        },
+        {
+          "service": "store-daily-numbers"
+        }
+      ]
+    },
+    {
+      "id": "city-ready",
+      "name": "City Ready",
+      "kind": "business",
+      "tag": "Public sector and integrators",
+      "headline": "Plan, bid and deliver smart city and traffic analytics projects with clear outcomes",
+      "for": "Municipalities, transport operators, campuses and the integrators who bid for them",
+      "why": "Public video programmes succeed when the use cases, the privacy rules and the tender all line up. We help with all three, and certified partners handle the field equipment.",
+      "items": [
+        {
+          "service": "smart-city-traffic-advisory"
+        },
+        {
+          "service": "video-analytics-vendor-selection"
+        },
+        {
+          "service": "cctv-privacy-pack"
+        },
+        {
+          "service": "parking-anpr-setup"
+        }
+      ]
+    },
+    {
+      "id": "family-legacy",
+      "name": "Family Legacy",
+      "kind": "you",
+      "tag": "Family",
+      "headline": "Your family's story, faces and roots, kept for the next generation",
+      "for": "Families planning a reunion, milestone birthday or heirloom gift",
+      "why": "Old photos, family records and the stories of older relatives belong together. We restore the photos, trace the roots and turn it all into a book.",
+      "items": [
+        {
+          "studio": "family-history",
+          "package": "Signature"
+        },
+        {
+          "studio": "photo-restoration",
+          "package": "Signature"
+        },
+        {
+          "studio": "life-story-books",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "fresh-look",
+      "name": "Fresh Look",
+      "kind": "you",
+      "tag": "Style and health",
+      "headline": "Look and feel your best for a new job, a wedding or a new year",
+      "for": "Anyone starting a new chapter",
+      "why": "Clothes, fitness and your online profile tell the same story. We plan them together so you look and feel ready on the day.",
+      "items": [
+        {
+          "studio": "style-plan",
+          "package": "Signature"
+        },
+        {
+          "studio": "fitness-meal-plan",
+          "package": "Signature"
+        },
+        {
+          "studio": "profile-glow-up",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "move-made-easy",
+      "name": "Move Made Easy",
+      "kind": "you",
+      "tag": "Moving",
+      "headline": "Let your old home, file your visa and plan the first weeks abroad",
+      "for": "People moving to another country for work, study or family",
+      "why": "A move abroad means a visa file, a home to let and a new place to learn. We prepare all three in one go.",
+      "items": [
+        {
+          "studio": "visa-paperwork",
+          "package": "Signature"
+        },
+        {
+          "studio": "home-listing-kit",
+          "package": "Signature"
+        },
+        {
+          "studio": "trip-plans",
+          "package": "Essential"
+        }
+      ]
+    },
+    {
+      "id": "home-glow",
+      "name": "Home Glow",
+      "kind": "you",
+      "tag": "Home",
+      "headline": "Redesign the space, then list it beautifully",
+      "for": "Owners and hosts preparing a home to sell or let",
+      "why": "A refreshed room photographs better. We plan the refresh within your budget, then stage and list the home.",
+      "items": [
+        {
+          "studio": "room-redesign",
+          "package": "Signature"
+        },
+        {
+          "studio": "home-listing-kit",
+          "package": "Signature"
+        }
+      ]
     }
   ]
 }

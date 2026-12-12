@@ -102,7 +102,9 @@
     "company-knowledge-assistant",
     "process-sop-sprint",
     "workflow-automation-sprint",
-    "industry-landscape-report"
+    "industry-landscape-report",
+    "construction-site-progress",
+    "workplace-safety-video"
    ],
    "faqs": [
     {
@@ -137,7 +139,9 @@
     "company-knowledge-assistant",
     "document-processing-pipeline",
     "kpi-dashboard-build",
-    "signal-watch"
+    "signal-watch",
+    "workplace-safety-video",
+    "construction-site-progress"
    ],
    "faqs": [
     {
@@ -171,7 +175,8 @@
     "content-strategy-calendar",
     "ai-search-visibility-audit",
     "video-studio",
-    "document-processing-pipeline"
+    "document-processing-pipeline",
+    "dubbing-subtitles"
    ],
    "faqs": [
     {
@@ -205,7 +210,8 @@
     "company-knowledge-assistant",
     "ai-policy-use-register",
     "data-privacy-readiness",
-    "process-sop-sprint"
+    "process-sop-sprint",
+    "contract-lease-summaries"
    ],
    "faqs": [
     {
@@ -239,7 +245,9 @@
     "company-knowledge-assistant",
     "content-strategy-calendar",
     "email-newsletter-programs",
-    "team-ai-bootcamp"
+    "team-ai-bootcamp",
+    "grant-funding-applications",
+    "customer-survey-insight"
    ],
    "faqs": [
     {
@@ -274,7 +282,9 @@
     "data-privacy-readiness",
     "document-workflow-review",
     "company-knowledge-assistant",
-    "ai-governance-eu-ai-act"
+    "ai-governance-eu-ai-act",
+    "smart-city-traffic-advisory",
+    "accessibility-check-fix"
    ],
    "faqs": [
     {
@@ -308,7 +318,9 @@
     "procurement-supplier-automation",
     "inventory-logistics-dashboards",
     "market-entry-brief",
-    "localization"
+    "localization",
+    "food-safety-digital-logs",
+    "route-delivery-planning"
    ],
    "faqs": [
     {
@@ -342,7 +354,9 @@
     "customer-support-automation",
     "company-knowledge-assistant",
     "inventory-logistics-dashboards",
-    "crm-health-check"
+    "crm-health-check",
+    "parking-anpr-setup",
+    "route-delivery-planning"
    ],
    "faqs": [
     {
@@ -378,7 +392,8 @@
     "menu-catalogue-refresh",
     "delivery-booking-app-listings",
     "review-reputation-monitoring",
-    "loyalty-winback-program"
+    "loyalty-winback-program",
+    "food-safety-digital-logs"
    ],
    "faqs": [
     {
@@ -450,7 +465,9 @@
     "social-commerce-setup",
     "seasonal-promotions-engine",
     "store-daily-numbers",
-    "loyalty-winback-program"
+    "loyalty-winback-program",
+    "camera-analytics-pilot",
+    "ai-product-photography"
    ],
    "faqs": [
     {
@@ -558,7 +575,9 @@
     "booking-no-show-reducer",
     "membership-subscription-setup",
     "seasonal-promotions-engine",
-    "consumer-rules-check"
+    "consumer-rules-check",
+    "school-coaching-admin",
+    "training-course-build"
    ],
    "faqs": [
     {
@@ -609,7 +628,8 @@
      "ai-search-starter",
      "chatgpt-business-profile-setup",
      "delivery-booking-app-listings",
-     "menu-catalogue-refresh"
+     "menu-catalogue-refresh",
+     "ai-product-photography"
     ]
    },
    {
@@ -633,7 +653,8 @@
      "membership-subscription-setup",
      "seasonal-promotions-engine",
      "email-retention-flows",
-     "review-reputation-monitoring"
+     "review-reputation-monitoring",
+     "customer-survey-insight"
     ]
    },
    {
@@ -645,7 +666,10 @@
      "frontline-staff-ai-training",
      "customer-feedback-mystery-shop",
      "consumer-rules-check",
-     "localization"
+     "localization",
+     "food-safety-digital-logs",
+     "bookkeeping-catch-up",
+     "camera-analytics-pilot"
     ]
    }
   ],
@@ -655,7 +679,8 @@
    "shop-window",
    "local-business-pack",
    "shelf-to-cart",
-   "always-answered"
+   "always-answered",
+   "clear-view"
   ]
  }
 }

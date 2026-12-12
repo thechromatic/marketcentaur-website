@@ -445,7 +445,7 @@ const AT_WORK = fs.existsSync(path.join(ROOT, 'content/studio/at-work.json')) ? 
 if (AT_WORK && STUDIO.has('work-ai-kit') && STUDIO.has('promotion-pack')) {
   const kitEditions = new Set((PKG.offers['work-ai-kit']?.editions || []).map((e) => e.name));
   for (const [slug, ed] of Object.entries(AT_WORK)) if (!kitEditions.has(ed)) fail(`at-work.json: ${slug} names unknown edition "${ed}"`);
-  const from = (id) => (PRICES?.offers?.[id]?.Essential ? ` · From ${fmt(PRICES.offers[id].Essential[0], PRICES.currency.symbol)}` : '');
+  const from = (id) => (PRICES?.offers?.[id]?.Essential ? ` · Starting ${fmt(PRICES.offers[id].Essential[0], PRICES.currency.symbol)}` : '');
   const kit = STUDIO.get('work-ai-kit'), promo = STUDIO.get('promotion-pack');
   const AT_MARK = (h) => `<!-- at-work:start -->${h}<!-- at-work:end -->`;
   for (const f of fs.readdirSync(path.join(ROOT, 'industries')).filter((x) => x.endsWith('.html'))) {

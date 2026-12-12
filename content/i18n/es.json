@@ -37,7 +37,15 @@
       "kids-storybooks": ["Cuentos infantiles personalizados", "Cuentos ilustrados protagonizados por tu hijo o hija, en tu idioma: libro listo para imprimir, libro digital y video narrado opcional."],
       "ai-headshots": ["Fotos de perfil profesionales con IA", "Fotos de estudio para LinkedIn, tu CV y tu web, hechas a partir de tus propias fotos y revisadas por una persona."],
       "work-ai-kit": ["Kit de IA para tu trabajo", "Prompts, flujos de trabajo y una guía de uso seguro para tu puesto y sector, configurados en la herramienta de IA que permite tu empresa."],
-      "promotion-pack": ["Pack de ascenso y evaluación", "Autoevaluación, caso de ascenso y guion para pedir un aumento, basados en tus resultados reales y en datos salariales públicos."]
+      "promotion-pack": ["Pack de ascenso y evaluación", "Autoevaluación, caso de ascenso y guion para pedir un aumento, basados en tus resultados reales y en datos salariales públicos."],
+      "room-redesign": ["Rediseño de habitaciones y jardines", "Imágenes de tu propia habitación o jardín rediseñados, un plano de distribución y una lista de compras que cabe en tu presupuesto."],
+      "photo-restoration": ["Restauración y coloreado de fotos antiguas", "Rayones, roturas y desgaste reparados, fotos en blanco y negro a color y archivos listos para imprimir, revisados por una persona."],
+      "style-plan": ["Plan de estilo y armario personal", "Tus colores y perfil de estilo, conjuntos con la ropa que ya tienes y una lista de compras corta dentro de tu presupuesto."],
+      "fitness-meal-plan": ["Plan personal de ejercicio y comidas", "Un plan de entrenamiento progresivo para casa o gimnasio y un plan de comidas con tu propia cocina, con lista del súper."],
+      "family-history": ["Investigación de historia familiar", "Tu árbol genealógico a partir de registros públicos, con cada fuente enlazada, y la historia de tu familia por escrito."],
+      "visa-paperwork": ["Organizador de documentos para visa", "Lista de requisitos de fuentes oficiales, carta de presentación, itinerario y cartas de apoyo, listos para que los presentes."],
+      "complaint-letters": ["Cartas de reclamo, reembolso e indemnización", "Cartas claras de reclamo y reembolso con tus derechos como consumidor según fuentes oficiales y la vía para escalar."],
+      "home-listing-kit": ["Kit de anuncio para vender o alquilar tu casa", "Fotos mejoradas y con amueblado virtual, texto del anuncio, comparación de precios y un video recorrido corto."]
     }
   },
   "local": {

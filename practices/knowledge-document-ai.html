@@ -74,6 +74,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 690,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Company Knowledge Assistant",
@@ -94,6 +99,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Process & SOP Sprint",
@@ -104,6 +114,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 99,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Localization (documents, websites, courses)",
@@ -130,6 +145,37 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
        "alternateName": "MarketCentaur Folio Care",
        "description": "A recurring service that keeps selected knowledge resources accurate and useful.",
        "url": "https://marketcentaur.com/practices/knowledge-document-ai#knowledge-upkeep"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Video Footage Search & Summary",
+       "alternateName": "MarketCentaur Folio Footage",
+       "description": "Stop scrubbing through hours of recordings. We set up AI search and summaries over your stored footage, so staff can find an event, a vehicle or a time window in minutes and export a short clip with others blurred.",
+       "url": "https://marketcentaur.com/practices/knowledge-document-ai#footage-search-summary"
+      }
+     },
+     {
+      "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 29,
+       "priceCurrency": "USD",
+       "unitText": "a document"
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Contract & Lease Plain-language Summaries",
+       "alternateName": "MarketCentaur Folio Plain Terms",
+       "description": "Plain-language summaries of supplier contracts, leases, franchise agreements and terms you have signed or are about to sign: key dates, costs, renewals, notice periods and obligations, in a register you can track. Summaries are not legal advice; partner lawyers handle advice.",
+       "url": "https://marketcentaur.com/practices/knowledge-document-ai#contract-lease-summaries"
       }
      }
     ]
@@ -228,11 +274,13 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="company-knowledge-assistant"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Folio Assistant</span> Company Knowledge Assistant</h3><p>A grounded assistant that helps people find answers in approved organisational material.</p><ul class="mc-includes"><li>Use case and source selection</li><li>Content preparation and access design</li><li>Assistant configuration with source references</li><li>Question testing, guidance and handover</li></ul><a class="textlink bottom" href="/contact?service=company-knowledge-assistant">Request a quote →</a></article>
+      <article class="card mc-offer" id="company-knowledge-assistant"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Folio Assistant</span> Company Knowledge Assistant</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$690 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A grounded assistant that helps people find answers in approved organisational material.</p><ul class="mc-includes"><li>Use case and source selection</li><li>Content preparation and access design</li><li>Assistant configuration with source references</li><li>Question testing, guidance and handover</li></ul><a class="textlink bottom" href="/contact?service=company-knowledge-assistant">Request a quote →</a></article>
       <article class="card mc-offer" id="document-processing-pipeline"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Folio Pipeline</span> Document Processing Pipeline (invoices, contracts, forms)</h3><p>A documented workflow to extract and route information from agreed document types.</p><ul class="mc-includes"><li>Document and field requirements</li><li>Extraction and validation workflow</li><li>Exception and human review steps</li><li>Integration, testing and handover</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/life-admin-organiser">Studio All Sorted: life admin organiser →</a></p><a class="textlink bottom" href="/contact?service=document-processing-pipeline">Request a quote →</a></article>
-      <article class="card mc-offer" id="process-sop-sprint"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Folio Playbook</span> Process &amp; SOP Sprint</h3><p>Clear, practical process documentation that makes recurring work easier to follow.</p><ul class="mc-includes"><li>Process discovery and input</li><li>Current-state workflow mapping</li><li>SOP drafting and review</li><li>Roles, decision points and exceptions</li></ul><a class="textlink bottom" href="/contact?service=process-sop-sprint">Request a quote →</a></article>
-      <article class="card mc-offer" id="localization"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Folio Translate</span> Localization (documents, websites, courses)</h3><p>Adapted content that keeps its meaning and works for its local audience.</p><ul class="mc-includes"><li>Content and audience scope</li><li>Terminology and style guidance</li><li>Localization of agreed materials</li><li>Human review and quality checks</li></ul><a class="textlink bottom" href="/contact?service=localization">Request a quote →</a></article>
+      <article class="card mc-offer" id="process-sop-sprint"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Folio Playbook</span> Process &amp; SOP Sprint</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Clear, practical process documentation that makes recurring work easier to follow.</p><ul class="mc-includes"><li>Process discovery and input</li><li>Current-state workflow mapping</li><li>SOP drafting and review</li><li>Roles, decision points and exceptions</li></ul><a class="textlink bottom" href="/contact?service=process-sop-sprint">Request a quote →</a></article>
+      <article class="card mc-offer" id="localization"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Folio Translate</span> Localization (documents, websites, courses)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$99 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Adapted content that keeps its meaning and works for its local audience.</p><ul class="mc-includes"><li>Content and audience scope</li><li>Terminology and style guidance</li><li>Localization of agreed materials</li><li>Human review and quality checks</li></ul><a class="textlink bottom" href="/contact?service=localization">Request a quote →</a></article>
       <article class="card mc-offer" id="trade-logistics-document-automation"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Folio Freight</span> Freight &amp; Trade Document Automation</h3><p>An AI-assisted workflow that reads shipping and trade documents, checks them against each other and routes exceptions to your team.</p><ul class="mc-includes"><li>Document set review: bills of lading, invoices, packing lists, certificates and customs forms</li><li>Field extraction and cross-document checks, with human review of exceptions</li><li>Export to your TMS, ERP or spreadsheet, with an audit trail</li><li>Testing on your own sample documents, team guide and handover</li></ul><a class="textlink bottom" href="/contact?service=trade-logistics-document-automation">Request a quote →</a></article>
+      <article class="card mc-offer" id="footage-search-summary"><div class="tag">Build · 2 to 4 weeks</div><h3><span class="mc-brand">Folio Footage</span> Video Footage Search &amp; Summary</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Stop scrubbing through hours of recordings. We set up AI search and summaries over your stored footage, so staff can find an event, a vehicle or a time window in minutes and export a short clip with others blurred.</p><ul class="mc-includes"><li>Review of where footage is stored and who may view it</li><li>Searchable index and condensed summaries of recorded video</li><li>Incident clip export with face and number-plate blurring</li><li>Access log and retention rules</li><li>Short guide for the people who review footage</li></ul><a class="textlink bottom" href="/contact?service=footage-search-summary">Request a quote →</a></article>
+      <article class="card mc-offer" id="contract-lease-summaries"><div class="tag">Build · 2 to 5 working days per batch</div><h3><span class="mc-brand">Folio Plain Terms</span> Contract &amp; Lease Plain-language Summaries</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$29 a document <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Plain-language summaries of supplier contracts, leases, franchise agreements and terms you have signed or are about to sign: key dates, costs, renewals, notice periods and obligations, in a register you can track. Summaries are not legal advice; partner lawyers handle advice.</p><ul class="mc-includes"><li>Key terms, dates and money obligations pulled from each document</li><li>Renewal and notice-date calendar</li><li>Clauses to ask a lawyer about, flagged</li><li>Searchable contract register</li><li>Reminder emails before key dates</li></ul><a class="textlink bottom" href="/contact?service=contract-lease-summaries">Request a quote →</a></article>
     </div>
   </section>
 
@@ -264,7 +312,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <!-- bundles:start --><section id="bundles" aria-labelledby="bundles-heading">
     <div class="sectionhead"><div class="eyebrow">Bundles</div><h2 id="bundles-heading">Knowledge, Document AI &amp; Localization services in a bundle</h2>
       <p>These services work best alongside others. A bundle is scoped once and quoted as one fixed price after a short call.</p></div>
-    <div class="grid g3"><article class="card"><div class="tag">Business and people · Relocation · Fixed quote</div><h3><span class="mc-brand">Relocate Right</span> Move people and their families with less stress</h3><div class="bn-chips"><span>Folio Translate</span><span>Deep Dive</span><span>Trip Sketch</span><span>All Sorted</span></div><a class="textlink bottom" href="/bundles/relocate-right">See the Relocate Right bundle →</a></article><article class="card"><div class="tag">For business · Operations · Fixed quote</div><h3><span class="mc-brand">Back Office Reset</span> Find the manual work, automate invoices and documents, keep it running</h3><div class="bn-chips"><span>Backbone Audit</span><span>Backbone Finance</span><span>Folio Pipeline</span><span>Backbone Care</span></div><a class="textlink bottom" href="/bundles/back-office-reset">See the Back Office Reset bundle →</a></article><article class="card"><div class="tag">For business · Market entry · Fixed quote</div><h3><span class="mc-brand">New Market Pass</span> Research a new country, localise for it and be found there</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Folio Translate</span><span>Wayfinder Languages</span><span>Wayfinder Marketplaces</span></div><a class="textlink bottom" href="/bundles/new-market-pass">See the New Market Pass bundle →</a></article><article class="card"><div class="tag">For business · Exports · Fixed quote</div><h3><span class="mc-brand">Export Pivot Pack</span> Reach buyers in a new export market: market research, a ranked buyer list, localized content and ready answers to buyer data requests</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Sightline Persona Map</span><span>Folio Translate</span><span>Charter Supplier Kit</span><span>Sightline Tariff Brief</span></div><a class="textlink bottom" href="/bundles/export-pivot-pack">See the Export Pivot Pack bundle →</a></article></div>
+    <div class="grid g3"><article class="card"><div class="tag">Business and people · Relocation · Fixed quote</div><h3><span class="mc-brand">Relocate Right</span> Move people and their families with less stress</h3><div class="bn-chips"><span>Folio Translate</span><span>Deep Dive</span><span>Trip Sketch</span><span>All Sorted</span></div><a class="textlink bottom" href="/bundles/relocate-right">See the Relocate Right bundle →</a></article><article class="card"><div class="tag">For business · Operations · Fixed quote</div><h3><span class="mc-brand">Back Office Reset</span> Find the manual work, automate invoices and documents, keep it running</h3><div class="bn-chips"><span>Backbone Audit</span><span>Backbone Finance</span><span>Folio Pipeline</span><span>Backbone Care</span></div><a class="textlink bottom" href="/bundles/back-office-reset">See the Back Office Reset bundle →</a></article><article class="card"><div class="tag">For business · Market entry · Fixed quote</div><h3><span class="mc-brand">New Market Pass</span> Research a new country, localise for it and be found there</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Folio Translate</span><span>Wayfinder Languages</span><span>Wayfinder Marketplaces</span></div><a class="textlink bottom" href="/bundles/new-market-pass">See the New Market Pass bundle →</a></article><article class="card"><div class="tag">For business · Exports · Fixed quote</div><h3><span class="mc-brand">Export Pivot Pack</span> Reach buyers in a new export market: market research, a ranked buyer list, localized content and ready answers to buyer data requests</h3><div class="bn-chips"><span>Keystone Market Entry</span><span>Sightline Persona Map</span><span>Folio Translate</span><span>Charter Supplier Kit</span><span>Sightline Tariff Brief</span></div><a class="textlink bottom" href="/bundles/export-pivot-pack">See the Export Pivot Pack bundle →</a></article><article class="card"><div class="tag">For business · Cameras and footfall · Fixed quote</div><h3><span class="mc-brand">Clear View</span> Make the cameras you already have count visitors, queues and busy hours, the privacy-safe way</h3><div class="bn-chips"><span>Gauge Footfall</span><span>Rampart Camera Policy</span><span>Folio Footage</span><span>Gauge Dashboard</span></div><a class="textlink bottom" href="/bundles/clear-view">See the Clear View bundle →</a></article><article class="card"><div class="tag">For business · Money and admin · Fixed quote</div><h3><span class="mc-brand">Tidy Books</span> Clean books, clear contracts and no surprise renewals</h3><div class="bn-chips"><span>Backbone Books</span><span>Folio Plain Terms</span><span>Groundwork Cost Review</span><span>Backbone Counter</span></div><a class="textlink bottom" href="/bundles/tidy-books">See the Tidy Books bundle →</a></article></div>
     <p style="margin-top:16px"><a class="textlink" href="/bundles">See all bundles →</a></p>
   </section>
 <!-- bundles:end -->
