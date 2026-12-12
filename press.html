@@ -15,6 +15,8 @@ window.mcLoadGa = function () {
   var s = document.createElement('script'); s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W0SYHJZZX9';
   document.head.appendChild(s);
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zrh3jpc2cs');
+  window.clarity('consent');
 };
 try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c && c.v === 1 && c.analytics === 'granted' && Date.now() - c.t < 15724800000) window.mcLoadGa(); } catch (e) {}
 </script>
@@ -39,7 +41,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
 <meta property="og:image:alt" content="MarketCentaur press and media resources.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://marketcentaur.com/assets/og/press.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://marketcentaur.com/press", "url": "https://marketcentaur.com/press", "name": "MarketCentaur Press & Media", "description": "Original research with open data, company facts, topics we comment on, citation lines and a press contact.", "publisher": {"@id": "https://marketcentaur.com/#organization"}, "about": {"@id": "https://marketcentaur.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketcentaur.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://marketcentaur.com/about"}, {"@type": "ListItem", "position": 3, "name": "Press", "item": "https://marketcentaur.com/press"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How should we credit MarketCentaur research?", "acceptedAnswer": {"@type": "Answer", "text": "Use the citation line given for each study and link to its page. Please describe the sample as stated, for example listed companies on NSE Emerge, not all small businesses."}}, {"@type": "Question", "name": "Can MarketCentaur comment on a story?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on AI search visibility, practical AI adoption, automation and AI governance for small and mid-sized businesses. Email hello@marketcentaur.com with your question and deadline. Comments come from the MarketCentaur team, are prepared with AI assistance and are reviewed by a person."}}, {"@type": "Question", "name": "Can we reuse the study data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The aggregate CSV is free to use with credit and a link. It contains no company names."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://marketcentaur.com/press", "url": "https://marketcentaur.com/press", "name": "MarketCentaur Press & Media", "description": "Original research with open data, company facts, topics we comment on, citation lines and a press contact.", "publisher": {"@id": "https://marketcentaur.com/#organization"}, "about": {"@id": "https://marketcentaur.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketcentaur.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://marketcentaur.com/about"}, {"@type": "ListItem", "position": 3, "name": "Press", "item": "https://marketcentaur.com/press"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How should we credit MarketCentaur research?", "acceptedAnswer": {"@type": "Answer", "text": "Use the citation line given for each study and link to its page. Please describe the sample as stated, for example listed companies on NSE Emerge, not all small businesses."}}, {"@type": "Question", "name": "Can MarketCentaur comment on a story?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on AI search visibility, practical AI adoption, automation and AI governance for small and mid-sized businesses. Email hello@marketcentaur.com with your question and deadline. Comments come from the MarketCentaur team and are reviewed before they are sent."}}, {"@type": "Question", "name": "Can we reuse the study data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The aggregate CSV is free to use with credit and a link. It contains no company names."}}]}]}</script>
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site-nav.css">
@@ -85,7 +87,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <li><b>Automation and AI agents:</b> which processes to automate first, and how to judge payback.</li>
       <li><b>AI governance:</b> simple AI use policies, review steps and risks for teams without a legal department.</li>
     </ul>
-    <p>Comments are attributed to "the MarketCentaur team". They are prepared with AI assistance and reviewed by a person, and every figure we give comes with its source. See our <a href="/editorial-standards">editorial standards</a>.</p>
+    <p>Comments are attributed to "the MarketCentaur team". They are reviewed before they are sent, and every figure we give comes with its source. See our <a href="/editorial-standards">editorial standards</a>.</p>
   </section>
 
   <section aria-labelledby="assets-heading">
@@ -103,7 +105,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <h3>How should we credit MarketCentaur research?</h3>
     <p>Use the citation line given for each study and link to its page. Please describe the sample as stated, for example listed companies on NSE Emerge, not all small businesses.</p>
     <h3>Can MarketCentaur comment on a story?</h3>
-    <p>Yes, on the topics above. Email <a href="mailto:hello@marketcentaur.com?subject=Press%20enquiry">hello@marketcentaur.com</a> with your question and deadline. Comments come from the MarketCentaur team, are prepared with AI assistance and are reviewed by a person.</p>
+    <p>Yes, on the topics above. Email <a href="mailto:hello@marketcentaur.com?subject=Press%20enquiry">hello@marketcentaur.com</a> with your question and deadline. Comments come from the MarketCentaur team and are reviewed before they are sent.</p>
     <h3>Can we reuse the study data?</h3>
     <p>Yes. The aggregate CSV is free to use with credit and a link. It contains no company names.</p>
   </section>

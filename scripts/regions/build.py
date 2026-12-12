@@ -27,7 +27,7 @@ def working(tz_line, lang_line):
     return [
         ('Time zones', tz_line),
         ('Language', lang_line),
-        ('Quotes and payment', 'Every engagement starts with a free 20-minute scoping call and a fixed quote. Your quote shows the currency and the payment options available for your country: card through Stripe or PayPal, or bank transfer.'),
+        ('Quotes and payment', 'Every engagement starts with a free 20-minute scoping call and a fixed quote. Your quote shows the payment options for your country: card or PayPal account through the secure PayPal checkout, bank transfer, or UPI in India.'),
         ('Review', 'AI tools do most of the delivery and a person on our team reviews every deliverable before it reaches you. Sources are cited, and opinion is labelled as our view.'),
     ]
 
@@ -332,7 +332,7 @@ def build_hub():
     <h1>AI-led transformation for businesses anywhere.</h1>
     <p class="lead">We work remotely with organizations of every size, in every industry and market. These guides cover the regions we hear from most: the dates worth planning around, where to start, and how we work across time zones.</p>
   </header>
-  <div class="short-answer"><div class="tag">Short answer</div><p>MarketCentaur works with businesses worldwide, fully remotely. Every engagement starts with a free 20-minute scoping call in your time zone and a fixed quote. Your quote shows the currency and payment options for your country, including card through Stripe or PayPal and bank transfer, and a person reviews every deliverable.</p></div>
+  <div class="short-answer"><div class="tag">Short answer</div><p>MarketCentaur works with businesses worldwide, fully remotely. Every engagement starts with a free 20-minute scoping call in your time zone and a fixed quote. Your quote shows the currency and payment options for your country, including card or PayPal account through the secure PayPal checkout and bank transfer, and a person reviews every deliverable.</p></div>
   <section aria-labelledby="list-heading" style="border-top:0">
     <div class="sectionhead"><div class="eyebrow">Region guides</div><h2 id="list-heading">Choose your region</h2></div>
     <div class="grid g3">{cards}</div>
@@ -364,7 +364,7 @@ def build_hub():
 
 HUB_FAQ = [
     ('Which countries do you work with?', 'Any. Our work is fully remote and suits any market, from North and Latin America to Europe, the Middle East, Africa and Asia-Pacific. Calls are booked in your business hours.'),
-    ('How do international clients pay?', 'Your quote lists the payment options available for your country: card through Stripe or PayPal, or bank transfer, plus local methods where available (for example UPI and netbanking in India through Razorpay).'),
+    ('How do international clients pay?', 'Your quote lists the payment options for your country: card or PayPal account through the secure PayPal checkout from almost any country, or bank transfer, plus local methods where available, such as UPI in India.'),
     ('Can you work in my language?', 'Deliverables are written in English. Customer-facing content such as websites, campaigns and product pages can be produced in other languages through AI Localization, with a review step for each language.'),
 ]
 

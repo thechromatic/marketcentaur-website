@@ -29,7 +29,7 @@
     "how_title": "So funktioniert es",
     "how": [["Briefing senden", "Schildern Sie, was Sie brauchen und bis wann. Das Formular ist auf Englisch, Ihre Antworten können auf Deutsch sein."], ["Angebot erhalten", "Wir nennen Preis, Liefertermin und Zahlungswege für Ihr Land."], ["Auftrag erhalten", "Geprüft geliefert, mit einer Korrekturrunde."]],
     "faq_title": "Häufige Fragen",
-    "faq": [["Kann ich auf Deutsch bestellen?", "Ja. Videos, Texte, Lebensläufe und Pläne erstellen wir auf Deutsch oder zweisprachig mit Englisch."], ["Wie bezahle ich?", "Ihr Angebot nennt die Zahlungswege in Ihrem Land, etwa Karte über Stripe oder PayPal oder Überweisung."]],
+    "faq": [["Kann ich auf Deutsch bestellen?", "Ja. Videos, Texte, Lebensläufe und Pläne erstellen wir auf Deutsch oder zweisprachig mit Englisch."], ["Wie bezahle ich?", "Ihr Angebot nennt die Zahlungswege in Ihrem Land, etwa Karte oder PayPal-Konto über den sicheren PayPal-Checkout oder Überweisung bei größeren Aufträgen."]],
     "offers": {
       "occasion-videos": ["Personalisierte Anlass-Videos", "Video-Einladungen zur Hochzeit, Geburtstags- und Jubiläumsfilme und Erinnerungsvideos aus Ihren Fotos."],
       "career-makeover": ["Karriere-Makeover", "Lebenslauf, LinkedIn- oder Xing-Profil, Anschreiben und Portfolio-Seite für die Stelle, die Sie wollen."],

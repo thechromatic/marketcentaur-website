@@ -1,0 +1,12 @@
+{
+  "_note": "How Studio customers can pay. One source for the Studio, bundle and llms.txt wording. List only methods that work today; when a method goes live (Razorpay cards and netbanking in India, Stripe, Apple Pay or Google Pay), add it here and rebuild with node scripts/build-studio.mjs and node scripts/build-bundles.mjs. Never put INR or India-only prices here.",
+  "methods": [
+    { "id": "card", "label": "Credit and debit cards", "live": true, "via": "PayPal checkout" },
+    { "id": "paypal", "label": "PayPal", "live": true },
+    { "id": "upi", "label": "UPI (India)", "live": true },
+    { "id": "bank", "label": "Bank transfer (larger orders)", "live": true }
+  ],
+  "text": "Pay through PayPal's secure checkout by credit or debit card or with a PayPal account, from almost any country (in most countries you don't need a PayPal account to pay by card). In India you can pay by UPI from any UPI app. Larger orders can also be paid by bank transfer.",
+  "conversion": "If your card or account is in another currency, your bank or PayPal converts the US dollar amount when you pay.",
+  "llms": "payment options for the customer's country: credit or debit card or a PayPal account through PayPal checkout from almost any country, UPI in India, and bank transfer for larger orders"
+}

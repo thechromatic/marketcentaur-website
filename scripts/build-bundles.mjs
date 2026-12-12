@@ -23,6 +23,7 @@ import { renderNav } from './nav/nav.mjs';
 import { renderFooter } from './nav/footer.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const PAY = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/studio/payments.json'), 'utf8'));
 const SITE = 'https://marketcentaur.com';
 const TODAY = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -305,7 +306,7 @@ function bundlePage(b) {
     <div class="brief">
       <div><div class="eyebrow">${b.kind === 'you' ? 'Send a brief' : 'Start here'}</div><h2 id="brief-heading" style="font-size:28px;margin:0 0 10px">${b.kind === 'you' ? `Get your ${esc(b.name)} quote` : `Scope the ${esc(b.name)} bundle`}</h2>
         <p>${b.kind === 'you' ? 'Tell us who it is for and what you need. We plan every service in the bundle from this one brief. You pay nothing now.' : 'Tell us about your goal. We reply within one business day to book a free 20-minute scoping call, then send a written scope and fixed quote.'}</p>
-        <p>${b.kind === 'you' ? 'Pay by card through Stripe or by PayPal from almost any country, or by bank transfer. Where we can, your quote also lists local methods.' : 'Prefer email? Write to <a class="textlink" href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a>.'}</p></div>
+        <p>${b.kind === 'you' ? PAY.text : 'Prefer email? Write to <a class="textlink" href="mailto:hello@marketcentaur.com">hello@marketcentaur.com</a>.'}</p></div>
       <div>${b.kind === 'you' ? studioForm(b, price) : businessForm(b)}</div>
     </div>
   </section>
