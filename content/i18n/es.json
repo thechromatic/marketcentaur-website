@@ -62,5 +62,66 @@
     "faq": [["¿La IA sirve para un negocio tan pequeño como el mío?", "Sí, si empiezas por algo concreto: no perder llamadas, tener tu perfil de Google al día o quitarte una tarea semanal. Te proponemos un primer paso manejable."], ["¿Publican precios?", "Sí, para Studio: cada servicio personal muestra en su página precios fijos por paquete en dólares estadounidenses. El trabajo para empresas recibe una cotización cerrada después de una llamada gratuita."]],
     "cta_title": "Cuéntanos qué quieres mejorar", "cta_text": "Escríbenos en español y te respondemos con un siguiente paso concreto.", "btn": "Contactar",
     "consumer": {"title": "Para negocios que atienden al público", "text": "Restaurantes, salones, tiendas, consultorios, gimnasios y tiendas en línea, en cualquier país. Te ayudamos a que te encuentren, a llenar tu agenda y a que los clientes vuelvan. Cotización fija después de una llamada corta.", "bundles": ["Para restaurantes y cafeterías: reservas, menús, apps de delivery y clientes que regresan.", "Para negocios con citas: respuestas rápidas, recordatorios y paquetes para llenar la agenda.", "Para tiendas: tus productos donde la gente busca y chatea, cada temporada planeada."], "btn": "Ver servicios para negocios (en inglés)"}
+  },
+  "brief": {
+    "title": "Envía un brief de Studio en español | MarketCentaur",
+    "desc": "Cuéntanos en español lo que necesitas. Te respondemos por correo con precio cerrado, fecha de entrega y formas de pago. No pagas nada ahora.",
+    "h1": "Tu brief de Studio",
+    "lead": "Llena el formulario en español. Te respondemos por correo con precio cerrado, fecha de entrega y formas de pago.",
+    "side_title": "Cómo funciona",
+    "side": "Elige un servicio y un paquete, cuéntanos qué necesitas y envía. No pagas nada ahora. Tu cotización llega por correo, normalmente en un día hábil, y solo pagas si la aceptas. Una persona de nuestro equipo revisa cada entrega y, si la primera versión no cumple tu brief, la rehacemos una vez sin costo extra.",
+    "back": "Todos los servicios de Studio",
+    "see_details": "Paquetes y detalles (en inglés)",
+    "how1": "Llena el formulario corto en español, en dos minutos.",
+    "offer": "Servicio",
+    "choose": "Elige…",
+    "package": "Paquete",
+    "package_help": "Essential, Signature o Complete. Los precios en dólares estadounidenses están en la página de cada servicio; la lista muestra el precio inicial.",
+    "not_sure": "No sé, recomiéndenme uno",
+    "details": "¿Qué necesitas?",
+    "details_ph": "Ocasión, nombres, fechas, estilo y enlaces a fotos o documentos (Google Drive, OneDrive, Dropbox)",
+    "deadline": "¿Para cuándo?",
+    "language": "Idioma del trabajo final",
+    "name": "Tu nombre",
+    "email": "Correo electrónico",
+    "email_ph": "Aquí te enviamos la cotización",
+    "wa": "WhatsApp o teléfono (opcional)",
+    "wa_ph": "Con código de país",
+    "country": "País",
+    "other_country": "Otro país",
+    "consent": "Tengo derecho a compartir las fotos, documentos y datos personales de este brief y acepto los siguientes documentos (en inglés):",
+    "terms": "términos",
+    "refund": "política de reembolsos",
+    "privacy": "política de privacidad",
+    "submit": "Enviar brief y recibir mi cotización",
+    "fine": "No pagas nada ahora. Tu cotización con formas de pago seguras llega por correo, normalmente en un día hábil.",
+    "sent": "Gracias, recibimos tu brief.",
+    "sent_ref": "Tu número de pedido es",
+    "sent_next": "Tu cotización con las formas de pago llega por correo, normalmente en un día hábil.",
+    "faq": [
+      [
+        "¿Puedo escribir el brief en español?",
+        "Sí. Escribe en español. Te respondemos en español siempre que podamos; si no, en inglés, y te avisamos."
+      ],
+      [
+        "¿Qué pasa después de enviarlo?",
+        "Revisamos tu brief y te enviamos una cotización con precio, fecha de entrega y formas de pago: tarjeta o PayPal desde cualquier país, o transferencia bancaria. El trabajo empieza después del pago."
+      ]
+    ],
+    "from": "desde {p}"
+  },
+  "offer_page": {
+    "gets": "Lo que recibes",
+    "good": "Ideal para",
+    "packages": "Paquetes y precios",
+    "packages_text": "Tres paquetes con alcance y precio fijos. Elige uno en el brief o deja que te recomendemos uno. Te confirmamos el total y la fecha de entrega por correo antes de que pagues.",
+    "needs": "Lo que necesitamos de ti",
+    "choose": "Elegir {p}",
+    "delivery": "Entrega habitual: {d}",
+    "pick": "Nuestra opción habitual",
+    "pkg": "Paquete",
+    "price_note": "Precios en dólares estadounidenses por el paquete descrito. En pagos con tarjeta o PayPal desde otros países, tu banco o PayPal hace la conversión. Si la primera versión no cumple tu brief, la rehacemos una vez sin costo.",
+    "cta_title": "Pedir cotización",
+    "cta_text": "Envía tu brief en español. No pagas nada en este paso."
   }
 }

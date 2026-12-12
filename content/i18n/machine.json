@@ -1,0 +1,36 @@
+{
+  "_readme": "Machine translation pipeline for whole pages (scripts/translate/translate.py). Pages are translated from English with Google Cloud Translation into /<folder>/<same path>, in batch order, page by page across all languages. Hand-written language pages (no mc-mt marker) are never overwritten. Translations are cached per text segment in content/i18n/mt/<folder>.json, so a rebuild only pays for new or changed text. Limits: daily_chars per UTC day (matches the Google Cloud quota cap) and total_chars over the life of the free credit; anything beyond is parked (see the plan file). Batches with parked=true are skipped until switched on. Owner decision 12 Dec 2026: key pages first, within Google Cloud credit only.",
+  "daily_chars": 450000,
+  "total_chars": 14000000,
+  "languages": [
+    {"folder": "hi", "google": "hi", "hreflang": "hi", "native": "हिन्दी", "english": "Hindi"},
+    {"folder": "mr", "google": "mr", "hreflang": "mr", "native": "मराठी", "english": "Marathi"},
+    {"folder": "te", "google": "te", "hreflang": "te", "native": "తెలుగు", "english": "Telugu"},
+    {"folder": "ta", "google": "ta", "hreflang": "ta", "native": "தமிழ்", "english": "Tamil"},
+    {"folder": "bn", "google": "bn", "hreflang": "bn", "native": "বাংলা", "english": "Bengali"},
+    {"folder": "gu", "google": "gu", "hreflang": "gu", "native": "ગુજરાતી", "english": "Gujarati"},
+    {"folder": "kn", "google": "kn", "hreflang": "kn", "native": "ಕನ್ನಡ", "english": "Kannada"},
+    {"folder": "ml", "google": "ml", "hreflang": "ml", "native": "മലയാളം", "english": "Malayalam"},
+    {"folder": "pa", "google": "pa", "hreflang": "pa", "native": "ਪੰਜਾਬੀ", "english": "Punjabi"},
+    {"folder": "or", "google": "or", "hreflang": "or", "native": "ଓଡ଼ିଆ", "english": "Odia"},
+    {"folder": "ur", "google": "ur", "hreflang": "ur", "native": "اردو", "english": "Urdu", "rtl": true},
+    {"folder": "pt", "google": "pt", "hreflang": "pt", "native": "Português (Brasil)", "english": "Portuguese (Brazil)"},
+    {"folder": "ja", "google": "ja", "hreflang": "ja", "native": "日本語", "english": "Japanese"},
+    {"folder": "de", "google": "de", "hreflang": "de", "native": "Deutsch", "english": "German"},
+    {"folder": "it", "google": "it", "hreflang": "it", "native": "Italiano", "english": "Italian"},
+    {"folder": "es", "google": "es", "hreflang": "es", "native": "Español (Latinoamérica)", "english": "Spanish (Latin America)"},
+    {"folder": "id", "google": "id", "hreflang": "id", "native": "Bahasa Indonesia", "english": "Indonesian"},
+    {"folder": "fr", "google": "fr", "hreflang": "fr", "native": "Français", "english": "French"},
+    {"folder": "ar", "google": "ar", "hreflang": "ar", "native": "العربية", "english": "Arabic", "rtl": true},
+    {"folder": "zh", "google": "zh-CN", "hreflang": "zh-Hans", "native": "简体中文", "english": "Chinese (Simplified)"},
+    {"folder": "ru", "google": "ru", "hreflang": "ru", "native": "Русский", "english": "Russian"}
+  ],
+  "other_folders": {"es-es": "es-ES", "pt-pt": "pt-PT"},
+  "batches": [
+    {"name": "key pages", "pages": ["index.html", "studio.html", "local-business.html", "contact.html", "about.html", "app.html", "free-kits.html", "how-it-works.html", "faq.html", "studio/*.html", "studio/for/*.html", "free-kits/*.html"]},
+    {"name": "services, bundles and industries", "pages": ["services.html", "consumer-businesses.html", "bundles.html", "industries.html", "practices/*.html", "services/*.html", "bundles/*.html", "industries/*.html", "regions.html", "regions/*.html"]},
+    {"name": "Insights and the rest", "parked": true, "pages": ["insights/*.html", "use-cases.html", "use-cases/*.html", "samples.html", "samples/*.html", "*.html"]}
+  ],
+  "never": ["404.html", "contact-success.html", "unsubscribe.html", "languages.html", "privacy-policy.html", "terms-of-service.html", "refund-policy.html", "affiliate-disclosure.html", "toolkit/download.html"],
+  "keep_terms": ["MarketCentaur", "Studio", "Essential", "Signature", "Complete", "WhatsApp", "PayPal", "UPI", "Instagram", "LinkedIn", "YouTube", "Google"]
+}

@@ -3,6 +3,10 @@
 // and scripts/build-studio.mjs. The Python builders copy it from an already-built page.
 // To change the footer: edit COLUMNS or LANGS below, then run `node scripts/nav/apply-nav.mjs`.
 
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE = 'https://marketcentaur.com';
 
 export const COLUMNS = [
@@ -61,6 +65,7 @@ export const LANGS = [
   ['/pt/', 'pt', 'Português (Brasil)'],
   ['/pt-pt/', 'pt-PT', 'Português (Portugal)'],
   ['/fr/', 'fr', 'Français'],
+  ['/it/', 'it', 'Italiano'],
   ['/de/', 'de', 'Deutsch'],
   ['/hi/', 'hi', 'हिन्दी'],
   ['/bn/', 'bn', 'বাংলা'],
@@ -70,7 +75,16 @@ export const LANGS = [
   ['/ja/', 'ja', '日本語'],
   ['/ru/', 'ru', 'Русский'],
   ['/id/', 'id', 'Bahasa Indonesia'],
-];
+  // Indian languages, machine-translated by scripts/translate/translate.py; listed once their home page exists.
+  ['/mr/', 'mr', 'मराठी'],
+  ['/te/', 'te', 'తెలుగు'],
+  ['/ta/', 'ta', 'தமிழ்'],
+  ['/gu/', 'gu', 'ગુજરાતી'],
+  ['/kn/', 'kn', 'ಕನ್ನಡ'],
+  ['/ml/', 'ml', 'മലയാളം'],
+  ['/pa/', 'pa', 'ਪੰਜਾਬੀ'],
+  ['/or/', 'or', 'ଓଡ଼ିଆ'],
+].filter(([href]) => href === '/' || fs.existsSync(path.join(ROOT_DIR, href, 'index.html')));
 
 // Machine translation of the current page via Google Translate (target codes).
 const MT = [

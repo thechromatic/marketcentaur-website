@@ -50,6 +50,19 @@
       return;
     }
 
+    // Localized brief pages (/<lang>/studio/brief) pick the service from a list: copy its English name into the
+    // hidden fields the English offer pages fill in, so email, leads sheet and Make read every brief alike.
+    var pickOffer = form.querySelector("select[name=offer_id]");
+    if (pickOffer && pickOffer.selectedOptions && pickOffer.selectedOptions[0]) {
+      var en = pickOffer.selectedOptions[0].getAttribute("data-name") || pickOffer.value;
+      ["offer", "service"].forEach(function (n) {
+        var h = form.querySelector("input[name=" + n + "]");
+        if (h) h.value = (n === "service" ? "Studio: " : "") + en;
+      });
+      var subj = form.querySelector("input[name=_subject]");
+      if (subj && subj.value.indexOf(en) < 0) subj.value = "Studio brief: " + en + " " + subj.value.replace(/^Studio brief\s*/, "");
+    }
+
     var refInput = form.querySelector("input[name=order_ref]");
     if (refInput && !refInput.value) refInput.value = ref();
     var msg = form.querySelector("input[name=message]");
@@ -83,6 +96,8 @@
   }
   function fromUrl() {
     var q = new URLSearchParams(location.search);
+    pick("offer_id", q.get("offer"));
+    pick("country", q.get("country"));
     pick("studio_package", q.get("package"));
     pick("edition", q.get("edition"));
   }
@@ -97,4 +112,22 @@
     if (history.replaceState) history.replaceState(null, "", a.getAttribute("href"));
   });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fromUrl); else fromUrl();
+})();
+
+// Localized brief pages: show country names in the page language (values stay in English for the quote scenario).
+(function () {
+  "use strict";
+  function run() {
+    document.querySelectorAll("select[data-localize-regions]").forEach(function (sel) {
+      var names;
+      try { names = new Intl.DisplayNames([sel.getAttribute("data-localize-regions")], { type: "region" }); } catch (e) { return; }
+      var opts = Array.prototype.slice.call(sel.options).filter(function (o) { return o.getAttribute("data-cc"); });
+      opts.forEach(function (o) { try { o.text = names.of(o.getAttribute("data-cc")) || o.text; } catch (e) { /* keep English */ } });
+      var other = Array.prototype.slice.call(sel.options).filter(function (o) { return o.value === "Other"; })[0];
+      var coll = typeof Intl.Collator === "function" ? new Intl.Collator(sel.getAttribute("data-localize-regions")) : null;
+      opts.sort(function (a, b) { return coll ? coll.compare(a.text, b.text) : (a.text < b.text ? -1 : 1); })
+        .forEach(function (o) { sel.insertBefore(o, other || null); });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();

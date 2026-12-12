@@ -62,5 +62,52 @@
     "faq": [["Apakah AI berguna untuk usaha sekecil saya?", "Berguna, kalau mulai dari hal konkret: tidak ada telepon yang terlewat, profil Google selalu terbaru, atau satu pekerjaan mingguan hilang. Kami sarankan langkah pertama yang realistis."], ["Apakah harga dicantumkan di website?", "Ya, untuk Studio: setiap layanan pribadi menampilkan harga paket tetap dalam dolar AS di halamannya. Pekerjaan untuk bisnis mendapat penawaran harga tetap setelah panggilan gratis."]],
     "cta_title": "Ceritakan apa yang ingin Anda perbaiki", "cta_text": "Tulis dalam Bahasa Indonesia dan kami balas dengan langkah berikutnya yang jelas.", "btn": "Hubungi kami",
     "consumer": {"title": "Untuk usaha yang melayani pelanggan langsung", "text": "Restoran, salon, toko, klinik, pusat kebugaran, dan toko online, di negara mana pun. Kami membantu usaha Anda ditemukan, jadwal terisi, dan pelanggan kembali lagi. Penawaran harga tetap setelah obrolan singkat.", "bundles": ["Untuk restoran dan kafe: reservasi, menu, aplikasi pesan antar, dan pelanggan yang kembali.", "Untuk usaha berbasis janji temu: balasan cepat, pengingat, dan paket agar jadwal selalu penuh.", "Untuk toko: produk Anda hadir di tempat pelanggan mencari dan mengobrol, tiap musim sudah direncanakan."], "btn": "Lihat layanan untuk usaha (bahasa Inggris)"}
+  },
+  "brief": {
+    "title": "Kirim brief Studio dalam Bahasa Indonesia | MarketCentaur",
+    "desc": "Ceritakan kebutuhan Anda dalam Bahasa Indonesia. Kami membalas lewat email dengan harga pasti, tanggal selesai dan cara bayar. Tidak perlu bayar sekarang.",
+    "h1": "Brief Studio Anda",
+    "lead": "Isi formulir dalam Bahasa Indonesia. Kami membalas lewat email dengan harga pasti, tanggal selesai dan cara bayar.",
+    "side_title": "Cara kerjanya",
+    "side": "Pilih layanan dan paket, ceritakan kebutuhan Anda, lalu kirim. Anda tidak membayar apa pun sekarang. Penawaran kami kirim lewat email, biasanya dalam satu hari kerja, dan Anda hanya membayar jika setuju. Setiap hasil diperiksa oleh orang dari tim kami. Jika versi pertama tidak sesuai brief, kami buat ulang sekali tanpa biaya tambahan.",
+    "back": "Semua layanan Studio",
+    "see_details": "Paket dan detail (bahasa Inggris)",
+    "how1": "Isi formulir singkat dalam Bahasa Indonesia, cukup dua menit.",
+    "offer": "Layanan",
+    "choose": "Pilih…",
+    "package": "Paket",
+    "package_help": "Essential, Signature atau Complete. Harga dalam dolar AS ada di halaman setiap layanan; daftar ini menampilkan harga mulai.",
+    "not_sure": "Belum tahu, tolong sarankan",
+    "details": "Apa yang Anda butuhkan?",
+    "details_ph": "Acara, nama, tanggal, gaya, dan tautan ke foto atau dokumen (Google Drive, OneDrive, Dropbox)",
+    "deadline": "Dibutuhkan paling lambat",
+    "language": "Bahasa hasil akhir",
+    "name": "Nama Anda",
+    "email": "Email",
+    "email_ph": "Penawaran dikirim ke sini",
+    "wa": "WhatsApp atau telepon (opsional)",
+    "wa_ph": "Dengan kode negara",
+    "country": "Negara",
+    "other_country": "Negara lain",
+    "consent": "Saya berhak membagikan foto, dokumen dan data pribadi dalam brief ini, dan saya menyetujui dokumen berikut (bahasa Inggris):",
+    "terms": "ketentuan",
+    "refund": "kebijakan pengembalian dana",
+    "privacy": "kebijakan privasi",
+    "submit": "Kirim brief dan dapatkan penawaran",
+    "fine": "Tidak perlu bayar sekarang. Penawaran dengan cara bayar yang aman kami kirim lewat email, biasanya dalam satu hari kerja.",
+    "sent": "Terima kasih, brief Anda sudah kami terima.",
+    "sent_ref": "Nomor pesanan Anda adalah",
+    "sent_next": "Penawaran beserta cara bayar kami kirim lewat email, biasanya dalam satu hari kerja.",
+    "faq": [
+      [
+        "Bolehkah saya menulis brief dalam Bahasa Indonesia?",
+        "Boleh. Tulis dalam Bahasa Indonesia. Kami membalas dalam Bahasa Indonesia bila bisa, jika tidak dalam bahasa Inggris, dan kami beri tahu Anda."
+      ],
+      [
+        "Apa yang terjadi setelah saya mengirim?",
+        "Kami membaca brief Anda dan mengirim penawaran berisi harga, tanggal selesai dan cara bayar: kartu atau PayPal dari negara mana pun, atau transfer bank. Pekerjaan dimulai setelah pembayaran."
+      ]
+    ],
+    "from": "mulai {p}"
   }
 }

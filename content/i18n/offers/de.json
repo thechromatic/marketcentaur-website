@@ -1,0 +1,325 @@
+{
+ "_readme": "Localized Studio offer pages for /de/studio/<offer>. Written with AI assistance from offers.json and packages.json; English is the reference. Prices come from prices.json only; never add prices, counts or promises here. Built by scripts/local/build.py.",
+ "occasion-videos": {
+  "headline": "Persönliche Videos für Hochzeiten, Geburtstage und die besonderen Momente im Leben",
+  "lead": "Senden Sie uns Ihre Fotos, Namen, Daten und die gewünschte Stimmung. Wir gestalten daraus eine stilvolle Video-Einladung, persönliche Glückwünsche oder einen Rückblick – bereit zum Teilen auf WhatsApp, Instagram oder für die große Leinwand.",
+  "gets": [
+   "Ein fertiges Video im Hochformat (für WhatsApp und Reels), im Querformat (für Bildschirme und YouTube) oder in beiden Formaten",
+   "Ihre Namen, Termine, Details zum Veranstaltungsort und persönliche Botschaften, mit Texteinblendungen in den Sprachen Ihrer Wahl",
+   "Lizenzierte Hintergrundmusik und ein passender visueller Stil für den Anlass – von klassisch bis modern",
+   "Eine Korrekturschleife nach Ansicht der ersten Version",
+   "Optionale Extras: ein kurzer Teaser-Clip, eine digitale Bildkarte zum Drucken oder Versenden sowie zusätzliche Sprachversionen",
+   "Optional: ein Gemeinschaftsvideo. Über einen privaten Upload-Link sammeln Freunde, Familie oder Kollegen kurze Clips und Wünsche, die wir zu einem Gesamtfilm schneiden",
+   "Bereitstellung als Dateien zum Herunterladen und als privater Link zum einfachen Teilen"
+  ],
+  "goodFor": [
+   "Hochzeitseinladungen und Save-the-Date-Videos, auch für mehrtägige oder mehrsprachige Feiern",
+   "Geburtstagsüberraschungen, runde Geburtstage und Jubiläen",
+   "Geburtsanzeigen, Willkommensfeiern, Einweihungen und festliche Grüße",
+   "Verabschiedungen, Ruhestand und würdevolle Gedenkvideos",
+   "Gemeinschaftsvideos zum Geburtstag, Abschied oder Ruhestand mit Beiträgen mehrerer Personen"
+  ],
+  "needs": "Fotos oder kurze Videoclips in einem geteilten Ordner (Google Drive, OneDrive, Dropbox oder iCloud), der gewünschte Text für die Einblendungen sowie feste Angaben wie Ort, Ablauf oder Rückmeldefristen.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Kompakte Einladungen, Grüße oder Ankündigungen zum Teilen auf WhatsApp oder Instagram",
+    "includes": [
+     "Ein Video im Hochformat, bis zu 30 Sekunden",
+     "Bis zu 10 Fotos, Ihre Namen, Datum und Textbotschaft im Bild",
+     "Lizenzierte Musik und ein passender gestalteter Vorlagenstil",
+     "Texteinblendungen in einer Sprache",
+     "Eine Korrekturschleife"
+    ],
+    "delivery": "2 bis 3 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Hochzeitseinladungen, runde Geburtstage und Jubiläumsfilme",
+    "includes": [
+     "Ein Video von etwa 1 Minute, im Hoch- oder Querformat",
+     "Bis zu 30 Fotos oder kurze Videoclips mit individuellem Titeldesign",
+     "Texteinblendungen in bis zu zwei Sprachen",
+     "Eine digitale Bildkarte zum Teilen oder Drucken",
+     "Zwei Korrekturschleifen"
+    ],
+    "delivery": "4 bis 6 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Mehrtägige Hochzeiten, große Feiern und Präsentationen auf Leinwand",
+    "includes": [
+     "Ein Hauptfilm von 2 bis 3 Minuten plus ein kurzer Teaser-Clip",
+     "Sowohl im Hochformat als auch im Querformat",
+     "Bis zu 60 Fotos oder Clips, separate Titelkarten für jeden Programmpunkt",
+     "Texteinblendungen in bis zu drei Sprachen",
+     "Zwei Korrekturschleifen und bevorzugte Bearbeitung"
+    ],
+    "delivery": "7 bis 10 Werktage"
+   }
+  }
+ },
+ "career-makeover": {
+  "headline": "Lebenslauf, LinkedIn-Profil und Anschreiben, die den Weg ins Vorstellungsgespräch ebnen",
+  "lead": "Senden Sie uns Ihren aktuellen Lebenslauf und Ihre Zielpositionen. Wir überarbeiten Ihren Lebenslauf, Ihr LinkedIn-Profil und Ihr Anschreiben – fokussiert auf Ihre tatsächlichen Erfolge und auf die Begriffe, auf die Personalverantwortliche und Recruiting-Software achten.",
+  "gets": [
+   "Ein vollständig überarbeiteter Lebenslauf in einem ATS-optimierten Layout (Word und PDF), ausgerichtet auf messbare Ergebnisse",
+   "LinkedIn-Profilslogan, Infobereich, Berufserfahrung und Kenntnisse, fertig vorbereitet zum Einfügen",
+   "Eine Vorlage für Ihr Anschreiben, die Sie für jede Bewerbung individuell anpassen können",
+   "Optional: ein einseitiges Portfolio oder eine persönliche Website mit Ihren Arbeitsproben",
+   "Optional: zusätzliche Versionen für eine zweite Zielposition oder den internationalen Markt sowie Argumentationshilfen fürs Gespräch",
+   "Optional: eine Interview-Simulation per Videocall für Ihre Zielposition mit schriftlichem Feedback und konkreten Formulierungshilfen",
+   "Optional: E-Mail-Vorlagen für Dankesschreiben und Nachfassnachrichten nach dem Vorstellungsgespräch",
+   "Express-Lieferung bei kurzfristigen Bewerbungsfristen; das genaue Lieferdatum bestätigen wir im Angebot"
+  ],
+  "goodFor": [
+   "Fach- und Führungskräfte vor einem Rollenwechsel, Branchenwechsel oder Auslandsschritt",
+   "Absolventen und Berufseinsteiger, die einen ersten überzeugenden Lebenslauf benötigen",
+   "Wiedereinsteiger nach einer beruflichen Auszeit",
+   "Freiberufler und Berater, die ein Profil für die Neukundengewinnung brauchen"
+  ],
+  "needs": "Ihr aktueller Lebenslauf (als Freigabelink oder Textkopie), der Link zu Ihrem LinkedIn-Profil, zwei bis drei Stellenanzeigen, auf die Sie sich bewerben möchten, und wichtige Erfolge, die bisher noch fehlen.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Eine gezielte Bewerbung auf ein klares Berufsbild",
+    "includes": [
+     "Vollständig überarbeiteter Lebenslauf im ATS-freundlichen Layout (Word und PDF)",
+     "Ausgerichtet auf eine konkrete Zielposition",
+     "Ein abgestimmtes Muster-Anschreiben",
+     "Eine Korrekturschleife"
+    ],
+    "delivery": "3 bis 4 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Bewerber, bei denen Lebenslauf und LinkedIn-Profil aus einem Guss sein sollen",
+    "includes": [
+     "Alle Leistungen aus Essential",
+     "LinkedIn-Slogan, Infobereich, Stationen und Kenntnisse zum direkten Einfügen",
+     "Eine Keyword-Liste passend zu Ihren Zielpositionen",
+     "Zwei Korrekturschleifen"
+    ],
+    "delivery": "5 bis 7 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Berufliche Neuorientierung, Führungspositionen und Bewerbungen im Ausland",
+    "includes": [
+     "Alle Leistungen aus Signature",
+     "Eine zweite Version für eine weitere Position oder einen anderen Ländermarkt",
+     "Ein einseitiges Portfolio oder eine persönliche Website",
+     "Gesprächsleitfaden mit Kernargumenten zu Ihren wichtigsten Erfolgen",
+     "Zwei Korrekturschleifen"
+    ],
+    "delivery": "7 bis 10 Werktage"
+   }
+  }
+ },
+ "ai-headshots": {
+  "headline": "Professionelle Porträts aus Ihren eigenen Fotos – von Menschenhand geprüft",
+  "lead": "Senden Sie uns 10 bis 15 aktuelle Schnappschüsse. Wir erstellen hochwertige Porträts im Studio-Look mit Outfits und Hintergründen nach Ihrer Wahl. Jedes Bild wird persönlich geprüft und aussortiert, falls es Ihnen nicht ähnlich sieht. Sie erhalten ein Bildpaket, passend zugeschnitten für LinkedIn, Lebenslauf, Website und E-Mail-Signatur.",
+  "gets": [
+   "Professionelle Porträts in den Kleidungsstilen und Hintergründen Ihrer Wahl",
+   "Jedes Bild wird von Hand geprüft; unnatürliche oder unpassende Ergebnisse werden aussortiert",
+   "Perfekt zugeschnittene Bildformate für LinkedIn, Lebenslauf, Websites, E-Mail-Signaturen und Referentenprofile",
+   "Individuell retuschierte Favoriten in den Paketen Signature und Complete",
+   "Eine kostenlose Neugenerierung der ersten Bildauswahl, falls das Ergebnis nicht überzeugt",
+   "Optional: ein abgestimmter LinkedIn-Slogan samt Infobereich aus unserem Profil-Service"
+  ],
+  "goodFor": [
+   "Bewerber und alle, die ihr LinkedIn-Profil oder ihren Lebenslauf aktualisieren möchten",
+   "Freiberufler, Berater und Gründer, die ein Foto für Website oder Angebote benötigen",
+   "Referenten, Autoren und Coaches, die ein Porträt für Ankündigungen brauchen",
+   "Personen im Remote Work, die keinen Vor-Ort-Fototermin wahrnehmen können"
+  ],
+  "needs": "10 bis 15 aktuelle Fotos, auf denen ausschließlich Sie zu sehen sind (verschiedene Blickwinkel und Lichtverhältnisse, keine Sonnenbrillen oder starken Filter), der Verwendungszweck und Ihr bevorzugter Stil. Sie müssen mindestens 18 Jahre alt und selbst auf den Fotos abgebildet sein.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Ein frisches Porträt für LinkedIn und den Lebenslauf",
+    "includes": [
+     "20 geprüfte Porträts in einem einheitlichen Stil",
+     "Zwei wählbare Hintergründe",
+     "Formate für LinkedIn, Lebenslauf und E-Mail-Signatur",
+     "Einmalige kostenlose Neugenerierung der Bildauswahl"
+    ],
+    "delivery": "2 bis 3 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Bewerber und Freiberufler, die unterschiedliche Auftritte benötigen",
+    "includes": [
+     "50 geprüfte Porträts",
+     "Vier Kombinationen aus Outfit und Hintergrund",
+     "Zwei manuell retuschierte Favoriten",
+     "Ein farblich passendes LinkedIn-Titelbild",
+     "Einmalige kostenlose Neugenerierung der Bildauswahl"
+    ],
+    "delivery": "3 bis 4 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Unternehmensgründer, Berater, Vortragende und Autoren",
+    "includes": [
+     "100 geprüfte Porträts",
+     "Acht Stile von klassisch-seriös bis modern-kreativ",
+     "Fünf manuell retuschierte Favoriten",
+     "Varianten für Website, Referentenprofil und Social-Media-Kanäle",
+     "Einmalige kostenlose Neugenerierung der Bildauswahl"
+    ],
+    "delivery": "4 bis 5 Werktage"
+   }
+  }
+ },
+ "kids-storybooks": {
+  "headline": "Eine illustrierte Geschichte, in der Ihr Kind die Hauptrolle spielt",
+  "lead": "Erzählen Sie uns von Ihrem Kind, seinen Lieblingsdingen und dem Anlass. Wir schreiben und illustrieren ein persönliches Buch mit Ihrem Kind als Hauptfigur – in Ihrer Sprache, als druckfertiges Buch und als Vorlesevideo.",
+  "gets": [
+   "Eine individuelle Geschichte über 12 bis 24 Seiten mit Ihrem Kind im Mittelpunkt, altersgerecht formuliert",
+   "Illustrationen in einem durchgängigen Stil, basierend auf Ihrer Personenbeschreibung",
+   "Familie, Haustiere, vertraute Orte und Lieblingsthemen harmonisch in die Handlung eingeflochten",
+   "Ein druckfertiges PDF für gängige Fotobuch-Anbieter sowie als E-Book",
+   "Texte auf Deutsch, in einer anderen Sprache oder zweisprachig nebeneinander",
+   "Optional: ein vertontes Vorlesevideo für die Gute-Nacht-Geschichte oder für die Großeltern"
+  ],
+  "goodFor": [
+   "Geburtstage und Familienfeste",
+   "Die Geburt eines Geschwisterchens, ein Umzug oder die Einschulung",
+   "Persönliche Geschenke von Großeltern, die weiter entfernt wohnen",
+   "Mehrsprachige Familien, die Geschichten in ihrer Familiensprache suchen"
+  ],
+  "needs": "Vorname des Kindes, Alter, eine kurze Beschreibung des Aussehens (Fotos sind optional), Lieblingsthemen, beteiligte Familienmitglieder oder Haustiere, der gewünschte Anlass und die Sprache.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Ein persönliches Geschenk zum Geburtstag oder zu den Feiertagen",
+    "includes": [
+     "Eine illustrierte Geschichte über 12 Seiten",
+     "Ihr Kind in der Hauptrolle, mit bis zu zwei Familienmitgliedern oder Haustieren",
+     "Druckfertiges PDF und E-Book",
+     "Eine Korrekturschleife"
+    ],
+    "delivery": "4 bis 5 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Ein bleibendes Erinnerungsbuch zu einem besonderen Lebensabschnitt",
+    "includes": [
+     "Eine illustrierte Geschichte über 20 Seiten",
+     "Bis zu fünf Familienmitglieder oder Haustiere",
+     "Eine persönliche Widmungsseite und ein gestaltetes Cover",
+     "Zwei Korrekturschleifen"
+    ],
+    "delivery": "6 bis 8 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Zweisprachig aufwachsende Kinder und Geschenke der Großeltern",
+    "includes": [
+     "Eine illustrierte Geschichte über 24 Seiten",
+     "Alle Leistungen aus Signature",
+     "Zweisprachige Ausgabe mit Gegenüberstellung beider Sprachen",
+     "Ein vertontes Vorlesevideo",
+     "Ausdruckbare Malvorlagen"
+    ],
+    "delivery": "8 bis 10 Werktage"
+   }
+  }
+ },
+ "speeches-and-vows": {
+  "headline": "Hochzeitsreden, Trinksprüche, Eheversprechen und Gedenkworte in Ihrem persönlichen Ton",
+  "lead": "Erzählen Sie uns von den Personen, den Anekdoten und der gewünschten Stimmung. Wir verfassen eine Rede, die genau nach Ihnen klingt – abgestimmt auf Ihre Zeitvorgabe, inklusive Moderationskarten und praktischen Hinweisen für den Auftritt.",
+  "gets": [
+   "Eine persönliche Rede auf Basis Ihrer Geschichten und in Ihrem individuellen Tonfall, exakt auf die gewünschte Dauer getimt",
+   "Druckfertige Moderationskarten sowie ein Lesemanuskript mit Hinweisen zu Betonung und Sprechpausen",
+   "Eine Audioaufnahme in natürlichem Lesetempo zum Verinnerlichen von Rhythmus und Pausen",
+   "Auftrittstipps für den Raum: Blickkontakt, Pausensetzung und der Umgang mit Nervosität",
+   "Reden auf Deutsch, in einer anderen Sprache oder zweisprachig kombiniert – abgestimmt auf Ihr Publikum",
+   "Optional: ein Rede-Coaching im Videocall mit persönlichem Feedback"
+  ],
+  "goodFor": [
+   "Reden von Trauzeugen, Brautjungfern, Bräutigam oder Eltern",
+   "Persönliche Eheversprechen sowie Ansprachen bei Empfängen oder Festabenden",
+   "Trinksprüche zu Geburtstagen, Jubiläen und Verabschiedungen",
+   "Trauerreden und einfühlsame Nachrufe, mit Feingefühl verfasst"
+  ],
+  "needs": "Der Anlass und Ihre Rolle, die geplante Redezeit, Namen und Verbindung zu den Personen, drei bis fünf Geschichten oder Erinnerungen, der gewünschte Tonfall (humorvoll, herzlich, förmlich) und Themen, die Sie vermeiden möchten.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Ein kurzer Trinkspruch oder ein persönliches Eheversprechen",
+    "includes": [
+     "Eine Rede oder ein Eheversprechen bis zu ca. 2 Minuten",
+     "Verfasst anhand Ihrer Angaben aus dem Fragebogen",
+     "Gedruckte Vorlage für Moderationskarten",
+     "Eine Korrekturschleife"
+    ],
+    "delivery": "2 bis 3 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Reden von Trauzeugen und Eltern des Paares",
+    "includes": [
+     "Alle Leistungen aus Essential",
+     "Eine Rede bis zu ca. 5 Minuten",
+     "Ein kurzes Vorgespräch zum Zusammentragen Ihrer Geschichten",
+     "Übungs-Audio und Hinweise zum Vortrag",
+     "Zwei Korrekturschleifen"
+    ],
+    "delivery": "4 bis 5 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Ausführliche Reden, mehrsprachige Gäste oder mehrere Ansprachen für eine Feier",
+    "includes": [
+     "Alle Leistungen aus Signature",
+     "Bis zu ca. 8 Minuten Gesamtlänge oder zwei kürzere Reden",
+     "Zweisprachige Ausarbeitung bei Bedarf",
+     "Generalprobe per Videocall mit detailliertem Feedback",
+     "Feinschliff bis zum Tag des Auftritts"
+    ],
+    "delivery": "5 bis 7 Werktage"
+   }
+  }
+ },
+ "trip-plans": {
+  "headline": "Ein tagesgenauer Reiseplan – abgestimmt auf Ihre persönliche Art zu reisen",
+  "lead": "Nennen Sie uns Reiseziel, Reisezeitraum, Mitreisende und Ihre Vorlieben. Wir recherchieren und schreiben einen detaillierten Tagesplan mit Sehenswürdigkeiten, Restaurants, Verkehrsverbindungen und Budgetplanung – inklusive direkt geprüfter Buchungslinks und Öffnungszeiten.",
+  "gets": [
+   "Ein detaillierter Tagesablauf, abgestimmt auf Reisedauer, Reisetempo, Interessen und Budget",
+   "Eine gespeicherte digitale Karte mit allen Stationen für die einfache Navigation auf dem Smartphone",
+   "Empfehlungen für Restaurants und Cafés passend zu Ihren Ernährungswünschen, von Street Food bis zum besonderen Abendessen",
+   "Verbindungen zwischen den Stationen mit genauen Fahrzeiten und Reiseoptionen",
+   "Eine Budgetübersicht und eine Checkliste für Reservierungen mit direkten Links zu offiziellen Buchungsportalen",
+   "Grundlegende Einreise- und Visabestimmungen mit Verlinkung zu offiziellen Behördenseiten",
+   "Optional: ein übersichtlich gestalteter PDF-Reiseführer zum Teilen mit allen Mitreisenden"
+  ],
+  "goodFor": [
+   "Familienurlaube mit Kindern oder älteren Angehörigen",
+   "Flitterwochen und Reisen zum Hochzeitstag",
+   "Erste Fernreisen und Rundreisen mit mehreren Stationen",
+   "Kulturreisen, Pilgerwege und Reisen zu besonderen Festen"
+  ],
+  "needs": "Reiseziel oder Region, Reisedaten oder Anzahl der Tage, Anzahl und Alter der Reisenden, Budgetrahmen, bevorzugter Reisestil, Mobilität oder Ernährungsgewohnheiten sowie bereits gebuchte Bausteine.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Kurztrips an einen festen Ort",
+    "includes": [
+     "Bis zu 4 Tage an einem Reiseziel",
+     "Tagesgenauer Ablaufplan mit digitaler Karte",
+     "Kulinarische Tipps und Routen vor Ort",
+     "Eine Korrekturschleife"
+    ],
+    "delivery": "3 bis 4 Werktage"
+   },
+   "Signature": {
+    "bestFor": "Reisen ab einer Woche, auch mit mehreren Stationen",
+    "includes": [
+     "Bis zu 10 Tage und bis zu drei Standorte",
+     "Alle Leistungen aus Essential",
+     "Verbindungen zwischen den Stationen inklusive Fahrzeiten",
+     "Budgetübersicht und Buchungs-Checkliste",
+     "Offizielle Links zu Einreise- und Visaformalitäten"
+    ],
+    "delivery": "5 bis 7 Werktage"
+   },
+   "Complete": {
+    "bestFor": "Längere, außergewöhnliche oder aufwendige Rundreisen",
+    "includes": [
+     "Bis zu 21 Tage und mehrere Länder",
+     "Alle Leistungen aus Signature",
+     "Gestalteter PDF-Reiseführer für die gesamte Reisegruppe",
+     "Tagesausflüge und wetterunabhängige Alternativen",
+     "Beantwortung offener Fragen per E-Mail bis zum Abreisetag"
+    ],
+    "delivery": "7 bis 10 Werktage"
+   }
+  }
+ }
+}

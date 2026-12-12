@@ -79,5 +79,66 @@
     "faq": [["Lohnt sich KI für einen so kleinen Betrieb wie meinen?", "Ja, wenn man mit etwas Konkretem anfängt: keine Anrufe mehr verpassen, das Google-Profil aktuell halten oder eine wöchentliche Routineaufgabe streichen. Wir schlagen einen machbaren ersten Schritt vor."], ["Stehen Preise auf der Website?", "Ja, bei Studio: Jeder Service für Privatpersonen zeigt auf seiner Seite feste Paketpreise in US-Dollar. Projekte für Unternehmen erhalten nach einem kostenlosen Gespräch ein festes Angebot."]],
     "cta_title": "Sagen Sie uns, was Sie verbessern möchten", "cta_text": "Schreiben Sie uns auf Deutsch, wir antworten mit einem konkreten nächsten Schritt.", "btn": "Kontakt aufnehmen",
     "consumer": {"title": "Für Betriebe mit Kundenverkehr", "text": "Restaurants, Salons, Läden, Praxen, Studios und Onlineshops, in jedem Land. Wir helfen Ihnen, gefunden zu werden, Termine zu füllen und Kunden zurückzuholen. Festpreis nach einem kurzen Gespräch.", "bundles": ["Für Restaurants und Cafés: Reservierungen, Speisekarten, Liefer-Apps und Stammgäste.", "Für Terminbetriebe: schnelle Antworten, Erinnerungen und Pakete für einen vollen Kalender.", "Für Läden: Ihre Produkte dort, wo Kunden suchen und chatten, jede Saison vorbereitet."], "btn": "Leistungen für Betriebe ansehen (auf Englisch)"}
+  },
+  "brief": {
+    "title": "Studio-Briefing auf Deutsch senden | MarketCentaur",
+    "desc": "Beschreiben Sie auf Deutsch, was Sie brauchen. Wir antworten per E-Mail mit Festpreis, Liefertermin und Zahlungswegen. Keine Vorauszahlung.",
+    "h1": "Ihr Studio-Briefing",
+    "lead": "Füllen Sie das Formular auf Deutsch aus. Wir antworten per E-Mail mit Festpreis, Liefertermin und Zahlungswegen.",
+    "side_title": "So läuft es ab",
+    "side": "Service und Paket wählen, kurz beschreiben, was Sie brauchen, absenden. Jetzt zahlen Sie nichts. Ihr Angebot kommt meist innerhalb eines Werktags per E-Mail, und Sie zahlen nur, wenn Sie zusagen. Jede Lieferung prüft ein Mensch aus unserem Team. Trifft die erste Fassung Ihr Briefing nicht, erstellen wir sie einmal kostenlos neu.",
+    "back": "Alle Studio-Services",
+    "see_details": "Pakete und Details (auf Englisch)",
+    "how1": "Füllen Sie das kurze Formular auf Deutsch aus, in zwei Minuten.",
+    "offer": "Service",
+    "choose": "Bitte wählen…",
+    "package": "Paket",
+    "package_help": "Essential, Signature oder Complete. Die Preise in US-Dollar stehen auf jeder Service-Seite, die Liste zeigt den Einstiegspreis.",
+    "not_sure": "Weiß ich nicht, bitte vorschlagen",
+    "details": "Was brauchen Sie?",
+    "details_ph": "Anlass, Namen, Daten, Stil und Links zu Fotos oder Unterlagen (Google Drive, OneDrive, Dropbox)",
+    "deadline": "Gebraucht bis",
+    "language": "Sprache des fertigen Ergebnisses",
+    "name": "Ihr Name",
+    "email": "E-Mail",
+    "email_ph": "Hierhin senden wir Ihr Angebot",
+    "wa": "WhatsApp oder Telefon (optional)",
+    "wa_ph": "Mit Ländervorwahl",
+    "country": "Land",
+    "other_country": "Anderes Land",
+    "consent": "Ich darf die Fotos, Unterlagen und persönlichen Angaben in diesem Briefing teilen und stimme folgenden Bedingungen zu (auf Englisch):",
+    "terms": "Nutzungsbedingungen",
+    "refund": "Erstattungsrichtlinie",
+    "privacy": "Datenschutzerklärung",
+    "submit": "Briefing senden und Angebot erhalten",
+    "fine": "Jetzt keine Zahlung. Ihr Angebot mit sicheren Zahlungswegen kommt meist innerhalb eines Werktags per E-Mail.",
+    "sent": "Danke, Ihr Briefing ist angekommen.",
+    "sent_ref": "Ihre Auftragsnummer lautet",
+    "sent_next": "Ihr Angebot mit Zahlungswegen kommt meist innerhalb eines Werktags per E-Mail.",
+    "faq": [
+      [
+        "Kann ich das Briefing auf Deutsch schreiben?",
+        "Ja. Schreiben Sie auf Deutsch. Wir antworten auf Deutsch, wo wir können, sonst auf Englisch, und sagen Ihnen das."
+      ],
+      [
+        "Was passiert nach dem Absenden?",
+        "Wir prüfen Ihr Briefing und senden ein Angebot mit Preis, Liefertermin und Zahlungswegen: Karte oder PayPal weltweit, dazu Überweisung. Die Arbeit beginnt nach der Zahlung."
+      ]
+    ],
+    "from": "ab {p}"
+  },
+  "offer_page": {
+    "gets": "Das bekommen Sie",
+    "good": "Ideal für",
+    "packages": "Pakete und Preise",
+    "packages_text": "Drei Pakete mit festem Umfang und Festpreis. Wählen Sie eines im Briefing oder lassen Sie sich eines vorschlagen. Gesamtpreis und Liefertermin bestätigen wir per E-Mail, bevor Sie zahlen.",
+    "needs": "Das brauchen wir von Ihnen",
+    "choose": "{p} wählen",
+    "delivery": "Übliche Lieferzeit: {d}",
+    "pick": "Unsere übliche Wahl",
+    "pkg": "Paket",
+    "price_note": "Preise in US-Dollar für das beschriebene Paket. Karten- und PayPal-Zahlungen aus anderen Ländern rechnet Ihre Bank oder PayPal um. Trifft die erste Fassung Ihr Briefing nicht, erstellen wir sie einmal kostenlos neu.",
+    "cta_title": "Angebot anfordern",
+    "cta_text": "Senden Sie Ihr Briefing auf Deutsch. Jetzt zahlen Sie nichts."
   }
 }

@@ -62,5 +62,66 @@
     "faq": [["IA vale a pena para um negócio pequeno como o meu?", "Vale, se você começar por algo concreto: não perder ligações, manter o perfil do Google em dia ou eliminar uma tarefa semanal. Sugerimos um primeiro passo possível."], ["Vocês mostram preços no site?", "Sim, no Studio: cada serviço pessoal mostra na própria página preços fixos por pacote, em dólares americanos. Projetos para empresas recebem um orçamento fechado depois de uma conversa gratuita."]],
     "cta_title": "Conte o que você quer melhorar", "cta_text": "Escreva em português e respondemos com um próximo passo concreto.", "btn": "Fale conosco",
     "consumer": {"title": "Para negócios que atendem o público", "text": "Restaurantes, salões, lojas, clínicas, academias e lojas online, em qualquer país. Ajudamos você a ser encontrado, a lotar a agenda e a fazer o cliente voltar. Orçamento fixo depois de uma conversa rápida.", "bundles": ["Para restaurantes e cafés: reservas, cardápios, apps de delivery e clientes que voltam.", "Para negócios com horário marcado: respostas rápidas, lembretes e pacotes para lotar a agenda.", "Para lojas: seus produtos onde o cliente pesquisa e conversa, cada temporada planejada."], "btn": "Ver serviços para negócios (em inglês)"}
+  },
+  "brief": {
+    "title": "Envie um briefing do Studio em português | MarketCentaur",
+    "desc": "Conte em português o que você precisa. Respondemos por e-mail com preço fechado, prazo de entrega e formas de pagamento. Nada a pagar agora.",
+    "h1": "Seu briefing do Studio",
+    "lead": "Preencha o formulário em português. Respondemos por e-mail com preço fechado, prazo de entrega e formas de pagamento.",
+    "side_title": "Como funciona",
+    "side": "Escolha um serviço e um pacote, conte o que você precisa e envie. Você não paga nada agora. O orçamento chega por e-mail, normalmente em até um dia útil, e você só paga se aprovar. Uma pessoa da nossa equipe revisa cada entrega e, se a primeira versão não atender ao seu briefing, refazemos uma vez sem custo extra.",
+    "back": "Todos os serviços do Studio",
+    "see_details": "Pacotes e detalhes (em inglês)",
+    "how1": "Preencha o formulário curto em português, em dois minutos.",
+    "offer": "Serviço",
+    "choose": "Escolha…",
+    "package": "Pacote",
+    "package_help": "Essential, Signature ou Complete. Os preços em dólares americanos estão em cada página de serviço; a lista mostra o preço inicial.",
+    "not_sure": "Não sei, me indiquem",
+    "details": "Do que você precisa?",
+    "details_ph": "Ocasião, nomes, datas, estilo e links para fotos ou documentos (Google Drive, OneDrive, Dropbox)",
+    "deadline": "Para quando?",
+    "language": "Idioma do trabalho final",
+    "name": "Seu nome",
+    "email": "E-mail",
+    "email_ph": "Enviamos seu orçamento para cá",
+    "wa": "WhatsApp ou telefone (opcional)",
+    "wa_ph": "Com código do país",
+    "country": "País",
+    "other_country": "Outro país",
+    "consent": "Tenho o direito de compartilhar as fotos, documentos e dados pessoais deste briefing e concordo com os documentos a seguir (em inglês):",
+    "terms": "termos",
+    "refund": "política de reembolso",
+    "privacy": "política de privacidade",
+    "submit": "Enviar briefing e receber orçamento",
+    "fine": "Nada a pagar agora. O orçamento com formas de pagamento seguras chega por e-mail, normalmente em até um dia útil.",
+    "sent": "Obrigado, recebemos seu briefing.",
+    "sent_ref": "O número do seu pedido é",
+    "sent_next": "O orçamento com as formas de pagamento chega por e-mail, normalmente em até um dia útil.",
+    "faq": [
+      [
+        "Posso escrever o briefing em português?",
+        "Sim. Escreva em português. Respondemos em português sempre que possível; se não der, respondemos em inglês e avisamos você."
+      ],
+      [
+        "O que acontece depois que eu envio?",
+        "Lemos seu briefing e enviamos um orçamento com preço, prazo de entrega e formas de pagamento: cartão ou PayPal de qualquer país, ou transferência bancária. O trabalho começa após o pagamento."
+      ]
+    ],
+    "from": "a partir de {p}"
+  },
+  "offer_page": {
+    "gets": "O que você recebe",
+    "good": "Ideal para",
+    "packages": "Pacotes e preços",
+    "packages_text": "Três pacotes com escopo e preço fixos. Escolha um no briefing ou deixe que a gente sugira. Confirmamos o valor total e o prazo por e-mail antes de você pagar.",
+    "needs": "O que precisamos de você",
+    "choose": "Escolher {p}",
+    "delivery": "Prazo habitual: {d}",
+    "pick": "Nossa escolha habitual",
+    "pkg": "Pacote",
+    "price_note": "Preços em dólares americanos para o pacote descrito. Em pagamentos com cartão ou PayPal de outros países, o banco ou o PayPal faz a conversão. Se a primeira versão não atender ao seu briefing, refazemos uma vez sem custo.",
+    "cta_title": "Pedir orçamento",
+    "cta_text": "Envie seu briefing em português. Você não paga nada agora."
   }
 }
