@@ -392,7 +392,7 @@ const HUB_FAQ = [
   ['What are the Essential, Signature and Complete packages?', 'Every Studio service comes in three fixed-scope packages. Essential covers the core job, Signature adds the extras most people want, and Complete covers bigger or multi-person orders. Each package lists its price, what is included and its usual delivery time.'],
   ['What if I want changes?', `${REDO} After that, each order includes the rounds of changes listed in its package. Bigger changes to the brief after work has started may be quoted separately, and we always tell you before doing extra work.`],
   ['Can I cancel or get a refund?', 'Yes, you get a full refund if you cancel before we start work, and always if we can\'t deliver what we quoted. Once work has started, orders aren\'t refundable because they are made for you alone. Everything is delivered digitally. See the Refund and Cancellation Policy at marketcentaur.com/refund-policy.'],
-  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages, Prices are listed in US dollars, with rupee prices for India.'],
+  ['Which countries do you work with?', 'Customers anywhere. Everything is done online, in English and a growing list of other languages. Prices are listed in US dollars, and your bank or PayPal converts them when you pay.'],
   ['Is this for businesses too?', 'Studio is for personal orders. Most Studio services have a business version, such as occasion videos for staff and clients, executive AI assistant setup, career transition support for departing staff and personal AI help as an employee benefit. Each one is listed on its Studio page and in our services for businesses.'],
 ];
 
