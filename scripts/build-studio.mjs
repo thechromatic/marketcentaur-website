@@ -125,6 +125,8 @@ const STYLE = `<style>
 </style>`;
 
 // hreflang links to /<lang>/studio, written by scripts/local/build.py; kept across rebuilds
+// Per-offer hreflang links to /<lang>/studio/<offer>, written by scripts/local/build.py; kept across rebuilds
+const keepHreflang = (url) => { try { const m = fs.readFileSync(path.join(ROOT, url.replace(/^\//, '') + '.html'), 'utf8').match(/\n<!-- hreflang:start -->[\s\S]*?<!-- hreflang:end -->/); return m ? m[0] : ''; } catch { return ''; } };
 const HREFLANG = (() => { try { const m = fs.readFileSync(path.join(ROOT, 'studio.html'), 'utf8').match(/\n<!-- hreflang:start -->[\s\S]*?<!-- hreflang:end -->/); return m ? m[0] : ''; } catch { return ''; } })();
 
 function head({ title, description, url, ogName, ld }) {
@@ -138,7 +140,7 @@ ${GA4_BLOCK}
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#020C24">
-<link rel="canonical" href="${SITE}${url}">${url === '/studio' ? HREFLANG : ''}
+<link rel="canonical" href="${SITE}${url}">${url === '/studio' ? HREFLANG : keepHreflang(url)}
 <link rel="icon" type="image/png" href="/assets/marketcentaur-mc-option-4-favicon.png">
 <link rel="manifest" href="/studio.webmanifest">
 <link rel="apple-touch-icon" href="/assets/pwa/apple-touch-icon.png">

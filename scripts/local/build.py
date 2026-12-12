@@ -603,7 +603,7 @@ def build_lang_studio(l):
         if not b:
             return head + f'<a class="textlink bottom" href="/studio/{oid}?lang={l["code"]}#brief">{t["cta"]} →</a></article>'
         return (head + f'<p class="from">{b["from"].format(p=from_price(oid))}</p><div class="bottom card-links"><a class="btn" href="/{l["code"]}/studio/brief?offer={oid}#brief">{t["cta"]}</a>'
-                f'<a class="textlink" href="/studio/{oid}#packages" hreflang="en">{b["see_details"]} →</a></div></article>')
+                + (f'<a class="textlink" href="/{l["code"]}/studio/{oid}">{I18N[l["code"]]["offer_page"]["packages"]} →</a></div></article>' if oid in OFFER_I18N.get(l['code'], {}) else f'<a class="textlink" href="/studio/{oid}#packages" hreflang="en">{b["see_details"]} →</a></div></article>'))
     cards = ''.join(card(o) for o in offers)
     otitle = re.sub(r'\d+', str(len(offers)), t['offers_title'], count=1)
     steps = [list(x) for x in t['how']]
@@ -694,6 +694,72 @@ def build_lang_brief(l):
         out = out.replace('</body>', '<script src="/assets/studio.js" defer></script>\n<script src="/assets/forms.js" defer></script>\n</body>', 1)
     return write(url, out, f'{code}/studio/brief.html')
 
+OFFER_DIR = os.path.join(I18N_DIR, 'offers')
+OFFER_I18N = {f[:-5]: json.load(open(os.path.join(OFFER_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(OFFER_DIR)) if f.endswith('.json')} if os.path.isdir(OFFER_DIR) else {}
+
+def offer_langs(oid):
+    """Languages (in LANGS order) with a localized page for this Studio offer."""
+    return [l for l in BRIEF_LANGS if oid in OFFER_I18N.get(l['code'], {})]
+
+def build_lang_offer(l, o):
+    """Localized Studio offer page /<lang>/studio/<offer>: what you get, packages with USD prices from prices.json,
+    and a button to the localized brief with the offer and package preselected."""
+    code, oid = l['code'], o['id']; t = OFFER_I18N[code][oid]; st = I18N[code]['studio']; b = I18N[code]['brief']; op = I18N[code]['offer_page']
+    url = f'/{code}/studio/{oid}'
+    tiers = json.load(open(os.path.join(ROOT, 'content', 'studio', 'packages.json'), encoding='utf-8'))['tiers']
+    brands = json.load(open(os.path.join(ROOT, 'content', 'names.json'), encoding='utf-8'))['studio']
+    name = st['offers'][oid][0]; brand = brands.get(oid, '')
+    price = lambda tier: PRICES['offers'][oid][tier]
+    def fmt(tier):
+        v = price(tier); s_ = f'{PRICES["currency"]["symbol"]}{v[0]:,}'
+        return s_ + ('/mo' if 'monthly' in v[2:] else '')
+    brief = lambda tier='': f'/{code}/studio/brief?offer={oid}' + (f'&package={tier}' if tier else '') + '#brief'
+    li = lambda xs: '<ul class="list">' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
+    pk = ''.join(f'<article class="card{" mid" if i == 1 else ""}"><div class="tag">{op["pick"] if i == 1 else op["pkg"]}</div><h3 lang="en">{tier}</h3>'
+                 f'<p class="price">{fmt(tier)}</p><p class="best">{t["packages"][tier]["bestFor"]}</p>{li(t["packages"][tier]["includes"])}'
+                 f'<p class="when">{op["delivery"].format(d=t["packages"][tier]["delivery"])}</p><a class="btn bottom" href="{brief(tier)}">{op["choose"].format(p=tier)}</a></article>'
+                 for i, tier in enumerate(tiers))
+    faq = [tuple(x) for x in b['faq']]
+    desc = st['offers'][oid][1]
+    inner = (subnav(l, 'studio') +
+             f'<header class="hero" style="padding-bottom:24px"><div class="eyebrow"><span lang="en">{brand or "MarketCentaur Studio"}</span> · {name}</div><h1>{t["headline"]}</h1><p class="lead">{t["lead"]}</p>'
+             f'<div class="actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:18px"><a class="btn primary" href="{brief()}">{st["cta"]}</a><a class="btn" href="#packages">{op["packages"]}</a></div></header>'
+             f'<div class="short-answer"><div class="tag">{l["short_label"]}</div><p>{desc} {b["from"].format(p=from_price(oid))}. {op["cta_text"]}</p></div>'
+             f'<section aria-labelledby="gets-heading" style="border-top:0"><div class="grid g2"><article class="card"><h2 id="gets-heading" style="font-size:22px">{op["gets"]}</h2>{li(t["gets"])}</article>'
+             f'<article class="card"><h2 style="font-size:22px">{op["good"]}</h2>{li(t["goodFor"])}</article></div></section>'
+             f'<section id="packages" aria-labelledby="pk-heading"><div class="sectionhead"><h2 id="pk-heading">{op["packages"]}</h2><p>{op["packages_text"]}</p></div><div class="grid g3 pkgs">{pk}</div>'
+             f'<p class="pricenote">{op["price_note"]}</p></section>'
+             f'<section aria-labelledby="needs-heading"><div class="sectionhead"><h2 id="needs-heading">{op["needs"]}</h2><p>{t["needs"]}</p></div></section>'
+             f'<section aria-labelledby="cta-heading" style="border-top:0;padding-top:10px"><div class="cta"><div><h2 id="cta-heading">{op["cta_title"]}</h2><p>{op["cta_text"]}</p></div><a class="btn primary" href="{brief()}">{st["cta"]}</a></div>'
+             f'<p class="muted small" style="margin-top:14px">{l["note"]} <a class="textlink" href="/studio/{oid}" hreflang="en" lang="en">English</a></p></section>'
+             f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{st["faq_title"]}</h2></div><div class="faq-list">{details(faq)}</div></section>')
+    ld = page_ld(l, url, t['headline'], desc, faq)
+    ld['@graph'].insert(1, {'@type': 'Service', '@id': f'{SITE}{url}#service', 'name': f'{brand} {name}'.strip(), 'inLanguage': l['hreflang'], 'provider': {'@id': f'{SITE}/#organization'},
+                            'areaServed': 'Worldwide', 'url': f'{SITE}{url}',
+                            'offers': [{'@type': 'Offer', 'name': tier, 'price': price(tier)[0], 'priceCurrency': 'USD', 'url': f'{SITE}{url}#packages'} for tier in tiers]})
+    title = f'{name} | MarketCentaur Studio'
+    out = page_head(url, title, desc.replace('"', '&quot;'), 'languages', ld, OFFER_CSS) + lang_main(l, inner) + FOOT
+    out = out.replace('<html lang="en-US">', f'<html lang="{l["hreflang"]}">', 1)
+    out = out.replace(f'<link rel="canonical" href="{SITE}{url}">', f'<link rel="canonical" href="{SITE}{url}">\n{cluster("/studio/" + oid, "studio/" + oid, offer_langs(oid))}', 1)
+    return write(url, out, f'{code}/studio/{oid}.html')
+
+def add_offer_clusters():
+    """English Studio offer pages get the same hreflang block (build-studio.mjs keeps it on rebuild)."""
+    for oid in sorted({k for d in OFFER_I18N.values() for k in d if not k.startswith('_')}):
+        langs = offer_langs(oid)
+        if not langs: continue
+        p = os.path.join(ROOT, 'studio', oid + '.html'); s = open(p, encoding='utf-8').read()
+        block = cluster(f'/studio/{oid}', f'studio/{oid}', langs)
+        if '<!-- hreflang:start -->' in s: s = re.sub(r'<!-- hreflang:start -->.*?<!-- hreflang:end -->', block, s, flags=re.S)
+        else: s = s.replace(f'<link rel="canonical" href="{SITE}/studio/{oid}">', f'<link rel="canonical" href="{SITE}/studio/{oid}">\n{block}', 1)
+        open(p, 'w', encoding='utf-8').write(s)
+
+OFFER_CSS = LANG_CSS + """
+.lang-page .pkgs .card h3{margin-bottom:4px}.lang-page .pkgs .best{color:var(--muted);font-size:14px;margin:0 0 12px}.lang-page .pkgs .when{font-size:13px;color:var(--accent);font-weight:700;margin:4px 0 14px}
+.lang-page .pkgs .card.mid{border-color:var(--accent)}.lang-page .pkgs .price{font-size:30px;font-weight:800;margin:2px 0 0;color:var(--text)}
+.lang-page .pricenote{font-size:14px;color:var(--muted);max-width:860px;margin-top:20px;line-height:1.6}
+"""
+
 def update_redirects():
     """Country short links: <sub>.marketcentaur.com is sent by one Cloudflare redirect rule to /c/<sub>; these lines
     send /c/<sub> to the page that serves that country (language page or region guide). Unknown codes go home."""
@@ -743,6 +809,9 @@ if __name__ == '__main__':
     urls = [build_local(), build_languages()] + [build_lang(l) for l in LANGS]
     urls += [build_lang_studio(l) for l in LOCALIZED_LANGS] + [build_lang_local(l) for l in LOCALIZED_LANGS]
     urls += [build_lang_brief(l) for l in BRIEF_LANGS]
+    offers_all = json.load(open(os.path.join(ROOT, 'content', 'studio', 'offers.json'), encoding='utf-8'))['offers']
+    urls += [build_lang_offer(l, o) for o in offers_all for l in offer_langs(o['id'])]
+    add_offer_clusters()
     update_redirects()
     add_cluster('local-business.html', '/local-business', 'local-business')
     add_cluster('studio.html', '/studio', 'studio')  # build-studio.mjs keeps this block on rebuild

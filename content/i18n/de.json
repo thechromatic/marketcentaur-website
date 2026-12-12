@@ -118,5 +118,19 @@
       ]
     ],
     "from": "ab {p}"
+  },
+  "offer_page": {
+    "gets": "Das bekommen Sie",
+    "good": "Ideal für",
+    "packages": "Pakete und Preise",
+    "packages_text": "Drei Pakete mit festem Umfang und Festpreis. Wählen Sie eines im Briefing oder lassen Sie sich eines vorschlagen. Gesamtpreis und Liefertermin bestätigen wir per E-Mail, bevor Sie zahlen.",
+    "needs": "Das brauchen wir von Ihnen",
+    "choose": "{p} wählen",
+    "delivery": "Übliche Lieferzeit: {d}",
+    "pick": "Unsere übliche Wahl",
+    "pkg": "Paket",
+    "price_note": "Preise in US-Dollar für das beschriebene Paket. Karten- und PayPal-Zahlungen aus anderen Ländern rechnet Ihre Bank oder PayPal um. Trifft die erste Fassung Ihr Briefing nicht, erstellen wir sie einmal kostenlos neu.",
+    "cta_title": "Angebot anfordern",
+    "cta_text": "Senden Sie Ihr Briefing auf Deutsch. Jetzt zahlen Sie nichts."
   }
 }
