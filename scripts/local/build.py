@@ -64,8 +64,8 @@ LOCALIZED = [
 LB_FAQ = [
  ('Is AI worth it for a business my size?', 'Often the first useful step is small: answering missed calls, keeping a Google profile current or cutting one weekly admin task. We start with a free check or a short call and suggest one manageable improvement.'),
  ('Do you work with sole traders and one-person businesses?', 'Yes. Sole traders can order through ' + a('/studio', 'MarketCentaur Studio') + ' with a short brief, or book a scoping call for business services.'),
- ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site is available in ' + a('/languages', 'twelve more languages') + '.'),
- ('Where are your prices?', 'Personal services in ' + a('/studio', 'MarketCentaur Studio') + ' show fixed package prices in US dollars on each service page, with rupee prices for India. Business work gets a fixed quote after a free scoping call.'),
+ ('Can you work in my language?', 'Customer-facing content such as profiles, messages, menus and web pages can be made in the languages your customers use. Our own site is available in ' + a('/languages', 'fourteen more languages') + '.'),
+ ('Where are your prices?', 'Personal services in ' + a('/studio', 'MarketCentaur Studio') + ' show fixed package prices in US dollars on each service page. Business work gets a fixed quote after a free scoping call.'),
 ]
 
 def build_local():
@@ -372,9 +372,10 @@ LANGS = [
 ]
 
 I18N_DIR = os.path.join(ROOT, 'content', 'i18n')
-I18N = {f[:-5]: json.load(open(os.path.join(I18N_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(I18N_DIR)) if f.endswith('.json')}
+I18N = {f[:-5]: json.load(open(os.path.join(I18N_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(I18N_DIR)) if f.endswith('.json') and f != 'countries.json'}
 EXTRA = [('de', 'de', 'Deutsch', 'German'), ('ja', 'ja', '日本語', 'Japanese'),
-         ('es-es', 'es-ES', 'Español (España)', 'Spanish (Spain)'), ('pt-pt', 'pt-PT', 'Português (Portugal)', 'Portuguese (Portugal)')]
+         ('es-es', 'es-ES', 'Español (España)', 'Spanish (Spain)'), ('pt-pt', 'pt-PT', 'Português (Portugal)', 'Portuguese (Portugal)'),
+         ('it', 'it', 'Italiano', 'Italian')]
 for code, hl, native, english in EXTRA:
     LANGS.append(dict(code=code, hreflang=hl, native=native, english=english, rtl=False, **I18N[code]['landing']))
 for l in LANGS:
@@ -383,11 +384,35 @@ for l in LANGS:
     l['base'] = l['code'].split('-')[0]          # es-es uses the /es/ Studio and local pages
 LOCALIZED_LANGS = [l for l in LANGS if 'studio' in I18N.get(l['code'], {})]
 
-def cluster(en_url, suffix, langs):
-    """hreflang block for one page and its translations."""
-    lines = [f'<link rel="alternate" hreflang="en" href="{SITE}{en_url}">'] + \
-            [f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["code"]}/{suffix}">' for l in langs] + \
-            [f'<link rel="alternate" hreflang="x-default" href="{SITE}{en_url}">']
+# ---------------------------------------------------------------- countries (demand ranking, see content/i18n/countries.json)
+COUNTRY = json.load(open(os.path.join(I18N_DIR, 'countries.json'), encoding='utf-8'))
+LANG_STATUS = COUNTRY['languages']
+for l in LANGS: assert l['code'] in LANG_STATUS, ('add the language to countries.json', l['code'])
+
+def score(c): return round(sum(c[k] * w for k, w in COUNTRY['weights'].items()), 2)
+
+def tier(c):
+    if c.get('hold') or not c.get('page'): return None
+    s = score(c)
+    for t in ('1', '2', '3'):
+        if s >= COUNTRY['cutoffs'][t]: return int(t)
+    return None
+
+COUNTRIES = sorted(COUNTRY['countries'], key=lambda c: -score(c))
+ACTIVE = [c for c in COUNTRIES if tier(c)]
+COUNTRY_HL = {}   # language folder -> extra language-country hreflang codes
+for c in ACTIVE:
+    pairs = ([(c['hreflang'], c['page'])] if c.get('hreflang') else []) + [tuple(x) for x in c.get('extra_hreflang', [])]
+    for hl, page in pairs:
+        COUNTRY_HL.setdefault(page.strip('/'), []).append(hl)
+# Languages that get the localized brief form (active, with a Studio page)
+BRIEF_LANGS = [l for l in LOCALIZED_LANGS if LANG_STATUS[l['code']] == 'active' and 'brief' in I18N[l['code']]]
+
+def cluster(en_url, suffix, langs, en=True):
+    """hreflang block for one page and its translations. en=False: no English equivalent, x-default still points to en_url."""
+    lines = ([f'<link rel="alternate" hreflang="en" href="{SITE}{en_url}">'] if en else []) + \
+            [f'<link rel="alternate" hreflang="{hl}" href="{SITE}/{l["code"]}/{suffix}">' for l in langs for hl in [l["hreflang"]] + COUNTRY_HL.get(l["code"], [])] + \
+            ([f'<link rel="alternate" hreflang="x-default" href="{SITE}{en_url}">'] if en else [])
     return '<!-- hreflang:start -->\n' + '\n'.join(lines) + '\n<!-- hreflang:end -->'
 
 def hreflang_block():
@@ -457,15 +482,30 @@ def build_lang(l):
     return write(url, out, f'{l["code"]}/index.html')
 
 LANG_FAQ = [
- ('Why these languages?', 'They are the most widely spoken languages after English, by total speakers, as listed by Ethnologue and summarised by ' + a('https://www.britannica.com/topic/languages-by-total-number-of-speakers-2228881', 'Britannica') + ': Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu and Indonesian. We added German and Japanese because they are among the most used languages for website content, after English and Spanish, according to ' + a('https://w3techs.com/technologies/history_overview/content_language', 'W3Techs') + '.'),
+ ('Why these languages?', 'They are the most widely spoken languages after English, by total speakers, as listed by Ethnologue and summarised by ' + a('https://www.britannica.com/topic/languages-by-total-number-of-speakers-2228881', 'Britannica') + ': Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu and Indonesian. We added German and Japanese because they are among the most used languages for website content, after English and Spanish, according to ' + a('https://w3techs.com/technologies/history_overview/content_language', 'W3Techs') + '. Since December 2026 we choose where to go deeper by demand for our services in each country: market size, purchasing power and whether buyers can pay us easily. That added Italian, as Italy is one of PayPal\'s five largest markets by users (' + a('https://www.oberlo.com/statistics/paypal-users-by-country', 'Oberlo') + ').'),
  ('Why local phrasing instead of word-for-word translation?', 'Each page is written the way people in that market talk about the same things: a cotización in Latin America and a presupuesto in Spain, MEI in Brazil, autónomos in Spain, UMKM and ojol drivers in Indonesia, 確定申告 in Japan and ITR in India. Spanish and Portuguese have separate pages for Spain and Portugal. Arabic pages use Modern Standard Arabic, which is how businesses write across the Arab world.'),
  ('Who translated these pages?', 'Each page was translated with AI assistance from our English text. The English site is the reference; if anything reads oddly, tell us and we will fix it.'),
  ('Can you make content for my customers in these languages?', 'Yes. Customer-facing content such as web pages, profiles, messages and campaigns can be produced in these and other languages through ' + a('/services/ai-localization', 'AI Localization') + ', with a review step agreed for each language.'),
 ]
 
+REGION_ORDER = ['North America', 'Latin America', 'Europe', 'Middle East and Africa', 'South Asia', 'Asia-Pacific']
+
+def country_section():
+    """Countries we target now, grouped by region, each with the page that serves it best."""
+    groups = ''
+    for r in REGION_ORDER:
+        cs = [c for c in ACTIVE if c['region'] == r]
+        if not cs: continue
+        items = ''.join(f'<li><a class="textlink" href="{c["page"]}">{c["name"]}</a></li>' for c in sorted(cs, key=lambda c: c['name']))
+        groups += f'<article class="card"><h3>{r}</h3><ul class="uc-list">{items}</ul></article>'
+    return (f'<section id="countries" aria-labelledby="countries-heading"><div class="sectionhead"><div class="eyebrow">Countries</div>'
+            f'<h2 id="countries-heading">Choose your country</h2><p>The {len(ACTIVE)} countries where we see the most demand for our services, each linked to the page in its language or its region guide. '
+            'Studio prices are the same everywhere, in US dollars, and every quote lists the payment options available to you. Clients in other countries are welcome too.</p></div>'
+            f'<div class="grid g3">{groups}</div></section>')
+
 def build_languages():
     url = '/languages'
-    desc = 'MarketCentaur in 12 languages: Spanish, Hindi, Arabic, French, Portuguese, Chinese, Bengali, Russian, Urdu, Indonesian, German and Japanese, written with local phrasing.'
+    desc = f'MarketCentaur in {len(LANGS)} language versions, from German, Japanese, French and Italian to Spanish and Portuguese, plus a guide to the countries we serve.'
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': f'{SITE}{url}#collection', 'name': 'MarketCentaur in your language', 'description': desc, 'url': f'{SITE}{url}',
          'hasPart': [{'@id': f'{SITE}/{l["code"]}/'} for l in LANGS]},
@@ -481,11 +521,12 @@ def build_languages():
     <h1>MarketCentaur in your language</h1>
     <p class="lead">What we do, our Studio services and our help for local businesses, freelancers and gig workers, in the most widely spoken and written languages after English. You can write to us in any of them.</p>
   </header>
-  <div class="short-answer"><div class="tag">Short answer</div><p>Our main site is in English. In 12 other languages we have a home page, all 16 Studio services and our page for local businesses, freelancers and gig workers, written with AI assistance in the phrasing people use locally, with separate versions for Spain and Portugal. Write to us in your language and we reply in it where we can, or in English.</p></div>
+  <div class="short-answer"><div class="tag">Short answer</div><p>Our main site is in English. In {len(LANGS)} other language versions we have a home page, and in most of them all our Studio services, a Studio brief form and our page for local businesses, freelancers and gig workers, written with AI assistance in the phrasing people use locally, with separate versions for Spain and Portugal. Write to us in your language and we reply in it where we can, or in English.</p></div>
   <section aria-labelledby="list-heading" style="border-top:0">
     <div class="sectionhead"><h2 id="list-heading">Choose a language</h2></div>
     <div class="grid g3 lang-cards">{cards}</div>
   </section>
+  {country_section()}
   <section id="faq" aria-labelledby="faq-heading">
     <div class="sectionhead"><div class="eyebrow">Questions</div><h2 id="faq-heading">Frequently asked questions</h2></div>
     <div class="faq-list">{faq}</div>
@@ -494,7 +535,7 @@ def build_languages():
 </main>
 
 '''
-    out = page_head(url, 'MarketCentaur in Your Language: 12 Languages | MarketCentaur', desc, 'languages', ld, reg.CSS) + body + FOOT
+    out = page_head(url, f'MarketCentaur in Your Language and Country: {len(LANGS)} Versions | MarketCentaur', desc, 'languages', ld, reg.CSS) + body + FOOT
     return write(url, out, 'languages.html')
 
 def update_home():
@@ -518,7 +559,8 @@ def update_llms():
     block = ('<!-- local:start -->\n## Local businesses, freelancers and languages\n\n'
              f'- [AI for local businesses, freelancers and gig workers]({SITE}/local-business): {LB_SHORT}\n'
              f'- [MarketCentaur in your language]({SITE}/languages): pages written with AI assistance in '
-             + ', '.join(f'[{l["english"]}]({SITE}/{l["code"]}/)' for l in LANGS) + '. Each language also has a Studio page (/<code>/studio) and a local-business page (/<code>/local-business), written with local phrasing. Clients can write in these languages.\n<!-- local:end -->')
+             + ', '.join(f'[{l["english"]}]({SITE}/{l["code"]}/)' for l in LANGS) + '. Each language also has a Studio page (/<code>/studio) and a local-business page (/<code>/local-business), written with local phrasing, and ' + ', '.join(l['english'] for l in BRIEF_LANGS) + ' have a Studio brief form in that language (/<code>/studio/brief). Clients can write in these languages.\n'
+             f'- [Countries we serve]({SITE}/languages#countries): ' + '; '.join(f'{c["name"]} ({SITE}{c["page"]})' for c in ACTIVE) + '. Studio prices are the same worldwide, in US dollars.\n<!-- local:end -->')
     if '<!-- local:start -->' in s: s = re.sub(r'<!-- local:start -->.*?<!-- local:end -->', block, s, flags=re.S)
     else: s = s.rstrip('\n') + '\n\n' + block + '\n'
     open(p, 'w', encoding='utf-8').write(s)
@@ -555,18 +597,114 @@ def build_lang_studio(l):
     assert not missing, (l['code'], 'untranslated Studio offers', missing)
     brands = json.load(open(os.path.join(ROOT, 'content', 'names.json'), encoding='utf-8'))['studio']  # brand names stay in English
     brand = lambda i: f'<span class="mc-brand" lang="en">{brands[i]}</span> ' if brands.get(i) else ''
-    cards = ''.join(f'<article class="card"><h3>{brand(o["id"])}{t["offers"][o["id"]][0]}</h3><p>{t["offers"][o["id"]][1]}</p>'
-                    f'<a class="textlink bottom" href="/studio/{o["id"]}?lang={l["code"]}#brief">{t["cta"]} →</a></article>' for o in offers)
-    how = ''.join(f'<article class="card"><div class="tag">{i}</div><h3>{a_}</h3><p>{b_}</p></article>' for i, (a_, b_) in enumerate(t['how'], 1))
+    b = I18N[l['code']].get('brief') if l in BRIEF_LANGS else None
+    def card(o):
+        oid = o['id']; head = f'<article class="card"><h3>{brand(oid)}{t["offers"][oid][0]}</h3><p>{t["offers"][oid][1]}</p>'
+        if not b:
+            return head + f'<a class="textlink bottom" href="/studio/{oid}?lang={l["code"]}#brief">{t["cta"]} →</a></article>'
+        return (head + f'<p class="from">{b["from"].format(p=from_price(oid))}</p><div class="bottom card-links"><a class="btn" href="/{l["code"]}/studio/brief?offer={oid}#brief">{t["cta"]}</a>'
+                f'<a class="textlink" href="/studio/{oid}#packages" hreflang="en">{b["see_details"]} →</a></div></article>')
+    cards = ''.join(card(o) for o in offers)
+    otitle = re.sub(r'\d+', str(len(offers)), t['offers_title'], count=1)
+    steps = [list(x) for x in t['how']]
+    if b: steps[0][1] = b['how1']
+    how = ''.join(f'<article class="card"><div class="tag">{i}</div><h3>{a_}</h3><p>{b_}</p></article>' for i, (a_, b_) in enumerate(steps, 1))
     inner = (subnav(l, 'studio') +
              f'<header class="hero" style="padding-bottom:28px"><div class="eyebrow">MarketCentaur Studio</div><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p></header>'
              f'<div class="short-answer"><div class="tag">{l["short_label"]}</div><p>{t["short"]}</p></div>'
-             f'<section aria-labelledby="offers-heading" style="border-top:0"><div class="sectionhead"><h2 id="offers-heading">{t["offers_title"]}</h2></div><div class="grid g3">{cards}</div></section>'
+             f'<section aria-labelledby="offers-heading" style="border-top:0"><div class="sectionhead"><h2 id="offers-heading">{otitle}</h2></div><div class="grid g3">{cards}</div></section>'
              f'<section aria-labelledby="how-heading"><div class="sectionhead"><h2 id="how-heading">{t["how_title"]}</h2></div><div class="steps3">{how}</div>'
              f'<p class="muted small" style="margin-top:14px">{l["note"]} <a class="textlink" href="/studio" hreflang="en" lang="en">English</a></p></section>'
              f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{t["faq_title"]}</h2></div><div class="faq-list">{details(t["faq"])}</div></section>')
     out = lang_shell(l, url, '/studio', 'studio', t['title'], t['desc'], page_ld(l, url, t['h1'], t['desc'], t['faq']), lang_main(l, inner))
     return write(url, out, f'{l["code"]}/studio.html')
+
+PRICES = json.load(open(os.path.join(ROOT, 'content', 'studio', 'prices.json'), encoding='utf-8'))
+
+def from_price(oid):
+    """Lowest one-off package price in US dollars (prices.json is the only source of Studio prices)."""
+    one_off = [v[0] for v in PRICES['offers'][oid].values() if 'monthly' not in v[2:]]
+    return f'{PRICES["currency"]["symbol"]}{min(one_off):,}'
+
+BRIEF_CSS = LANG_CSS + """
+.leadform select{width:100%;padding:12px 14px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:14px}
+.leadform label.small{font-weight:700;margin-top:6px}
+.leadform .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);line-height:1.5}.leadform .check input{width:auto;margin-top:3px}
+.leadform .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.brief{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
+.brief p{color:var(--muted)}
+.sent{display:none;padding:18px 20px;border:1px solid var(--accent);border-radius:12px;font-size:15px;line-height:1.6}
+.lang-page[dir=rtl] .brief,.lang-page[dir=rtl] .leadform{text-align:right}
+@media (max-width:820px){.brief{grid-template-columns:1fr;padding:22px}.leadform .row2{grid-template-columns:1fr}}
+"""
+LANG_CSS += """
+.lang-page .from{font-size:14px;font-weight:800;color:var(--accent);margin:0 0 10px}
+.lang-page .card-links{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:auto}
+"""
+
+def build_lang_brief(l):
+    """One localized Studio brief form per language. Visible text is in the visitor's language; option values,
+    data-label names and hidden fields stay in English, so the email, the leads sheet and the Make quote scenario read
+    every brief the same way as the English forms (offer_id, studio_package, country, message)."""
+    code = l['code']; t = I18N[code]['studio']; b = I18N[code]['brief']; url = f'/{code}/studio/brief'
+    offers = json.load(open(os.path.join(ROOT, 'content', 'studio', 'offers.json'), encoding='utf-8'))['offers']
+    tiers = json.load(open(os.path.join(ROOT, 'content', 'studio', 'packages.json'), encoding='utf-8'))['tiers']
+    esc = lambda x: x.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
+    opt_offers = ''.join(f'<option value="{o["id"]}" data-name="{esc(o["name"])}">{esc(t["offers"][o["id"]][0])} ({from_price(o["id"])}+)</option>' for o in offers)
+    opt_pkgs = ''.join(f'<option value="{p}">{p}</option>' for p in tiers) + f'<option value="Not sure, please suggest">{b["not_sure"]}</option>'
+    countries = sorted([c for c in COUNTRY['countries'] if c['cc'] not in ('RU',)], key=lambda c: c['name'])
+    opt_c = ''.join(f'<option value="{c["name"]}" data-cc="{c["cc"]}">{c["name"]}</option>' for c in countries) + f'<option value="Other">{b["other_country"]}</option>'
+    form = f"""<form class="leadform" data-mc-form="studio-brief-{code}" data-mc-studio data-mc-inline action="https://formsubmit.co/hello@marketcentaur.com" method="POST">
+        <input type="hidden" name="_subject" value="Studio brief ({l['english']})">
+        <input type="hidden" name="request_type" value="Studio order">
+        <input type="hidden" name="offer" value="">
+        <input type="hidden" name="service" value="">
+        <input type="hidden" name="service_category" value="Studio">
+        <input type="hidden" name="site_language" value="{code}" data-label="Site language">
+        <input type="hidden" name="order_ref" value="">
+        <input type="hidden" name="message" value="">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <label class="small" for="b-offer">{b['offer']} *</label><select id="b-offer" name="offer_id" data-label="Service" required><option value="">{b['choose']}</option>{opt_offers}</select>
+        <label class="small" for="b-pkg">{b['package']} *</label><select id="b-pkg" name="studio_package" data-label="Package" required><option value="">{b['choose']}</option>{opt_pkgs}</select>
+        <p class="fine">{b['package_help']}</p>
+        <label class="small" for="b-details">{b['details']} *</label><textarea id="b-details" name="details" rows="5" data-label="Brief" placeholder="{esc(b['details_ph'])}" required></textarea>
+        <div class="row2"><div><label class="small" for="b-when">{b['deadline']}</label><input id="b-when" type="date" name="deadline" data-label="Needed by"></div>
+        <div><label class="small" for="b-lang">{b['language']}</label><input id="b-lang" type="text" name="work_language" data-label="Language of the work" value="{l['native']}"></div></div>
+        <div class="row2"><div><label class="small" for="b-name">{b['name']} *</label><input id="b-name" type="text" name="name" required autocomplete="name"></div>
+        <div><label class="small" for="b-email">{b['email']} *</label><input id="b-email" type="email" name="email" required autocomplete="email" placeholder="{esc(b['email_ph'])}"></div></div>
+        <div class="row2"><div><label class="small" for="b-wa">{b['wa']}</label><input id="b-wa" type="tel" name="whatsapp" autocomplete="tel" placeholder="{esc(b['wa_ph'])}"></div>
+        <div><label class="small" for="b-country">{b['country']} *</label><select id="b-country" name="country" required data-localize-regions="{l['hreflang']}"><option value="">{b['choose']}</option>{opt_c}</select></div></div>
+        <label class="check"><input type="checkbox" name="consent" value="yes" required><span>{b['consent']} <a class="textlink" href="/terms-of-service#studio" hreflang="en">{b['terms']}</a>, <a class="textlink" href="/refund-policy" hreflang="en">{b['refund']}</a>, <a class="textlink" href="/privacy-policy" hreflang="en">{b['privacy']}</a>. *</span></label>
+        <button class="btn primary" type="submit">{b['submit']}</button>
+        <p class="fine">{b['fine']}</p>
+      </form>
+      <div class="sent" role="status"><strong>{b['sent']}</strong><br>{b['sent_ref']} <strong class="ref"></strong>. {b['sent_next']}</div>"""
+    faq = [(q, ans) for q, ans in b['faq']]
+    inner = (subnav(l, 'studio') +
+             f'<header class="hero" style="padding-bottom:20px"><div class="eyebrow">MarketCentaur Studio</div><h1>{b["h1"]}</h1><p class="lead">{b["lead"]}</p></header>'
+             f'<section id="brief" aria-labelledby="brief-heading" style="border-top:0"><div class="brief"><div><h2 id="brief-heading" style="font-size:26px;margin:0 0 10px">{b["side_title"]}</h2>'
+             f'<p>{b["side"]}</p><p><a class="textlink" href="/{code}/studio">{b["back"]} →</a></p>'
+             f'<p class="muted small">{l["note"]}</p></div><div>{form}</div></div></section>'
+             f'<section id="faq" aria-labelledby="faq-heading"><div class="sectionhead"><h2 id="faq-heading">{t["faq_title"]}</h2></div><div class="faq-list">{details(faq)}</div></section>')
+    ld = page_ld(l, url, b['h1'], b['desc'], faq)
+    out = page_head(url, b['title'], b['desc'].replace('"', '&quot;'), 'languages', ld, BRIEF_CSS) + lang_main(l, inner) + FOOT
+    out = out.replace('<html lang="en-US">', f'<html lang="{l["hreflang"]}">', 1)
+    out = out.replace(f'<link rel="canonical" href="{SITE}{url}">', f'<link rel="canonical" href="{SITE}{url}">\n{cluster("/studio", "studio/brief", BRIEF_LANGS, en=False)}', 1)
+    if '/assets/studio.js' not in out:
+        out = out.replace('</body>', '<script src="/assets/studio.js" defer></script>\n<script src="/assets/forms.js" defer></script>\n</body>', 1)
+    return write(url, out, f'{code}/studio/brief.html')
+
+def update_redirects():
+    """Country short links: <sub>.marketcentaur.com is sent by one Cloudflare redirect rule to /c/<sub>; these lines
+    send /c/<sub> to the page that serves that country (language page or region guide). Unknown codes go home."""
+    p = os.path.join(ROOT, '_redirects'); s = open(p, encoding='utf-8').read()
+    lines = [f'/c/{c["sub"]} {c["page"]} 301' for c in ACTIVE if c.get('sub')]
+    lines += [f'/c/{k} {v} 301' for k, v in COUNTRY['aliases'].items()]
+    lines += ['/c/* / 302']
+    block = '# countries:start (generated by scripts/local/build.py from content/i18n/countries.json)\n' + '\n'.join(lines) + '\n# countries:end'
+    if '# countries:start' in s: s = re.sub(r'# countries:start.*?# countries:end', block, s, flags=re.S)
+    else: s = s.rstrip('\n') + '\n' + block + '\n'
+    open(p, 'w', encoding='utf-8').write(s)
 
 CONSUMER_BUNDLES = [('Full House', '/bundles/full-house'), ('Fully Booked', '/bundles/fully-booked'), ('Shop Window', '/bundles/shop-window')]
 LOCAL_LINKS = ['/practices/#local-business-pack', '/services', '/studio/freelancer-client-kit', '/studio/gig-worker-money-kit']
@@ -604,6 +742,8 @@ def add_cluster(file, en_url, suffix):
 if __name__ == '__main__':
     urls = [build_local(), build_languages()] + [build_lang(l) for l in LANGS]
     urls += [build_lang_studio(l) for l in LOCALIZED_LANGS] + [build_lang_local(l) for l in LOCALIZED_LANGS]
+    urls += [build_lang_brief(l) for l in BRIEF_LANGS]
+    update_redirects()
     add_cluster('local-business.html', '/local-business', 'local-business')
     add_cluster('studio.html', '/studio', 'studio')  # build-studio.mjs keeps this block on rebuild
     update_home(); update_sitemap(urls); update_llms()

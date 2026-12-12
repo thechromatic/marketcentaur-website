@@ -61,6 +61,7 @@ export const LANGS = [
   ['/pt/', 'pt', 'Português (Brasil)'],
   ['/pt-pt/', 'pt-PT', 'Português (Portugal)'],
   ['/fr/', 'fr', 'Français'],
+  ['/it/', 'it', 'Italiano'],
   ['/de/', 'de', 'Deutsch'],
   ['/hi/', 'hi', 'हिन्दी'],
   ['/bn/', 'bn', 'বাংলা'],

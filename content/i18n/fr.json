@@ -54,5 +54,52 @@
     "faq": [["L’IA, c’est utile pour une petite structure comme la mienne ?", "Oui, si l’on commence par quelque chose de concret : ne plus rater d’appels, tenir sa fiche Google à jour ou supprimer une corvée hebdomadaire. Nous proposons une première étape réaliste."], ["Affichez-vous vos tarifs ?", "Oui pour Studio : chaque service aux particuliers affiche sur sa page des prix fixes par formule, en dollars américains. Les projets d’entreprise reçoivent un devis ferme après un appel gratuit."]],
     "cta_title": "Dites-nous ce que vous voulez améliorer", "cta_text": "Écrivez-nous en français, nous répondons avec une prochaine étape concrète.", "btn": "Nous contacter",
     "consumer": {"title": "Pour les commerces qui reçoivent du public", "text": "Restaurants, salons, boutiques, cabinets, salles de sport et boutiques en ligne, dans tous les pays. Nous vous aidons à être trouvé, à remplir votre agenda et à faire revenir vos clients. Devis fixe après un court appel.", "bundles": ["Pour les restaurants et cafés : réservations, menus, applis de livraison et clients fidèles.", "Pour les métiers sur rendez-vous : réponses rapides, rappels et forfaits pour un agenda plein.", "Pour les boutiques : vos produits là où les clients cherchent et discutent, chaque saison préparée."], "btn": "Voir les services pour commerces (en anglais)"}
+  },
+  "brief": {
+    "title": "Envoyer un brief Studio en français | MarketCentaur",
+    "desc": "Décrivez votre besoin en français. Nous répondons par e-mail avec un prix fixe, une date de livraison et les moyens de paiement. Rien à payer maintenant.",
+    "h1": "Votre brief Studio",
+    "lead": "Remplissez le formulaire en français. Nous répondons par e-mail avec un prix fixe, une date de livraison et les moyens de paiement.",
+    "side_title": "Comment ça marche",
+    "side": "Choisissez un service et une formule, décrivez votre besoin, envoyez. Vous ne payez rien maintenant. Votre devis arrive par e-mail, en général sous un jour ouvré, et vous ne payez que si vous l’acceptez. Une personne de notre équipe vérifie chaque livraison, et si la première version ne correspond pas à votre brief, nous la refaisons une fois sans frais.",
+    "back": "Tous les services Studio",
+    "see_details": "Formules et détails (en anglais)",
+    "how1": "Remplissez le court formulaire en français, en deux minutes.",
+    "offer": "Service",
+    "choose": "Choisir…",
+    "package": "Formule",
+    "package_help": "Essential, Signature ou Complete. Les prix en dollars américains figurent sur chaque page de service, la liste indique le prix de départ.",
+    "not_sure": "Je ne sais pas, proposez-moi",
+    "details": "De quoi avez-vous besoin ?",
+    "details_ph": "Occasion, prénoms, dates, style et liens vers vos photos ou documents (Google Drive, OneDrive, Dropbox)",
+    "deadline": "Pour quand ?",
+    "language": "Langue du travail livré",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "email_ph": "Votre devis sera envoyé ici",
+    "wa": "WhatsApp ou téléphone (facultatif)",
+    "wa_ph": "Avec l’indicatif du pays",
+    "country": "Pays",
+    "other_country": "Autre pays",
+    "consent": "J’ai le droit de partager les photos, documents et données personnelles de ce brief, et j’accepte les documents suivants (en anglais) :",
+    "terms": "conditions",
+    "refund": "politique de remboursement",
+    "privacy": "politique de confidentialité",
+    "submit": "Envoyer le brief et recevoir mon devis",
+    "fine": "Rien à payer maintenant. Votre devis avec des moyens de paiement sécurisés arrive par e-mail, en général sous un jour ouvré.",
+    "sent": "Merci, votre brief est bien arrivé.",
+    "sent_ref": "Votre référence de commande :",
+    "sent_next": "Votre devis avec les moyens de paiement arrive par e-mail, en général sous un jour ouvré.",
+    "faq": [
+      [
+        "Puis-je écrire mon brief en français ?",
+        "Oui. Écrivez en français. Nous répondons en français quand nous le pouvons, sinon en anglais, et nous vous le disons."
+      ],
+      [
+        "Que se passe-t-il après l’envoi ?",
+        "Nous lisons votre brief et vous envoyons un devis avec le prix, la date de livraison et les moyens de paiement : carte ou PayPal dans le monde entier, ou virement. Le travail commence après le paiement."
+      ]
+    ],
+    "from": "à partir de {p}"
   }
 }
