@@ -372,7 +372,7 @@ LANGS = [
 ]
 
 I18N_DIR = os.path.join(ROOT, 'content', 'i18n')
-I18N = {f[:-5]: json.load(open(os.path.join(I18N_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(I18N_DIR)) if f.endswith('.json') and f != 'countries.json'}
+I18N = {f[:-5]: json.load(open(os.path.join(I18N_DIR, f), encoding='utf-8')) for f in sorted(os.listdir(I18N_DIR)) if f.endswith('.json') and f not in ('countries.json', 'machine.json')}
 EXTRA = [('de', 'de', 'Deutsch', 'German'), ('ja', 'ja', '日本語', 'Japanese'),
          ('es-es', 'es-ES', 'Español (España)', 'Spanish (Spain)'), ('pt-pt', 'pt-PT', 'Português (Portugal)', 'Portuguese (Portugal)'),
          ('it', 'it', 'Italiano', 'Italian')]
@@ -512,6 +512,9 @@ def build_languages():
         {'@type': 'FAQPage', '@id': f'{SITE}{url}#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(ans)}} for q, ans in LANG_FAQ]},
         crumbs([('Home', '/'), ('Languages', url)])]}
     cards = ''.join(f'<a class="card" href="/{l["code"]}/" hreflang="{l["hreflang"]}"><div class="tag">{l["english"]}</div><h3 lang="{l["hreflang"]}"{" dir=\"rtl\"" if l["rtl"] else ""}>{l["native"]}</h3><p lang="{l["hreflang"]}"{" dir=\"rtl\"" if l["rtl"] else ""}>{l["eyebrow"]}</p></a>' for l in LANGS)
+    MT_LANGS = [m for m in json.load(open(os.path.join(I18N_DIR, 'machine.json'), encoding='utf-8'))['languages']
+                if m['folder'] not in {l['code'] for l in LANGS} and os.path.exists(os.path.join(ROOT, m['folder'], 'index.html'))]
+    cards += ''.join(f'<a class="card" href="/{m["folder"]}/" hreflang="{m["hreflang"]}"><div class="tag">{m["english"]}</div><h3 lang="{m["hreflang"]}">{m["native"]}</h3><p>Translated automatically from English.</p></a>' for m in MT_LANGS)
     faq = ''.join(f'<details class="more"><summary>{q}</summary><p>{ans}</p></details>' for q, ans in LANG_FAQ)
     body = f'''
 <main id="main">

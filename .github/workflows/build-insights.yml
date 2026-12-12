@@ -83,6 +83,15 @@ jobs:
           node scripts/build-free-kits.mjs
           node scripts/free-kits/build-emails.mjs
 
+      - name: Translate pages into the language folders and sync hreflang (scripts/translate/translate.py)
+        # Translates only on main, within the daily and credit limits in content/i18n/machine.json; other branches
+        # rebuild translated pages from the cache only. Needs the GOOGLE_CLOUD_API_KEY repository secret.
+        env:
+          GOOGLE_CLOUD_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.GOOGLE_CLOUD_API_KEY || '' }}
+        run: |
+          python3 scripts/local/build.py
+          python3 scripts/translate/translate.py
+
       - name: Rebuild the "Find a service" search index
         run: node scripts/nav/build-search-index.mjs
 
@@ -105,7 +114,7 @@ jobs:
 
       - name: Commit generated pages
         run: |
-          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json assets/search-index.json practices industries index.html services.html how-it-works.html industries.html consumer-businesses.html bundles bundles.html studio studio.html
+          git add insights use-cases use-cases.html sitemap.xml llms.txt assets/social assets/og assets/catalog.json assets/search-index.json practices industries index.html services.html how-it-works.html industries.html consumer-businesses.html bundles bundles.html studio studio.html local-business.html contact.html about.html app.html free-kits.html free-kits faq.html regions.html regions languages.html _redirects content/i18n/mt $(python3 -c "import json;import os;print(' '.join(l['folder'] for l in json.load(open('content/i18n/machine.json'))['languages'] if os.path.isdir(l['folder'])))")
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
