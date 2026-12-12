@@ -391,7 +391,7 @@ if (consumerHub) {
   ];
   const body = [`  <header class="hero">
     <div class="eyebrow">${UMBRELLA} · For consumer-facing businesses</div>
-    <h1>More bookings, more regulars, less admin. For businesses that serve the public.</h1>
+    <h1>Fill your calendar. Win back your regulars. Ditch the admin.</h1>
     <p class="lead">Every missed call, unanswered DM, empty slot and one-time customer is a sale walking out of the door. We fix those gaps for restaurants, salons, shops, clinics, gyms, pet care, home services, tutoring centres, hotels, online stores and consumer brands, in any country, using the booking, payment and messaging tools you already have. AI does the heavy lifting and a person reviews every piece of work.</p>
     <div class="actions"><a class="btn primary" href="${quoteUrl('consumer-businesses')}">Get a fixed quote</a><a class="textlink" href="/growth-check">Free 2-minute growth check →</a></div>
     <div class="chips"><span>No retainer, no hourly meter</span><span>Fixed quote after a 20-minute call</span><span>Reply within one business day</span><span>Works with your existing tools</span></div>
