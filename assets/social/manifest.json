@@ -142,6 +142,12 @@
     "slides": 1,
     "type": "card"
   },
+  "card-2026-12-13-trend-signal": {
+    "hash": "846b06e117b897aa",
+    "template": "a9489520571b164a",
+    "slides": 1,
+    "type": "card"
+  },
   "card-2026-12-14-practical": {
     "hash": "dc75e7b3a069066f",
     "template": "a9489520571b164a",
@@ -187,6 +193,11 @@
   },
   "crm-five-fields-for-trustworthy-pipeline": {
     "hash": "af8d9136bfb6a181",
+    "template": "a9489520571b164a",
+    "slides": 6
+  },
+  "delivery-booking-app-listings-local-business": {
+    "hash": "3d13a536d698da97",
     "template": "a9489520571b164a",
     "slides": 6
   },
@@ -249,6 +260,16 @@
     "hash": "01d01ce236c610d1",
     "template": "a9489520571b164a",
     "slides": 5
+  },
+  "start-faceless-youtube-channel-with-ai-invideo": {
+    "hash": "01b644f607923ae3",
+    "template": "a9489520571b164a",
+    "slides": 6
+  },
+  "start-side-business-in-a-weekend-with-ai": {
+    "hash": "7971ba285b2c96c9",
+    "template": "a9489520571b164a",
+    "slides": 6
   },
   "tailor-cv-for-each-job-with-ai": {
     "hash": "68492669480f84a4",

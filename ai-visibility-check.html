@@ -15,6 +15,8 @@ window.mcLoadGa = function () {
   var s = document.createElement('script'); s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W0SYHJZZX9';
   document.head.appendChild(s);
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,'clarity','script','zrh3jpc2cs');
+  window.clarity('consent');
 };
 try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c && c.v === 1 && c.analytics === 'granted' && Date.now() - c.t < 15724800000) window.mcLoadGa(); } catch (e) {}
 </script>
@@ -90,6 +92,30 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Start with the recommendations shown with your score. If you want help, request the free snapshot or a full AI Search Visibility audit, and we'll show you exactly what to fix first."
+     }
+    }
+    ,{
+     "@type": "Question",
+     "name": "How do I check what ChatGPT says about my local business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask it the questions a customer would ask, such as the best place for what you offer in your town, then note whether your business is named, how it is described and which sources are cited. The free check on this page writes those questions for you."
+     }
+    }
+    ,{
+     "@type": "Question",
+     "name": "Why does an AI assistant list my competitors but not my business?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Assistants lean on sources they can read and trust, such as a complete Google Business Profile, consistent listings, reviews and clear pages on your own site. Gaps or conflicting details across those sources make a business harder to name."
+     }
+    }
+    ,{
+     "@type": "Question",
+     "name": "Do delivery and booking app listings affect what AI says about me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They can, because these pages are public sources that describe your hours, menu and reviews. Keeping your name, hours and descriptions the same everywhere gives assistants one clear version to repeat."
      }
     }
    ]
@@ -188,6 +214,9 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
       <details><summary>Do you store what I type into the check?</summary><p>No. The check runs in your browser and nothing is sent to us unless you choose to request the emailed snapshot at the end.</p></details>
       <details><summary>Why do answers change when I ask again?</summary><p>AI assistants generate answers fresh each time and can personalize them, so results vary between sessions, users and model versions. That&#x27;s why a full audit tests more questions, several times, across more assistants.</p></details>
       <details><summary>What should I do if I score low?</summary><p>Start with the recommendations shown with your score. If you want help, request the free snapshot or a full AI Search Visibility audit, and we&#x27;ll show you exactly what to fix first.</p></details>
+      <details><summary>How do I check what ChatGPT says about my local business?</summary><p>Ask it the questions a customer would ask, such as the best place for what you offer in your town, then note whether your business is named, how it is described and which sources are cited. The free check on this page writes those questions for you.</p></details>
+      <details><summary>Why does an AI assistant list my competitors but not my business?</summary><p>Assistants lean on sources they can read and trust, such as a complete Google Business Profile, consistent listings, reviews and clear pages on your own site. Gaps or conflicting details across those sources make a business harder to name.</p></details>
+      <details><summary>Do delivery and booking app listings affect what AI says about me?</summary><p>They can, because these pages are public sources that describe your hours, menu and reviews. Keeping your name, hours and descriptions the same everywhere gives assistants one clear version to repeat.</p></details>
     </div>
   </section>
 

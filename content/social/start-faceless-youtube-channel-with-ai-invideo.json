@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Everyday AI · Creators",
+  "title": "Start a faceless YouTube channel with AI",
+  "subtitle": "And stay eligible to earn",
+  "slides": [
+    { "eyebrow": "Plan", "title": "Four steps before video one", "style": "numbered",
+      "items": ["Pick one narrow topic you can add examples to", "List 30 viewer questions as video ideas", "Write the script yourself or rewrite the AI draft", "Add one detail a template could not"] },
+    { "eyebrow": "Make", "title": "Script to video", "items": ["Paste your script into your video tool", "Set media, music, subtitles and language", "Edit by text command or in the editor", "Listen to the whole voiceover before export"] },
+    { "eyebrow": "YouTube rules", "title": "What risks monetization", "style": "cross",
+      "items": ["Generic template-made videos", "Same script shape every upload", "AI voices posing as health or money experts", "Content made only to shock"] },
+    { "eyebrow": "Stay original", "title": "What helps", "items": ["A different question each video", "Your own examples and sources", "Visuals chosen for the point", "A schedule you can keep"] }
+  ],
+  "cta": { "eyebrow": "Creator Start", "title": "We set up and produce your channel, from US$79" }
+}

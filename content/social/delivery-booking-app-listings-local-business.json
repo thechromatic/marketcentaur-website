@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Customers & revenue · Local business",
+  "title": "Fix your delivery and booking listings first",
+  "subtitle": "Six checks, in order",
+  "slides": [
+    { "eyebrow": "Accuracy", "title": "Get the basics right", "style": "numbered",
+      "items": ["Real business name, no keyword stuffing", "Correct address and contact details", "Opening hours with holiday hours", "The fewest, most specific categories"] },
+    { "eyebrow": "Photos", "title": "Photograph bestsellers first", "items": ["Original photos, item clearly visible", "Landscape, sharp, natural light", "No added text, logos or watermarks", "Match what the customer receives"] },
+    { "eyebrow": "Words", "title": "Short descriptions", "items": ["Main ingredients or what is included", "One or two plain adjectives", "Dietary and allergen details", "No promotions in the Google description"] },
+    { "eyebrow": "Reviews", "title": "Every week", "items": ["Read new reviews on one set day", "Reply politely to all of them", "Never pay for or write reviews"] }
+  ],
+  "cta": { "eyebrow": "Wayfinder Local", "title": "We keep your listings and review replies current" }
+}
