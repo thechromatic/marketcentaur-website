@@ -1,0 +1,301 @@
+{
+  "_readme": "Public \"Starting\" prices for business services that cost far less than the usual market rate (owner decision, Aditya, 12 Dec 2026: \"mention the pricings explicitly... add the word Starting before the amount\", for existing and new, B2B and B2C). One global US dollar amount per service id; unit is optional (\"a month\", \"a document\"). Shown as \"Starting US$X\" on practice cards, the consumer-businesses hub, JSON-LD (minPrice), assets/catalog.json and llms.txt. Every other business service stays \"fixed quote after a scoping call\". The written quote after scoping sets the final price. No INR or India-only prices (owner rule, 9 Dec 2026). Reasoning and market references: project file plans/competitor-replication-2026-12-12.md (private).",
+  "updated": "2026-12-12",
+  "currency": {
+    "code": "USD",
+    "symbol": "US$"
+  },
+  "services": {
+    "camera-analytics-pilot": {
+      "usd": 490
+    },
+    "footage-search-summary": {
+      "usd": 290
+    },
+    "parking-anpr-setup": {
+      "usd": 690
+    },
+    "workplace-safety-video": {
+      "usd": 690
+    },
+    "cctv-privacy-pack": {
+      "usd": 149
+    },
+    "video-analytics-vendor-selection": {
+      "usd": 490
+    },
+    "smart-city-traffic-advisory": {
+      "usd": 1900
+    },
+    "ai-product-photography": {
+      "usd": 99
+    },
+    "virtual-staging-property-media": {
+      "usd": 49
+    },
+    "dubbing-subtitles": {
+      "usd": 49
+    },
+    "brand-identity-starter": {
+      "usd": 149
+    },
+    "bookkeeping-catch-up": {
+      "usd": 79,
+      "unit": "a month"
+    },
+    "route-delivery-planning": {
+      "usd": 290
+    },
+    "food-safety-digital-logs": {
+      "usd": 149
+    },
+    "construction-site-progress": {
+      "usd": 99,
+      "unit": "a month"
+    },
+    "school-coaching-admin": {
+      "usd": 390
+    },
+    "grant-funding-applications": {
+      "usd": 290
+    },
+    "customer-survey-insight": {
+      "usd": 390
+    },
+    "contract-lease-summaries": {
+      "usd": 29,
+      "unit": "a document"
+    },
+    "accessibility-check-fix": {
+      "usd": 290
+    },
+    "phishing-drill-awareness": {
+      "usd": 49,
+      "unit": "a month"
+    },
+    "iso-soc2-readiness": {
+      "usd": 2900
+    },
+    "cloud-saas-cost-review": {
+      "usd": 290
+    },
+    "training-course-build": {
+      "usd": 490
+    },
+    "call-quality-review": {
+      "usd": 99,
+      "unit": "a month"
+    },
+    "event-photo-highlights": {
+      "usd": 290
+    },
+    "iso-42001-readiness": {
+      "usd": 2900
+    },
+    "ai-readiness-scan": {
+      "usd": 190
+    },
+    "ai-opportunity-workshop": {
+      "usd": 390
+    },
+    "automation-opportunity-audit": {
+      "usd": 290
+    },
+    "workflow-automation-sprint": {
+      "usd": 590
+    },
+    "ai-agent-prototype": {
+      "usd": 790
+    },
+    "website-chat-assistant": {
+      "usd": 290
+    },
+    "ai-voice-front-desk": {
+      "usd": 390
+    },
+    "review-reputation-monitoring": {
+      "usd": 49,
+      "unit": "a month"
+    },
+    "booking-no-show-reducer": {
+      "usd": 290
+    },
+    "customer-feedback-mystery-shop": {
+      "usd": 190
+    },
+    "content-strategy-calendar": {
+      "usd": 190
+    },
+    "brand-video-pack": {
+      "usd": 290
+    },
+    "explainer-ad-set": {
+      "usd": 249
+    },
+    "podcast-webinar-repurposing": {
+      "usd": 149
+    },
+    "ai-short-form-ad-pack": {
+      "usd": 149
+    },
+    "team-occasion-videos": {
+      "usd": 99
+    },
+    "menu-catalogue-refresh": {
+      "usd": 99
+    },
+    "seasonal-promotions-engine": {
+      "usd": 190
+    },
+    "campaign-event-design-pack": {
+      "usd": 190
+    },
+    "branded-channel-launch": {
+      "usd": 390
+    },
+    "ai-search-visibility-audit": {
+      "usd": 149
+    },
+    "website-conversion-sprint": {
+      "usd": 690
+    },
+    "analytics-tracking-setup": {
+      "usd": 190
+    },
+    "marketplace-listings-setup": {
+      "usd": 290
+    },
+    "ai-search-starter": {
+      "usd": 149,
+      "unit": "a month"
+    },
+    "chatgpt-business-profile-setup": {
+      "usd": 149
+    },
+    "local-listings-review-care": {
+      "usd": 49,
+      "unit": "a month"
+    },
+    "social-commerce-setup": {
+      "usd": 290
+    },
+    "delivery-booking-app-listings": {
+      "usd": 190
+    },
+    "crm-health-check": {
+      "usd": 190
+    },
+    "linkedin-makeover": {
+      "usd": 149
+    },
+    "sales-enablement-kit": {
+      "usd": 390
+    },
+    "lead-reactivation-campaign": {
+      "usd": 290
+    },
+    "loyalty-winback-program": {
+      "usd": 390
+    },
+    "membership-subscription-setup": {
+      "usd": 290
+    },
+    "competitor-snapshot": {
+      "usd": 190
+    },
+    "account-persona-map": {
+      "usd": 290
+    },
+    "supplier-partner-scan": {
+      "usd": 290
+    },
+    "industry-landscape-report": {
+      "usd": 490
+    },
+    "signal-watch": {
+      "usd": 99,
+      "unit": "a month"
+    },
+    "pricing-packaging-review": {
+      "usd": 390
+    },
+    "market-entry-brief": {
+      "usd": 390
+    },
+    "business-plan-pitch-deck": {
+      "usd": 390
+    },
+    "kpi-dashboard-build": {
+      "usd": 490
+    },
+    "data-readiness-check": {
+      "usd": 190
+    },
+    "process-sop-sprint": {
+      "usd": 390
+    },
+    "localization": {
+      "usd": 99
+    },
+    "company-knowledge-assistant": {
+      "usd": 690
+    },
+    "website-teardown": {
+      "usd": 99
+    },
+    "ai-built-website": {
+      "usd": 490
+    },
+    "landing-page-sprint": {
+      "usd": 290
+    },
+    "agent-ready-website-audit": {
+      "usd": 149
+    },
+    "workplace-tools-review": {
+      "usd": 190
+    },
+    "m365-workspace-setup": {
+      "usd": 390
+    },
+    "security-basics-check": {
+      "usd": 149
+    },
+    "data-privacy-readiness": {
+      "usd": 390
+    },
+    "security-policy-training-pack": {
+      "usd": 290
+    },
+    "dpdp-readiness-kit": {
+      "usd": 290
+    },
+    "team-ai-bootcamp": {
+      "usd": 490
+    },
+    "leadership-ai-workshop": {
+      "usd": 390
+    },
+    "frontline-staff-ai-training": {
+      "usd": 290
+    },
+    "ai-policy-use-register": {
+      "usd": 290
+    },
+    "consumer-rules-check": {
+      "usd": 190
+    },
+    "ai-content-labelling-setup": {
+      "usd": 190
+    },
+    "back-office-automation-audit": {
+      "usd": 290
+    },
+    "store-daily-numbers": {
+      "usd": 190
+    },
+    "e-invoicing-readiness-review": {
+      "usd": 290
+    }
+  }
+}

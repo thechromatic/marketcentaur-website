@@ -74,6 +74,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Website Chat Assistant",
@@ -84,6 +89,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 390,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "AI Voice Front Desk (calls, booking, WhatsApp)",
@@ -104,6 +114,12 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 49,
+       "priceCurrency": "USD",
+       "unitText": "a month"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Review & Reputation Monitoring",
@@ -124,6 +140,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Online Booking & No-show Reducer",
@@ -134,6 +155,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Customer Feedback & AI Mystery Shop",
@@ -144,6 +170,12 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 99,
+       "priceCurrency": "USD",
+       "unitText": "a month"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "AI Call Quality Review & Coaching",
@@ -242,26 +274,26 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
       <article class="card mc-offer" id="customer-experience-review"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Frontline Review</span> Customer Experience Review</h3><p>Review key customer journeys to identify friction, unanswered needs and opportunities to improve service.</p><ul class="mc-includes"><li>Journey and channel discovery</li><li>Review of selected customer touchpoints</li><li>Friction and information gaps</li><li>Prioritised improvement brief</li></ul><a class="textlink bottom" href="/contact?service=customer-experience-review">Request a quote →</a></article>
-      <article class="card mc-offer" id="customer-feedback-mystery-shop"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Frontline Pulse</span> Customer Feedback &amp; AI Mystery Shop</h3><p>Find out what customers experience when they call, message, book and review you, and what to fix first.</p><ul class="mc-includes"><li>Test enquiries by phone, chat, email and social, scored against a checklist</li><li>Review mining across Google, delivery apps, booking sites and social</li><li>Short post-visit survey you can keep using</li><li>Ranked fix list with quick wins for the next 30 days</li></ul><a class="textlink bottom" href="/contact?service=customer-feedback-mystery-shop">Request a quote →</a></article>
+      <article class="card mc-offer" id="customer-feedback-mystery-shop"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Frontline Pulse</span> Customer Feedback &amp; AI Mystery Shop</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Find out what customers experience when they call, message, book and review you, and what to fix first.</p><ul class="mc-includes"><li>Test enquiries by phone, chat, email and social, scored against a checklist</li><li>Review mining across Google, delivery apps, booking sites and social</li><li>Short post-visit survey you can keep using</li><li>Ranked fix list with quick wins for the next 30 days</li></ul><a class="textlink bottom" href="/contact?service=customer-feedback-mystery-shop">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="website-chat-assistant"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Frontline Chat</span> Website Chat Assistant</h3><p>Deploy a website assistant that answers approved questions and routes visitors to the right next step.</p><ul class="mc-includes"><li>Use-case and conversation design</li><li>Approved knowledge sources</li><li>Assistant configuration and website integration</li><li>Fallback and human hand-off pathways</li></ul><a class="textlink bottom" href="/contact?service=website-chat-assistant">Request a quote →</a></article>
-      <article class="card mc-offer" id="ai-voice-front-desk"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Frontline Voice</span> AI Voice Front Desk (calls, booking, WhatsApp)</h3><p>Configure a voice and messaging front desk for agreed enquiries, routing and booking tasks.</p><ul class="mc-includes"><li>Call and message journey mapping</li><li>Voice and response configuration</li><li>Booking or enquiry-routing integration</li><li>Scenario testing and team handover</li><li>Missed-call text-back and after-hours follow-up</li></ul><a class="textlink bottom" href="/contact?service=ai-voice-front-desk">Request a quote →</a></article>
+      <article class="card mc-offer" id="website-chat-assistant"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Frontline Chat</span> Website Chat Assistant</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Deploy a website assistant that answers approved questions and routes visitors to the right next step.</p><ul class="mc-includes"><li>Use-case and conversation design</li><li>Approved knowledge sources</li><li>Assistant configuration and website integration</li><li>Fallback and human hand-off pathways</li></ul><a class="textlink bottom" href="/contact?service=website-chat-assistant">Request a quote →</a></article>
+      <article class="card mc-offer" id="ai-voice-front-desk"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Frontline Voice</span> AI Voice Front Desk (calls, booking, WhatsApp)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$390 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Configure a voice and messaging front desk for agreed enquiries, routing and booking tasks.</p><ul class="mc-includes"><li>Call and message journey mapping</li><li>Voice and response configuration</li><li>Booking or enquiry-routing integration</li><li>Scenario testing and team handover</li><li>Missed-call text-back and after-hours follow-up</li></ul><a class="textlink bottom" href="/contact?service=ai-voice-front-desk">Request a quote →</a></article>
       <article class="card mc-offer" id="customer-support-automation"><div class="tag">Build · 3–6 weeks</div><h3><span class="mc-brand">Frontline Support</span> Customer Support Automation</h3><p>Streamline selected support tasks while keeping clear routes for human judgement and resolution.</p><ul class="mc-includes"><li>Support workflow and ticket review</li><li>Classification and routing configuration</li><li>Approved response-assistance setup</li><li>Escalation rules and exception handling</li><li>Optional new-customer onboarding assistant with reminders and hand-off when someone stalls</li></ul><a class="textlink bottom" href="/contact?service=customer-support-automation">Request a quote →</a></article>
-      <article class="card mc-offer" id="booking-no-show-reducer"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Frontline Bookings</span> Online Booking &amp; No-show Reducer</h3><p>Customers book, reschedule and pay deposits online in a few taps, with reminders that cut empty slots.</p><ul class="mc-includes"><li>Booking flow on your website, Google profile, WhatsApp and Instagram</li><li>Reminders, confirmations and easy rescheduling by SMS, email or WhatsApp</li><li>Waitlist that fills cancelled slots automatically</li><li>Deposit or card-on-file rules set in your own booking or payment tool</li><li>Staff guide and a monthly no-show report</li></ul><a class="textlink bottom" href="/contact?service=booking-no-show-reducer">Request a quote →</a></article>
+      <article class="card mc-offer" id="booking-no-show-reducer"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Frontline Bookings</span> Online Booking &amp; No-show Reducer</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Customers book, reschedule and pay deposits online in a few taps, with reminders that cut empty slots.</p><ul class="mc-includes"><li>Booking flow on your website, Google profile, WhatsApp and Instagram</li><li>Reminders, confirmations and easy rescheduling by SMS, email or WhatsApp</li><li>Waitlist that fills cancelled slots automatically</li><li>Deposit or card-on-file rules set in your own booking or payment tool</li><li>Staff guide and a monthly no-show report</li></ul><a class="textlink bottom" href="/contact?service=booking-no-show-reducer">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="run" aria-labelledby="run-heading">
     <div class="sectionhead"><div class="eyebrow">Run</div><h2 id="run-heading">We keep it running</h2><p>An ongoing plan that monitors, maintains and improves what we built, or runs a capability for you.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="review-reputation-monitoring"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Frontline Reputation</span> Review &amp; Reputation Monitoring</h3><p>Monitor agreed feedback channels and help your team respond consistently and learn from sentiment.</p><ul class="mc-includes"><li>Monitoring of agreed review channels</li><li>Alerts for emerging feedback themes</li><li>Response guidance and drafts</li><li>Recurring sentiment summary</li><li>Review requests sent to every customer after a sale or visit (no filtering to happy customers, which platforms forbid)</li></ul><a class="textlink bottom" href="/contact?service=review-reputation-monitoring">Talk to us →</a></article>
+      <article class="card mc-offer" id="review-reputation-monitoring"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Frontline Reputation</span> Review &amp; Reputation Monitoring</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$49 a month <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Monitor agreed feedback channels and help your team respond consistently and learn from sentiment.</p><ul class="mc-includes"><li>Monitoring of agreed review channels</li><li>Alerts for emerging feedback themes</li><li>Response guidance and drafts</li><li>Recurring sentiment summary</li><li>Review requests sent to every customer after a sale or visit (no filtering to happy customers, which platforms forbid)</li></ul><a class="textlink bottom" href="/contact?service=review-reputation-monitoring">Talk to us →</a></article>
       <article class="card mc-offer" id="managed-assistant"><div class="tag">Run · Ongoing, monthly</div><h3><span class="mc-brand">Frontline Care</span> Managed Assistant</h3><p>Keep a deployed customer assistant accurate, useful and aligned with changing service information.</p><ul class="mc-includes"><li>Knowledge-source maintenance</li><li>Conversation quality checks</li><li>Content and configuration updates</li><li>Regular improvement report</li></ul><a class="textlink bottom" href="/contact?service=managed-assistant">Talk to us →</a></article>
-      <article class="card mc-offer" id="call-quality-review"><div class="tag">Run · Monthly</div><h3><span class="mc-brand">Frontline Call Review</span> AI Call Quality Review &amp; Coaching</h3><p>Recorded sales and service calls reviewed by AI against your own checklist: greeting, questions, offers, compliance lines and next steps, with coaching notes for each person and trends for managers.</p><ul class="mc-includes"><li>Call checklist agreed with you</li><li>Monthly review of recorded calls with consent in place</li><li>Coaching notes and best-call examples</li><li>Missed-opportunity and complaint trends</li><li>Script and FAQ updates from what customers ask</li></ul><a class="textlink bottom" href="/contact?service=call-quality-review">Talk to us →</a></article>
+      <article class="card mc-offer" id="call-quality-review"><div class="tag">Run · Monthly</div><h3><span class="mc-brand">Frontline Call Review</span> AI Call Quality Review &amp; Coaching</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$99 a month <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Recorded sales and service calls reviewed by AI against your own checklist: greeting, questions, offers, compliance lines and next steps, with coaching notes for each person and trends for managers.</p><ul class="mc-includes"><li>Call checklist agreed with you</li><li>Monthly review of recorded calls with consent in place</li><li>Coaching notes and best-call examples</li><li>Missed-opportunity and complaint trends</li><li>Script and FAQ updates from what customers ask</li></ul><a class="textlink bottom" href="/contact?service=call-quality-review">Talk to us →</a></article>
     </div>
   </section>
 

@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 99,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Website Teardown",
@@ -74,6 +79,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "AI-built Website",
@@ -84,6 +94,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Landing Page Sprint",
@@ -124,6 +139,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 149,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Agent-ready Website Audit",
@@ -134,6 +154,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 290,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Website Accessibility Check & Fix (WCAG 2.2)",
@@ -231,19 +256,19 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="website-teardown"><div class="tag">Diagnose · 5 business days</div><h3><span class="mc-brand">Scaffold Teardown</span> Website Teardown</h3><p>An expert review of your website with a prioritised set of practical improvements.</p><ul class="mc-includes"><li>Goals and audience review</li><li>Navigation and page-structure assessment</li><li>Content, usability and conversion observations</li><li>Prioritised findings walkthrough</li></ul><a class="textlink bottom" href="/contact?service=website-teardown">Request a quote →</a></article>
-      <article class="card mc-offer" id="agent-ready-website-audit"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Scaffold Agent-ready Audit</span> Agent-ready Website Audit</h3><p>Check whether AI agents can read your site, understand your offer and complete the next step for a buyer.</p><ul class="mc-includes"><li>Key pages tested with AI agents and assistants</li><li>Structured data, llms.txt and machine-readable offer review</li><li>Forms, booking and checkout steps checked for agent use</li><li>Ranked fixes, with limits on what agents may do</li></ul><a class="textlink bottom" href="/contact?service=agent-ready-website-audit">Request a quote →</a></article>
+      <article class="card mc-offer" id="website-teardown"><div class="tag">Diagnose · 5 business days</div><h3><span class="mc-brand">Scaffold Teardown</span> Website Teardown</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$99 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>An expert review of your website with a prioritised set of practical improvements.</p><ul class="mc-includes"><li>Goals and audience review</li><li>Navigation and page-structure assessment</li><li>Content, usability and conversion observations</li><li>Prioritised findings walkthrough</li></ul><a class="textlink bottom" href="/contact?service=website-teardown">Request a quote →</a></article>
+      <article class="card mc-offer" id="agent-ready-website-audit"><div class="tag">Diagnose · 1–2 weeks</div><h3><span class="mc-brand">Scaffold Agent-ready Audit</span> Agent-ready Website Audit</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$149 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Check whether AI agents can read your site, understand your offer and complete the next step for a buyer.</p><ul class="mc-includes"><li>Key pages tested with AI agents and assistants</li><li>Structured data, llms.txt and machine-readable offer review</li><li>Forms, booking and checkout steps checked for agent use</li><li>Ranked fixes, with limits on what agents may do</li></ul><a class="textlink bottom" href="/contact?service=agent-ready-website-audit">Request a quote →</a></article>
     </div>
   </section>
 
   <section id="build" aria-labelledby="build-heading">
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="ai-built-website"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Scaffold Site</span> AI-built Website</h3><p>A human-directed website build that uses AI-assisted workflows where they add value.</p><ul class="mc-includes"><li>Requirements and sitemap</li><li>Page content and visual direction</li><li>Responsive build with accessibility checks</li><li>Launch support and handover</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/starter-kits">Studio Day One Kit: solo-pro starter kits →</a></p><a class="textlink bottom" href="/contact?service=ai-built-website">Request a quote →</a></article>
-      <article class="card mc-offer" id="landing-page-sprint"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Scaffold Landing</span> Landing Page Sprint</h3><p>A focused landing page that explains an offer and guides visitors to act.</p><ul class="mc-includes"><li>Audience and conversion brief</li><li>Page structure and copy</li><li>Responsive design and build</li><li>Form setup, testing and publishing</li></ul><a class="textlink bottom" href="/contact?service=landing-page-sprint">Request a quote →</a></article>
+      <article class="card mc-offer" id="ai-built-website"><div class="tag">Build · 3–5 weeks</div><h3><span class="mc-brand">Scaffold Site</span> AI-built Website</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A human-directed website build that uses AI-assisted workflows where they add value.</p><ul class="mc-includes"><li>Requirements and sitemap</li><li>Page content and visual direction</li><li>Responsive build with accessibility checks</li><li>Launch support and handover</li></ul><p class="mc-studio">For yourself or your family: <a href="/studio/starter-kits">Studio Day One Kit: solo-pro starter kits →</a></p><a class="textlink bottom" href="/contact?service=ai-built-website">Request a quote →</a></article>
+      <article class="card mc-offer" id="landing-page-sprint"><div class="tag">Build · 1–2 weeks</div><h3><span class="mc-brand">Scaffold Landing</span> Landing Page Sprint</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A focused landing page that explains an offer and guides visitors to act.</p><ul class="mc-includes"><li>Audience and conversion brief</li><li>Page structure and copy</li><li>Responsive design and build</li><li>Form setup, testing and publishing</li></ul><a class="textlink bottom" href="/contact?service=landing-page-sprint">Request a quote →</a></article>
       <article class="card mc-offer" id="internal-tool-mvp"><div class="tag">Build · 3–6 weeks</div><h3><span class="mc-brand">Scaffold MVP</span> Internal Tool or MVP</h3><p>A working first version of a digital tool built around a validated workflow or need.</p><ul class="mc-includes"><li>User and workflow discovery</li><li>Feature scope and prototype</li><li>No-code or suitable technical build</li><li>Testing, documentation and next steps</li></ul><a class="textlink bottom" href="/contact?service=internal-tool-mvp">Request a quote →</a></article>
       <article class="card mc-offer" id="customer-portal"><div class="tag">Build · 4–8 weeks</div><h3><span class="mc-brand">Scaffold Portal</span> Customer Portal</h3><p>A customer-facing portal that brings selected information and tasks into one place.</p><ul class="mc-includes"><li>User journeys and requirements</li><li>Portal structure and interface design</li><li>Authentication and access approach</li><li>Integrations, testing and handover</li></ul><a class="textlink bottom" href="/contact?service=customer-portal">Request a quote →</a></article>
-      <article class="card mc-offer" id="accessibility-check-fix"><div class="tag">Build · 1 to 4 weeks</div><h3><span class="mc-brand">Scaffold Access</span> Website Accessibility Check &amp; Fix (WCAG 2.2)</h3><p>An accessibility check against WCAG 2.2 with the fixes made: contrast, headings, alt text, forms, keyboard use and captions. It matters for the European Accessibility Act, the ADA and public-sector buyers, and it helps every visitor.</p><ul class="mc-includes"><li>Automated and manual check of key pages and journeys</li><li>Prioritised issue list in plain language</li><li>Fixes to templates, content and forms</li><li>Accessibility statement draft</li><li>Re-test and a short guide for editors</li></ul><a class="textlink bottom" href="/contact?service=accessibility-check-fix">Request a quote →</a></article>
+      <article class="card mc-offer" id="accessibility-check-fix"><div class="tag">Build · 1 to 4 weeks</div><h3><span class="mc-brand">Scaffold Access</span> Website Accessibility Check &amp; Fix (WCAG 2.2)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$290 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>An accessibility check against WCAG 2.2 with the fixes made: contrast, headings, alt text, forms, keyboard use and captions. It matters for the European Accessibility Act, the ADA and public-sector buyers, and it helps every visitor.</p><ul class="mc-includes"><li>Automated and manual check of key pages and journeys</li><li>Prioritised issue list in plain language</li><li>Fixes to templates, content and forms</li><li>Accessibility statement draft</li><li>Re-test and a short guide for editors</li></ul><a class="textlink bottom" href="/contact?service=accessibility-check-fix">Request a quote →</a></article>
     </div>
   </section>
 

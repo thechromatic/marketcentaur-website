@@ -64,6 +64,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     "itemListElement": [
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 190,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Data Readiness Check",
@@ -84,6 +89,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "KPI Dashboard Build",
@@ -114,6 +124,11 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
      },
      {
       "@type": "Offer",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 490,
+       "priceCurrency": "USD"
+      },
       "itemOffered": {
        "@type": "Service",
        "name": "Camera Analytics Pilot (footfall, queues, dwell time)",
@@ -211,7 +226,7 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
   <section id="diagnose" aria-labelledby="diagnose-heading">
     <div class="sectionhead"><div class="eyebrow">Diagnose</div><h2 id="diagnose-heading">Find where AI fits</h2><p>A short, fixed-scope review that ends with a written recommendation.</p></div>
     <div class="grid g3">
-      <article class="card mc-offer" id="data-readiness-check"><div class="tag">Diagnose · 1 week</div><h3><span class="mc-brand">Gauge Check</span> Data Readiness Check</h3><p>A practical assessment of your data landscape and the steps needed for reliable analysis.</p><ul class="mc-includes"><li>Data goals and use-case session</li><li>Source and ownership inventory</li><li>Quality and access review</li><li>Prioritised improvement plan</li></ul><a class="textlink bottom" href="/contact?service=data-readiness-check">Request a quote →</a></article>
+      <article class="card mc-offer" id="data-readiness-check"><div class="tag">Diagnose · 1 week</div><h3><span class="mc-brand">Gauge Check</span> Data Readiness Check</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$190 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A practical assessment of your data landscape and the steps needed for reliable analysis.</p><ul class="mc-includes"><li>Data goals and use-case session</li><li>Source and ownership inventory</li><li>Quality and access review</li><li>Prioritised improvement plan</li></ul><a class="textlink bottom" href="/contact?service=data-readiness-check">Request a quote →</a></article>
     </div>
   </section>
 
@@ -219,9 +234,9 @@ try { var c = JSON.parse(localStorage.getItem('mc-consent') || 'null'); if (c &&
     <div class="sectionhead"><div class="eyebrow">Build</div><h2 id="build-heading">Ship a working change</h2><p>A scoped project that puts something real into use, human-reviewed and handed over.</p></div>
     <div class="grid g3">
       <article class="card mc-offer" id="data-cleanup-migration"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Gauge Cleanup</span> Data Cleanup &amp; Migration</h3><p>A controlled process for preparing and moving agreed data to its new home.</p><ul class="mc-includes"><li>Source and destination mapping</li><li>Data quality rules and exceptions</li><li>Transformation and migration workflow</li><li>Validation and reconciliation checks</li></ul><a class="textlink bottom" href="/contact?service=data-cleanup-migration">Request a quote →</a></article>
-      <article class="card mc-offer" id="kpi-dashboard-build"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Gauge Dashboard</span> KPI Dashboard Build</h3><p>A decision-focused dashboard with agreed measures, definitions and sources.</p><ul class="mc-includes"><li>Reporting requirements</li><li>Metric definitions and source mapping</li><li>Dashboard design and build</li><li>Validation, usage guide and handover</li></ul><a class="textlink bottom" href="/contact?service=kpi-dashboard-build">Request a quote →</a></article>
+      <article class="card mc-offer" id="kpi-dashboard-build"><div class="tag">Build · 2–3 weeks</div><h3><span class="mc-brand">Gauge Dashboard</span> KPI Dashboard Build</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>A decision-focused dashboard with agreed measures, definitions and sources.</p><ul class="mc-includes"><li>Reporting requirements</li><li>Metric definitions and source mapping</li><li>Dashboard design and build</li><li>Validation, usage guide and handover</li></ul><a class="textlink bottom" href="/contact?service=kpi-dashboard-build">Request a quote →</a></article>
       <article class="card mc-offer" id="forecasting-models"><div class="tag">Build · 2–4 weeks</div><h3><span class="mc-brand">Gauge Forecast</span> Forecasting Models</h3><p>A documented forecasting approach shaped around your data and planning decisions.</p><ul class="mc-includes"><li>Objective and assumptions</li><li>Data suitability review</li><li>Model development and validation</li><li>Scenario views and walkthrough</li></ul><a class="textlink bottom" href="/contact?service=forecasting-models">Request a quote →</a></article>
-      <article class="card mc-offer" id="camera-analytics-pilot"><div class="tag">Build · 3 to 6 weeks</div><h3><span class="mc-brand">Gauge Footfall</span> Camera Analytics Pilot (footfall, queues, dwell time)</h3><p>Turn the IP cameras you already have into counts of visitors, queue lengths and busy hours, using cloud video analytics software, at a fraction of the usual cost of an enterprise video analytics rollout. New cameras or installation come from a local installer partner where needed.</p><ul class="mc-includes"><li>Camera and network check, and which cameras can be reused</li><li>Software options compared for your size and budget, with a short pilot on 1 to 4 cameras</li><li>Footfall, queue, dwell-time and peak-hour dashboard</li><li>Privacy notice, signage text and retention settings</li><li>Pilot results with a keep, scale or stop recommendation</li></ul><a class="textlink bottom" href="/contact?service=camera-analytics-pilot">Request a quote →</a></article>
+      <article class="card mc-offer" id="camera-analytics-pilot"><div class="tag">Build · 3 to 6 weeks</div><h3><span class="mc-brand">Gauge Footfall</span> Camera Analytics Pilot (footfall, queues, dwell time)</h3><p class="mc-start" style="margin:2px 0 8px;font-weight:700;color:#19D3FF">Starting US$490 <span style="font-weight:400;color:inherit;opacity:.75">· fixed quote after a short call</span></p><p>Turn the IP cameras you already have into counts of visitors, queue lengths and busy hours, using cloud video analytics software, at a fraction of the usual cost of an enterprise video analytics rollout. New cameras or installation come from a local installer partner where needed.</p><ul class="mc-includes"><li>Camera and network check, and which cameras can be reused</li><li>Software options compared for your size and budget, with a short pilot on 1 to 4 cameras</li><li>Footfall, queue, dwell-time and peak-hour dashboard</li><li>Privacy notice, signage text and retention settings</li><li>Pilot results with a keep, scale or stop recommendation</li></ul><a class="textlink bottom" href="/contact?service=camera-analytics-pilot">Request a quote →</a></article>
     </div>
   </section>
 
