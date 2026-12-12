@@ -101,5 +101,19 @@
       ]
     ],
     "from": "desde {p}"
+  },
+  "offer_page": {
+    "gets": "Lo que recibes",
+    "good": "Ideal para",
+    "packages": "Paquetes y precios",
+    "packages_text": "Tres paquetes con alcance y precio fijos. Elige uno en el brief o deja que te recomendemos uno. Te confirmamos el total y la fecha de entrega por correo antes de que pagues.",
+    "needs": "Lo que necesitamos de ti",
+    "choose": "Elegir {p}",
+    "delivery": "Entrega habitual: {d}",
+    "pick": "Nuestra opción habitual",
+    "pkg": "Paquete",
+    "price_note": "Precios en dólares estadounidenses por el paquete descrito. En pagos con tarjeta o PayPal desde otros países, tu banco o PayPal hace la conversión. Si la primera versión no cumple tu brief, la rehacemos una vez sin costo.",
+    "cta_title": "Pedir cotización",
+    "cta_text": "Envía tu brief en español. No pagas nada en este paso."
   }
 }

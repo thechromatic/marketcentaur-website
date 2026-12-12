@@ -101,5 +101,19 @@
       ]
     ],
     "from": "à partir de {p}"
+  },
+  "offer_page": {
+    "gets": "Ce que vous recevez",
+    "good": "Idéal pour",
+    "packages": "Formules et prix",
+    "packages_text": "Trois formules au contenu et au prix fixes. Choisissez-en une dans le brief ou laissez-nous vous en proposer une. Nous confirmons le prix total et le délai par e-mail avant tout paiement.",
+    "needs": "Ce dont nous avons besoin",
+    "choose": "Choisir {p}",
+    "delivery": "Délai habituel : {d}",
+    "pick": "Notre choix habituel",
+    "pkg": "Formule",
+    "price_note": "Prix en dollars US pour la formule décrite. Pour les paiements par carte ou PayPal depuis un autre pays, votre banque ou PayPal fait la conversion. Si la première version ne correspond pas à votre brief, nous la refaisons une fois gratuitement.",
+    "cta_title": "Demander un devis",
+    "cta_text": "Envoyez votre brief en français. Vous ne payez rien à cette étape."
   }
 }

@@ -1,0 +1,325 @@
+{
+ "_readme": "Localized Studio offer pages for /fr/studio/<offer>. Written with AI assistance from offers.json and packages.json; English is the reference. Prices come from prices.json only; never add prices, counts or promises here. Built by scripts/local/build.py.",
+ "occasion-videos": {
+  "headline": "Des vidéos sur mesure pour vos mariages, anniversaires et moments marquants",
+  "lead": "Transmettez-nous vos photos, prénoms, dates et l'ambiance souhaitée. Nous créons une invitation vidéo soignée, un message de vœux ou un hommage, prêt à être partagé sur WhatsApp, Instagram ou sur grand écran.",
+  "gets": [
+   "Une vidéo finale au format vertical (pour WhatsApp et réels) ou horizontal (pour écrans et YouTube), ou les deux",
+   "Vos noms, dates, informations pratiques et message personnel, avec des titres dans la ou les langues de votre choix",
+   "Une musique de fond sous licence et un style adapté à l'événement, du plus traditionnel au plus contemporain",
+   "Une série de modifications après la réception de la première version",
+   "En option : un court teaser, un carton d'invitation fixe pour impression ou partage numérique, versions en langues supplémentaires",
+   "En option : une vidéo collective. Nous mettons à votre disposition un lien de dépôt privé permettant aux proches ou collègues d'envoyer leurs vidéos et messages, puis nous les assemblons en un film unique",
+   "Livraison sous la forme de fichiers téléchargeables et d'un lien privé à partager"
+  ],
+  "goodFor": [
+   "Invitations de mariage et save-the-date, y compris pour des célébrations en plusieurs étapes ou multilingues",
+   "Surprises d'anniversaire, dizaines marquantes et anniversaires de mariage",
+   "Faire-part de naissance, cérémonies d'accueil, crémaillères et vœux pour les fêtes",
+   "Départs à la retraite, pots de départ et hommages commémoratifs, réalisés avec délicatesse",
+   "Vidéos collectives d'anniversaire, de départ ou de retraite réunissant les témoignages de nombreux participants"
+  ],
+  "needs": "Vos photos ou courts extraits vidéo dans un dossier partagé (lien Google Drive, OneDrive, Dropbox ou iCloud), le texte exact à afficher à l'écran, ainsi que les détails indispensables (lieu, horaires, coordonnées pour les réponses).",
+  "packages": {
+   "Essential": {
+    "bestFor": "Une invitation rapide, des vœux ou une annonce à partager sur WhatsApp ou Instagram",
+    "includes": [
+     "Une vidéo verticale, jusqu'à 30 secondes",
+     "Jusqu'à 10 photos, vos noms, date et message à l'écran",
+     "Musique sous licence et habillage graphique prêt à l'emploi adapté à l'événement",
+     "Titres dans une seule langue",
+     "Une série de modifications"
+    ],
+    "delivery": "2 à 3 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Invitations de mariage, anniversaires marquants et rétrospectives",
+    "includes": [
+     "Une vidéo d'environ 1 minute, verticale ou horizontale",
+     "Jusqu'à 30 photos ou courts extraits, avec typographies et titres personnalisés",
+     "Titres dans deux langues maximum",
+     "Un carton fixe pour le partage ou l'impression",
+     "Deux séries de modifications"
+    ],
+    "delivery": "4 à 6 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Mariages sur plusieurs jours, grandes célébrations et hommages sur grand écran",
+    "includes": [
+     "Un film principal de 2 à 3 minutes accompagné d'un court teaser",
+     "Formats vertical et horizontal inclus",
+     "Jusqu'à 60 photos ou vidéos, un carton distinct pour chaque temps fort",
+     "Titres dans trois langues maximum",
+     "Deux séries de modifications et traitement prioritaire"
+    ],
+    "delivery": "7 à 10 jours ouvrés"
+   }
+  }
+ },
+ "career-makeover": {
+  "headline": "Un CV, un profil LinkedIn et une lettre de motivation conçus pour décrocher des entretiens",
+  "lead": "Transmettez-nous votre CV actuel et les postes que vous visez. Nous réécrivons votre CV, votre profil LinkedIn et votre lettre de motivation en mettant en valeur vos réalisations concrètes et les termes recherchés par les recruteurs et les logiciels de sélection.",
+  "gets": [
+   "Un CV réécrit dans une mise en page optimisée pour les ATS (formats Word et PDF), centré sur vos résultats réels",
+   "Titre, section Infos, expériences et compétences pour LinkedIn, prêts à être insérés",
+   "Un modèle de lettre de motivation adaptable à chaque candidature",
+   "En option : un portfolio d'une page ou un site web personnel présentant vos réalisations",
+   "En option : déclinaisons pour un second poste cible ou un autre pays, et points clés pour vos entretiens",
+   "En option : une simulation d'entretien en visioconférence pour le poste visé, avec retour écrit et axes d'amélioration",
+   "En option : modèles d'e-mails de remerciement et de relance après chaque entretien",
+   "Livraison express possible en cas d'échéance proche, avec date confirmée sur devis"
+  ],
+  "goodFor": [
+   "Candidats en reconversion, changement de secteur ou mobilité internationale",
+   "Jeunes diplômés et profils en début de carrière préparant un premier CV solide",
+   "Professionnels reprenant une activité après une interruption",
+   "Indépendants et consultants souhaitant un profil qui valorise leur expertise auprès des clients"
+  ],
+  "needs": "Votre CV actuel (lien partagé ou texte brut), le lien vers votre profil LinkedIn, deux ou trois offres d'emploi que vous ciblez, ainsi que toute réalisation notable ne figurant pas encore sur votre CV.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Une recherche ciblée sur un poste précis",
+    "includes": [
+     "CV réécrit avec une mise en page compatible ATS (Word et PDF)",
+     "Ciblé sur un poste précis",
+     "Un modèle de lettre de motivation personnalisé",
+     "Une série de modifications"
+    ],
+    "delivery": "3 à 4 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Candidats souhaitant une parfaite cohérence entre leur CV et leur profil LinkedIn",
+    "includes": [
+     "Tout ce qui est inclus dans Essential",
+     "Titre, section Infos, expériences et compétences LinkedIn prêts à l'emploi",
+     "Une sélection de mots-clés adaptés aux postes visés",
+     "Deux séries de modifications"
+    ],
+    "delivery": "5 à 7 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Reconversions, postes de direction et candidatures internationales",
+    "includes": [
+     "Tout ce qui est inclus dans Signature",
+     "Une seconde version adaptée à un autre poste ou à un autre pays",
+     "Un portfolio d'une page ou un site web personnel",
+     "Arguments clés préparés pour valoriser vos réussites majeures en entretien",
+     "Deux séries de modifications"
+    ],
+    "delivery": "7 à 10 jours ouvrés"
+   }
+  }
+ },
+ "ai-headshots": {
+  "headline": "Des portraits professionnels créés à partir de vos photos, vérifiés par un regard humain",
+  "lead": "Envoyez-nous 10 à 15 photos récentes de vous. Nous concevons des portraits de style studio avec les tenues et arrière-plans de votre choix, un opérateur écarte les clichés non ressemblants, et vous recevez une sélection calibrée pour LinkedIn, votre CV, votre site web et votre signature d'e-mail.",
+  "gets": [
+   "Des portraits professionnels dans les tenues et décors de votre choix",
+   "Chaque image vérifiée par un regard humain ; tout résultat non ressemblant est écarté",
+   "Formats prêts à l'emploi pour LinkedIn, CV, sites web, signatures d'e-mail et présentations d'intervenant",
+   "Retouche manuelle de vos clichés favoris sur les formules Signature et Complete",
+   "Une nouvelle génération sans frais de la sélection si le résultat ne convient pas",
+   "En option : titre et section Infos LinkedIn assortis, issus de notre service de transition professionnelle"
+  ],
+  "goodFor": [
+   "Candidats et professionnels mettant à jour leur CV ou leur profil LinkedIn",
+   "Indépendants, consultants et fondateurs ayant besoin d'une photo pour leur site ou leurs propositions commerciales",
+   "Conférenciers, auteurs et formateurs ayant besoin d'un portrait éditorial",
+   "Professionnels en télétravail n'ayant pas accès à un studio photo"
+  ],
+  "needs": "10 à 15 photos récentes de vous seul (angles et lumières variés, sans lunettes de soleil ni filtres prononcés), vos contextes d'utilisation et le style souhaité. Vous devez avoir au moins 18 ans et être la personne présente sur les clichés.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Une nouvelle photo pour votre profil LinkedIn et votre CV",
+    "includes": [
+     "20 portraits vérifiés dans un style unique",
+     "Deux choix d'arrière-plan",
+     "Formats adaptés pour LinkedIn, CV et signature d'e-mail",
+     "Une nouvelle génération offerte de la sélection"
+    ],
+    "delivery": "2 à 3 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Candidats et indépendants souhaitant plusieurs tenues et ambiances",
+    "includes": [
+     "50 portraits vérifiés",
+     "Quatre combinaisons de tenues et d'arrière-plans",
+     "Deux portraits favoris retouchés à la main",
+     "Une bannière LinkedIn assortie",
+     "Une nouvelle génération offerte de la sélection"
+    ],
+    "delivery": "3 à 4 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Fondateurs, consultants, conférenciers et auteurs",
+    "includes": [
+     "100 portraits vérifiés",
+     "Huit styles différents, du plus institutionnel au plus créatif",
+     "Cinq portraits favoris retouchés à la main",
+     "Formats adaptés pour site web, présentation d'intervenant et profils sociaux",
+     "Une nouvelle génération offerte de la sélection"
+    ],
+    "delivery": "4 à 5 jours ouvrés"
+   }
+  }
+ },
+ "kids-storybooks": {
+  "headline": "Une histoire illustrée dont votre enfant est le héros",
+  "lead": "Parlez-nous de votre enfant, de ce qu'il aime et de l'événement à célébrer. Nous écrivons et illustrons une histoire sur mesure dont il est le héros, dans votre langue, sous la forme d'un livre prêt à imprimer et d'une vidéo contée.",
+  "gets": [
+   "Une histoire originale de 12 à 24 pages adaptée à son âge, avec votre enfant dans le rôle principal",
+   "Des illustrations au style harmonieux, avec un personnage fidèle à la description de votre enfant",
+   "La famille, les animaux, les lieux familiers et ses centres d'intérêt intégrés au récit",
+   "Un fichier PDF prêt pour tout imprimeur de livres photo, ainsi qu'une version livre numérique",
+   "Histoires en français, dans une autre langue, ou en version bilingue côte à côte",
+   "En option : une vidéo contée et illustrée pour l'histoire du soir ou pour partager avec les grands-parents"
+  ],
+  "goodFor": [
+   "Anniversaires et fêtes familiales",
+   "Arrivée d'un petit frère ou d'une petite sœur, déménagement ou première rentrée des classes",
+   "Cadeaux de la part de grands-parents vivant au loin",
+   "Familles bilingues souhaitant des récits dans leur langue maternelle"
+  ],
+  "needs": "Le prénom et l'âge de votre enfant, une description de son apparence (photos facultatives), ses centres d'intérêt, les proches ou animaux à intégrer, le thème ou l'occasion, ainsi que la langue souhaitée.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Un cadeau rapide pour un anniversaire ou une fête",
+    "includes": [
+     "Une histoire illustrée de 12 pages",
+     "Votre enfant en héros, avec jusqu'à deux proches ou animaux",
+     "Un PDF prêt pour l'impression et un livre numérique",
+     "Une série de modifications"
+    ],
+    "delivery": "4 à 5 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Un livre souvenir pour une grande occasion",
+    "includes": [
+     "Une histoire illustrée de 20 pages",
+     "Jusqu'à cinq proches ou animaux",
+     "Une page de dédicace et une couverture personnalisée",
+     "Deux séries de modifications"
+    ],
+    "delivery": "6 à 8 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Familles bilingues et cadeaux de la part des grands-parents",
+    "includes": [
+     "Une histoire illustrée de 24 pages",
+     "Tout ce qui est inclus dans Signature",
+     "Une édition bilingue côte à côte",
+     "Une vidéo contée avec narration",
+     "Des pages de coloriage à imprimer"
+    ],
+    "delivery": "8 à 10 jours ouvrés"
+   }
+  }
+ },
+ "speeches-and-vows": {
+  "headline": "Discours de mariage, toasts, vœux et hommages rédigés selon votre voix",
+  "lead": "Partagez avec nous les personnes célébrées, les anecdotes et le ton souhaité. Nous rédigeons un discours fidèle à votre personnalité, calibré sur le temps imparti, avec fiches de rappel et conseils pour le jour J.",
+  "gets": [
+   "Un discours rédigé à partir de vos anecdotes personnelles et dans votre style, calibré sur la durée prévue",
+   "Une version sur fiches mémos à imprimer et un texte avec repères de diction et de pauses",
+   "Un enregistrement audio lu à un rythme posé pour assimiler la cadence",
+   "Des conseils pour la prise de parole : contact visuel, gestion des pauses et maîtrise du trac",
+   "Discours en français, dans une autre langue ou combinant deux langues, selon votre auditoire",
+   "En option : une répétition en visioconférence accompagnée de retours personnalisés"
+  ],
+  "goodFor": [
+   "Discours de témoins, de mariés ou de parents des mariés",
+   "Échange de vœux et interventions lors de réceptions ou de cérémonies traditionnelles",
+   "Toasts d'anniversaire, anniversaires de mariage et départs à la retraite",
+   "Éloges funèbres et hommages commémoratifs rédigés avec pudeur et délicatesse"
+  ],
+  "needs": "L'occasion et votre rôle, la durée prévue, les noms des personnes et vos liens avec elles, trois à cinq anecdotes ou souvenirs, le ton recherché (humoristique, chaleureux, solennel) et les sujets à éviter.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Un toast court ou des vœux de cérémonie",
+    "includes": [
+     "Un discours ou des vœux d'une durée maximale d'environ 2 minutes",
+     "Rédigé d'après vos réponses au questionnaire",
+     "Une version sur fiches mémos",
+     "Une série de modifications"
+    ],
+    "delivery": "2 à 3 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Discours de témoins et des parents des mariés",
+    "includes": [
+     "Tout ce qui est inclus dans Essential",
+     "Un discours pouvant durer jusqu'à environ 5 minutes",
+     "Un court entretien pour recueillir vos anecdotes",
+     "Un fichier audio d'entraînement et des conseils d'élocution",
+     "Deux séries de modifications"
+    ],
+    "delivery": "4 à 5 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Discours longs, versions bilingues ou interventions multiples lors d'un même événement",
+    "includes": [
+     "Tout ce qui est inclus dans Signature",
+     "Jusqu'à environ 8 minutes, ou deux discours plus courts",
+     "Une version bilingue si nécessaire",
+     "Une répétition en visioconférence avec retours personnalisés",
+     "Ajustements mineurs possibles jusqu'au jour J"
+    ],
+    "delivery": "5 à 7 jours ouvrés"
+   }
+  }
+ },
+ "trip-plans": {
+  "headline": "Un itinéraire de voyage jour par jour, pensé selon votre façon de voyager",
+  "lead": "Indiquez-nous votre destination, vos dates, les participants et vos centres d'intérêt. Nous concevons un programme détaillé incluant étapes, adresses de restauration, transports et budget, avec chaque lien de réservation et horaire vérifié à la source.",
+  "gets": [
+   "Un itinéraire au jour le jour adapté à vos dates, à votre rythme, à vos envies et à votre budget",
+   "Une carte personnalisée enregistrée avec chaque étape pour vous orienter sur votre téléphone",
+   "Une sélection de restaurants et cafés adaptée à vos préférences, de la cuisine de rue aux tables de choix",
+   "Les trajets entre chaque lieu, avec temps de parcours et options de transport",
+   "Une estimation de budget et une liste récapitulative des réservations à anticiper avec liens officiels",
+   "Les informations essentielles sur les visas et formalités d'entrée, issues des sources gouvernementales officielles",
+   "En option : un carnet de voyage soigné au format PDF à partager avec tous les participants"
+  ],
+  "goodFor": [
+   "Vacances en famille avec des enfants ou des parents âgés",
+   "Lunes de miel et voyages d'anniversaire",
+   "Premiers séjours à l'étranger et circuits multi-destinations",
+   "Voyages culturels, pèlerinages et séjours autour d'un événement"
+  ],
+  "needs": "La destination ou la région, les dates ou la durée, le profil des voyageurs (préciser les âges est utile), la fourchette budgétaire, le style et le rythme souhaités, les contraintes d'alimentation ou de mobilité, ainsi que les éléments déjà réservés.",
+  "packages": {
+   "Essential": {
+    "bestFor": "Courts séjours dans une seule destination",
+    "includes": [
+     "Jusqu'à 4 jours dans une destination",
+     "Un programme jour par jour avec carte enregistrée",
+     "Adresses de restauration et conseils pour vous déplacer",
+     "Une série de modifications"
+    ],
+    "delivery": "3 à 4 jours ouvrés"
+   },
+   "Signature": {
+    "bestFor": "Séjours d'une semaine ou plus, y compris itinéraires multi-étapes",
+    "includes": [
+     "Jusqu'à 10 jours et jusqu'à trois points de chute",
+     "Tout ce qui est inclus dans Essential",
+     "Transports intermédiaires détaillés avec temps de trajet",
+     "Une estimation de budget et une liste de réservations",
+     "Liens vers les sources officielles pour les formalités et visas"
+    ],
+    "delivery": "5 à 7 jours ouvrés"
+   },
+   "Complete": {
+    "bestFor": "Voyages au long cours, séjours d'exception ou itinéraires complexes",
+    "includes": [
+     "Jusqu'à 21 jours et plusieurs pays",
+     "Tout ce qui est inclus dans Signature",
+     "Un guide PDF soigné pour l'ensemble des voyageurs",
+     "Excursions d'une journée et alternatives en cas de pluie",
+     "Assistance par e-mail pour vos questions jusqu'au départ"
+    ],
+    "delivery": "7 à 10 jours ouvrés"
+   }
+  }
+ }
+}

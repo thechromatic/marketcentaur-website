@@ -101,5 +101,19 @@
       ]
     ],
     "from": "a partir de {p}"
+  },
+  "offer_page": {
+    "gets": "O que você recebe",
+    "good": "Ideal para",
+    "packages": "Pacotes e preços",
+    "packages_text": "Três pacotes com escopo e preço fixos. Escolha um no briefing ou deixe que a gente sugira. Confirmamos o valor total e o prazo por e-mail antes de você pagar.",
+    "needs": "O que precisamos de você",
+    "choose": "Escolher {p}",
+    "delivery": "Prazo habitual: {d}",
+    "pick": "Nossa escolha habitual",
+    "pkg": "Pacote",
+    "price_note": "Preços em dólares americanos para o pacote descrito. Em pagamentos com cartão ou PayPal de outros países, o banco ou o PayPal faz a conversão. Se a primeira versão não atender ao seu briefing, refazemos uma vez sem custo.",
+    "cta_title": "Pedir orçamento",
+    "cta_text": "Envie seu briefing em português. Você não paga nada agora."
   }
 }
