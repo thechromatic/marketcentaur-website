@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Everyday AI · Side business",
+  "title": "Launch a side business in a weekend",
+  "subtitle": "With AI doing the drafting",
+  "slides": [
+    { "eyebrow": "Saturday", "title": "Offer, name, WhatsApp", "style": "numbered",
+      "items": ["One offer in one plain sentence", "A name and two colours", "WhatsApp Business profile and catalogue", "Quick replies for common questions"] },
+    { "eyebrow": "Sunday", "title": "Be findable", "items": ["Google profile if you qualify", "Ten launch posts, one real detail each", "Hide your home address if you travel to clients"] },
+    { "eyebrow": "Before the first sale", "title": "Check the rules", "style": "cross",
+      "items": ["Skipping registration in your country", "Invented testimonials", "Prices copied from others", "Licensing for food, health or children"] },
+    { "eyebrow": "Week two", "title": "Keep it moving", "items": ["Reply within a day", "Ask happy customers for honest reviews", "Post twice a week", "Note where each enquiry came from"] }
+  ],
+  "cta": { "eyebrow": "Day One Kit", "title": "We set up your starter kit, from US$99" }
+}
